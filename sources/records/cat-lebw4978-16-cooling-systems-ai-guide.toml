@@ -1,0 +1,16 @@
+id = "cat-lebw4978-16-cooling-systems-ai-guide"
+title = "Application & Installation Guide: Cooling Systems"
+publisher = "Caterpillar Inc."
+doc_number = "LEBW4978-16"
+kind = "application-guide"
+engines = []
+topics = ["cooling", "fluids"]
+url = "https://emc.cat.com/n/api/pubdirect?media_string_id=LEBW4978-"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "The pressure increase across the pump, from suction to discharge, is termed the pump rise"
+pages = 128
+blob = "sha256:3e01d822a497e2110ea898880500925e2785cbb2a4f302fe1e1a49b9d31b4de9"
+blob_ext = "pdf"
+notes = "General cooling-system installation guide for Cat engines, not tied to one engine. Qualitative on pumps (p.19), wax thermostats (p.21-22) and radiators; boiling point of 50 % glycol (p.38); reference density and specific heat of water and of 50 % ethylene glycol (p.111). No typical pump rise, pump efficiency, thermostat hysteresis, cooling-air temperature rise or coolant volume ratio is printed; those are referred to each engine's technical data."

@@ -1,0 +1,15 @@
+id = "deere-shop-turbocharger-product-images"
+title = "John Deere product images of turbochargers RE528771, RE548726, RE548737 and RE548751"
+publisher = "Deere & Company"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://shop.deere.com/us/product/RE548726%3A-Turbocharger/p/RE548726"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "John Deere product images of turbochargers, as served by the image host of shop.deere.com."
+blob = "sha256:1151ecea660cf8426569184c1940c0086b2b9bc2cb2f3f1ab2029a065adfc080"
+blob_ext = "zip"
+variants = ["Turbocharger parts RE528771, RE548726, RE548737, RE548751 of the 4045HF285"]
+notes = "Archive of five product images shown on the Deere online parts store pages of these four parts, files unchanged, with a manifest that gives each image address and product page (the evidence line is from the manifest, which was written for this archive). The images are computer renderings of each part from one or more sides: compressor housing, bearing housing, turbine housing with a divided (twin-entry) inlet flange. None shows a wastegate actuator, actuator bracket, rod or bypass port. A rendering can simplify a part, so this is a reading of absence."

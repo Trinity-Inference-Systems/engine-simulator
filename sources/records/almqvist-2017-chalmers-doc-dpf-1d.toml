@@ -1,0 +1,16 @@
+id = "almqvist-2017-chalmers-doc-dpf-1d"
+title = "Combined Empirical and 1D Modeling Approach for Exhaust Aftertreatment System for Heavy Duty Diesel Engines"
+publisher = "Chalmers University of Technology"
+authors = ["Frida Almqvist"]
+doc_number = "Master's thesis 2017:81"
+published = "2017"
+kind = "thesis"
+engines = []
+topics = ["modeling", "aftertreatment"]
+url = "https://odr.chalmers.se/server/api/core/bitstreams/cfa51c78-9cdb-42df-a03a-f7b094492feb/content"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The model consists of two individual models one for DOC and one for DPF respectively, which were later linked together."
+variants = ["Volvo Penta D13 aftertreatment (cover); not a registry engine"]
+notes = "GT-SUITE 1D single-channel DOC (CO, HC, NO kinetics) and DPF (pressure drop) models tuned to Volvo Penta test-cell data on PLM and NRTC cycles; unknown initial soot load limits pressure-drop accuracy."

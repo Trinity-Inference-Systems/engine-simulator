@@ -1,0 +1,17 @@
+id = "koutsakis-2021-sae-2021-01-0456-tbc-drive-cycle"
+title = "Assessment of In-Cylinder Thermal Barrier Coatings over a Full Vehicle Drive Cycle"
+publisher = "SAE International"
+authors = ["Georgios Koutsakis", "Scott Miles", "Jaal Ghandhi"]
+doc_number = "SAE Technical Paper 2021-01-0456"
+published = "2021-04-06"
+kind = "paper"
+engines = ["deere-4045"]
+topics = ["modeling", "geometry", "energy-balance"]
+url = "https://saemobilus.sae.org/papers/assessment-cylinder-thermal-barrier-coatings-a-full-vehicle-drive-cycle-2021-01-0456"
+doi = "10.4271/2021-01-0456"
+retrieved = 2026-12-06
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["Production John Deere 4045HFC04 modelled in GT-Power with a wall temperature solver"]
+notes = "Not opened: paywalled at the publisher. Search listings describe a thermodynamic and heat transfer analysis of a production John Deere 4045 in GT-Power and a table titled Deere 4045HFC04 engine geometry. The author copy on ResearchGate sits behind a security check and was not retrieved. The 4045HFC04 is the Final Tier 4 sibling."

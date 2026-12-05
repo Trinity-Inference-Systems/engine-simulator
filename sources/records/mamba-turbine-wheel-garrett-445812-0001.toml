@@ -1,0 +1,15 @@
+id = "mamba-turbine-wheel-garrett-445812-0001"
+title = "Turbo Turbine Shaft Wheel For Garrett GT35 445812-0001 John Deere (54.7/61.7)"
+publisher = "Mamba Turbo (Mambatek)"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://www.mambatek.com/en/products/turbo-turbine-shaft-wheel-for-garrett-gt35-445812-0001-john-deere-547617"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Inducer diameter A: 61.7 mm"
+blob = "sha256:d1770883971ab2257ab1666fa39aafcf3ca87b38bf8154d911f72b1dabf44808"
+blob_ext = "html"
+variants = ["Turbine wheel and shaft Garrett 445812-0001, listed for John Deere 4045T turbochargers"]
+notes = "Wheel maker's catalogue page: inducer (gas inlet) diameter 61.7 mm, exducer 54.7 mm, tip width 10.8 mm, 10 blades, shaft 133.2 mm; described as the OE turbine wheel 'for the GT35' and listed for Garrett 451310 and 451314 units and Deere numbers that do not include RE548726. Confirms the 54.5 / 61.55 mm of turboturbos-garrett-t300-08-471049-5002 and which diameter is the inlet."

@@ -1,0 +1,16 @@
+id = "cat-renr1367-11-troubleshooting-3126b-3126e-sample"
+title = "Troubleshooting 3126B and 3126E On-highway Engines (sample pages)"
+publisher = "Caterpillar Inc."
+doc_number = "RENR1367-11"
+published = "2005-11"
+kind = "troubleshooting-manual"
+engines = ["cat-c7"]
+topics = ["diagnostics", "dtc", "ecu"]
+url = "https://www.epcatalogs.com/?ACT=32&uq=11394_34_15908&ut=caterpillar-3126b-and-3126e-on-highway-engines-troubleshooting-manual-pdf.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The ECM compares the desired engine speed to the actual engine speed."
+pages = 6
+variants = ["3126B and 3126E truck, HEUI, prefixes BKD, G3E, DPF, 1AJ, 8YL, CKM, CRP, 7AS, 8SZ, 9SZ"]
+notes = "Seller's sample: cover, table of contents and start of the system overview. Full manual sold. Confirms the manual's scope (diagnostic codes, IAP system tests, J1587/J1939 data links)."

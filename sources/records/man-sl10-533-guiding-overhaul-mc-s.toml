@@ -1,0 +1,16 @@
+id = "man-sl10-533-guiding-overhaul-mc-s"
+title = "Service Letter SL10-533/TBO: Guiding Overhaul Intervals, Updated Tables"
+publisher = "MAN Diesel & Turbo"
+doc_number = "SL10-533/TBO"
+published = "2010-05"
+kind = "service-bulletin"
+engines = ["manbw-2stroke"]
+topics = ["maintenance", "reliability", "wear-limits"]
+url = "https://www.man-es.com/docs/default-source/service-letters/sl2010-533.pdf?sfvrsn=af069f32_4"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Max. internal wear: 0.4-0.8% of nominal cylinder liner diameter."
+pages = 3
+variants = ["MC-S stationary engines K98MC-S, K90MC-S, K80MC-S, K60MC-S, K50MC-S, L35MC-S with high-topland pistons"]
+notes = "Overhaul interval and expected service life per component and bore size (liner 50,000-70,000 h; rings 12,000-16,000 h; exhaust valve, fuel pump, fuel valve, cylinder cover) plus liner wear limit. Applies to stationary MC-S sisters of the marine MC; marine MC/MC-C equivalents are separate service letters not opened here."

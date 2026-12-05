@@ -1,0 +1,987 @@
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04"
+value = "1121"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "Engine Family Rating Code (EFRC) 1121"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04"
+value = "1131"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "Engine Family Rating Code (EFRC) 1131"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04"
+value = "1141"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "Engine Family Rating Code (EFRC) 1141"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04-245hp"
+value = "2131"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "Engine Family Rating Code (EFRC) 2131"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04"
+value = "1122"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "Engine Family Rating Code (EFRC) 1122"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04-245hp"
+value = "2132"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "Engine Family Rating Code (EFRC) 2132"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04-245hp"
+value = "2141"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "Engine Family Rating Code (EFRC) 2141"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04-245hp"
+value = "2152"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "Engine Family Rating Code (EFRC) 2152"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04-245hp"
+value = "2162"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "Engine Family Rating Code (EFRC) 2162"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.efrc"
+variant = "navistar-dt466-epa04-245hp"
+value = "2172"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "Engine Family Rating Code (EFRC) 2172"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "ecu.supply_voltage.min"
+variant = "navistar-dt466-epa04"
+value = 10
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Engine cranking Minimum recommended battery voltage 10 V Minimum cranking rpm 130 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, engine cranking, minimum recommended battery voltage"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "ecu.supply_voltage.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 10
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Engine cranking Minimum battery voltage 10 V Minimum cranking rpm 130 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, engine cranking, minimum recommended battery voltage"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "ecu.battery_cca.min"
+variant = "navistar-dt466-epa04"
+value = 1300
+unit = "A"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 600
+locator = "p. 596, Appendix A, Cold Start Component Guidelines"
+quote = "Battery Requirements 1300 CCA minimum above -12 °C (10 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, above -12 °C (10 °F), cold cranking amperes"
+
+[[fact]]
+key = "ecu.battery_cca.min"
+variant = "navistar-dt466-epa04"
+value = 1950
+unit = "A"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 600
+locator = "p. 596, Appendix A, Cold Start Component Guidelines"
+quote = "1950 CCA minimum below -12 °C (10 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, below -12 °C (10 °F), cold cranking amperes"
+
+[[fact]]
+key = "ecu.injector_drive.coil_voltage"
+variant = "navistar-dt466-epa04"
+value = 48
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 34
+locator = "p. 30, Engine Systems, Fuel Injector Features"
+quote = "Two 48 volt 20 amp coils control a spool valve that directs oil flow in and out of the injector. The injector coils are turned on for approximately 800 µs"
+confidence = "A"
+verification = "quote"
+condition = "injector OPEN and CLOSE coils"
+
+[[fact]]
+key = "ecu.injector_drive.coil_current"
+variant = "navistar-dt466-epa04"
+value = 20
+unit = "A"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 34
+locator = "p. 30, Engine Systems, Fuel Injector Features"
+quote = "Two 48 volt 20 amp coils control a spool valve that directs oil flow in and out of the injector. The injector coils are turned on for approximately 800 µs"
+confidence = "A"
+verification = "quote"
+condition = "injector OPEN and CLOSE coils"
+
+[[fact]]
+key = "ecu.injector_drive.supply_voltage"
+variant = "navistar-dt466-epa04"
+value = 48
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 50
+locator = "p. 46, Engine Systems, Injector Power Source"
+quote = "The IDM creates a constant 48 volt (DC) supply to all injectors by making and breaking a 12 volt source across a coil in the IDM"
+confidence = "A"
+verification = "quote"
+condition = "IDM injector supply, generated from 12 V"
+
+[[fact]]
+key = "ecu.injector_drive.current_regulation"
+variant = "navistar-dt466-epa04"
+value = "average 20 A; high side driver off at 24 A, on at 16 A"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 493
+locator = "p. 489, INJ Circuits, High Side Drive Output"
+quote = "The IDM regulates the current at an average of 20 A. When the current reaches 24 A the IDM shuts off the high side driver. When the current drops to 16 A the IDM turns on the high side driver"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the three sentences quoted."
+
+[[fact]]
+key = "ecu.injector_drive.coil_resistance.min"
+variant = "navistar-dt466-epa04"
+value = 0.7
+unit = "ohm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 495
+locator = "p. 491, INJ Pin-Point Diagnostics, Injector Cylinder 1"
+quote = "X1–2 to X1–19 0.7 Ω to 1.5"
+confidence = "A"
+verification = "quote"
+condition = "each injector coil, measured through harness at IDM connector"
+
+[[fact]]
+key = "ecu.injector_drive.coil_resistance.max"
+variant = "navistar-dt466-epa04"
+value = 1.5
+unit = "ohm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 495
+locator = "p. 491, INJ Pin-Point Diagnostics, Injector Cylinder 1"
+quote = "X1–2 to X1–19 0.7 Ω to 1.5"
+confidence = "A"
+verification = "quote"
+condition = "each injector coil, measured through harness at IDM connector"
+
+[[fact]]
+key = "ecu.injector_drive.coil_on_time"
+variant = "navistar-dt466-epa04"
+value = 0.8
+unit = "ms"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 34
+locator = "p. 30, Engine Systems, Fuel Injector Features"
+quote = "Two 48 volt 20 amp coils control a spool valve that directs oil flow in and out of the injector. The injector coils are turned on for approximately 800 µs"
+confidence = "A"
+verification = "quote"
+condition = "approximately, per coil energisation"
+derived = true
+derivation = "Printed \"approximately 800 µs (microseconds or millionths of a second)\"; 800 µs = 0.8 ms."
+
+[[fact]]
+key = "ecu.fast_idle_advance.speed"
+variant = "navistar-dt466-epa04"
+value = 750
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 438
+locator = "p. 434, EOT Sensor, Fast Idle Advance"
+quote = "Fast idle advance increases engine cold idle speed up to 750 rpm (normally 700 rpm) for faster warm-up to operating temperature. This is accomplished by the ECM monitoring the EOT sensor input and adjusting the fuel injector operation accordingly. Low idle speed is increased proportionally when the engine oil temperature is between 15 °C (59 °F) at 700 rpm to below -10 °C (14 °F) at 750 rpm"
+confidence = "A"
+verification = "quote"
+condition = "EOT below -10 °C; low idle rises proportionally from 700 rpm at 15 °C EOT"
+
+[[fact]]
+key = "ecu.dtc.331.threshold"
+variant = "navistar-dt466-epa04"
+value = 30
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 478
+locator = "p. 474, DTC 331"
+quote = "DTC 331 is set by the ECM when the injection control pressure is above normal working range of 30 MPa (4351 psi) for 1.5 seconds"
+confidence = "A"
+verification = "quote"
+condition = "ICP above this pressure for 1.5 seconds sets DTC 331; ECM then controls the IPR from programmed default values"
+
+[[fact]]
+key = "ecu.dtc.333.threshold"
+variant = "navistar-dt466-epa04"
+value = 3
+unit = "MPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 479
+locator = "p. 475, DTC 333"
+quote = "DTC 333 will be set if the measured value is less than or greater than 3 MPa (435 psi) of desired injection control pressure for a period greater than 7 seconds"
+confidence = "A"
+verification = "quote"
+condition = "measured ICP differs from desired by more than this for more than 7 seconds sets DTC 333"
+
+[[fact]]
+key = "ecu.dtc.334.threshold"
+variant = "navistar-dt466-epa04"
+value = 9.5
+unit = "MPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 480
+locator = "p. 476, DTC 334"
+quote = "DTC 334 compares measured ICP to desired ICP and looks for a large pressure difference of 9.5 MPa (1378 psi) for a period of 3 seconds"
+confidence = "A"
+verification = "quote"
+condition = "measured ICP differs from desired by this for 3 seconds sets DTC 334"
+
+[[fact]]
+key = "ecu.dtc.343.threshold"
+variant = "navistar-dt466-epa04"
+value = 260
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 300
+locator = "p. 296, DTC 343 Excessive EBP (gauge)"
+quote = "DTC 343 is set by the ECM when the exhaust back pressure is greater than 260 kPa (37.7 psi) for more than 2.5 seconds."
+confidence = "A"
+verification = "quote"
+condition = "EBP above this for more than 2.5 seconds sets DTC 343"
+
+[[fact]]
+key = "ecu.dtc.368.threshold"
+variant = "navistar-dt466-epa04"
+value = 1
+unit = "s"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 429
+locator = "p. 425, EGR Actuator Diagnostic Trouble Codes"
+quote = "DTC 368 = ECM did not receive EGR drive module communication for more than one second."
+confidence = "A"
+verification = "quote"
+condition = "no EGR drive module message on CAN 2 for more than this time sets DTC 368; the ECM then reports 100 percent EGR position to the EST"
+derived = true
+derivation = "Printed \"for more than one second\"."
+
+[[fact]]
+key = "ecu.egr_drive_module.can2_pins"
+variant = "navistar-dt466-epa04"
+value = "EGR drive module pin 3 to ECM X2-6 (CAN 2 positive), pin 4 to ECM X2-13 (CAN 2 negative)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 429
+locator = "p. 425, Harness Resistance Checks from EGR Drive Module to ECM"
+quote = "Pin 3 to Pin X2–6 <5Ω If > 5 Ω, open circuit or high resistance to CAN 2 positive. Pin 4 to Pin X2–13 <5Ω If > 5 Ω, open circuit or high resistance to CAN 2 negative."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins in the quote."
+
+[[fact]]
+key = "ecu.controller"
+variant = "navistar-dt466-epa04"
+value = "Diamond Logic engine controller (ECM) with Injector Drive Module (IDM) and EGR drive module"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 15
+locator = "p. 11, Engine Systems, Engine Description"
+quote = "Three control modules monitor and control the electronic engine systems: • Diamond Logic® engine controller – Electronic Control Module (ECM) • Injector Drive Module (IDM) • Exhaust Gas Recirculation (EGR) drive module"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "The three control modules listed in the quote."
+
+[[fact]]
+key = "ecu.pinout.power"
+variant = "navistar-dt466-epa04"
+value = "battery ground X3-6 and X3-7; ignition VIGN X3-3; main power relay control X3-5; battery power through relay X4-1 and X4-2"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 386
+locator = "p. 382, ECM PWR Circuit Operation"
+quote = "The ECM is grounded to the battery negative terminal at ECM Pin X3-6 and X3-7. DTC 112 Electrical system voltage B+ out of range high The ECM receives VIGN power at Pin X3-3. The power signals the ECM to provide a ground path from Pin X3-5 to 85 to switch the ECM main power relay. Switching the relay provides power from the battery positive terminal through 2 fuses and relay contacts 30 and 87 to Pins X4-1 and X4-2."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins in the quote."
+
+[[fact]]
+key = "ecu.supply_voltage.max"
+variant = "navistar-dt466-epa04"
+value = 23
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 386
+locator = "p. 382, ECM PWR Circuit Operation"
+quote = "DTC 112 is set when the ECM detects an alternator output greater than 23 V at Pin X3–3 for more than 0.5 second."
+confidence = "A"
+verification = "quote"
+condition = "above this at X3-3 for more than 0.5 second sets DTC 112 (B+ out of range high)"
+
+[[fact]]
+key = "ecu.supply_voltage.min"
+variant = "navistar-dt466-epa04"
+value = 7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 386
+locator = "p. 382, ECM PWR Circuit Operation"
+quote = "The ECM internally monitors battery voltage. When the ECM continuously receives less than 7 V or more than 23 V, a Diagnostic Trouble Code (DTC) will be set."
+confidence = "A"
+verification = "quote"
+condition = "continuously below this sets DTC 113 (B+ out of range low)"
+
+[[fact]]
+key = "ecu.injector_drive.pinout.power"
+variant = "navistar-dt466-epa04"
+value = "IDM ground X3-1, X3-2, X3-3, X3-22, X3-26; VIGN X3-7; relay control X3-27; relay power X3-4, X3-23, X3-24, X3-25; logic power X3-8"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 484
+locator = "p. 480, IDM PWR Circuit Operation"
+quote = "The IDM is grounded to the battery negative terminal at IDM Pins X3-1, X3-2, X3-3, X3-22 and X3-26. DTC 525 IDM fault The IDM receives VIGN power at Pin X3-7. The power signals the IDM to provide a ground path from Pin X3-27 to 85 to switch the IDM main power relay. Switching the relay provides power from the battery positive terminal through a fuse and relay contacts 30 and 87 to Pins X3-4, X3-23, X3-24 and X3-25. Switching the relay also supplies power through a fuse to Pin X3–8 logic power."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins in the quote."
+
+[[fact]]
+key = "ecu.injector_drive.supply_voltage.min"
+variant = "navistar-dt466-epa04"
+value = 7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 484
+locator = "p. 480, IDM PWR Circuit Operation"
+quote = "The IDM internally monitors battery voltage. When the IDM continuously receives less than 7 V or more than 16 V a Diagnostic Trouble Code (DTC) will be set."
+confidence = "A"
+verification = "quote"
+condition = "IDM supply; below 7 V or above 16 V sets a DTC (DTC 523 for VIGN below 7 V)"
+
+[[fact]]
+key = "ecu.injector_drive.supply_voltage.max"
+variant = "navistar-dt466-epa04"
+value = 16
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 484
+locator = "p. 480, IDM PWR Circuit Operation"
+quote = "The IDM internally monitors battery voltage. When the IDM continuously receives less than 7 V or more than 16 V a Diagnostic Trouble Code (DTC) will be set."
+confidence = "A"
+verification = "quote"
+condition = "IDM supply; below 7 V or above 16 V sets a DTC"
+
+[[fact]]
+key = "ecu.vref"
+variant = "navistar-dt466-epa04"
+value = "VREF A at X1-14 for engine sensors, VREF B at X4-4 for chassis sensors"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 545
+locator = "p. 541, VREF Circuit Operation"
+quote = "The ECM supplies VREF at Pin X1–14 (engine connector) and at X4–4 (chassis connector) when the ignition switch is on."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins in the quote; the A/B naming is on p. 540."
+
+[[fact]]
+key = "ecu.vref.voltage"
+variant = "navistar-dt466-epa04"
+value = 5
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 546
+locator = "p. 542, VREF Pin-Point Diagnostics"
+quote = "EBP 2 to gnd 5 V ±0.5 V MAP"
+confidence = "A"
+verification = "quote"
+condition = "tolerance ± 0.5 V"
+
+[[fact]]
+key = "ecu.derate.coolant_temp"
+variant = "navistar-dt466-epa04"
+value = 107
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 446
+locator = "p. 442-443, EWPS Diagnostic Trouble Codes"
+quote = "DTC 325 is set by the ECM when the cooling system temperature exceeds 107 °C (225 °F). At this temperature the ECM will reduce the fuel delivered to the engine. When the temperature drops below 107 °C (225 °F) the DTC will become inactive and the engine will return to normal operation."
+confidence = "A"
+verification = "quote"
+condition = "coolant temperature above which fuel is reduced (DTC 325); 6 percent fuel per °C (3 percent per °F) above the threshold"
+notes = "High altitude (103 kPa radiator cap): normal operation resumes below 111 °C. Vehicle speed is also reduced."
+
+[[fact]]
+key = "ecu.derate.coolant_temp_slope"
+variant = "navistar-dt466-epa04"
+value = 6
+unit = "percent"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 446
+locator = "p. 442-443, EWPS Diagnostic Trouble Codes"
+quote = "For each Celsius degree of temperature the fuel will be reduced by 6 percent."
+confidence = "A"
+verification = "quote"
+condition = "fuel reduction per °C above 107 °C (DTC 325)"
+
+[[fact]]
+key = "ecu.warning.coolant_temp"
+variant = "navistar-dt466-epa04"
+value = 110
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 446
+locator = "p. 442-443, EWPS Diagnostic Trouble Codes"
+quote = "DTC 321 is set by the ECM when the engine coolant temperature is above 110 °C (230 °F). The ECM illuminates the red ENGINE lamp and sounds the audible alarm. When the temperature drops below 110 °C (230 °F) the DTC will become"
+confidence = "A"
+verification = "quote"
+condition = "DTC 321 set, red ENGINE lamp"
+canonical = true
+notes = "EWPS section; with a 103 kPa (15 psi) radiator cap the threshold is 113 °C. The Engine Symptoms section (p. 119) prints 109 °C (228 °F); the EWPS DTC description is taken as canonical."
+
+[[fact]]
+key = "ecu.shutdown.coolant_temp"
+variant = "navistar-dt466-epa04"
+value = 112
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 446
+locator = "p. 442-443, EWPS Diagnostic Trouble Codes"
+quote = "DTC 322 is set by the ECM when the engine coolant temperature is above 112 °C (234 °F)."
+confidence = "A"
+verification = "quote"
+condition = "DTC 322 ECT above critical level; engine shutdown when EWPS 3-way protection is enabled; 116 °C with 103 kPa radiator cap"
+notes = "The high-altitude sentence under DTC 322 is printed as \"DTC 321 is set ... above 116 °C\"."
+
+[[fact]]
+key = "ecu.warning.oil_pressure"
+variant = "navistar-dt466-epa04"
+value = [
+  [34, 700],
+  [69, 1400],
+  [138, 2000],
+]
+columns = ["oil_pressure", "engine_speed"]
+units = ["kPa", "rpm"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 447
+locator = "p. 443, EWPS, DTC 313 EOP below warning level"
+quote = "DTC 313 is set by the ECM when the oil pressure has dropped below the warning level. The specification for the warning level is: • 34 kPa (5 psi) @ 700 rpm • 69 kPa (10 psi) @ 1400 rpm • 138 kPa (20 psi) @ 2000 rpm"
+confidence = "A"
+verification = "quote"
+notes = "Red ENGINE lamp and audible alarm (DTC 313)."
+
+[[fact]]
+key = "ecu.shutdown.oil_pressure"
+variant = "navistar-dt466-epa04"
+value = [
+  [14, 700],
+  [83, 1400],
+  [152, 2000],
+]
+columns = ["oil_pressure", "engine_speed"]
+units = ["kPa", "rpm"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 447
+locator = "p. 443, EWPS, DTC 314 EOP below critical level"
+quote = "DTC 314 is set by the ECM when the oil • Extended idle time pressure has dropped below the critical level. The specification for the critical level is: • Cold ambient temperatures (may require use of winter front) • 14 kPa (2 psi) @ 700 rpm • Thermostat stuck in open position • 83 kPa (12 psi) @ 1400 rpm • Incorrectly plumbed cooling system • 152 kPa (22 psi) @ 2000 rpm"
+confidence = "A"
+verification = "quote"
+notes = "Critical level (DTC 314); engine shutdown only when EWPS 3-way protection is enabled."
+
+[[fact]]
+key = "ecu.warning.engine_speed"
+variant = "navistar-dt466-epa04"
+value = 3400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 447
+locator = "p. 443, EWPS, DTC 315"
+quote = "DTC 315 is set by the ECM when the engine rpm has exceeded 3400 rpm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.warning.cap_warmup"
+variant = "navistar-dt466-epa04"
+value = 120
+unit = "min"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 446
+locator = "p. 442, EWPS, DTC 316"
+quote = "DTC 316 is set after the engine has run for more than 120 minutes and has not exceeded 66 °C (151 °F)"
+confidence = "A"
+verification = "quote"
+condition = "Cold Ambient Protection enabled: engine run more than 120 minutes without exceeding 66 °C coolant sets DTC 316"
+
+[[fact]]
+key = "ecu.shutdown.restart_time"
+variant = "navistar-dt466-epa04"
+value = 30
+unit = "s"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 444
+locator = "p. 440, EWPS, Function"
+quote = "After the engine has shutdown, the engine may be restarted for a thirty second run time."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Printed \"thirty second\"."
+
+[[fact]]
+key = "ecu.idle_shutdown"
+variant = "navistar-dt466-epa04"
+value = "optional; programmable 2 to 120 minutes; red ENGINE lamp flashes for 30 seconds before shutdown"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 501
+locator = "p. 497, IST System"
+quote = "The idle timer can be programmed for the customer to automatically shut the engine down for idle times that range from 2 to 120 minutes. Before engine shutdown, the red ENGINE lamp will illuminate. The lamp will flash for 30 seconds to warn the operator the engine is approaching shutdown."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quote."
+
+[[fact]]
+key = "ecu.idle_shutdown.time.min"
+variant = "navistar-dt466-epa04"
+value = 2
+unit = "min"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 501
+locator = "p. 497, IST System"
+quote = "The idle timer can be programmed for the customer to automatically shut the engine down for idle times that range from 2 to 120 minutes."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.idle_shutdown.time.max"
+variant = "navistar-dt466-epa04"
+value = 120
+unit = "min"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 501
+locator = "p. 497, IST System"
+quote = "The idle timer can be programmed for the customer to automatically shut the engine down for idle times that range from 2 to 120 minutes."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.engine_brake.enable"
+variant = "navistar-dt466-epa04"
+value = "ABS inactive; RPM greater than 1200; APS less than 5%; EOT greater than 60 °C; idle validation; operator switches"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 339
+locator = "p. 335, Brake Shut-off Valve"
+quote = "The ECM monitors the following criteria to make sure certain conditions are met. • ABS (inactive) • RPM (greater than 1200) • APS (less than 5%) • EOT (greater than 60 °C [140 °F]) • Idle validation • Operator input switches (On/Off) (power selection"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Conditions listed in the quote, layout columns joined."
+
+[[fact]]
+key = "ecu.iah.on_time.max"
+variant = "navistar-dt466-epa04"
+value = 45
+unit = "s"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 448
+locator = "p. 444, IAH System"
+quote = "The IAH system on-time can vary between zero seconds to forty-five seconds, depending on the ECT, EOT, and BAP sensor readings."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Printed \"zero seconds to forty-five seconds\"."
+
+[[fact]]
+key = "ecu.radiator_shutter.thresholds"
+variant = "navistar-dt466-epa04"
+value = "close when MAT < 37 °C, IAT < 7 °C, ECT < 80 °C; open when MAT > 60 °C, IAT > 12 °C, ECT > 87 °C"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 519
+locator = "p. 515, RSE Circuit Operation"
+quote = "MAT is less than 37 °C (99 °F) • IAT is less than 7 °C (45 °F) • ECT is less than 80 °C (176 °F) • No transmission retarder request is present • No engine fan request is present The shutters will open when any of the following conditions exist: • MAT is greater than 60 °C (140 °F) • IAT is greater than 12 °C (54 °F) • ECT is greater than 87 °C (189 °F)"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Thresholds listed in the quote; closing also requires no retarder or fan request."
+
+[[fact]]
+key = "ecu.pinout.chassis"
+variant = "navistar-dt466-epa04"
+value = [
+  ["X3", 1, "FPM", "FUEL PUMP MONITIOR"],
+  ["X3", 2, "FLI", "FUEL LEVEL INDICATOR"],
+  ["X3", 3, "KL.15", "IGNITION FEED"],
+  ["X3", 4, "ECL", "ENGINE COOLANT LEVEL"],
+  ["X3", 5, "MPR", "MAIN POWER RELAY"],
+  ["X3", 6, "KL.31", "GROUND"],
+  ["X3", 7, "KL.31", "GROUND"],
+  ["X3", 8, "DDS", "DRIVELINE DISENAGE SWITCH"],
+  ["X3", 9, "FPC", "FUEL PUMP CONTROL"],
+  ["X3", 10, "TCSS", "TORQUE CURVE SELECT SWITCH"],
+  ["X3", 11, "TACH", "TACHOMETER CONTROL"],
+  ["X3", 12, "CAN1+", "DRIVETRAIN J1939 DATALINK +"],
+  ["X3", 13, "CAN1-", "DRIVETRAIN J1939 DATALINK -"],
+  ["X3", 14, "RAS", "RESUME/ACCELERATE"],
+  ["X3", 15, "CAN1-SHLD", "DRIVETRAIN 1939 DATALINK SHLD"],
+  ["X3", 16, "NOT POPULATED", "NOT POPULATED"],
+  ["X3", 17, "VSS_CAL", "VEHICLE SPEED SENSOR CALIBRATION"],
+  ["X3", 18, "VRE", "VEHICLE RETARDER ENABLE"],
+  ["X3", 19, "RPRE", "REMOTE PRESET PTO ENABLE"],
+  ["X3", 20, "RVAR", "REMOTE VARIABLE PTO ENABLE"],
+  ["X3", 21, "SCS", "SET/COAST"],
+  ["X3", 22, "ESHTR", "ELECTRONIC SHUTTER RELAY"],
+  ["X3", 23, "ECI", "ENGINE CRANK INHIBIT"],
+  ["X3", 24, "BAP", "BAROMETRIC AIR PRESSURE"],
+  ["X4", 1, "KL.87", "BATTERY POWER"],
+  ["X4", 2, "KL.87", "BATTERY POWER"],
+  ["X4", 3, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 4, "VBREF", "SENSOR REFERENCE VOLTAGE"],
+  ["X4", 5, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 6, "LSI_SPARE2", "LOW SPEED INPUT 2"],
+  ["X4", 7, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 8, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 9, "VSS-", "VEHICLE SPEED SENSOR-"],
+  ["X4", 10, "VSS+", "VEHICLE SPEED SENSOR+"],
+  ["X4", 11, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 12, "IVS", "IDLE VALIDATION SWITCH"],
+  ["X4", 13, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 14, "EFAN", "ELECTRIC FAN CONTROL"],
+  ["X4", 15, "LSO_SPARE4", "LOW SIDE OUTPUT 4"],
+  ["X4", 16, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 17, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 18, "APS", "ACCELERATION POSITION SENSOR"],
+  ["X4", 19, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 20, "ATA+", "J1708 DATALINK +"],
+  ["X4", 21, "ATA-", "J1708 DATALINK -"],
+  ["X4", 22, "NOT POPULATED", "NOT POPULATED"],
+  ["X4", 23, "GSC", "GENSET SPEED CONTROL"],
+  ["X4", 24, "KL.31B", "SENSOR REFERENCE GROUND"],
+]
+columns = ["connector", "pin", "terminal", "description"]
+units = ["text", "count", "text", "text"]
+source = "navistar-s08315-electrical-circuit-diagrams-2005-2007"
+page = 22
+locator = "p. 12, 1.12 International V8 and I6 ECM Controller Connectors Pin Number Identification (Figure 12)"
+quote = "CONNECTOR X3 REFERENCE (6020) CONNECTOR X4 REFERENCE (6021) ECM TERM DESCRIPTION ECM TERM DESCRIPTION PIN # PIN # 1 FPM FUEL PUMP MONITIOR"
+confidence = "A"
+verification = "quote"
+condition = "ECM chassis connectors X3 (reference 6020) and X4 (reference 6021), International V8 and I6 ECM, trucks built Oct. 1, 2005 to Feb. 28, 2007"
+notes = "Description text as printed (including the misspellings MONITIOR and DISENAGE). The engine-side connectors X1 and X2 are not in this document; their pins are in the EGES-270-1 circuit descriptions. The diagnostic manual uses X3-3 (VIGN), X3-4 (ECL), X3-24 (BAP signal), X4-4 (VREF B), X4-12 (IVS), X4-18 (APS), X4-20/X4-21 (ATA) and X4-24 (signal ground), which agree with this table."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "navistar-dt466-epa04"
+value = [
+  ["111", "", "", "", "", "ECM (page 388)", "No errors detected - flash code only"],
+  ["112", "†", "168", "0", "3", "ECM PWR (page 381)", "Electrical system voltage B+ out-of-range high"],
+  ["113", "†", "168", "0", "4", "ECM PWR (page 381)", "Electrical system voltage B+ out-of-range low"],
+  ["114", "*", "110", "0", "4", "ECT (page 391)", "Engine Coolant Temperature signal out-of-range low"],
+  ["115", "*", "110", "0", "3", "ECT (page 391)", "Engine Coolant Temperature signal out-of-range high"],
+  ["121", "*", "102", "0", "3", "MAP (page 500)", "Intake Manifold Absolute Pressure signal out-of-range high"],
+  ["122", "*", "102", "0", "4", "MAP (page 500)", "Intake Manifold Absolute Pressure signal out-of-range low"],
+  ["123", "*", "102", "0", "2", "MAP (page 500)", "Intake Manifold Absolute Pressure signal in-range fault"],
+  ["124", "*", "164", "0", "4", "ICP (page 457)", "Injection Control Pressure signal out-of-range low"],
+  ["125", "*", "164", "0", "3", "ICP (page 457)", "Injection Control Pressure signal out-of-range high"],
+  ["126", "*", "118", "4", "N/A", "BCP (page 318)", "Engine Brake Control Pressure signal out-of-range low"],
+  ["127", "*", "118", "3", "N/A", "BCP (page 318)", "Engine Brake Control Pressure signal out-of-range high"],
+  ["131", "*†", "91", "0", "4", "APS/IVS (page 300)", "APS signal out-of-range low"],
+  ["132", "*†", "91", "0", "3", "APS/IVS (page 300)", "APS signal out-of-range high"],
+  ["133", "*†", "91", "0", "2", "APS/IVS (page 300)", "APS signal in-range DTC"],
+  ["134", "*†", "91", "0", "7", "APS/IVS (page 300)", "APS signal and IVS disagree"],
+  ["135", "*†", "0", "230", "11", "APS/IVS (page 300)", "Idle Validation Switch circuit fault"],
+  ["136", "", "94", "0", "4", "EFP (page 406)", "Engine Fuel Pressure signal out-of-range low"],
+  ["137", "", "94", "0", "3", "EFP (page 406)", "Engine Fuel Pressure signal out-of-range high"],
+  ["141", "†", "84", "0", "4", "VSS (page 544)", "Vehicle Speed Sensor signal out-of-range low"],
+  ["142", "†", "84", "0", "3", "VSS (page 544)", "Vehicle Speed Sensor signal out-of-range high"],
+  ["143", "", "0", "21", "2", "CMP (page 355)", "Incorrect CMP signal signature"],
+  ["145", "", "0", "21", "12", "CMP (page 355)", "CMP signal inactive"],
+  ["146", "", "0", "64", "12", "CKP (page 351)", "CKP signal inactive"],
+]
+columns = ["dtc", "marker", "j1587_pid", "j1587_sid", "j1587_fmi", "circuit", "description"]
+units = ["text", "text", "text", "text", "text", "text", "text"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 647
+locator = "p. 643, Appendix C, Diagnostic Trouble Code Index"
+quote = "112† 168 0 3 ECM PWR (page 381) Electrical system voltage B+ out-of-range high"
+confidence = "A"
+verification = "quote"
+condition = "Appendix C page 643"
+notes = "Markers as printed: * amber ENGINE lamp on when set; ** red ENGINE lamp on if EWPS is enabled; † see chassis circuit diagrams. PID, SID and FMI are the SAE J1587/J1708 diagnostic identifiers; empty cells are blank in the table. The BCP rows 126 and 127 print SID 4 and 3 with FMI N/A, as reproduced."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "navistar-dt466-epa04"
+value = [
+  ["147", "", "0", "64", "2", "CKP (page 351)", "Incorrect CKP signal signature"],
+  ["151", "*†", "108", "0", "3", "BAP (page 314)", "Barometric Absolute Pressure signal out-of-range high"],
+  ["152", "*†", "108", "0", "4", "BAP (page 314)", "Barometric Absolute Pressure signal out-of-range low"],
+  ["153", "†", "97", "0", "4", "WIF(page 550)", "Water In Fuel signal out-of-range low"],
+  ["154", "", "171", "0", "4", "IAT (page 451)", "Inlet Air temperature signal out-of-range low"],
+  ["155", "", "171", "0", "3", "IAT (page 451)", "Inlet Air temperature signal out-of-range high"],
+  ["161", "*", "105", "0", "4", "MAT (page 508)", "Manifold Air Temperature Signal out-of-range low"],
+  ["162", "*", "105", "0", "3", "MAT (page 508)", "Manifold Air Temperature Signal out-of-range high"],
+  ["163", "*", "27", "0", "4", "EGR (page 413)", "Exhaust Gas Recirculation Valve Position Signal out-of-range low"],
+  ["211", "*", "100", "0", "4", "EOP (page 426)", "Engine Oil Pressure signal out-of-range low"],
+  ["212", "*", "100", "0", "3", "EOP (page 426)", "Engine Oil Pressure signal out-of-range high"],
+  ["215", "†", "84", "0", "8", "VSS (page 544)", "Vehicle Speed Sensor signal frequency out-of-range high"],
+  ["225", "", "100", "0", "0", "EOP (page 426)", "EOP sensor signal in-range fault"],
+  ["231", "†", "0", "250", "2", "ATA (page 309)", "ATA data communication link error"],
+  ["236", "†", "111", "0", "2", "ECL (page 370)", "ECL switch circuit fault"],
+  ["241", "†", "0", "42", "11", "IPR (page 494)", "Injection Control Pressure regulator OCC self test failed"],
+  ["246", "†", "0", "56", "11", "EFAN (page 398)", "Engine Fan - OCC self test fault"],
+  ["247", "†", "121", "0", "11", "BSV (page 334)", "Engine Brake enable OCC self test failed"],
+  ["251", "†", "0", "38", "11", "IAH (page 444)", "Inlet Air Heater OCC self test failed"],
+  ["256", "†", "0", "55", "11", "RSE (page 514)", "Radiator Shutter Enable OCC fault"],
+  ["261", "†", "0", "27", "11", "VGT (page 526)", "Variable Geometry Turbo control OCC self test failed"],
+  ["267", "†", "0", "39", "11", "ECI (page 366)", "Engine Crank Inhibit OCC self test failed"],
+  ["311", "*", "175", "0", "4", "EOT (page 433)", "Engine Oil Temperature signal out-of-range low"],
+  ["312", "*", "175", "0", "3", "EOT (page 433)", "Engine Oil Temperature signal out-of-range high"],
+  ["313", "**", "100", "0", "1", "EWPS (page 440)", "Engine Oil Pressure below warning level"],
+]
+columns = ["dtc", "marker", "j1587_pid", "j1587_sid", "j1587_fmi", "circuit", "description"]
+units = ["text", "text", "text", "text", "text", "text", "text"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 648
+locator = "p. 644, Appendix C, Diagnostic Trouble Code Index"
+quote = "151*† 108 0 3 BAP (page 314) Barometric Absolute Pressure signal out-of-range high"
+confidence = "A"
+verification = "quote"
+condition = "Appendix C page 644"
+notes = "Markers as printed: * amber ENGINE lamp on when set; ** red ENGINE lamp on if EWPS is enabled; † see chassis circuit diagrams. PID, SID and FMI are the SAE J1587/J1708 diagnostic identifiers; empty cells are blank in the table. The BCP rows 126 and 127 print SID 4 and 3 with FMI N/A, as reproduced."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "navistar-dt466-epa04"
+value = [
+  ["314", "**", "100", "0", "7", "EWPS (page 440)", "Engine Oil Pressure below critical level"],
+  ["315", "*", "190", "0", "0", "EWPS (page 440)", "Engine speed above warning level"],
+  ["316", "", "110", "0", "1", "EWPS (page 440)", "Engine Coolant Temperature unable to reach commanded set point"],
+  ["321", "**", "110", "0", "0", "EWPS (page 440)", "Engine Coolant Temperature above warning level"],
+  ["322", "**", "110", "0", "7", "EWPS (page 440)", "Engine Coolant Temperature above critical level"],
+  ["323", "**", "111", "0", "1", "EWPS (page 440)", "Engine Coolant Level below warning/critical level"],
+  ["324", "**", "71", "0", "14", "IST (page 497)", "Idle Shutdown Timer enabled engine shutdown"],
+  ["325", "", "110", "0", "14", "EWPS (page 440)", "Power reduced, matched to cooling system performance"],
+  ["331", "*", "164", "0", "0", "ICP SYS (page 472)", "Injection Control Pressure above system working range"],
+  ["332", "*", "164", "0", "13", "ICP (page 457)", "Injection Control Pressure above spec. with engine not running"],
+  ["333", "*", "164", "0", "10", "ICP SYS (page 472)", "Injection Control Pressure above/below desired level"],
+  ["334", "", "164", "0", "7", "ICP SYS (page 472)", "ICP unable to achieve setpoint in time (poor performance)"],
+  ["335", "", "164", "0", "1", "ICP SYS (page 472)", "ICP unable to build pressure during cranking"],
+  ["341", "*", "0", "34", "4", "EBP (page 359)", "Exhaust Back Pressure signal out-of-range low"],
+  ["342", "*", "0", "34", "3", "EBP (page 359)", "Exhaust Back Pressure signal out-of-range high"],
+  ["343", "*", "0", "34", "0", "AMS (page 294)", "Excessive exhaust back pressure (gauge)"],
+  ["344", "*", "0", "34", "13", "EBP (page 359)", "Exhaust back pressure above spec. when engine off"],
+  ["345", "", "0", "27", "2", "AMS (page 294)", "Faults detected during VGT portion of the AMS Test"],
+  ["346", "", "27", "0", "2", "AMS (page 294)", "Faults detected during EGR portion of the AMS Test"],
+  ["351", "", "0", "34", "7", "AMS (page 294)", "Change in exhaust back pressure did not occur when expected"],
+  ["353", "", "0", "27", "5", "AMS (page 294)", "Variable Geometry Turbo control over duty cycle"],
+  ["354", "", "0", "27", "6", "AMS (page 294)", "Variable Geometry Turbo control under duty cycle"],
+]
+columns = ["dtc", "marker", "j1587_pid", "j1587_sid", "j1587_fmi", "circuit", "description"]
+units = ["text", "text", "text", "text", "text", "text", "text"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 649
+locator = "p. 645, Appendix C, Diagnostic Trouble Code Index"
+quote = "314** 100 0 7 EWPS (page 440) Engine Oil Pressure below critical level"
+confidence = "A"
+verification = "quote"
+condition = "Appendix C page 645"
+notes = "Markers as printed: * amber ENGINE lamp on when set; ** red ENGINE lamp on if EWPS is enabled; † see chassis circuit diagrams. PID, SID and FMI are the SAE J1587/J1708 diagnostic identifiers; empty cells are blank in the table. The BCP rows 126 and 127 print SID 4 and 3 with FMI N/A, as reproduced."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "navistar-dt466-epa04"
+value = [
+  ["355", "", "103", "0", "0", "AMS (page 294)", "Variable Geometry Turbo overspeed"],
+  ["361", "", "0", "27", "10", "AMS (page 294)", "VGT control input (MAP/EBP) above/below desired level"],
+  ["365", "*", "27", "0", "10", "AMS (page 294)", "EGR Valve Position above/below desired level"],
+  ["368", "*", "0", "146", "7", "AMS (page 413)", "EGR driver module/ECM2 communication fault"],
+  ["371", "", "94", "0", "0", "EFP (page 406)", "Engine Fuel Pressure is above normal operating range"],
+  ["372", "", "94", "0", "1", "EFP (page 406)", "Engine Fuel Pressure is below normal operating range"],
+  ["421-426", "", "0", "1-6", "5", "INJ (page 489)", "High side to low side open (cylinder number indicated)"],
+  ["431-436", "", "0", "1-6", "4", "INJ (page 489)", "High side shorted to low side (cylinder number indicated)"],
+  ["451-456", "", "0", "1-6", "6", "INJ (page 489)", "High side short to ground or VBAT (cylinder number indicated)"],
+  ["523", "†", "0", "233", "4", "IDM (page 479)", "IDM VIGN voltage low"],
+  ["525", "*", "0", "254", "6", "IDM (page 479)", "IDM fault"],
+  ["533", "†", "0", "221", "3", "IDM (page 479)", "IDM relay voltage high"],
+  ["534", "†", "0", "221", "4", "IDM (page 479)", "IDM relay voltage low"],
+  ["546", "*", "121", "0", "1", "BCP (page 318)", "Engine Brake Contol Pressure is below expected range"],
+  ["547", "*", "121", "0", "0", "BCP (page 318)", "Engine Brake Contol Pressure is above expected range"],
+  ["543", "*", "0", "155", "7", "ECM/IDM (page 373)", "ECM/IDM communications fault"],
+  ["551", "", "0", "22", "12", "ECM/IDM (page 373)", "IDM/CMPO signal inactive"],
+  ["552", "", "0", "22", "2", "ECM/IDM (page 373)", "IDM incorrect CMPO signal signature"],
+  ["553", "", "0", "22", "11", "ECM/IDM (page 373)", "IDM CKPO signal inactive"],
+  ["554", "", "0", "22", "8", "ECM/IDM (page 373)", "IDM incorrect CKPO signal signature"],
+  ["613", "*", "0", "252", "1", "ECM (page 388)", "ECM/IDM software not compatible"],
+  ["614", "*", "0", "252", "13", "ECM (page 388)", "EFRC/ECM configuration mismatch"],
+  ["621", "*", "0", "253", "1", "ECM (page 388)", "Engine using mfg. default rating"],
+  ["622", "*", "0", "253", "0", "ECM (page 388)", "Engine using field default rating"],
+  ["623", "*", "0", "253", "13", "ECM (page 388)", "Invalid Engine Family Rating Code (EFRC)"],
+  ["624", "", "0", "240", "14", "ECM (page 388)", "Field default active"],
+]
+columns = ["dtc", "marker", "j1587_pid", "j1587_sid", "j1587_fmi", "circuit", "description"]
+units = ["text", "text", "text", "text", "text", "text", "text"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 650
+locator = "p. 646, Appendix C, Diagnostic Trouble Code Index"
+quote = "365* 27 0 10 AMS (page 294) EGR Valve Position above/below desired level"
+confidence = "A"
+verification = "quote"
+condition = "Appendix C page 646"
+notes = "Markers as printed: * amber ENGINE lamp on when set; ** red ENGINE lamp on if EWPS is enabled; † see chassis circuit diagrams. PID, SID and FMI are the SAE J1587/J1708 diagnostic identifiers; empty cells are blank in the table. The BCP rows 126 and 127 print SID 4 and 3 with FMI N/A, as reproduced."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "navistar-dt466-epa04"
+value = [
+  ["626", "†", "0", "254", "8", "ECM PWR (page 381)", "Unexpected reset fault"],
+  ["631", "", "0", "240", "2", "ECM (page 388)", "Read Only Memory (ROM) self test fault"],
+  ["632", "", "0", "254", "12", "ECM (page 388)", "Random Access Memory (RAM) - CPU self test fault"],
+  ["655", "", "0", "240", "13", "ECM (page 388)", "Programmable parameter list level incompatible"],
+  ["661", "", "0", "240", "11", "ECM (page 388)", "RAM programmable parameter list corrupt"],
+  ["664", "", "0", "253", "14", "ECM (page 388)", "Calibration level incompatible"],
+  ["665", "", "0", "252", "14", "ECM (page 388)", "Programmable parameter memory content corrupt"],
+]
+columns = ["dtc", "marker", "j1587_pid", "j1587_sid", "j1587_fmi", "circuit", "description"]
+units = ["text", "text", "text", "text", "text", "text", "text"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 651
+locator = "p. 647, Appendix C, Diagnostic Trouble Code Index"
+quote = "626† 0 254 8 ECM PWR (page 381) Unexpected reset fault"
+confidence = "A"
+verification = "quote"
+condition = "Appendix C page 647"
+notes = "Markers as printed: * amber ENGINE lamp on when set; ** red ENGINE lamp on if EWPS is enabled; † see chassis circuit diagrams. PID, SID and FMI are the SAE J1587/J1708 diagnostic identifiers; empty cells are blank in the table. The BCP rows 126 and 127 print SID 4 and 3 with FMI N/A, as reproduced."
+
+[[fact]]
+key = "ecu.warning.coolant_temp"
+variant = "navistar-dt466-epa04"
+value = 109
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 123
+locator = "p. 119, Engine Symptoms Diagnostics, Coolant Over-Temperature"
+quote = "When the coolant temperature is above 109 °C (228 °F), the red ENGINE lamp will be illuminated and DTC 321 will be set"
+confidence = "A"
+verification = "quote"
+condition = "DTC 321 set, red ENGINE lamp"
+canonical = false
+notes = "EWPS section (p. 442) prints 110 °C (230 °F), taken as canonical."
+
+
+[[fact]]
+key = "ecu.idm.part_number"
+variant = "navistar-dt466-epa04"
+value = "1837127C4"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 94522 and 94546"
+quote = "IDM;1837127C4"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, models D300 and DH225 and those referring to them"
+notes = "The 2006 family lists 1845117C5 (D300CFF) and 1845117C4 (DH225CFF)."

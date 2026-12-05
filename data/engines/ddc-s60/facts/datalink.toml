@@ -1,0 +1,1141 @@
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[18, "Extended Range Fuel Pressure", "1 time/s", "4 kPa/Bit (Uns/SI)"], [19, "Extended Range Engine Oil Pressure", "1 time/s", "4 kPa/Bit (Uns/SI)"], [20, "Extended Range Coolant Pressure", "1 time/s", "2 kPa/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 532
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-10"
+quote = "PID 18 - Extended Range Fuel Pressure update rate: 1 time/s resolution: 4 kPa/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 18-20 (file page 532)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[44, "Attention/Warning Indicator Lamps Status", "10 time/s or", "-"], [48, "Extended Range Barometric Pressure", "1 time/s", "0.6 kPa/Bit (Uns/SI)"], [51, "Throttle Position", "5 time/s", "0.4%/Bit (Uns/SI)"], [52, "Engine Intercooler Temperature", "1 time/s", "1 F/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 533
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-11"
+quote = "PID 48 - Extended Range Barometric Pressure update rate: 1 time/s resolution: 0.6 kPa/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 44-52 (file page 533)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[62, "Retarder Inhibit Status", "On request", "-"], [65, "Service Brake Status", "1 time/s", "-"], [68, "Torque Limiting Factor", "1 time/s", "0.5%/Bit (Uns/SI)"], [70, "Parking Brake Switch Status", "1 time/s", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 534
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-12"
+quote = "PID 68 - Torque Limiting Factor update rate: 1 time/s resolution: 0.5%/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 62-70 (file page 534)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[71, "Idle Shutdown Timer Status", "1 time/s", "-"], [72, "Blower Bypass Valve Position", "2 times/s", "0.4%/Bit (Uns/SI)"], [73, "Auxiliary Water Pump Pressure", "1 time/s", "2 psi/Bit (Uns/SI)"], [74, "Vehicle Speed Set Limit (Road Speed Limiting)", "On request only", "0.5 mph/Bit (Uns/SI)"], [81, "Exhaust Back Pressure", "0.1 times/sec.", "0.169 kPa/Bit"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 535
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-13"
+quote = "PID 72 - Blower Bypass Valve Position update rate: 2 times/s resolution: 0.4%/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 71-81 (file page 535)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[83, "Vehicle Speed Limit Status", "1 time/s", "-"], [84, "Vehicle Speed", "10 times/s", "0.5 mph/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 536
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-14"
+quote = "PID 84 - Vehicle Speed update rate: 10 times/s resolution: 0.5 mph/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 83-84 (file page 536)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[85, "Cruise Control Switch Status", "10 times/s", "-"], [86, "Cruise Control Set Speed", "0.1 times/s, 5 times/s when the set speed is changing", "0.5 mph/Bit (Uns/SI)"], [87, "Cruise Control High Set Limit", "On request only", "0.5 mph/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 537
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-15"
+quote = "PID 86 - Cruise Control Set Speed update rate: 0.1 times/s, 5 times/s when the set speed is changing resolution: 0.5 mph/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 85-87 (file page 537)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[88, "Cruise Control Low Set Limit", "On request only", "0.5 mph/Bit (Uns/SI)"], [89, "VSG Switch Status", "1 time/s", "-"], [91, "Percent Throttle", "10 times/s", "0.4%/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 538
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-16"
+quote = "PID 88 - Cruise Control Low Set Limit update rate: On request only resolution: 0.5 mph/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 88-91 (file page 538)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[92, "Percent Engine Load", "10 times/s", "0.5%/Bit (Uns/SI)"], [93, "Output Torque", "1 time/s", "20 ft-lb/Bit (S/SI)"], [94, "Fuel Delivery Pressure", "1 time/s", "0.5 psi/Bit (Uns/SI)"], [95, "Fuel Filter Differential Pressure", "0.1 time/s", "0.25 psi/Bit (Uns/SI)"], [98, "Engine Oil Level", "0.1 time/s", "0.5%/Bit (Uns/SI)"], [99, "Oil Filter Differential Pressure", "0.1 time/s", "0.0625 psi/Bit (Uns/SI)"], [100, "Engine Oil Pressure", "1 time/s", "0.5 psi/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 539
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-17"
+quote = "PID 92 - Percent Engine Load update rate: 10 times/s resolution: 0.5%/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 92-100 (file page 539)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[101, "Crankcase Pressure", "1 time/s", "0.125 psi/Bit (Uns/SI)"], [102, "Turbo Boost Pressure (Gage)", "2 times/s", "0.125 psig/Bit (Uns/SI)"], [103, "Turbo Speed", "1 time/s", "500 rpm/Bit (Uns/SI)"], [105, "Intake Manifold Temperature", "1 time/s", "1 F/Bit (Uns/SI)"], [106, "Air Inlet Pressure", "1 time/s", "0.25 psi/Bit (Uns/SI)"], [107, "Air Filter Differential Pressure", "0.1 time/s", "0.2 in.H2O/Bit (Uns/SI)"], [108, "Barometric Pressure", "1 time/s", "0.0625 psi/Bit (Uns/SI)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 540
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-18"
+quote = "PID 101 - Crankcase Pressure update rate: 1 time/s resolution: 0.125 psi/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 101-108 (file page 540)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[109, "Coolant Pressure", "1 time/s", "0.125 psi/Bit (Uns/SI)"], [110, "Coolant Temperature", "1 time/s", "1 F/Bit (Uns/SI)"], [111, "Coolant Level", "10 times/s", "0.5%/Bit (Uns/SI) (or full = 100%, low = 0%)"], [113, "Engine Governor Droop", "On request only", "2 rpm/Bit (Uns/SI)"], [121, "Engine Retarder Status", "1 time/s (5 times/s when changing)", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 541
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-19"
+quote = "PID 109 - Coolant Pressure update rate: 1 time/s resolution: 0.125 psi/Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 109-121 (file page 541)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[122, "Engine Retarder Percent", "1 time/s", "0.5%Bit (Uns/SI)"], [153, "Crankcase Pressure", "1 time/s", "0.0078125 kPa/Bit (S/I)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 542
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-20"
+quote = "PID 122 - Engine Retarder Percent update rate: 1 time/s resolution: 0.5%Bit (Uns/SI)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 122-153 (file page 542)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[154, "Auxiliary Input and Output status #2", "On request", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 543
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-21"
+quote = "PID 154 - Auxiliary Input and Output status #2 update rate: On request"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 154 (file page 543)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[155, "Auxiliary Input and Output status #1", "On request", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 544
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-22"
+quote = "PID 155 - Auxiliary Input and Output status #1 update rate: On request"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 155 (file page 544)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[162, "Transmission Range Selected", "2 times/s", "-"], [163, "Transmission Range Attained", "2 times/s", "-"], [164, "Injection Control Pressure", "1 time/s", "1/256 MPa (Uns/I)"], [166, "Engine Horsepower Rating", "On request only", "1 bhp/Bit (Uns/I)"], [168, "Battery Voltage", "1 time/s", "0.05 volts/Bit (Uns/I)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 545
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-23"
+quote = "PID 164 - Injection Control Pressure update rate: 1 time/s resolution: 1/256 MPa (Uns/I)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 162-168 (file page 545)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[171, "Ambient Air Temperature", "1 time/s", "0.25 F/Bit (S/I)"], [172, "Air Inlet Temperature", "1 time/s", "0.25 F/Bit (S/I)"], [173, "Exhaust Temperature", "1 time/sec", "0.25 F/Bit (S/I)"], [174, "Fuel Temperature", "1 time/s", "0.25 F/Bit (S/I)"], [175, "Engine Oil Temperature", "1 time/s", "0.25 F/Bit (S/I)"], [182, "Trip Fuel", "0.1 times/s", "0.125 gal/Bit (Uns/I)"], [183, "Fuel Rate", "5 times/s", "1/64 gal/hour/Bit (Uns/I)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 546
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-24"
+quote = "PID 171 - Ambient Air Temperature update rate: 1 time/s resolution: 0.25 F/Bit (S/I)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 171-183 (file page 546)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[184, "Instantaneous Fuel Economy (MPG)", "5 times/s", "1/256 mpg/Bit (Uns/I)"], [185, "Average Fuel Economy (MPG)", "0.1 times/s", "1/256 mpg/Bit (Uns/I)"], [187, "VSG Set Speed", "0.1 times/s, 5 times per s when the set speed is changing", "0.25 rpm/Bit (Uns/I)"], [188, "Idle Set Speed", "On request only", "0.25 rpm/Bit (Uns/I)"], [189, "Rated Engine Speed", "On request only", "0.25 rpm/Bit (Uns/I)"], [190, "Engine Speed", "10 times/s", "0.25 rpm/Bit (Uns/I)"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 547
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-25"
+quote = "PID 184 - Instantaneous Fuel Economy (MPG) update rate: 5 times/s resolution: 1/256 mpg/Bit (Uns/I)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 184-190 (file page 547)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[191, "Transmission Output Shaft Speed", "10 times/s", "0.25 rpm/Bit (Uns/I)"], [404, "Turbo Compressor Temperature Out", "1 times/s", "0.25 F/Bit (S/I)"], [192, "Multi-Section Parameter", "Used to transmit messages that are greater than 21 bytes in length.", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 548
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-26"
+quote = "PID 191 - Transmission Output Shaft Speed update rate: 10 times/s resolution: 0.25 rpm/Bit (Uns/I)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 191-192 (file page 548)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[194, "Transmitter System Diagnostic Code / Occurrence Count Table", "On Request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 549
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-27"
+quote = "PID 194 - Transmitter System Diagnostic Code / Occurrence Count Table update rate: On Request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 194 (file page 549)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[196, "Diagnostic Data/count clear response", "On Request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 550
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-28"
+quote = "PID 196 - Diagnostic Data/count clear response update rate: On Request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 196 (file page 550)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[196, "Diagnostic Data/count clear response", "On Request only", "-"], [228, "Speed Sensor Calibration", "On Request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 551
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-29"
+quote = "PID 196 - Diagnostic Data/count clear response update rate: On Request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 196-228 (file page 551)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[233, "Unit Number (Power Unit)", "On Request only", "-"], [234, "Software Identification", "On Request only", "-"], [235, "Total Idle Hours", "On Request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 552
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-30"
+quote = "PID 233 - Unit Number (Power Unit) update rate: On Request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 233-235 (file page 552)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[236, "Total Idle Fuel Used", "On Request only", "-"], [237, "Vehicle Identification Number (VIN)", "On Request only", "-"], [240, "Last Customer Calibration Change Hours", "On Request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 553
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-31"
+quote = "PID 236 - Total Idle Fuel Used update rate: On Request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 236-240 (file page 553)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[243, "Device Identification", "On Request only", "-"], [244, "Trip Miles", "0.1 times/s", "-"], [245, "Total Miles", "0.1 times/s", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 554
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-32"
+quote = "PID 243 - Device Identification update rate: On Request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 243-245 (file page 554)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[247, "Total Engine Hours", "On request only", "-"], [248, "Total VSG Hours", "On request only", "-"], [249, "Total Engine Revolutions", "On request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 555
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-33"
+quote = "PID 247 - Total Engine Hours update rate: On request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 247-249 (file page 555)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.pids"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pid", "name", "update_rate", "resolution"]
+units = ["1", "text", "text", "text"]
+value = [[250, "Total Fuel Used", "On request only", "-"], [251, "Clock", "On request only", "-"], [252, "Date", "On request only", "-"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 556
+locator = "7SA742 section 6.2 J1587 Outputs, p. 6-34"
+quote = "PID 250 - Total Fuel Used update rate: On request only"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, MID 128, PIDs 250-252 (file page 556)"
+notes = "Update rate and resolution as printed (Uns = unsigned, S = signed). \"-\" marks a bit-mapped parameter or a resolution not printed on one line; see the page."
+
+[[fact]]
+key = "datalink.j1587.mid"
+variant = "ddc-s60-12.7-ddec4"
+value = 128
+unit = "1"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 527
+locator = "7SA742 p. 6-5, section 6.2.1 Message Format"
+quote = "The primary MID for DDEC IV is 128."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1587.max_length"
+variant = "ddc-s60-12.7-ddec4"
+value = 40
+unit = "m"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 527
+locator = "7SA742 p. 6-5, section 6.2"
+quote = "The maximum length for the SAE J1587 Data Link is 40 m (130 ft)."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1587.circuits"
+variant = "ddc-s60-12.7-ddec4"
+value = "Circuits 900 (Data Link +) and 901 (Data Link -)"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 527
+locator = "7SA742 p. 6-5, section 6.2"
+quote = "Circuits 900 (Data Link +) and 901 (Data Link -) as shown on the Vehicle Interface Harness schematic are used as the J1587 communication link."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Electronic Engine Controller #1 – EEC1", "61,444", "0x00F004", "engine speed dependent", 3]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+locator = "7SA742 section 6.4 SAE J1939, p. 6-44"
+quote = "Electronic Engine Controller #1 – EEC1 Transmission Rate:         engine speed dependent Data Length:               8 bytes Data Page:                 0 PDU format:                240 PDU specific:              4 Default priority:          3 PGN:                       61,444 (0x00F004)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 61,444 (file page 566)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Electronic Engine Controller #2 – EEC2", "61,443", "0x00F003", "50 ms", 3], ["Idle Operation", "65,244", "0x00FEDC", "On Request", 8]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 567
+locator = "7SA742 section 6.4 SAE J1939, p. 6-45"
+quote = "Electronic Engine Controller #2 – EEC2 Transmission Rate :          50 ms Data Length:                 8 bytes Data Page:                   0 PDU format:                  240 PDU specific:                3 Default priority:            3 PGN:                         61,443 (0x00F003)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 61,443-65,244 (file page 567)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Turbocharger", "65, 245", "0x00FEDD", "1 sec", 6], ["Electronic Engine Controller #3 – EEC3", "65,247", "0x00FEDF", "250 ms", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 568
+locator = "7SA742 section 6.4 SAE J1939, p. 6-46"
+quote = "Turbocharger Transmission Rate :           1 sec Data Length:                  8 bytes Data Page:                    0 PDU format:                   254 PDU specific:                 221 Default priority:             6 PGN:                          65, 245 (0x00FEDD)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65, 245-65,247 (file page 568)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Vehicle Distance", "65,248", "0x00FEE0", "On Request", 6], ["Idle Shutdown", "65,252", "0x00FEE4", "1 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 569
+locator = "7SA742 section 6.4 SAE J1939, p. 6-47"
+quote = "Vehicle Distance Transmission Rate :            On Request Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  224 Default priority:              6 PGN:                           65,248 (0x00FEE0)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,248-65,252 (file page 569)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Engine Hours, Revolutions", "65,253", "0x00FEE5", "On Request", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 570
+locator = "7SA742 section 6.4 SAE J1939, p. 6-48"
+quote = "Engine Hours, Revolutions Transmission Rate :            On Request Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  229 Default priority:              6 PGN:                           PGN:65,253 (0x00FEE5)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,253 (file page 570)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Time/Date", "65,254", "0x00FEE6", "On Request", 6], ["Vehicle Hours", "65,255", "0x00FEE7", "On Request", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 571
+locator = "7SA742 section 6.4 SAE J1939, p. 6-49"
+quote = "Time/Date Transmission Rate :                                            On Request Data Length:                                                   8 bytes Data Page:                                                     0 PDU format:                                                    254 PDU specific:                                                  230 Default priority:                                              6 PGN:                                                           65,254 (0x00FEE6)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,254-65,255 (file page 571)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Fuel Consumption", "65,257", "0x00FEE9", "On Request", 6], ["Cruise Control / Vehicle Speed Setup", "65,261", "0x00FEED", "On Request", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 572
+locator = "7SA742 section 6.4 SAE J1939, p. 6-50"
+quote = "Fuel Consumption Transmission Rate :            On Request Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  233 Default priority:              6 PGN:                           65,257 (0x00FEE9)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,257-65,261 (file page 572)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Engine Temperature", "65,262", "0x00FEEE", "1 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 573
+locator = "7SA742 section 6.4 SAE J1939, p. 6-51"
+quote = "Engine Temperature Transmission Rate :                                            1 sec Data Length:                                                   8 bytes Data Page:                                                     0 PDU format:                                                    254 PDU specific:                                                  238 Default priority:                                              6 PGN:                                                           65,262 (0x00FEEE)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,262 (file page 573)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Engine Fluid Level/Pressure", "65,263", "0x00FEEF", "0.5 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 574
+locator = "7SA742 section 6.4 SAE J1939, p. 6-52"
+quote = "Engine Fluid Level/Pressure Transmission Rate :        0.5 sec Data Length:               8 bytes Data Page:                 0 PDU format:                254 PDU specific:              239 Default priority:          6 PGN:                       65,263 (0x00FEEF)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,263 (file page 574)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Power Takeoff Information", "65,264", "0x00FEF0", "100 ms", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 575
+locator = "7SA742 section 6.4 SAE J1939, p. 6-53"
+quote = "Power Takeoff Information Transmission Rate :            100 ms Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  240 Default priority:              6 PGN:                           65,264 (0x00FEF0)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,264 (file page 575)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Cruise Control / Vehicle Speed", "65,265", "0x00FEF1", "100 ms", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 576
+locator = "7SA742 section 6.4 SAE J1939, p. 6-54"
+quote = "Cruise Control / Vehicle Speed Transmission Rate :           100 ms Data Length:                  8 bytes Data Page:                    0 PDU format:                   254 PDU specific:                 241 Default priority:             6 PGN:                          65,265 (0x00FEF1)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,265 (file page 576)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Fuel Economy", "65,266", "0x00FEF2", "100 ms", 6], ["Ambient Conditions", "65,269", "0x00FEF5", "1 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 578
+locator = "7SA742 section 6.4 SAE J1939, p. 6-56"
+quote = "Fuel Economy Transmission Rate :             100 ms Data Length:                    8 bytes Data Page:                      0 PDU format:                     254 PDU specific:                   242 Default priority:               6 PGN:                            65,266 (0x00FEF2)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,266-65,269 (file page 578)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Inlet / Exhaust Conditions", "65,270", "0x00FEF6", "0.5 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 579
+locator = "7SA742 section 6.4 SAE J1939, p. 6-57"
+quote = "Inlet / Exhaust Conditions Transmission Rate :            0.5 sec Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  246 Default priority:              6 PGN:                           65,270 (0x00FEF6)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,270 (file page 579)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Vehicle Electrical Power", "65,271", "0x00FEF7", "1 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 583
+locator = "7SA742 section 6.4 SAE J1939, p. 6-61"
+quote = "Vehicle Electrical Power Transmission Rate :              1 sec Data Length:                     8 bytes Data Page:                       0 PDU format:                      254 PDU specific:                    247 Default priority:                6 PGN:                             65,271 (0x00FEF7)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,271 (file page 583)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Alternate Fuel #1", "65,277", "0x00FEFD", "500 ms", 6], ["Auxiliary Water Pump Pressure", "65,278", "0x00FEFE", "1 sec", 6], ["Engine Fluid Level/Pressure #2", "65,243", "0x00FEDB", "0.5 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 584
+locator = "7SA742 section 6.4 SAE J1939, p. 6-62"
+quote = "Alternate Fuel #1 Transmission Rate :            500 ms Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  253 Default priority:              6 PGN:                           65,277 (0x00FEFD)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,277-65,243 (file page 584)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["High Resolution Vehicle Distance", "65,217", "0x00FEC1", "1 sec", 6], ["Electronic Engine Controller #4 : EEC4", "65,214", "0x00FEBE", "On Request", 7]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 585
+locator = "7SA742 section 6.4 SAE J1939, p. 6-63"
+quote = "High Resolution Vehicle Distance Transmission Rate :            1 sec Data Length:                   8 bytes Data Page:                     0 PDU format:                    254 PDU specific:                  193 Default priority:              6 PGN:                           65,217 (0x00FEC1)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,217-65,214 (file page 585)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Fan Drive", "65,213", "0x00FEBD", "1 sec", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 586
+locator = "7SA742 section 6.4 SAE J1939, p. 6-64"
+quote = "Fan Drive Transmission Rate :             1 sec Data Length:                    8 bytes Data Page:                      0 PDU format:                     254 PDU specific:                   189 Default priority:               6 PGN:                            65,213 (0x00FEBD)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,213 (file page 586)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Electronic Retarder Controller #1 - ERC1", "61,440", "0x00F000", "100 ms", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 587
+locator = "7SA742 section 6.4 SAE J1939, p. 6-65"
+quote = "Electronic Retarder Controller #1 - ERC1 Transmission Rate :                                            100 ms Data Length:                                                   8 bytes Data Page:                                                     0 PDU format:                                                    240 PDU specific:                                                  0 Default priority:                                              6 PGN:                                                           61,440 (0x00F000)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 61,440 (file page 587)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Software Identification", "65,242", "0x00FEDA", "On Request", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 588
+locator = "7SA742 section 6.4 SAE J1939, p. 6-66"
+quote = "Software Identification Transmission Rate :        On Request Data Length:               31 bytes Data Page:                 0 PDU format:                254 PDU specific:              218 Default priority:          6 PGN:                       65,242 (0x00FEDA)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,242 (file page 588)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Component Identification", "65,259", "0x00FEEB", "On Request", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 589
+locator = "7SA742 section 6.4 SAE J1939, p. 6-67"
+quote = "Component Identification Transmission Rate :      On Request Data Length:             37 bytes Data Page:               0 PDU format:              254 PDU specific:            235 Default priority:        6 PGN:                     65,259 (0x00FEEB)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,259 (file page 589)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Retarder Configuration", "65,249", "0x00FEE1", "On Request", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 590
+locator = "7SA742 section 6.4 SAE J1939, p. 6-68"
+quote = "Retarder Configuration Transmission Rate :            On Request Data Length:                    19 bytes Data Page:                      0 PDU format:                     254 PDU specific:                   225 Default priority:               6 PGN:                           65,249 (0x00FEE1)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN transmitted by the ECM, PGNs 65,249 (file page 590)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Torque Speed Control - TSC1", "0", "0x000000", "10 ms", 3]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 593
+locator = "7SA742 section 6.4 SAE J1939, p. 6-71"
+quote = "Torque Speed Control - TSC1 Transmission Rate :                                            10 ms Data Length:                                                   8 bytes Data Page:                                                     0 PDU format:                                                    0 PDU specific:                                                  Destination Address Default priority:                                              3 PGN:                                                           0 (0x000000)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN received by the ECM (command), PGNs 0 (file page 593)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Electronic Transmission Controller #1 – ETC1", "61,442", "0x00F002", "10 ms", 3]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 594
+locator = "7SA742 section 6.4 SAE J1939, p. 6-72"
+quote = "Electronic Transmission Controller #1 – ETC1 Transmission Rate :             10 ms Data Length:                    8 bytes Data Page:                      0 PDU format:                     240 PDU specific:                   2 Default priority:               3 PGN:                            61,442 (0x00F002)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN received by the ECM (command), PGNs 61,442 (file page 594)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Requests", "59,904", "0x00EA00", "As Needed", 6]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 596
+locator = "7SA742 section 6.4 SAE J1939, p. 6-74"
+quote = "Requests Transmission Rate :             As Needed Data Length:                    3 bytes Data Page:                      0 PDU format:                     234 PDU specific:                   Destination Address Default priority:               6 PGN:                            59,904 (0x00EA00)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN received by the ECM (command), PGNs 59,904 (file page 596)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.pgns"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["name", "pgn", "pgn_hex", "transmission_rate", "default_priority"]
+units = ["text", "text", "text", "text", "1"]
+value = [["Stop Start Broadcast", "57,008", "0x00DF00", "As Needed", 3]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 600
+locator = "7SA742 section 6.4 SAE J1939, p. 6-78"
+quote = "Stop Start Broadcast Transmission Rate :             As Needed Data Length:                    8 bytes Data Page:                      0 PDU format:                     223 PDU specific:                   Destination Address Default priority:               3 PGN:                            57,008 (0x00DF00)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV, PGN received by the ECM (command), PGNs 57,008 (file page 600)"
+notes = "PGN kept as printed (decimal with thousands separator) plus hex. Byte layouts and scaling for each PGN are on the same page."
+
+[[fact]]
+key = "datalink.j1939.circuits"
+variant = "ddc-s60-12.7-ddec4"
+value = "Circuits 925 (CAN_H/J1939 [+]), 926 (CAN_L/J1939 [-]) and 927 (CAN_SHLD/J1939 Shield)"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 565
+locator = "7SA742 p. 6-43, section 6.4"
+quote = "Circuits 925 (CAN_H/J1939 [+]), 926 (CAN_L/J1939 [-]) and 927 (CAN_SHLD/J1939 Shield) as shown on the communications harness schematic are used as the J1939 communication link."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1939.byte_order"
+variant = "ddc-s60-12.7-ddec4"
+value = "least significant byte first"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 565
+locator = "7SA742 p. 6-43, section 6.4.1"
+quote = "Other parameters consisting of two or more data bytes shall be transmitted least significant byte first."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00F003", "2", "Accelerator Pedal Position (TPS)", "0.4% / Bit, 0% offset"], ["0x00F003", "3", "Percent Load At Current Speed", "1% / Bit, 0% offset"], ["0x00FEDC", "1-4", "Total Idle Fuel Used", "0.5 L / Bit, 0 L offset"], ["0x00FEDC", "5-8", "Total Idle Hours", "0.05 hr / Bit, 0 hr offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 567
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-45"
+quote = "PGN:                         65,244 (0x00FEDC) Bytes: 1-4     Total Idle Fuel Used Resolution: 0.5 L / Bit, 0 L offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00F003-0x00FEDC (file page 567)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEDD", "2,3", "Turbo Speed", "4 rpm / Bit, 0 rpm offset"], ["0x00FEDF", "1", "Nominal Friction - Percent Torque", "1% / Bit, -125% offset"], ["0x00FEDF", "2,3", "Engine's Desired Operating Speed", "0.125 rpm / Bit, 0 rpm offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 568
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-46"
+quote = "PGN:                           65,247 (0x00FEDF) Byte: 1        Nominal Friction - Percent Torque Resolution:    1% / Bit, -125% offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEDD-0x00FEDF (file page 568)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEE0", "1-4", "Trip Distance", "0.125 km / Bit, 0 km offset"], ["0x00FEE0", "5-8", "Total Vehicle Distance", "0.125 km / Bit, 0 km offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 569
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-47"
+quote = "PGN:                           65,248 (0x00FEE0) Bytes: 1-4     Trip Distance Resolution:     0.125 km / Bit, 0 km offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEE0-0x00FEE0 (file page 569)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEE5", "1-4", "Total Engine Hours", "0.05 h / Bit, 0 h offset"], ["0x00FEE5", "5-8", "Total Engine Revolutions", "1000 revs / Bit, 0 revs offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 570
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-48"
+quote = "PGN:                           PGN:65,253 (0x00FEE5) Bytes: 1-4      Total Engine Hours Resolution:    0.05 h / Bit, 0 h offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEE5-0x00FEE5 (file page 570)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEE6", "1", "Seconds", "0.25 sec / Bit, 0 sec offset"], ["0x00FEE6", "2", "Minutes", "1 min / Bit, 0 min offset"], ["0x00FEE6", "3", "Hours", "1 hour / Bit, 0 h offset"], ["0x00FEE6", "4", "Month", "1 month / Bit, 0 month offset"], ["0x00FEE6", "5", "Day", "0.25 day / Bit, 0 day offset"], ["0x00FEE6", "6", "Year", "1 year / Bit, 1985 year offset"], ["0x00FEE7", "5-8", "Total Power Takeoff Hours", "0.05 h / Bit, 0 h offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 571
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-49"
+quote = "PGN:                           65,255 (0x00FEE7) Bytes: 1-4     Total Vehicle Hours -N/A Bytes: 5-8     Total Power Takeoff Hours Resolution:     0.05 h / Bit, 0 h offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEE6-0x00FEE7 (file page 571)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEE9", "1-4", "Trip Fuel", "0.5 L / Bit, 0 L offset"], ["0x00FEE9", "5-8", "Total Fuel Used", "0.5 L / Bit, 0 L offset"], ["0x00FEED", "1", "Maximum Vehicle Speed Limit", "1 km/h / Bit, 0 km/h offset"], ["0x00FEED", "2", "Cruise Control High Set Limit Speed.", "1 km/h / Bit, 0 km/h offset"], ["0x00FEED", "3", "Cruise Control Low Set Limit Speed", "1 km/h / Bit, 0 km/h offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 572
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-50"
+quote = "PGN:                           65,257 (0x00FEE9) Byte: 1-4       Trip Fuel Resolution:    0.5 L / Bit, 0 L offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEE9-0x00FEED (file page 572)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEEE", "1", "Engine Coolant Temperature", "1 C / Bit, -40 C offset"], ["0x00FEEE", "2", "Fuel Temperature", "1 C / Bit, -40 C offset"], ["0x00FEEE", "3,4", "Engine Oil Temperature", "0.03125 C / Bit, -273 C offset"], ["0x00FEEE", "7", "Engine Intercooler Temperature", "1 C / Bit, -40 C offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 573
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-51"
+quote = "PGN:                                                           65,262 (0x00FEEE) Byte: 1                     Engine Coolant Temperature Resolution:      1 C / Bit, -40 C offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEEE-0x00FEEE (file page 573)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEEF", "1", "Fuel Delivery Pressure", "4 kPa / Bit, 0 kPa offset"], ["0x00FEEF", "3", "Engine Oil Level", "0.4% / Bit, 0% offset"], ["0x00FEEF", "4", "Engine Oil Pressure", "4 kPa / Bit, 0 kPa offset"], ["0x00FEEF", "5,6", "Crankcase Pressure", "0.0078125 kPa / Bit (1/128 kPa / Bit), -250 kPa offset"], ["0x00FEEF", "7", "Coolant Pressure", "2 kPa / Bit, 0 kPa offset"], ["0x00FEEF", "8", "Coolant Level", "0.4% / Bit, 0% offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 574
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-52"
+quote = "PGN:                       65,263 (0x00FEEF) Byte: 1      Fuel Delivery Pressure Resolution: 4 kPa / Bit, 0 kPa offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEEF-0x00FEEF (file page 574)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEF0", "4,5", "Power Takeoff Set Speed", "0.125 rpm / Bit, 0 rpm offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 575
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-53"
+quote = "PGN:                           65,264 (0x00FEF0) Byte: 1        Power Takeoff Oil Temperature - N/A Byte: 2,3      Power Takeoff Speed - N/A Byte: 4,5      Power Takeoff Set Speed Resolution:     0.125 rpm / Bit, 0 rpm offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEF0 (file page 575)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEF2", "1,2", "Fuel Rate", "0.05 L/h / Bit, 0 L/h offset"], ["0x00FEF2", "3,4", "Instantaneous Fuel Economy", "1/512 km/L / Bit, 0 km/L offset"], ["0x00FEF2", "5,6", "Average Fuel Economy", "1/512 km/L / Bit, 0 km/L offset"], ["0x00FEF5", "1", "Barometric Pressure", "0.5 kPa / Bit, 0 kPa offset"], ["0x00FEF5", "4,5", "Ambient Air Temperature", "0.03125 C / Bit, -273 C offset"], ["0x00FEF5", "6", "Air Inlet Temperature", "1 C / Bit, -40 C offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 578
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-56"
+quote = "PGN:                            65,266 (0x00FEF2) Bytes: 1,2      Fuel Rate Resolution:     0.05 L/h / Bit, 0 L/h offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEF2-0x00FEF5 (file page 578)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEF6", "2", "Boost Pressure", "2 kPa / Bit, 0 kPa offset"], ["0x00FEF6", "3", "Intake Manifold Temperature", "1 C / Bit, -40 C offset"], ["0x00FEF6", "4", "Air Inlet Pressure", "2 kPa / Bit, 0 kPa offset"], ["0x00FEF6", "5", "Air Filter Differential Pressure", "0.05 kPa / Bit, 0 kPa offset"], ["0x00FEF6", "6,7", "Exhaust Gas Temperature", "0.03125 C / Bit, -273 C offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 579
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-57"
+quote = "PGN:                           65,270 (0x00FEF6) Byte: 1        Particulate Trap Inlet Pressure - N/A Byte 2:        Boost Pressure Resolution:     2 kPa / Bit, 0 kPa offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEF6-0x00FEF6 (file page 579)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEF7", "5,6", "Electrical Potential (voltage)", "0.05 V / Bit, 0 V offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 583
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-61"
+quote = "PGN:                             65,271 (0x00FEF7) Byte: 1        Net Battery Current - N/A Byte: 2        Alternator Current - N/A Bytes: 3,4     Alternator Potential (voltage) - N/A Bytes: 5,6     Electrical Potential (voltage) Resolution:       0.05 V / Bit, 0 V offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEF7 (file page 583)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEFD", "1", "Blower Bypass Valve Position", "0.4% / Bit, 0% offset"], ["0x00FEFE", "1", "Auxiliary Pump Pressure", "16 kPa / Bit, 0 kPa offset"], ["0x00FEDB", "3,4", "Injector Metering Rail Pressure", "1/256 MPa / Bit, 0 MPa offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 584
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-62"
+quote = "PGN:                           65,278 (0x00FEFE) Byte: 1        Auxiliary Pump Pressure Resolution:    16 kPa / Bit, 0 kPa offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEFD-0x00FEDB (file page 584)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEC1", "1-4", "High Resolution Total Vehicle Distance", "5 m / Bit, 0 m offset (16.4 ft/Bit, 0 ft offset)"], ["0x00FEC1", "5-8", "High Resolution Trip Distance", "5 m / Bit, 0 m offset (16.4 ft/Bit, 0 ft offset)"], ["0x00FEBE", "3,4", "Rated Engine Speed", "0.125 rpm / Bit, 0 rpm offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 585
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-63"
+quote = "PGN:                           65,217 (0x00FEC1) Bytes: 1-4     High Resolution Total Vehicle Distance Resolution:     5 m / Bit, 0 m offset (16.4 ft/Bit, 0 ft offset)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEC1-0x00FEBE (file page 585)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00FEBD", "1", "Estimated Percent Fan Speed", "0.4% / Bit, 0% offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 586
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-64"
+quote = "PGN:                            65,213 (0x00FEBD) Byte: 1         Estimated Percent Fan Speed Resolution:     0.4% / Bit, 0% offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00FEBD (file page 586)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x000000", "2,3", "Requested Speed / Speed Limit", "0.125 rpm / Bit, 0 rpm offset"], ["0x000000", "4", "Requested Torque / Torque Limit", "1% / Bit, -125% offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 593
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-71"
+quote = "PGN:                                                           0 (0x000000) Byte : 1          Control Bits Bits: 8,7                   Not Defined Bits: 6,5                   Override Control Mode Priority 00: Highest 01: High 10: Medium 11: Low Bits: 4,3    Requested Speed Control Conditions - N/A Bits: 2,1    Override Control Modes 00: Override Disabled 01: Speed Control 10: Torque Control 11: Speed/Torque Limit Byte: 2,3                        Requested Speed / Speed Limit Resolution: 0.125 rpm / Bit, 0 rpm offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x000000-0x000000 (file page 593)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.signals"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["pgn_hex", "bytes", "parameter", "resolution_offset"]
+units = ["text", "text", "text", "text"]
+value = [["0x00F002", "2,3", "Output Shaft Speed", "0.125 rpm / Bit, 0 rpm offset"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 594
+locator = "7SA742 section 6.4.2 SAE J1939/71 application layer, p. 6-72"
+quote = "PGN:                            61,442 (0x00F002) Byte : 1          Status_ETC1 Bits: 8,7     Not Defined Bits: 6,5     Shift in Progress 00: shift is not in process 01: shift in process 11: N/A Bits: 4,3     Torque Converter Lockup Engaged - N/A Bits: 2,1     Driveline Engaged 00: Driveline Disengaged 01: Driveline Engaged 11: N/A Byte: 2,3         Output Shaft Speed Resolution: 0.125 rpm / Bit, 0 rpm offset"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV J1939 parameter byte position and scaling as printed, PGN 0x00F002 (file page 594)"
+notes = "Only scaled parameters are listed; bit-mapped status bytes are on the page."
+
+[[fact]]
+key = "datalink.j1939.eec1.engine_speed.resolution"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.125
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+locator = "7SA742 p. 6-44, PGN 61,444 EEC1"
+quote = "Bytes: 4,5 Engine Speed Resolution: 0.125 rpm / Bit, 0 rpm offset"
+confidence = "A"
+verification = "quote"
+condition = "per bit, 0 rpm offset, bytes 4-5 of PGN 61444 (EEC1)"
+
+[[fact]]
+key = "datalink.j1939.eec1.actual_torque.resolution"
+variant = "ddc-s60-12.7-ddec4"
+value = 1
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+locator = "7SA742 p. 6-44, PGN 61,444 EEC1"
+quote = "Byte: 3 Actual Engine - Percent Torque Resolution: 1% / Bit, -125% offset"
+confidence = "A"
+verification = "quote"
+condition = "per bit, -125 % offset, byte 3 of PGN 61444 (EEC1)"
+
+[[fact]]
+key = "datalink.j1939.eec1.transmission_rate"
+variant = "ddc-s60-12.7-ddec4"
+value = "engine speed dependent"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+locator = "7SA742 p. 6-44, PGN 61,444 EEC1"
+quote = "Transmission Rate: engine speed dependent"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1939.bit_rate"
+variant = "ddc-s60-12.7-ddec4"
+value = 250
+unit = "kbit_per_s"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 69
+locator = "7SA742 p. 3-27, section 3.5 Communication Harness"
+quote = "SAE J1922 runs at 9.6K baud while SAE J1939 runs at 250K baud."
+confidence = "A"
+verification = "quote"
+notes = "Printed as \"250K baud\"."
+
+[[fact]]
+key = "datalink.j1922.bit_rate"
+variant = "ddc-s60-12.7-ddec4"
+value = 9.6
+unit = "kbit_per_s"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 69
+locator = "7SA742 p. 3-27, section 3.5 Communication Harness"
+quote = "SAE J1922 runs at 9.6K baud while SAE J1939 runs at 250K baud."
+confidence = "A"
+verification = "quote"
+notes = "J1922 is enabled on all DDEC IV ECMs (p. 5-9)."
+
+[[fact]]
+key = "datalink.diagnostic_connector"
+variant = "ddc-s60-12.7-ddec4"
+value = "9-pin Deutsch connector for the J1939/1708 Data Link"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 108
+locator = "7SA742 p. 3-66, section 3.10.7 Data Link Connectors"
+quote = "The connectors used to connect the data links are a 6-pin Deutsch connector for the J1708/J1587 Data Link or a 9-pin Deutsch connector for the J1939/1708 Data Link."
+confidence = "A"
+verification = "quote"
+notes = "Nine-pin HD10-9-1939P (DDC 23529496) is the recommended connector; six-pin for J1708/J1587 only installations."

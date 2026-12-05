@@ -1,0 +1,17 @@
+id = "sae-2011-01-0415-ford-67l-combustion-system"
+title = "Ford 2011 6.7L Power Stroke Diesel Engine Combustion System Development"
+publisher = "SAE International"
+authors = ["J. Styron", "B. Baldwin", "B. Fulton", "D. Ives", "S. Ramanathan"]
+doc_number = "2011-01-0415"
+published = "2011"
+kind = "paper"
+engines = ["ford-psd67"]
+topics = ["combustion", "geometry", "fuel-system"]
+url = "https://www.sae.org/papers/ford-2011-6-7l-power-stroke-diesel-engine-combustion-system-development-2011-01-0415"
+doi = "10.4271/2011-01-0415"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["2011 6.7L"]
+notes = "Not opened: SAE page did not render and the paper is sold by SAE. Bibliographic data taken from reference 5 of record busch-2018-sae-2018-01-0228-bowl-geometry."

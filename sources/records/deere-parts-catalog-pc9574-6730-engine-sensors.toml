@@ -1,0 +1,17 @@
+id = "deere-parts-catalog-pc9574-6730-engine-sensors"
+title = "PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285 - PC9574, 670 Engine Sensors: 6730 Engine Sensors - ST704242"
+publisher = "Deere & Company (John Deere Parts Catalog)"
+doc_number = "PC9574"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors"]
+url = "https://partscatalog.deere.com/jdrc/sidebyside/equipment/1691/referrer/navigation/pgId/7790230"
+landing_url = "https://partscatalog.deere.com/jdrc/navigation/equipment/1691"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:f0edd5bd22d4487b4d04db50f1ea15b65a5b43785d68e1c1481d9111305f16c0"
+blob_ext = "txt"
+evidence = "6730 Engine Sensors - ST704242"
+variants = ["PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285, parts catalogue PC9574"]
+notes = "Maker's online parts catalogue page, stored as the page text. Option group without the low-pressure fuel pressure sensor; names the pressure sensor RE167207 as the engine oil pressure sensor and the two RE519144 pickups as crankshaft speed and camshaft position sensors."

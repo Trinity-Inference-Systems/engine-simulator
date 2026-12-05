@@ -1,0 +1,15 @@
+id = "dtna-excelerator-dde-23532797"
+title = "SENSOR OIL PRESSURE S60 14L 02 NON EGR | DDE 23532797 | Excelerator Parts - DTNA"
+publisher = "Daimler Truck North America"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://www.excelerator.com/truck-parts/en/p/DDE+23532797"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "SENSOR OIL PRESSURE S60 14L 02 NON EGR"
+blob = "sha256:ff77dac85bb61dbd558df016365f0934a47af98edc990c7cf018f50707b1fd6f"
+blob_ext = "md"
+variants = ["Detroit Diesel oil pressure sensor 23532797, successor of 23511176"]
+notes = "The manufacturer's parts site: 'SENSOR OIL PRESSURE S60 14L 02 NON EGR', 3 pins, voltage 5 V, fitting thread 1/4-18 NPTF, length 60.96 mm, working temperature -40 to +125 degC. No pressure range, no output characteristic, no maker of the sensor."

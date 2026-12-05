@@ -1,0 +1,15 @@
+id = "fca-2021-ram-2500-3500-owners-manual"
+title = "2021 Ram 2500/3500 Owner's Manual"
+publisher = "FCA US LLC"
+doc_number = "21_DJD2_OM_EN_USC_DIGITAL_E5"
+published = "2021"
+kind = "operators-manual"
+engines = ["cummins-b67"]
+topics = ["maintenance", "fluids", "aftertreatment", "duty-cycle"]
+url = "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/2500/5633295_21_DJD2_OM_EN_USC_DIGITAL_E5.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Replace the engine oil and oil filter every 15,000 miles (24,000 km) or 12 months, or sooner if prompted by the oil change indicator system."
+variants = ["Ram 2500/3500 model year 2021 with Cummins 6.7 L Turbo Diesel (pickup calibration, 68RFE and AS69RC HD transmissions)"]
+notes = "Vehicle owner's manual covering gasoline and diesel trucks. Diesel content: oil change indicator system, 15,000 mi / 12 months / 500 h maximum oil interval, scheduled maintenance tables in 7,500-mile columns, fuel filter life display and engine-mounted and underbody fuel filter replacement procedures, DEF warning messages, oil to FCA MS-10902 and API CK-4 (Cummins CES 20081 also allowed), 10W-30 above 0 °F. No engine internals or sensor data."

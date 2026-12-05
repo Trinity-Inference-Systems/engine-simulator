@@ -1,0 +1,17 @@
+id = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+title = "Diagnostic/Troubleshooting Manual, International DT 466, DT 570, and HT 570 Diesel Engine"
+publisher = "International Truck and Engine Corporation"
+doc_number = "EGES-270-1"
+kind = "troubleshooting-manual"
+engines = ["navistar-dt466"]
+topics = ["sensors", "wiring", "ecu", "dtc", "diagnostics", "datalink", "performance", "air-system", "fuel-system"]
+url = "https://ramclaughlin.com/outside/truck/EPA%2004-06%20Engine%20Diagostic%20Manual.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Operational Voltage Checks for ECT Sensor with Breakout Harness (Check with breakout harness connected to sensor and engine harness.)"
+blob = "sha256:f72e89c8c612cd810163c098dc716cc22232a9943e6b5b650986797a38b98a19"
+blob_ext = "pdf"
+pages = 658
+variants = ["DT 466 7.6 L, 2004 model year and later (EPA04): electro-hydraulic generation 2 injection, VGT, cooled EGR, base rating 210 bhp at 2600 rpm", "DT 570 and HT 570 9.3 L siblings (Appendix B)"]
+notes = "Sensor operating principles, operational voltage tables per sensor (ECT: resistance and voltage at 108, 87.7, 0 and -17.8 C), circuit and pin-point checks with ECM pin numbers (X1-x, X2-x, X3-x, X4-x), DTC index (Appendix C) mapping each DTC to J1587 PID/SID/FMI with condition, Appendix A DT 466 performance specifications per rating (ICP, intake manifold pressure and EBP with sensor voltages at rated speed and peak torque, oil and fuel pressures, restrictions). A forum index attributes EGES-270-1 to 2008+; the document itself carries 2004 model-year appendices."

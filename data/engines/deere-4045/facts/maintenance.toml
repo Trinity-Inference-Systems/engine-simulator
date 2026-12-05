@@ -1,0 +1,389 @@
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 2
+locator = "Generator Drive Engine Specifications, Features and Benefits, page 2, Additional Features"
+quote = "500-h our oil change"
+confidence = "A"
+verification = "quote"
+notes = "Feature list; detailed interval conditions are in the operator manual OMRG37407."
+
+[[fact]]
+key = "maintenance.belt_inspect.specification"
+variant = "deere-4045-hf285-t3"
+value = "535—715 N (120—160 lb-force)"
+unit = "text"
+source = "deere-ctm104-base-engine-2014"
+page = 563
+locator = "p. 06-200-25, Cooling System Specifications"
+quote = "New Belt1 Tension 535—715 N (120—160 lb-force)"
+confidence = "A"
+verification = "quote"
+condition = "8-rib poly-vee belt, new belt tension"
+
+[[fact]]
+key = "maintenance.belt_inspect.specification"
+variant = "deere-4045-hf285-t3"
+value = "400—580 N (90—130 lb-force)"
+unit = "text"
+source = "deere-ctm104-base-engine-2014"
+page = 563
+locator = "p. 06-200-25, Cooling System Specifications"
+quote = "Used Belt Tension 400—580 N (90—130 lb-force)"
+confidence = "A"
+verification = "quote"
+condition = "8-rib poly-vee belt, used belt tension"
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Change Engine Oil And Replace Oil Filter c,d — 500 Hours/ 12 Month"
+confidence = "A"
+verification = "visual"
+condition = "chart interval; footnote d: may be reduced by fuel sulfur, oil pan capacity, oil and filter"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels. Interval by oil type and fuel sulfur is on p. 10-9."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 12
+unit = "month"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Change Engine Oil And Replace Oil Filter c,d — 500 Hours/ 12 Month"
+confidence = "A"
+verification = "visual"
+condition = "calendar limit"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.fuel_filter.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Replace Fuel Filter Elements — 500 Hours/ 12 Month"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.coolant_test.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Coolant Solution Analysis-Add SCAs as required — 500 Hours/ 12 Month"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.belt_inspect.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Check Automatic Belt Tensioner and Belt Wear — 500 Hours/ 12 Month"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.crankcase_vent.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Check Crankcase Vent System — 500 Hours/ 12 Month"
+confidence = "A"
+verification = "visual"
+condition = "check crankcase vent system"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.crankcase_vent.interval"
+variant = "deere-4045-hf285-t3"
+value = 1500
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Open Crankcase Ventilation (OCV) Filter — 1500 Hours"
+confidence = "A"
+verification = "visual"
+condition = "open crankcase ventilation filter"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "deere-4045-hf285-t3"
+value = 2000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Check and Adjust Engine Valve Clearance — 2000 Hours/ 24 Month"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.thermostat_test.interval"
+variant = "deere-4045-hf285-t3"
+value = 2000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Test Thermostats — 2000 Hours/ 24 Month"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 2000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Flush and Refill Cooling System f — 2000 Hours/ 24 Month"
+confidence = "A"
+verification = "visual"
+condition = "chart interval, coolant type not specified"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels. Footnote f: 3000 h/36 months with Cool-Gard, 5000 h/60 months with annual testing and SCA replenishment. p. 10-12 gives 6000 h/6 years for COOL-GARD II."
+
+[[fact]]
+key = "maintenance.air_filter.interval"
+variant = "deere-4045-hf285-t3"
+value = "As Required"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Replace Air Cleaner Elements — As Required"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.oil_level_check.interval"
+variant = "deere-4045-hf285-t3"
+value = "Daily"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Check Engine Oil and Coolant Level — Daily"
+confidence = "A"
+verification = "visual"
+notes = "Interval column read from the rendered chart: the text layer carries the check marks without column labels."
+
+[[fact]]
+key = "maintenance.air_filter.specification"
+variant = "deere-4045-hf285-t3"
+value = "625 mm (25 in) H2O"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "Replace primary air cleaner element when restriction indicator shows a vacuum of 625 mm (25 in) H2O."
+confidence = "A"
+verification = "quote"
+notes = "Restriction indicator trip point."
+
+[[fact]]
+key = "maintenance.oil_change.break_in"
+variant = "deere-4045-hf285-t3"
+value = "change the oil and filter for the first time before 100 hours of operation"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "During engine break in, change the oil and filter for the first time before 100 hours of operation."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 3000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "If John Deere Cool-Gard is used, the flushing interval may be extended to 3000 hours or 36 months."
+confidence = "A"
+verification = "quote"
+condition = "John Deere Cool-Gard"
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 5000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 91
+locator = "p. 25-2, Lubrication and Maintenance Service Interval Chart"
+quote = "the flushing interval may be extended to 5000 hours or 60 months, whichever occurs first."
+confidence = "A"
+verification = "quote"
+condition = "John Deere Cool-Gard, tested annually with supplemental coolant additive replenished"
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 6000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "drain interval is 6 years or 6000 hours of operation."
+confidence = "A"
+verification = "quote"
+condition = "COOL-GARD II or COOL-GARD II PG"
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 2000
+unit = "h"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "PG is used, reduce the drain interval to 2 years or 2000"
+confidence = "A"
+verification = "quote"
+condition = "coolant other than COOL-GARD II"
+
+[[fact]]
+key = "maintenance.coolant_change.specification"
+variant = "deere-4045-hf285-t3"
+value = "John Deere COOL-GARD™II"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "• John Deere COOL-GARD™II"
+confidence = "A"
+verification = "quote"
+notes = "Preferred pre-mix; other coolants must meet ASTM D6210, nitrite-free, 40-60 % concentrate."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+columns = ["fuel_sulfur", "pan_1903_other_oils", "pan_1903_plus50", "pan_19AE_19BC_other_oils", "pan_19AE_19BC_plus50", "pan_1923_other_oils", "pan_1923_plus50", "pan_1976_other_oils", "pan_1976_plus50"]
+units = ["text", "h", "h", "h", "h", "h", "h", "h", "h"]
+value = [["Less Than 0.10% (1000 ppm)", 250, 500, 250, 500, 250, 500, 250, 500], ["0.10% - 0.20% (1000 - 2000 ppm)", 250, 500, 250, 500, 250, 500, 250, 500], ["0.20% - 0.50% (2000 - 5000 ppm)", 250, 500, 250, 500, 250, 500, 250, 500], ["0.50% - 1.00% (5000 - 10,000 ppm)", 125, 250, 125, 250, 125, 250, 125, 250]]
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 38
+locator = "p. 10-9, 4045 (4.5 L) Engine Oil and Filter Service Intervals in Hours of Operation"
+quote = "86 (115) Less Than 0.10% (1000 ppm) 250 500 250 500 250 500 250 500"
+confidence = "A"
+verification = "quote"
+condition = "power rating 86 kW (115 hp), by fuel sulfur and oil pan option code"
+notes = "86 kW rating; columns: oil pan option codes 1903, 19AE/19BC, 1923, 1976, each Other Oils then Plus-50 Oils; checked against the page layout."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 50
+unit = "percent"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 39
+locator = "p. 10-10, Diesel Engine Oil Service Interval for Operation at High Altitude"
+quote = "reduce oil and filter service intervals to 50% of the original recommended values when operating engines at altitudes above 1675 m (5500 ft)."
+confidence = "A"
+verification = "quote"
+condition = "reduction factor above 1675 m altitude"
+notes = "Intervals reduce to 50 % of the original above 1675 m."
+
+[[fact]]
+key = "maintenance.fuel_filter.interval"
+variant = "deere-4045-hf285-t3"
+value = 500
+unit = "h"
+source = "deere-4045hf285-replacement-part-guide-2023"
+page = 1
+locator = "Replacement Part Guide, page 1, Fuel Filter"
+quote = "500 hrs of operation or every 12 months."
+confidence = "A"
+verification = "quote"
+condition = "fuel filter elements RE524723 / RE526834 / RE522878 / RE541922 by option code"
+notes = "Agrees with the operator manual chart."
+
+[[fact]]
+key = "maintenance.dpf_ash_clean.interval"
+variant = "deere-4045-it4-below-130kw"
+value = 3000
+unit = "h"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Ash Buildup"
+quote = "The ash removal service interval for engines below 175 hp/130kW will be at least 3,000 hours"
+confidence = "A"
+verification = "quote"
+condition = "engines below 130 kW; at least"
+notes = "4500 h for engines at or above 130 kW."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+columns = ["fuel_sulfur_max", "pan_from_0_10_l_per_kw", "pan_from_0_12_l_per_kw", "pan_from_0_14_l_per_kw"]
+units = ["ppm", "h", "h", "h"]
+value = [[1000, 375, 500, 500], [2000, 300, 400, 500], [5000, 275, 350, 500], [10000, 187, 250, 250]]
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 37
+locator = "p. 10-8, Engine Oil and Filter Service Intervals — Tier 3 and Stage IIIA — OEM Applications, PowerTech block"
+quote = "Less than 1000 mg/kg (1000 ppm) Plus-50 Oils 375 hours 500 hours 500 hours"
+confidence = "A"
+verification = "quote"
+condition = "Tier 3 and Stage IIIA PowerTech engines, Plus-50 oils, by fuel sulfur band (upper bound, mg/kg) and oil pan size (column lower bound, L per kW of rated power)"
+notes = "Right-hand (PowerTech) block of the table, read on the rendered page; the quote is the first sulfur row. The 2000-5000 and 5000-10000 mg/kg rows are not recommended for PowerTech Plus engines. Engine 1 is a PowerTech E (2-valve) engine."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "deere-4045-hf285-t3"
+columns = ["fuel_sulfur_max", "pan_from_0_10_l_per_kw", "pan_from_0_12_l_per_kw", "pan_from_0_14_l_per_kw"]
+units = ["ppm", "h", "h", "h"]
+value = [[1000, 250, 250, 250], [2000, 200, 200, 250], [5000, 150, 175, 250], [10000, 125, 125, 125]]
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 37
+locator = "p. 10-8, Engine Oil and Filter Service Intervals — Tier 3 and Stage IIIA — OEM Applications, PowerTech block"
+quote = "Less than 1000 mg/kg (1000 ppm) Plus-50 Oils 375 hours 500 hours 500 hours 500 hours 375 hours 500 hours 500 hours Other Oils 250 hours 250 hours 250 hours"
+confidence = "A"
+verification = "quote"
+condition = "Tier 3 and Stage IIIA PowerTech engines, other oils, by fuel sulfur band (upper bound, mg/kg) and oil pan size (column lower bound, L per kW of rated power)"
+notes = "Right-hand (PowerTech) block, read on the rendered page; the quote is the first sulfur row. Oil analysis may extend other oils up to the Plus-50 interval."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "deere-4045-hf285-t3"
+value = 6
+unit = "year"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "drain interval is 6 years or 6000 hours of operation."
+confidence = "A"
+verification = "quote"
+condition = "calendar limit, COOL-GARD II coolants"

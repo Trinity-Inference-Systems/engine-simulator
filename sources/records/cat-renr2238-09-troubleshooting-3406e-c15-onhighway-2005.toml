@@ -1,0 +1,16 @@
+id = "cat-renr2238-09-troubleshooting-3406e-c15-onhighway-2005"
+title = "Troubleshooting 3406E, C-10, C-12, C-15, C-16 and C-18 On-highway Engines"
+publisher = "Caterpillar Inc."
+doc_number = "RENR2238-09"
+published = "2005-08"
+kind = "troubleshooting-manual"
+engines = ["cat-c15"]
+topics = ["sensors", "wiring", "ecu", "datalink", "dtc", "diagnostics"]
+url = "https://jahancompressor.com/wp-content/uploads/2025/04/Troubleshooting-3406E-C-10-C-12-C-15-C-16-and-C-18.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The signal voltage from the boost pressure sensor is greater than 4.95 VDC for more than two seconds."
+pages = 389
+variants = ["3406E on-highway (electronic unit injection)", "C-15 on-highway pre-ACERT 14.6 L", "serial prefixes listed: W1A, CPD, EGH, 1MM, CJP, MDP, MEP, 2KS, 2WS, 3CS, 6NZ, 7CZ (shared with C-10, C-12, C-16, C-18)"]
+notes = "Complete factory troubleshooting manual hosted on a compressor dealer's site. CID-FMI diagnostic code list with flash codes and per-code trigger conditions (voltage thresholds, durations, default values), customer/system parameters with ECM J1/P1 pin assignments, ATA J1587/J1708 and J1939 data link tests, engine and vehicle harness diagrams, speed/timing sensor resistances (primary 75-230 ohm, secondary 600-1800 ohm). Temperature and pressure sensors are diagnosed by signal voltage limits; no resistance-versus-temperature or voltage-versus-pressure tables. Covers several sibling engines (C-10, C-12, C-16, C-18)."

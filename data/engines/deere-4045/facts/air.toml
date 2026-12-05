@@ -1,0 +1,2332 @@
+[[fact]]
+key = "air.charge_air_cooling"
+variant = "deere-4045-hf285-t3"
+value = "Air-to-Air"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Charge Air Cooling System................................... Air-to-Air"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.intake_temp_rise.max"
+variant = "deere-4045-hf285-t3"
+value = 8
+unit = "delta_degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Air System"
+quote = "Engine Inlet--°F (°C) ..............................................15 (8)"
+confidence = "A"
+verification = "quote"
+condition = "ambient air to engine inlet"
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "deere-4045-hf285-t3"
+value = 6.25
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Air System"
+quote = "Dirty Air Cleaner--in. H2O (kPa)........................25 (6.25)"
+confidence = "A"
+verification = "quote"
+condition = "dirty air cleaner"
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "deere-4045-hf285-t3"
+value = 3.75
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Air System"
+quote = "Clean Air Cleaner--in. H2O (kPa)......................15 (3.75)"
+confidence = "A"
+verification = "quote"
+condition = "clean air cleaner"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-hf285-t3"
+value = 8.3
+unit = "m3_per_min"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Air System"
+quote = "Engine Air Flow--ft3/min (m3/min) .........................294 (8.3)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Volume flow; reference density (inlet or standard conditions) not printed."
+
+[[fact]]
+key = "air.air_cleaner_efficiency"
+variant = "deere-4045-hf285-t3"
+value = 99.9
+unit = "percent"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Air System"
+quote = "Air Cleaner Efficiency--% ............................................. 99.9"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-hf285-t3"
+value = 152.4
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "@ 77 °F (25°C) Ambient Air--°F (°C)............ 306 (152.4)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.cac.pressure_drop.max"
+variant = "deere-4045-hf285-t3"
+value = 13
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Max. Pressure Drop, thru CAC--in.H2O (kPa) ........ 52 (13)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "air.cac.pressure_drop.min"
+variant = "deere-4045-hf285-t3"
+value = 0
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Min. Pressure Drop, thru CAC--in.H2O (kPa) ............. 0 (0)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-hf285-t3"
+value = 135.8
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Intake Manifold Pressure--psi (kPa) ................... 20 (135.8)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Reference not printed on the sheet. Read as gauge: CTM104 (02JUL14) p.06-210-48 gives 122-150 kPa boost, measured with a gauge at the intake manifold after the aftercooler, for the same 86 kW at 2200 rpm calibration (72ND/72NE); 135.8 kPa absolute would mean about 0.37 bar boost, inconsistent with air:fuel 28:1 at 86 kW."
+
+[[fact]]
+key = "air.cac.outlet_temp.max"
+variant = "deere-4045-hf285-t3"
+value = 60
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Max CAC Out Temp @ 77°F (25°C) Amb.--°F (°C) 140(60)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load; 25 degC ambient"
+
+[[fact]]
+key = "air.cac.outlet_temp.max"
+variant = "deere-4045-hf285-t3"
+value = 88
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Max CAC Out Temp @ any Ambient--°F (°C) ....... 190 (88)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load; any ambient"
+
+[[fact]]
+key = "air.cac.outlet_temp.min"
+variant = "deere-4045-hf285-t3"
+value = 48
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Min. CAC Out Temp--°F (°C) ................................. 118 (48)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "m3_per_min"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Exhaust System"
+quote = "Exhaust Flow--ft3/min (m3/min).............................. 702 (20)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Volume flow; reference temperature not printed."
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-hf285-t3"
+value = 463
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Exhaust System"
+quote = "Exhaust Temperature--°F (°C)............................. 866 (463)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Location not printed; as an installation criterion it is the exhaust leaving the turbocharger."
+
+[[fact]]
+key = "air.exhaust_backpressure.max"
+variant = "deere-4045-hf285-t3"
+value = 7.5
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Exhaust System"
+quote = "Max. Exhaust Restriction--in. H2O (kPa) ................ 30 (7.5)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_backpressure.min"
+variant = "deere-4045-hf285-t3"
+value = 0
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Exhaust System"
+quote = "Min. Exhaust Restriction--in. H2O (kPa) ...................... 0 (0)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-hf285-t3"
+value = 28
+unit = "ratio"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Ratio--Air : Fuel ......................................................... 28 : 1"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-hf285-t3"
+value = 560
+unit = "kg_per_h"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data and Fuel System"
+quote = "Ratio--Air : Fuel ......................................................... 28 : 1"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+derived = true
+derivation = "Fuel Consumption 20 kg/hr (Fuel System, same sheet) x Ratio Air:Fuel 28:1 = 560 kg/h"
+notes = "Mass air flow implied by the printed fuel consumption and air:fuel ratio; both printed values are rounded (20 kg/h, 28:1), so the result carries a few percent uncertainty. Compare air.intake_flow 8.3 m3/min (density reference not printed)."
+
+[[fact]]
+key = "air.turbocharger.type"
+variant = "deere-4045-hf285-t3"
+value = "Fixed Geometry Turbocharger"
+unit = "text"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 2
+locator = "Generator Drive Engine Specifications, Features and Benefits, page 2"
+quote = "Fixed Geometry Turbocharger"
+confidence = "A"
+verification = "quote"
+notes = "Fixed geometry (no VGT). The sheet does not say whether the turbine is wastegated; CTM502 p.03-135-2 states PowerTech E engines have no VGT and no EGR."
+
+[[fact]]
+key = "air.charge_air_cooling"
+variant = "deere-4045-hf285-t3"
+value = "Turbocharged and air-to-"
+unit = "text"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, General data"
+quote = "Aspiration Turbocharged and air-to-"
+confidence = "A"
+verification = "quote"
+condition = "generator drive"
+notes = "Line continues \"air aftercooled\" on the next line of the table."
+
+[[fact]]
+key = "air.intake_manifold_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 122
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 616
+locator = "p. 06-210-48, Intake Manifold Pressure (Turbocharger Boost) Specifications, OEM"
+quote = "16A5 72ND 86 2200 122—150 kPa (1.2—1.5 bar) (18—22 psi)"
+confidence = "A"
+verification = "quote"
+condition = "full load, rated speed 2200 rpm, rating 86 kW, fuel system option 16A5, software 72ND/72NE; gauge at intake manifold after the aftercooler"
+notes = "Measured with a pressure gauge at the intake manifold after the aftercooler (p. 04-150-35); 72NE row gives the same range."
+
+[[fact]]
+key = "air.intake_manifold_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 150
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 616
+locator = "p. 06-210-48, Intake Manifold Pressure (Turbocharger Boost) Specifications, OEM"
+quote = "16A5 72ND 86 2200 122—150 kPa (1.2—1.5 bar) (18—22 psi)"
+confidence = "A"
+verification = "quote"
+condition = "full load, rated speed 2200 rpm, rating 86 kW, fuel system option 16A5, software 72ND/72NE; gauge at intake manifold after the aftercooler"
+
+[[fact]]
+key = "air.egr.present"
+variant = "deere-4045-hf285-t3"
+value = false
+unit = "bool"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 136
+locator = "p. 03-135-2, Air Intake and Exhaust System Operation"
+quote = "PowerTech E™ engines are not equipped with an exhaust emission levels. Sensors in the intake and exhaust system gas recirculation (EGR) system or a variable geometry"
+confidence = "A"
+verification = "quote"
+notes = "Two-column page; the sentence reads \"PowerTech E engines are not equipped with an exhaust gas recirculation (EGR) system or a variable geometry turbocharger (VGT) but do meet Tier 3/Stage IIIA emission levels.\" Quote taken from the layout text, which interleaves the right column."
+
+[[fact]]
+key = "air.vgt.present"
+variant = "deere-4045-hf285-t3"
+value = false
+unit = "bool"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 136
+locator = "p. 03-135-2, Air Intake and Exhaust System Operation"
+quote = "turbocharger (VGT) but do meet meet Tier 3/Stage IIIA"
+confidence = "A"
+verification = "quote"
+notes = "No variable geometry turbocharger on PowerTech E."
+
+[[fact]]
+key = "air.turbocharger.bearings"
+variant = "deere-4045-hf285-t3"
+value = "two floating bearings"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 137
+locator = "p. 03-135-3, How the Turbocharger Is Lubricated"
+quote = "The turbocharger contains two floating bearings."
+confidence = "A"
+verification = "quote"
+notes = "Generic turbocharger description in the PowerTech E manual."
+
+[[fact]]
+key = "air.turbine_inlet_temp.model"
+variant = "deere-4045-hf285-t3"
+value = "There is no turbo turbine temperature sensor."
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 164
+locator = "p. 03-140-26, Turbo Turbine Inlet Temperature"
+quote = "There is no turbo turbine temperature sensor."
+confidence = "A"
+verification = "quote"
+notes = "Temperature calculated by the ECU from manifold air pressure, injection timing, fuel rail pressure, engine speed and fresh air to fuel ratio, with a software filter for heat-up delay; used for engine protection."
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE548726"
+unit = "text"
+source = "deere-4045hf285-replacement-part-guide-2023"
+page = 3
+locator = "Reman Parts Guide, page 3, Turbo Charger"
+quote = "SE502218 (REMAN FOR RE548726) (65RU)"
+confidence = "A"
+verification = "quote"
+condition = "turbocharger option code 65RU"
+notes = "Other 4045HF285 turbocharger options: RE548737 (65QB), RE548751 (65RY)."
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE548737"
+unit = "text"
+source = "deere-4045hf285-replacement-part-guide-2023"
+page = 3
+locator = "Reman Parts Guide, page 3, Turbo Charger"
+quote = "SE502838 (REMAN FOR RE548737) (65QB)"
+confidence = "A"
+verification = "quote"
+condition = "turbocharger option code 65QB"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE548751"
+unit = "text"
+source = "deere-4045hf285-replacement-part-guide-2023"
+page = 3
+locator = "Reman Parts Guide, page 3, Turbo Charger"
+quote = "SE502195 (REMAN FOR RE548751) (65RY)"
+confidence = "A"
+verification = "quote"
+condition = "turbocharger option code 65RY"
+
+[[fact]]
+key = "air.turbocharger.compatible"
+variant = "deere-4045-hf285-t3"
+value = "4045HF285"
+unit = "text"
+source = "deere-shop-re548726-turbocharger"
+page = 1
+locator = "Product page, Compatible Equipment"
+quote = "4045HF285"
+confidence = "A"
+verification = "quote"
+condition = "part RE548726"
+notes = "Deere parts store lists 4045HF285 among equipment compatible with RE548726. Make and model not given."
+
+[[fact]]
+key = "air.turbocharger.turbine_inlet_size"
+variant = "deere-4045-hf285-t3"
+value = 3
+unit = "in"
+source = "deere-shop-re548726-turbocharger"
+page = 1
+locator = "Product page, Specifications"
+quote = "Turbine Inlet Size 3 in."
+confidence = "A"
+verification = "quote"
+condition = "part RE548726"
+
+[[fact]]
+key = "air.turbocharger.manufacturer"
+variant = "deere-4045-hf285-t3"
+value = "Garrett"
+unit = "text"
+source = "turbochargersdirect-garrett-471049-5004s"
+page = 1
+locator = "Product description"
+quote = "Brand: Garrett Model: T300-08"
+confidence = "D"
+verification = "quote"
+condition = "part RE548726 by aftermarket interchange"
+notes = "Reseller interchange list includes RE548726 and also BorgWarner numbers 318614/418614, so the make is not settled by Deere documents."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "deere-4045-hf285-t3"
+value = "T300-08"
+unit = "text"
+source = "turbochargersdirect-garrett-471049-5004s"
+page = 1
+locator = "Product description"
+quote = "Brand: Garrett Model: T300-08"
+confidence = "D"
+verification = "quote"
+condition = "part RE548726 by aftermarket interchange (Garrett 471049-5004S)"
+
+[[fact]]
+key = "air.turbocharger.turbine_ar"
+variant = "deere-4045-hf285-t3"
+value = 0.96
+unit = "ratio"
+source = "turbomaster-garrett-471049-5004s"
+page = 1
+locator = "Product page, specifications"
+quote = "A/R 0.96"
+confidence = "D"
+verification = "quote"
+condition = "Garrett 471049-5004S"
+notes = "Applies to RE548726 only through the aftermarket cross-reference."
+
+[[fact]]
+key = "air.charge_air_cooling"
+variant = "deere-4045-tf285-t3"
+value = "None"
+unit = "text"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, General Data"
+quote = "Charge Air Cooling System None"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-tf285-t3"
+value = 19
+unit = "m3_per_min"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, Exhaust System"
+quote = "Exhaust Flow 19 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-tf285-t3"
+value = 538
+unit = "degC"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, Exhaust System"
+quote = "Exhaust Temperature 538 °C 1000 °F"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-tf285-t3"
+value = 7.3
+unit = "m3_per_min"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Air Intake System"
+quote = "Engine Air Flow 7.3 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-tf285-t3"
+value = 100
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Air Intake System"
+quote = "Intake Manifold Pressure 100 kPa 14.5 psi"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (CTM104 lists 63-77 kPa boost for 74 kW 4045TF285 calibrations at 2400 rpm and 49-60 kPa at 1800 rpm; none at 2200 rpm)."
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-tf285-t3"
+value = 27.1
+unit = "ratio"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Performance Data"
+quote = "Air:Fuel Ratio 27.1:1"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "air.turbocharger.type"
+variant = "deere-4045-it4-below-130kw"
+value = "wastegate turbocharger"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 501
+locator = "p. 03-135-9, Air Intake and Exhaust System Operation — PWX"
+quote = "compressed by the wastegate turbocharger (K)."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.egr.cooled"
+variant = "deere-4045-it4-below-130kw"
+value = true
+unit = "bool"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 501
+locator = "p. 03-135-9, Air Intake and Exhaust System Operation — PWX"
+quote = "An exhaust gas recirculation (EGR) system cools and directs inert exhaust gas into a mixer (F) located in the intake manifold."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.exhaust_throttle.function"
+variant = "deere-4045-it4-below-130kw"
+value = "The exhaust throttle, when closed, provides the back pressure source for EGR flow."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 501
+locator = "p. 03-135-9, Air Intake and Exhaust System Operation — PWX"
+quote = "The exhaust throttle, when closed, provides the back pressure source for EGR flow."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.egr.regeneration"
+variant = "deere-4045-it4-below-130kw"
+value = "the EGR valve is closed and no exhaust gas is recirculated"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 501
+locator = "p. 03-135-9, Air Intake and Exhaust System Operation — PWX"
+quote = "During exhaust filter cleaning or regeneration, the EGR valve is closed and no exhaust gas is recirculated."
+confidence = "A"
+verification = "quote"
+condition = "during exhaust filter cleaning or regeneration"
+
+[[fact]]
+key = "air.air_throttle.present"
+variant = "deere-4045-it4-pvx"
+value = "Only PVX engines are equipped with an air throttle."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 501
+locator = "p. 03-135-9, Air Throttle Actuator Operation"
+quote = "Only PVX engines are equipped with an air throttle."
+confidence = "A"
+verification = "quote"
+notes = "Normally open butterfly upstream of the intake manifold, closed by the ECU to raise exhaust temperature before and during active regeneration; manifold pressure can go negative."
+
+[[fact]]
+key = "air.egr.valve_type"
+variant = "deere-4045-it4-below-130kw"
+value = "motor driven butterfly"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 503
+locator = "p. 03-135-11, EGR Valve Operation"
+quote = "The EGR valve contains a motor driven butterfly (D) and a position sensor."
+confidence = "A"
+verification = "quote"
+notes = "Normally closed; opened at operating temperature under load; PWM-driven; 6-pin connector."
+
+[[fact]]
+key = "air.egr.valve_default"
+variant = "deere-4045-it4-below-130kw"
+value = "The valve is normally closed."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 503
+locator = "p. 03-135-11, EGR Valve Operation"
+quote = "The valve is normally closed."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.egr.cooler"
+variant = "deere-4045-it4-below-130kw"
+value = "Exhaust gas flows through tubes and engine coolant flows around the tubes in the opposite direction."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 503
+locator = "p. 03-135-11, EGR Cooler Operation"
+quote = "Exhaust gas flows through tubes and engine coolant flows around the tubes in the opposite direction."
+confidence = "A"
+verification = "quote"
+notes = "Counterflow tube cooler; coolant from the block coolant manifold, returning to the thermostat housing."
+
+[[fact]]
+key = "air.exhaust_throttle.type"
+variant = "deere-4045-it4-below-130kw"
+value = "butterfly style valve"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 504
+locator = "p. 03-135-12, Exhaust Throttle Operation"
+quote = "The exhaust throttle is a butterfly style valve that is located immediately after the wastegate turbocharger."
+confidence = "A"
+verification = "quote"
+notes = "Actuator commanded over CAN, coolant-cooled."
+
+[[fact]]
+key = "air.exhaust_throttle.interface"
+variant = "deere-4045-it4-below-130kw"
+value = "CAN communication system"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 504
+locator = "p. 03-135-12, Exhaust Throttle Operation"
+quote = "The ECU communicates to the exhaust throttle actuator (A) via CAN communication system."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.exhaust_throttle.present"
+variant = "deere-4045-it4-below-130kw"
+value = "The exhaust throttle actuator is only used on engines with a wastegate turbocharger."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 552
+locator = "p. 03-140-44, Y5500 Exhaust Throttle Actuator"
+quote = "The exhaust throttle actuator is only used on engines with a wastegate turbocharger."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.vgt.actuator_interface"
+variant = "deere-4045-it4-pvx"
+value = "CAN communication system"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 504
+locator = "p. 03-135-12, VGT Operation"
+quote = "The ECU communicates to the VGT actuator (D) via CAN communication system."
+confidence = "A"
+verification = "quote"
+notes = "Only PVX engines have the VGT; actuator coolant-cooled."
+
+[[fact]]
+key = "air.turbocharger.speed.max"
+variant = "deere-4045-it4-below-130kw"
+value = 160000
+unit = "rpm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1985
+locator = "p. 06-210-35, OEM Engines - Derate Specifications, continued"
+quote = "Turbocharger Speed 000103.00 160,000 rpm — PWX Engine 50%"
+confidence = "A"
+verification = "quote"
+condition = "derate trigger SPN-FMI 000103.00, 50 % derate"
+notes = "Derate trigger value, PWX engine."
+
+[[fact]]
+key = "air.turbocharger.speed.max"
+variant = "deere-4045-it4-pvx"
+value = 155000
+unit = "rpm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1985
+locator = "p. 06-210-35, OEM Engines - Derate Specifications, continued"
+quote = "155,000 rpm — PVX Engine"
+confidence = "A"
+verification = "quote"
+condition = "derate trigger SPN-FMI 000103.00, 50 % derate"
+notes = "Derate trigger value, PVX engine."
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 131
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 131 kPa 19.0 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 479
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_A, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 479 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 6.6
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_A, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 6.6 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 428
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 428 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 14.1
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 14.1 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 151
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 151 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 23
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_A, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 23 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 134
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 134 kPa 19.4 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 516
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_B, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 516 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 7.5
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_B, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 7.5 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 409
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 409 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 15.7
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 15.7 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 166
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 166 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 24
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_B, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 24"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 122
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 122 kPa 17.7 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 466
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 466 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 6.5
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 6.5 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 427
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 427 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 13.7
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 13.7 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 148
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 148 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 23
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 23 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 124
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 124 kPa 18.0 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 494
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_D, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 494 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 7.2
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_D, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 7.2 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 386
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 386 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 14.4
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 14.4 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 158
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 158 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 26
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_D, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 26"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 124
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 124 kPa 18.0 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 495
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_E, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 495 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 7.2
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_E, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 7.2 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 386
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 386 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 14.5
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 14.5 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 158
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 158 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 26
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_E, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 26"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 108
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 108 kPa 15.7 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 439
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_F, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 439 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 6.0
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_F, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 6.0 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 409
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 409 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 12.5
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 12.5 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 134
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 134 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 25
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_F, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 25 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 108
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 108 kPa 15.7 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 444
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_G, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 444 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 6.1
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_G, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 6.1 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 405
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 405 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 12.8
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 12.8 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 137
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 137 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 25
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_G, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 25 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 107
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 107 kPa 15.5 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 456
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_H, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 456 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 6.6
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_H, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 6.6 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 376
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 376 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 13.1
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 13.1 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 145
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 145 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 27
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_H, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 27"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 108
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 108 kPa 15.7 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 455
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_I, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 455 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 6.6
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_I, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 6.6 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 375
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 375 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 13.1
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 13.1 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 145
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 145 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 28
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_I, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 28"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 86
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 86 kPa 12.5 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 394
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_J, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 394 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 5.5
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_J, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 5.5 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 408
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 408 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 11.2
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 11.2 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 122
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 122 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 25
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_J, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 25 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 89
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 89 kPa 12.9 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 404
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_K, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 404 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 5.6
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_K, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 5.6 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 395
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 395 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 11.4
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 11.4 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 123
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 123 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 26
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_K, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 26 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 143
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Charge Air Cooling System"
+quote = "Intake Manifold Pressure 143 kPa 20.7 psi"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Reference not printed; read as gauge like the 4045HF285 sheet (engine 1)."
+
+[[fact]]
+key = "air.intake_mass_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 511
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_L, Sheet 4, Air Intake System"
+quote = "Air Mass Flow 511 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.intake_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 7.1
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_L, Sheet 4, Air Intake System"
+quote = "Engine Air Flow 7.1 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 444
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Exhaust System"
+quote = "Exhaust Temperature 444 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 15
+unit = "m3_per_min"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Exhaust System"
+quote = "Exhaust Flow 15 m³/min"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 161
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Charge Air Cooling System"
+quote = "Compressor Discharge Temperature @77°F(25°C) Ambient Air 161 °C"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load; 25 degC ambient air"
+
+[[fact]]
+key = "air.air_fuel_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 21
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_L, Sheet 4, Performance Data"
+quote = "Air:Fuel Ratio 21 : 1"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "air.cac.pressure_drop.max"
+variant = "deere-4045-it4-below-130kw"
+value = 10
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Charge Air Cooling System"
+quote = "Max. Pressure Drop through CAC 10 kPa"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.cac.pressure_drop.min"
+variant = "deere-4045-it4-below-130kw"
+value = 5
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Charge Air Cooling System"
+quote = "Min. Pressure Drop through CAC 5 kPa"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.exhaust_restriction.max"
+variant = "deere-4045-it4-below-130kw"
+value = 17
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Exhaust System"
+quote = "Max. Allowable Exhaust Restriction 17 kPa"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.cac.outlet_temp.max"
+variant = "deere-4045-it4-below-130kw"
+value = 56
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Charge Air Cooling System"
+quote = "Max. Temperature Out of Charge Air Cooler @77°F (25°C) Ambient Air 56 °C"
+confidence = "A"
+verification = "quote"
+condition = "25 degC ambient"
+
+[[fact]]
+key = "air.valve_flow_coefficient.intake"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = [[0, 0], [0.0304053, 0.1071826], [0.0608812, 0.2031018], [0.0911371, 0.2788924], [0.1215096, 0.3513742], [0.1519005, 0.4214792], [0.1823885, 0.4814215], [0.2128395, 0.5291767], [0.243119, 0.5648113], [0.2734641, 0.5883421], [0.3038992, 0.6019374], [0.3344928, 0.6113458], [0.3646257, 0.6184707], [0.3952485, 0.6262355]]
+columns = ["lift_over_diameter", "flow_coefficient"]
+units = ["ratio", "1"]
+source = "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045"
+page = 92
+locator = "p. 79, Appendix II, Table 15 Intake valve flow coefficients"
+quote = "0.3952485 0.6262355 0.6262355"
+confidence = "C"
+verification = "quote"
+notes = "Forward and reverse flow coefficients are printed equal. The reference area is pi x reference diameter x lift (Eq. 4-9); the coefficients include the port losses and are stated to come from the engine manufacturer (p. 14-15). The reference diameter is not printed."
+
+[[fact]]
+key = "air.valve_flow_coefficient.exhaust"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = [[0, 0], [0.0309989, 0.1052954], [0.0620698, 0.2117053], [0.0929163, 0.3008259], [0.1238818, 0.385439], [0.154866, 0.4794244], [0.1859492, 0.5483239], [0.2169947, 0.5985104], [0.2478653, 0.6431867], [0.2788029, 0.6792136], [0.3098321, 0.7080437], [0.341023, 0.733009], [0.3717443, 0.7526495], [0.4029648, 0.7682453]]
+columns = ["lift_over_diameter", "flow_coefficient"]
+units = ["ratio", "1"]
+source = "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045"
+page = 92
+locator = "p. 79-80, Appendix II, Table 16 Exhaust valve flow coefficients"
+quote = "0.0620698 0.2117053 0.2117053"
+confidence = "C"
+verification = "quote"
+notes = "Table continues on the next page. Forward and reverse coefficients printed equal; reference area pi x reference diameter x lift, port losses included, manufacturer data."
+
+[[fact]]
+key = "air.turbocharger.wastegate.present"
+variant = "deere-4045-hf285-t3"
+value = false
+unit = "bool"
+source = "deere-option-drawings-6500-turbocharger"
+page = 76
+locator = "drawing R523117 rev D, DRAWING, TURBOCHARGER OPTION, options 65QA, 65RU, 65RV (65WG), sheet dated August 2009"
+quote = "PowerTech 4.5 L, 6.8 L ENGINE Turbocharger - 6500"
+confidence = "B"
+verification = "visual"
+condition = "turbocharger option 65RU (part RE548726), high mount"
+notes = "Read from the drawing: both views show the compressor housing, the centre housing with the oil lines and the turbine housing with its outlet flange, and no actuator canister, rod, boost hose or lever on the turbine housing. Title block: \"S350 HIGH MOUNT TURBOCHARGER, 45 DEGREE OIL FILTER FITTING POWERTECH-E TIER III\", engine model 4045HF. This is an installation outline shared by several options and it could leave an actuator out, so it is a reading of absence that cannot prove absence by itself, hence B. The EPA declaration of a Fixed Turbocharger (air.turbocharger.certification_type) covers the engine codes C, H, I and J from model year 2012, not the code D of the 86 kW rating at 2200 rpm; what ties code D to it is the shared list of turbocharger part numbers (air.turbocharger.certified_part_numbers). Drawing R523034 on page 80 (options 65QP, 65QQ, 65RY, low profile, part RE548751) shows no actuator either. Option 65QB (RE548737) has no drawing in this file; the maker's product image of that part shows none (deere-shop-turbocharger-product-images)."
+
+[[fact]]
+key = "air.turbocharger.compressor_inlet_diameter"
+variant = "deere-4045-hf285-t3"
+value = 76.2
+unit = "mm"
+source = "deere-option-drawings-6500-turbocharger"
+page = 76
+locator = "drawing R523117 rev D, right view, compressor inlet"
+quote = "PowerTech 4.5 L, 6.8 L ENGINE Turbocharger - 6500"
+confidence = "A"
+verification = "visual"
+condition = "turbocharger option 65RU (part RE548726)"
+notes = "Dimension printed on the drawing as \"Ø 76.2 [3]\" at the compressor inlet; the same 76.2 [3] appears on drawing R523034 (65RY)."
+
+[[fact]]
+key = "air.turbocharger.certification_type"
+variant = "deere-4045-hf285-t3"
+value = "Fixed Turbocharger"
+unit = "text"
+source = "epa-nonroad-ci-certification-2011-present-deere-4045"
+page = 1
+locator = "Model Info sheet, model year 2012, engine family CJDXL04.5119, engine code 4045HF285C, column Turbocharger Type"
+quote = "Model Info|2012|CJDXL04.5119|4045H|4045HF285C|Inline|4|106.5|127|86|2400|342|2400|2400|||1600|5|5|101.10000000000001|84.8|Turbocharged|1|Single|Fixed Turbocharger|Air|N|N|1|1|4.525|Both"
+confidence = "B"
+verification = "quote"
+condition = "engine code 4045HF285C (86 kW at 2400 rpm), model year 2012; codes H, I and J and model years to 2015 carry the same entry"
+notes = "Manufacturer-declared certification data published by the regulator. The same column reads \"Waste Gate Turbocharger\" for the 4045HFC92 codes of family CJDXL04.5211, so the database distinguishes the two."
+
+[[fact]]
+key = "air.turbocharger.certification_type"
+variant = "deere-4045-it4-below-130kw"
+value = "Waste Gate Turbocharger"
+unit = "text"
+source = "epa-nonroad-ci-certification-2011-present-deere-4045"
+page = 1
+locator = "Model Info sheet, model year 2012, engine family CJDXL04.5211, engine code 4045HFC92A, column Turbocharger Type"
+quote = "Model Info|2012|CJDXL04.5211|4045|4045HFC92A|Inline|4|106.5|127|91|2200|480|1550|2200|395|91|1550|5|5|104.3|96.9|Turbocharged|1|Single|Waste Gate Turbocharger|Air|N|N|2|2|4.525|Both"
+confidence = "B"
+verification = "quote"
+condition = "engine code 4045HFC92A (91 kW at 2200 rpm), model year 2012"
+
+[[fact]]
+key = "air.exhaust_restriction.definition"
+variant = "deere-4045-it4-below-130kw"
+value = "the exhaust filter pressure drop must be subtracted from the maximum allowable exhaust restriction"
+unit = "text"
+source = "deere-ag17-exhaust-system-2016"
+page = 8
+locator = "p. AG-17 - 8, IT4/FT4 Exhaust Restriction"
+quote = "To determine the amount of additional restriction that is allowed in the application piping, the exhaust filter pressure drop must be subtracted from the maximum allowable exhaust restriction."
+confidence = "A"
+verification = "quote"
+notes = "Same page: \"The Maximum Allowable Exhaust Restriction is the maximum pressure allowed at the turbocharger compressor outlet. The Exhaust Filter Pressure Drop (Clean) is the pressure drop from all of the required after-treatment components.\" and, for all engines, \"The measurement is taken at or near the exhaust outlet port on the engine.\" The guideline prints \"compressor outlet\" where the exhaust side of the turbocharger is meant. So the allowable restriction at the turbocharger exhaust outlet includes the clean exhaust filter. The guideline defines the installation limit; it does not say how the 7.5 kPa test back pressure of the performance curves was set."
+
+[[fact]]
+key = "air.turbocharger.wastegate.type"
+variant = "deere-4045-hfc04-ft4"
+value = "Wastegate actuation is passive and is integral to the turbine housing and is a diaphragm design"
+unit = "text"
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 65
+locator = "p. 45, section 3.2.1, Turbocharger and eBooster"
+quote = "Wastegate actuation is passive and is integral to the turbine housing and is a diaphragm design that functions as an orifice with a coefficient of discharge relationship based on FGT compressor outlet pressure."
+confidence = "C"
+verification = "quote"
+notes = "Description of the production fixed-geometry turbocharger in the OEM-provided GT-POWER model."
+
+[[fact]]
+key = "air.egr.valve_type"
+variant = "deere-4045-hfc04-ft4"
+value = "butterfly-type"
+unit = "text"
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 68
+locator = "p. 48, text above Figure 3.5"
+quote = "Both EGR and exhaust throttle are butterfly-type valves whose normalized position command is determined by the model’s ECU emulation."
+confidence = "C"
+verification = "quote"
+
+[[fact]]
+key = "air.exhaust_throttle.discharge_coefficient"
+variant = "deere-4045-hfc04-ft4"
+value = [[0.0, 0.0], [0.2, 0.04], [0.4, 0.08], [0.6, 0.14], [0.8, 0.23], [0.9, 0.38], [0.95, 0.9], [1.0, 0.9]]
+columns = ["normalized_position", "discharge_coefficient"]
+units = ["ratio", "1"]
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 68
+locator = "p. 48, Figure 3.5, right panel Exhaust Throttle Valve"
+quote = "Figure 3.5: GT-POWER model EGR and exhaust throttle valve characterized profiles for valve flow coefficient as a function of opening position (1 = full open, 0 = full close)."
+confidence = "C"
+verification = "visual"
+notes = "Read from the plotted curve, about +/-0.02 in coefficient and +/-0.02 in position; the curve rises steeply from about 0.4 at 0.9 to a flat 0.9 from 0.95 to 1. Profile characterised from measured valve pressure difference and mass flow. The reference area (throttle bore) is not printed."
+
+[[fact]]
+key = "air.egr.valve_discharge_coefficient"
+variant = "deere-4045-hfc04-ft4"
+value = [[0.0, 0.0], [0.1, 0.09], [0.2, 0.11], [0.4, 0.18], [0.6, 0.28], [0.8, 0.36], [1.0, 0.4]]
+columns = ["normalized_position", "discharge_coefficient"]
+units = ["ratio", "1"]
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 68
+locator = "p. 48, Figure 3.5, left panel EGR Valve"
+quote = "Figure 3.5: GT-POWER model EGR and exhaust throttle valve characterized profiles for valve flow coefficient as a function of opening position (1 = full open, 0 = full close)."
+confidence = "C"
+verification = "visual"
+notes = "Read from the plotted curve, about +/-0.01 in coefficient. The reference area (valve bore) is not printed."
+
+[[fact]]
+key = "air.egr.cooler_outlet_temp.min"
+variant = "deere-4045-hfc04-ft4"
+value = 85
+unit = "degC"
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 68
+locator = "p. 48, Figure 3.4, middle panel EGR Cooler Outlet Temperature"
+quote = "Figure 3.4: GT-POWER model maps for imposed EGR cooler and CAC outlet temperatures"
+confidence = "C"
+verification = "visual"
+condition = "over the map 1200-2400 rpm, 100-600 N m"
+notes = "Lowest contour label read from the map (85, at low speed); labels step by 5 degC. Temperatures imposed on the model from reference test data."
+
+[[fact]]
+key = "air.egr.cooler_outlet_temp.max"
+variant = "deere-4045-hfc04-ft4"
+value = 120
+unit = "degC"
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 68
+locator = "p. 48, Figure 3.4, middle panel EGR Cooler Outlet Temperature"
+quote = "Figure 3.4: GT-POWER model maps for imposed EGR cooler and CAC outlet temperatures"
+confidence = "C"
+verification = "visual"
+condition = "over the map 1200-2400 rpm, 100-600 N m"
+notes = "Highest contour label read from the map (120, near 2200 rpm and 250 N m)."
+
+[[fact]]
+key = "air.egr.fraction.max"
+variant = "deere-4045-hfc04-ft4"
+value = 25
+unit = "percent"
+source = "mazanec-2024-uw-msc-eboost-hybrid-jd4045"
+page = 94
+locator = "p. 74, Figure 4.1, panel Base EGRmf Cal Map [%]"
+quote = "Figure 4.1: Comparison of base engine EGR and main SOI calibration maps to the optimized calibration maps enabled by utility of the eBooster"
+confidence = "C"
+verification = "visual"
+condition = "base (production) calibration, low load"
+notes = "Read from a colour map with a 0-40 % scale and no contour labels: about 20-25 % at low torque, falling to about 0-8 % toward the full-load line. Uncertainty about +/-5 percentage points. An engine with SCR; the Interim Tier 4 engine without SCR is expected to run more EGR."
+
+[[fact]]
+key = "air.turbocharger.compressor_wheel"
+variant = "deere-4045-hf285-t3"
+columns = ["part_number", "inducer_diameter", "exducer_diameter", "trim", "blades"]
+units = ["text", "mm", "mm", "1", "text"]
+value = [["446340-0003", 41.75, 63, 44, "6+6"]]
+source = "turboturbos-garrett-t300-08-471049-5002"
+page = 1
+locator = "Product page, Fits the following, component list"
+quote = "Compressor Wheel: 446340-0003 (Ind. 41.75 mm, Exd. 63 mm, Trim 44, 5+5(6+6) Blades, Super Back)"
+confidence = "D"
+verification = "quote"
+condition = "Garrett T300-08 with CHRA 446311-0006 (446311-5006S), the cartridge of 471049-5004S, which resellers cross to Deere RE548726"
+notes = "Parts maker's listing, not Garrett data. Six full and six splitter blades. Corroborated by an independent wheel maker (mamba-billet-compressor-wheel-garrett-t300-08: inducer 41.8 mm, exducer 63.0 mm, tip height 5.5 mm, 6+6). Other listings call 446340-0003 a TA31 (TA3106) wheel. Applies to the 4045HF285 only if its turbocharger is the Garrett unit; Deere also sources BorgWarner and CZ units under the same Deere numbers."
+
+[[fact]]
+key = "air.turbocharger.turbine_wheel"
+variant = "deere-4045-hf285-t3"
+columns = ["part_number", "outlet_diameter", "inlet_diameter", "trim", "blades"]
+units = ["text", "mm", "mm", "1", "count"]
+value = [["445812-0001", 54.5, 61.55, 79, 10]]
+source = "turboturbos-garrett-t300-08-471049-5002"
+page = 1
+locator = "Product page, Fits the following, component list"
+quote = "Turbine Wheel: 445812-0001 (Ind. 54.5 mm, Exd. 61.55 mm, Trim 79, 10 Blades)"
+confidence = "D"
+verification = "quote"
+condition = "Garrett T300-08 with CHRA 446311-0006 (446311-5006S)"
+notes = "The page labels 54.5 mm 'Ind.' and 61.55 mm 'Exd.'; on a radial turbine the gas enters at the larger diameter, and the printed trim 79 equals 54.5 squared over 61.55 squared, so 61.55 mm is the wheel (inlet) diameter and 54.5 mm the outlet. Parts maker's listing, not Garrett data."
+
+[[fact]]
+key = "air.turbocharger.turbine_ar"
+variant = "deere-4045-hf285-t3"
+value = 0.81
+unit = "ratio"
+source = "turboturbos-garrett-t300-08-471049-5002"
+page = 1
+locator = "Product page, Fits the following, component list"
+quote = "Turbine Housing A/R: 0.81"
+confidence = "D"
+verification = "quote"
+condition = "Garrett T300-08 471049-5002 (turbine housing 447467-0023), a sibling dash number of 471049-5004S"
+notes = "The existing fact for 471049-5004S gives 0.96; the two dash numbers share the cartridge and differ in the turbine housing. Which housing a given 4045HF285 rating carries is not established."
+
+[[fact]]
+key = "air.turbocharger.wastegate.present"
+variant = "deere-4045-hf285-t3"
+value = "Free Floating"
+unit = "text"
+source = "turboturbos-garrett-t300-08-471049-5002"
+page = 1
+locator = "Product page, Fits the following, component list"
+quote = "Turbo Technology: Free Floating"
+confidence = "D"
+verification = "quote"
+condition = "Garrett T300-08 471049-5002"
+notes = "Free floating: no wastegate. Seller statement about the Garrett unit 471049-5002, whose interchange list on this page does not contain any of the part numbers certified for the 4045HF285 (RE528771, RE529468, RE530402, RE531073, RE531075); it therefore says nothing certain about the fitted unit and is a lead only."
+
+[[fact]]
+key = "air.turbocharger.compressor_wheel"
+variant = "deere-4045-hf285-t3"
+columns = ["part_number", "inducer_diameter", "exducer_diameter", "blades"]
+units = ["text", "mm", "mm", "text"]
+value = [["197611", 38.1, 60.95, "6+6"]]
+source = "turboturbos-borgwarner-s2a-318615"
+page = 1
+locator = "Product page, Fits the following, component list"
+quote = "Compressor Wheel: 197611 (409096-0008)(Ind. 38.1 mm, Exd. 60.95 mm, Trim 8.48, 6+6 Blades, Billet)"
+confidence = "D"
+verification = "quote"
+condition = "BorgWarner (Schwitzer) S2A 318615 / 318614, listed as interchange for Deere RE548726 and for Garrett 471049-5004S"
+notes = "The alternate make under the same Deere number. Area trim from the diameters is 39; the printed 'Trim 8.48' is not a trim. Parts maker's listing, not BorgWarner data."
+
+[[fact]]
+key = "air.turbocharger.turbine_wheel"
+variant = "deere-4045-hf285-t3"
+columns = ["part_number", "outlet_diameter", "inlet_diameter", "blades"]
+units = ["text", "mm", "mm", "count"]
+value = [["314653", 52.8, 61, 10]]
+source = "turboturbos-borgwarner-s2a-318615"
+page = 1
+locator = "Product page, Fits the following, component list"
+quote = "Turbine Wheel: 314653 (Ind. 52.8 mm, Exd. 61 mm, 10 Blades)"
+confidence = "D"
+verification = "quote"
+condition = "BorgWarner (Schwitzer) S2A 318615 / 318614"
+notes = "Larger diameter taken as the wheel (gas inlet) diameter, as for the Garrett wheel. Parts maker's listing."
+
+[[fact]]
+key = "air.turbocharger.certified_part_numbers"
+variant = "deere-4045-hf285-t3"
+value = "RE531073 RE531075 RE530402"
+unit = "text"
+source = "epa-nonroad-ci-certification-archive-1996-2011-deere-4045hf285"
+page = 1
+locator = "Parts Info rows, engine code 4045HF285D, model years 2007 and 2008, column Turbo"
+quote = "4045HF285D|4045H|RE527528|RE530362|RE531073 RE531075 RE530402"
+confidence = "A"
+verification = "quote"
+condition = "engine code 4045HF285D (86 kW at 2200 rpm), model years 2007 and 2008"
+notes = "Turbocharger part numbers the maker declared to the regulator for the engine code of the 86 kW rating at 2200 rpm. The codes C, E, F and G carry the same list in these years; the generator codes H, I and J carry RE531076 and RE531074."
+
+[[fact]]
+key = "air.turbocharger.certified_part_numbers"
+variant = "deere-4045-hf285-t3"
+value = "RE529468 RE528771"
+unit = "text"
+source = "epa-nonroad-ci-certification-archive-1996-2011-deere-4045hf285"
+page = 1
+locator = "Parts Info rows, engine code 4045HF285D, model years 2010 and 2011 (and one row of 2008), column Turbo"
+quote = "4045HF285D|4045H|RE527528|RE530362|RE529468 RE528771"
+confidence = "A"
+verification = "quote"
+condition = "engine code 4045HF285D (86 kW at 2200 rpm), model years 2008 (late row), 2010 and 2011"
+notes = "The codes C, E, F and G carry the same two numbers in these years. Code C (86 kW at 2400 rpm) is the code that the 2011-present workbook declares a Fixed Turbocharger from model year 2012 (air.turbocharger.certification_type); code D ends with model year 2011 and has no such declaration of its own."
+
+[[fact]]
+key = "air.turbocharger.substitute_part"
+variant = "deere-4045-hf285-t3"
+value = "RE548726"
+unit = "text"
+source = "deere-shop-re528771-turbocharger"
+page = 1
+locator = "Product page, Substitute part(s) table"
+quote = "RE548726: Turbocharger"
+confidence = "A"
+verification = "quote"
+condition = "part RE528771"
+notes = "Deere's parts store names RE548726 as the one substitute for RE528771."
+
+[[fact]]
+key = "air.turbocharger.substitute_part"
+variant = "deere-4045-hf285-t3"
+value = "RE548751"
+unit = "text"
+source = "deere-shop-re531073-turbocharger"
+page = 1
+locator = "Product page, Substitute part(s) table"
+quote = "RE548751: Turbocharger"
+confidence = "A"
+verification = "quote"
+condition = "part RE531073"
+notes = "Deere's parts store names RE548751 as the one substitute for RE531073."
+
+[[fact]]
+key = "air.turbocharger.substitute_part"
+variant = "deere-4045-hf285-t3"
+value = "RE548751"
+unit = "text"
+source = "deere-shop-re531075-turbocharger"
+page = 1
+locator = "Product page, Substitute part(s) table"
+quote = "RE548751: Turbocharger"
+confidence = "A"
+verification = "quote"
+condition = "part RE531075"
+notes = "Deere's parts store names RE548751 as the one substitute for RE531075."
+
+[[fact]]
+key = "air.turbocharger.wastegate.present"
+variant = "deere-4045-hf285-t3"
+value = false
+unit = "bool"
+source = "deere-shop-turbocharger-product-images"
+page = 1
+locator = "Image files RE528771_iso1, RE548726_iso1, RE548726_Back, RE548737_iso1, RE548751_iso1"
+quote = "John Deere product images of turbochargers, as served by the image host of shop.deere.com."
+confidence = "B"
+verification = "visual"
+condition = "parts RE528771, RE548726, RE548737 and RE548751, as pictured by the maker"
+notes = "Read from the maker's own renderings of the four parts: each shows compressor housing, bearing housing and a turbine housing with a divided inlet flange, and no actuator canister, bracket, rod, lever or bypass port. The quote is the manifest line of the archive, not a statement about the wastegate. A rendering can leave detail out, so this is a reading of absence, graded B. Coverage of the five part numbers certified for the 86 kW rating at 2200 rpm (air.turbocharger.certified_part_numbers): RE528771 pictured; RE531073 and RE531075 through their substitute RE548751; RE529468 and RE530402 have no page in the parts store and were not seen."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "deere-4045-hf285-t3"
+value = "S200G"
+unit = "text"
+source = "invasionauto-borgwarner-s200g-re531073"
+page = 1
+locator = "Product Description table"
+quote = "2009-12 John Deere PowerTech S200G Turbo RE531073"
+confidence = "D"
+verification = "quote"
+condition = "part RE531073"
+notes = "Reseller identification of RE531073 as a BorgWarner S200G, part 173183, with RE528771 listed as its substitute. Other resellers cross RE528771 to a Garrett T300 (turbochargersdirect-garrett-471049-5004s); the reseller lists do not agree on the maker, so neither identifies the unit."
+
+[[fact]]
+key = "air.engine_air_flow.definition"
+variant = "deere-4045-hf285-t3"
+value = "volume of air that is flowing into the engine under standard conditions"
+unit = "text"
+source = "deere-engine-performance-curves-intro-2015"
+page = 9
+locator = "p. Intro - 9, Air Intake System, field 1 Engine Air Flow"
+quote = "The volume of air that is flowing into the engine under standard conditions."
+confidence = "A"
+verification = "quote"
+notes = "Same field: published values are in actual flow, e.g. ACFM. Page 5 says the standard conditions are those listed on sheet 1 of the performance curve. The introduction is dated 2014 to 2015, the 4045HF285 curve 2006; the definition is taken to hold for the earlier sheet, which is not stated."
+
+[[fact]]
+key = "air.exhaust_temperature.definition"
+variant = "deere-4045-hf285-t3"
+value = "at the exhaust elbow"
+unit = "text"
+source = "deere-engine-performance-curves-intro-2015"
+page = 15
+locator = "p. Intro - 15, Exhaust System, field 2 Exhaust Temperature"
+quote = "This temperature is at the exhaust elbow, and does not include any other aftertreat"
+confidence = "A"
+verification = "quote"
+notes = "The sentence continues: Exhaust temperature goes up about 4 degrees for every degree ambient goes up. Field 1 of the same page: exhaust flow is published as actual flow."
+
+[[fact]]
+key = "air.exhaust_manifold.mass"
+variant = "deere-4045-hf285-t3"
+value = 25.59
+unit = "lb"
+source = "deere-shop-r524029-exhaust-manifold"
+page = 1
+locator = "Product page, Product Dimensions, Weight"
+quote = "25.59 lb"
+confidence = "B"
+verification = "quote"
+condition = "exhaust manifold part R524029"
+notes = "Weight the parts store prints for the part; the page lists the 4045HF285 as compatible equipment. Box dimensions on the same page: 18.2 x 6.5 x 4.5 in. Which of the two exhaust manifold options of the engine the part belongs to is not stated, and a store weight may include packaging, hence B."
+
+[[fact]]
+key = "air.turbocharger.wastegate.present"
+variant = "deere-4045-hf285-t3"
+value = false
+unit = "bool"
+source = "epa-nonroad-ci-certification-archive-1996-2011-deere-4045hf285"
+page = 1
+locator = "Parts Info rows, engine code 4045HF285D, column Turbo"
+quote = "4045HF285D|4045H|RE527528|RE530362|RE529468 RE528771"
+confidence = "B"
+verification = "quote"
+condition = "engine code 4045HF285D (86 kW at 2200 rpm), model years 2007 to 2011"
+derived = true
+derivation = "A chain, not a printed statement. (1) This archive lists for code 4045HF285D (86 kW at 2200 rpm, model years 2007 to 2011) the same turbocharger part numbers as for code 4045HF285C in every year: RE531073, RE531075, RE530402, then RE529468, RE528771. (2) The later EPA record (epa-nonroad-ci-certification-2011-present-deere-4045, air.turbocharger.certification_type) declares code C a Fixed Turbocharger and uses Waste Gate Turbocharger for the Tier 4 4045HFC92, so the agency's term excludes a wastegate. (3) The maker's own product images (deere-shop-turbocharger-product-images) show no actuator on RE528771 and on RE548751, the maker's substitute for RE531073 and RE531075 (air.turbocharger.substitute_part), nor on the service parts RE548726 and RE548737."
+notes = "Not seen: RE529468 and RE530402, two of the five listed parts, have no page in the maker's parts store and no picture was obtained. Nothing printed says 'no wastegate' for this build, the archive has no column for turbocharger type, and code D has no Fixed Turbocharger declaration of its own because it ends with model year 2011. The pictures are renderings, a reading of absence."

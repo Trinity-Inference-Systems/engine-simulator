@@ -1,0 +1,1267 @@
+[[fact]]
+key = "limit.crankcase_pressure.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.75
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Crankcase pressure full load, maximum - kPa (in. H2 O) 0.75 (3) 0.75 (3)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, full load"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "limit.crankcase_pressure.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.75
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Crankcase pressure full load, maximum - kPa (in. H2 O) 0.75 (3) 0.75 (3)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, full load"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "limit.cylinder_block.liner_bore.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 146.05
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Diameter - 235.0 mm (9.25 146.050 mm (5.750 in.) 146.125 mm (5.753 in.) 0.076 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, block bore 235.0 mm from top of block"
+
+[[fact]]
+key = "limit.cylinder_block.liner_bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 146.125
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Diameter - 235.0 mm (9.25 146.050 mm (5.750 in.) 146.125 mm (5.753 in.) 0.076 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, block bore 235.0 mm from top of block"
+
+[[fact]]
+key = "limit.cylinder_block.liner_bore.wear.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.076
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Diameter - 235.0 mm (9.25 146.050 mm (5.750 in.) 146.125 mm (5.753 in.) 0.076 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, block bore 235.0 and 270.0 mm from top of block"
+
+[[fact]]
+key = "limit.cylinder_block.bore_out_of_round.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.0254
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Out-of-round - - 0.0254 mm (0.001 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_block.bore_taper.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.0254
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Taper (lower bore) - - 0.0254 mm (0.001 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_block.main_bearing_bore.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 133.0
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Inside diameter (vertical 133.00 mm (5.236 in.) 133.020 mm (5.237 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, vertical axis"
+
+[[fact]]
+key = "limit.cylinder_block.main_bearing_bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 133.02
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Inside diameter (vertical 133.00 mm (5.236 in.) 133.020 mm (5.237 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, vertical axis"
+
+[[fact]]
+key = "limit.cylinder_block.deck_height.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 436.5
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Center of main bearing 436.50 mm (17.1850 in.) 436.62 mm (17.1897 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, center of main bearing bore to top of block"
+
+[[fact]]
+key = "limit.cylinder_block.deck_height.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 436.62
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Center of main bearing 436.50 mm (17.1850 in.) 436.62 mm (17.1897 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, center of main bearing bore to top of block"
+
+[[fact]]
+key = "limit.cylinder_block.deck_flatness_transverse.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.076
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Flatness (transverse) - - 0.076 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_block.deck_flatness_longitudinal.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.127
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 764
+locator = "p. 1-698, Table 1-17 Cylinder Block"
+quote = "Flatness (longitudinal) - - 0.127 mm (0.005 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 130.0
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 765
+locator = "p. 1-699, Table 1-18 Cylinder Liner"
+quote = "Inside Diameter 130.00 mm (5.118 in.) 130.05 mm (5.120 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, 11.1 and 12.7 L liner"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 130.05
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 765
+locator = "p. 1-699, Table 1-18 Cylinder Liner"
+quote = "Inside Diameter 130.00 mm (5.118 in.) 130.05 mm (5.120 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, 11.1 and 12.7 L liner"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 130.1
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 475
+locator = "p. 1-409, section 1.21 Cylinder Liner inspection"
+quote = "The maximum diameter of a used liner is 130.100 mm (5.122 in.) for 12.7 and 11.1 L and 133.100 mm (5.244 in.) for 14L at any measurement location."
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, any measurement location"
+
+[[fact]]
+key = "limit.cylinder_liner.out_of_round.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.025
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 765
+locator = "p. 1-699, Table 1-18 Cylinder Liner"
+quote = "Out-of-Round (inside - - 0.025 mm (0.001 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_liner.flange_height.min"
+variant = "ddc-s60-12.7-ddec4"
+value = -0.0127
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 765
+locator = "p. 1-699, Table 1-18 Cylinder Liner"
+quote = "Height of Flange Above -0.0127 mm (-0.0005 in.) 0.0762 mm (0.003 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, liner flange height above block"
+notes = "Liner protrusion above the block deck."
+
+[[fact]]
+key = "limit.cylinder_liner.flange_height.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.0762
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 765
+locator = "p. 1-699, Table 1-18 Cylinder Liner"
+quote = "Height of Flange Above -0.0127 mm (-0.0005 in.) 0.0762 mm (0.003 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, liner flange height above block"
+
+[[fact]]
+key = "limit.cylinder_liner.adjacent_height_variation.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.05
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 765
+locator = "p. 1-699, Table 1-18 Cylinder Liner"
+quote = "Variation in Height between - - 0.05 mm (0.002 in.)"
+confidence = "A"
+verification = "quote"
+condition = "between adjacent liners"
+
+[[fact]]
+key = "limit.piston_ring.top_gap.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.4
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Gap (2.5 mm [.0985 in.] chrome fire ring) 0.40 mm (0.016 in.) 0.87 mm (0.034 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, 2.5 mm chrome fire ring"
+
+[[fact]]
+key = "limit.piston_ring.top_gap.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.87
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Gap (2.5 mm [.0985 in.] chrome fire ring) 0.40 mm (0.016 in.) 0.87 mm (0.034 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, 2.5 mm chrome fire ring"
+
+[[fact]]
+key = "limit.piston_ring.second_gap.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.79
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Gap (No. 2 compression ring) 0.79 mm (0.031 in.) 1.30 mm (0.051 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L"
+
+[[fact]]
+key = "limit.piston_ring.second_gap.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.3
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Gap (No. 2 compression ring) 0.79 mm (0.031 in.) 1.30 mm (0.051 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L"
+
+[[fact]]
+key = "limit.piston_ring.oil_gap.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.4
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Gap 0.40 mm (0.016 in.) 0.81 mm (0.032 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, oil control ring"
+
+[[fact]]
+key = "limit.piston_ring.oil_gap.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.81
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Gap 0.40 mm (0.016 in.) 0.81 mm (0.032 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, oil control ring"
+
+[[fact]]
+key = "limit.piston.skirt_clearance.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.05
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Piston Skirt to Liner Clearance 0.050 mm (0.0020 in.) 0.183 mm (0.0072 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, thrust faces"
+
+[[fact]]
+key = "limit.piston.skirt_clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.183
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "Piston Skirt to Liner Clearance 0.050 mm (0.0020 in.) 0.183 mm (0.0072 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, thrust faces"
+
+[[fact]]
+key = "limit.piston.diameter_top_land.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 128.63
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "At top (above firing ring) 128.63 mm (5.064 in.) 128.83 mm (5.072 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, above firing ring"
+
+[[fact]]
+key = "limit.piston.diameter_top_land.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 128.83
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 766
+locator = "p. 1-700, Table 1-19 Cross-head Piston and Piston Rings"
+quote = "At top (above firing ring) 128.63 mm (5.064 in.) 128.83 mm (5.072 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, cross-head (two-piece) piston, 11.1/12.7 L, above firing ring"
+
+[[fact]]
+key = "limit.piston_pin.diameter.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 44.96
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 767
+locator = "p. 1-701, Table 1-21 Cross-head Cast Iron Piston Pin"
+quote = "Cast Iron Piston Pin Diameter 44.99 mm (1.7712 in.) 45.00 mm (1.7716 in.) 44.96 mm (1.770 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, cast iron cross-head piston (non-premium engines)"
+
+[[fact]]
+key = "limit.crankshaft.main_journal.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 124.968
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Journal Diameter (main 124.968 mm (4.920 in.) 125.000 mm (4.921 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, main bearing journal"
+
+[[fact]]
+key = "limit.crankshaft.main_journal.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 125.0
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Journal Diameter (main 124.968 mm (4.920 in.) 125.000 mm (4.921 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, main bearing journal"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 84.963
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Journal Diameter 84.963 mm (3.345 in.) 85.000 mm (3.346 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, connecting rod journal, 11.1/12.7 L"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 85.0
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Journal Diameter 84.963 mm (3.345 in.) 85.000 mm (3.346 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, connecting rod journal, 11.1/12.7 L"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal_out_of_round.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.008
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Journal Out-of-Round - - 0.008 mm (0.0003 in.) (ROD)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.crankshaft.main_journal_out_of_round.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.0127
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Journal Out-of-Round - - 0.0127 mm (0.0005 in.) (MAIN)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.crankshaft.end_play.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.419
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "End Play (end thrust 0.419 mm (0.0165 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.crankshaft.thrust_washer_thickness.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.48
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 768
+locator = "p. 1-702, Table 1-23 Crankshaft"
+quote = "Thrust Washer Thickness 3.48 mm (0.137 in.) 3.56 mm (0.140 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.04
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-24 Connecting Rod Bearing"
+quote = "Bearing-to-Journal 0.040 mm (0.0016 in.) 0.127 mm (0.005 in.) 0.152 mm (0.006 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.127
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-24 Connecting Rod Bearing"
+quote = "Bearing-to-Journal 0.040 mm (0.0016 in.) 0.127 mm (0.005 in.) 0.152 mm (0.006 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+notes = "The wear limit (used parts) is 0.152 mm in the same row."
+
+[[fact]]
+key = "limit.rod_bearing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.152
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-24 Connecting Rod Bearing"
+quote = "Bearing-to-Journal 0.040 mm (0.0016 in.) 0.127 mm (0.005 in.) 0.152 mm (0.006 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.rod_bearing.thickness.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.086
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-24 Connecting Rod Bearing"
+quote = "Bearing Thickness 90 3.108 mm (0.1224 in.) 3.125 mm (0.1230 in.) 3.086 mm (0.1215 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, 90 degrees from parting line"
+
+[[fact]]
+key = "limit.rod_bushing.diameter.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 55.1
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-25 Closed-End Connecting Rod Bushing"
+quote = "Diameter 55.055 mm (2.16752 in.) 55.070 mm (2.16811 in.) 55.100 mm (2.16929 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, closed-end connecting rod (premium PK/BK engines built from March 16, 1998)"
+
+[[fact]]
+key = "limit.main_bearing.clearance.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.04
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-26 Main Bearing"
+quote = "Bearing-to-Journal 0.040 mm (0.0016 in.) 0.127 mm (0.005 in.) 0.151 mm (0.006 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.main_bearing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.127
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-26 Main Bearing"
+quote = "Bearing-to-Journal 0.040 mm (0.0016 in.) 0.127 mm (0.005 in.) 0.151 mm (0.006 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.main_bearing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.151
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-26 Main Bearing"
+quote = "Bearing-to-Journal 0.040 mm (0.0016 in.) 0.127 mm (0.005 in.) 0.151 mm (0.006 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+notes = "Section 1.9 text gives 0.1524 mm as the discard clearance; the table prints 0.151 mm."
+
+[[fact]]
+key = "limit.main_bearing.thickness.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.937
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-26 Main Bearing"
+quote = "Bearing Thickness 90 3.960 mm (0.1559 in.) 3.977 mm (0.1566 in.) 3.937 mm (0.1550 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, 90 degrees from parting line"
+
+[[fact]]
+key = "limit.camshaft.journal.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 64.974
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-27 Camshaft"
+quote = "Diameter (bearing journals) 64.974 mm (2.558 in.) 65.000 mm (2.5559 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.camshaft.runout.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.05
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-27 Camshaft"
+quote = "Run-out at Center Bearing - - 0.050 mm (0.002 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, at center bearing when mounted on end bearings"
+
+[[fact]]
+key = "limit.camshaft.end_thrust.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.076
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-27 Camshaft"
+quote = "End Thrust 0.076 mm (0.003 in.) 0.381 mm (0.015 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.camshaft.end_thrust.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.381
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 769
+locator = "p. 1-703, Table 1-27 Camshaft"
+quote = "End Thrust 0.076 mm (0.003 in.) 0.381 mm (0.015 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.camshaft_bearing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.166
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 770
+locator = "p. 1-704, Table 1-28 Camshaft Bearing"
+quote = "Bearing-to-Journal 0.089 mm (0.0035 in.) 0.166 mm (0.0065 in.) 0.191 mm (0.0075 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.camshaft_bearing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.191
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 770
+locator = "p. 1-704, Table 1-28 Camshaft Bearing"
+quote = "Bearing-to-Journal 0.089 mm (0.0035 in.) 0.166 mm (0.0065 in.) 0.191 mm (0.0075 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.camshaft_bearing.clearance.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.089
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 770
+locator = "p. 1-704, Table 1-28 Camshaft Bearing"
+quote = "Bearing-to-Journal 0.089 mm (0.0035 in.) 0.166 mm (0.0065 in.) 0.191 mm (0.0075 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.gear_train.backlash.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.305
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 770
+locator = "p. 1-704, Tables 1-29 to 1-32 (camshaft drive gear, idler, crankshaft timing gear, bull gear)"
+quote = "Backlash -(cam 0.051 mm (0.002 in.) 0.229 mm (0.009 in.) 0.305 mm (0.012 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, all gear meshes of the front gear train"
+notes = "Same new range 0.051-0.229 mm and limit 0.305 mm printed for cam gear-to-idler, idler-to-cam idler, crank gear-to-bull gear, crank gear-to-oil pump drive gear and bull gear-to-accessory drives."
+
+[[fact]]
+key = "limit.gear_train.backlash.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.051
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 770
+locator = "p. 1-704, Table 1-29"
+quote = "Backlash -(cam 0.051 mm (0.002 in.) 0.229 mm (0.009 in.) 0.305 mm (0.012 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size"
+
+[[fact]]
+key = "limit.cylinder_head.flatness_transverse.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.076
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 771
+locator = "p. 1-705, Table 1-33 Cylinder Head"
+quote = "Flatness (transverse) - - 0.076 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_head.flatness_longitudinal.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.279
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 771
+locator = "p. 1-705, Table 1-33 Cylinder Head"
+quote = "Flatness (longitudinal) - - 0.279 mm (0.011 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_head.height.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 164.85
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 771
+locator = "p. 1-705, Table 1-33 Cylinder Head"
+quote = "Distance between Rail 164.85 mm (6.490 in.) 165.13 mm (6.501 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, rail to fire deck"
+
+[[fact]]
+key = "limit.valve_seat.runout.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.05
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 771
+locator = "p. 1-705, Table 1-34 Intake Valve Seat Inserts (Diesel)"
+quote = "Valve Seat Run-out - - 0.05 mm (0.002 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, intake and exhaust (Tables 1-34, 1-36)"
+
+[[fact]]
+key = "limit.valve.recess.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.4
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 772
+locator = "p. 1-706, Table 1-38 Intake Valves (Diesel)"
+quote = "Valve Head-to-Cylinder 1.4 mm (0.055 in.) 1.8 mm (0.071 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, intake valve head recess below cylinder head (30 degree)"
+
+[[fact]]
+key = "limit.valve.recess.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.8
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 772
+locator = "p. 1-706, Table 1-38 Intake Valves (Diesel)"
+quote = "Valve Head-to-Cylinder 1.4 mm (0.055 in.) 1.8 mm (0.071 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, intake valve head recess below cylinder head (30 degree)"
+notes = "Table 1-40 prints the same 1.4-1.8 mm for exhaust valves (diesel)."
+
+[[fact]]
+key = "limit.valve.stem_diameter.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 8.679
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 772
+locator = "p. 1-706, Table 1-38 Intake Valves (Diesel)"
+quote = "Stem Diameter 8.679 mm (0.3417 in.) 8.699 mm (0.3425 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, intake valve"
+
+[[fact]]
+key = "limit.valve_guide.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.152
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 773
+locator = "p. 1-707, Table 1-42 Valve Guides (Diesel)"
+quote = "Intake Valve P/N 8929590 0.152"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, intake valve P/N 8929590 and exhaust valve P/N 23506350"
+notes = "Exhaust valve P/N 23524521 limit is 0.101 mm."
+
+[[fact]]
+key = "limit.valve_guide.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.101
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 773
+locator = "p. 1-707, Table 1-42 Valve Guides (Diesel)"
+quote = "Exhaust Valve P/N 23524521 0.101"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, exhaust valve P/N 23524521"
+
+[[fact]]
+key = "limit.valve_guide.height.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 37.5
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 773
+locator = "p. 1-707, Table 1-42 Valve Guides (Diesel)"
+quote = "Height Above Cylinder 37.5 mm (1.476 in.) 38.0 mm (1.496 in.) -"
+confidence = "A"
+verification = "quote"
+condition = "new part, standard size, height above cylinder head"
+
+[[fact]]
+key = "limit.rocker_shaft.diameter.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 35.941
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 774
+locator = "p. 1-708, Table 1-44 Rocker Arms and Shafts (Diesel)"
+quote = "Rocker Shaft Diameter 35.992 mm (1.417 in.) 36.017 mm (1.418 in.) 35.941 mm (1.415 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts"
+
+[[fact]]
+key = "limit.rocker_bushing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.254
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 774
+locator = "p. 1-708, Table 1-44 Rocker Arms and Shafts (Diesel)"
+quote = "Steel Bushing - - 0.254 mm (0.010 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, steel bushing"
+
+[[fact]]
+key = "limit.rocker_bushing.clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.057
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 774
+locator = "p. 1-708, Table 1-44 Rocker Arms and Shafts (Diesel)"
+quote = "Clearance (shaft to - - 0.057 mm (0.0022 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, bronze bushing"
+
+[[fact]]
+key = "limit.cam_follower.pin_clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.08
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 774
+locator = "p. 1-708, Table 1-46 Cam Follower Roller"
+quote = "Clearance (pin-to-bushing) - - 0.08 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, horizontal"
+
+[[fact]]
+key = "limit.cam_follower.side_clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.4
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 774
+locator = "p. 1-708, Table 1-46 Cam Follower Roller"
+quote = "Side Clearance - - 0.40 mm (0.015 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit for used parts, roller-to-follower"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 130.1
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 371
+locator = "TM 9-2320-302-34 p. 0043 00-11, Table 1 Cylinder Liner Dimensions"
+quote = "Inside diameter (used) (C) 5.122 (130.100)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_liner.flange_height.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.076
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 372
+locator = "TM 9-2320-302-34 p. 0043 00-12, liner installation step 8"
+quote = "Allowable cylinder liner protrusion is 0.000-0.003 in (0.000-0.076 mm) with no more than 0.002 in (0.05 mm) variation between any two adjacent cylinders."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, new part, standard size"
+notes = "6SE483 Table 1-18 prints -0.0127 to 0.0762 mm."
+
+[[fact]]
+key = "limit.piston_ring.top_gap.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.87
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 374
+locator = "TM 9-2320-302-34 p. 0043 00-14, step 12"
+quote = "a. Fire ring 0.016-0.024 in (0.40-0.87 mm)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, plasma-faced fire ring, new part, standard size"
+notes = "The inch range printed (0.016-0.024 in) does not convert to the mm range (0.40-0.87 mm); 6SE483 Table 1-19 gives 0.40-0.87 mm (0.016-0.034 in)."
+
+[[fact]]
+key = "limit.piston_ring.second_gap.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.3
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 374
+locator = "TM 9-2320-302-34 p. 0043 00-14, step 12"
+quote = "b. Compression ring 0.32-0.051 in (0.81-1.30 mm)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, new part, standard size"
+notes = "Minimum printed as 0.81 mm here versus 0.79 mm in 6SE483 Table 1-19."
+
+[[fact]]
+key = "limit.piston_ring.oil_gap.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.81
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 374
+locator = "TM 9-2320-302-34 p. 0043 00-14, step 12"
+quote = "c. Oil control ring 0.016-0.032 in (0.40- 0.81 mm)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, new part, standard size"
+
+[[fact]]
+key = "limit.piston.oil_ring_groove_clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.11
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 368
+locator = "TM 9-2320-302-34 p. 0043 00-8, step 6"
+quote = "If clearance is greater than 0.004 in (0.11 mm), discard dome."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, new oil control ring in used dome, wear limit for used parts"
+
+[[fact]]
+key = "limit.piston_pin.diameter.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 44.96
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 368
+locator = "TM 9-2320-302-34 p. 0043 00-8, step 7"
+quote = "If piston pin (11) shows signs of fretting, overheating or is worn to diameter of 1.77 in (44.96 mm), replace piston pin."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, floating piston pin of the two-piece piston, wear limit for used parts"
+notes = "The condition read 'cast iron cross-head piston' before the assumption audit; the same manual shows the pin held by two retaining rings in a closed-end rod (geometry.piston_pin_retention)."
+
+[[fact]]
+key = "limit.connecting_rod.bore.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 91.288
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 369
+locator = "TM 9-2320-302-34 p. 0043 00-9, step 10"
+quote = "Average of bore readings must be within 3.594-3.595 in (91.288- 91.313m)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, crankshaft end bore"
+notes = "Printed unit \"m\" is a typographical error for mm."
+
+[[fact]]
+key = "limit.connecting_rod.bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 91.313
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 369
+locator = "TM 9-2320-302-34 p. 0043 00-9, step 10"
+quote = "Average of bore readings must be within 3.594-3.595 in (91.288- 91.313m)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, crankshaft end bore"
+
+[[fact]]
+key = "limit.rod_bearing.thickness.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.086
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 370
+locator = "TM 9-2320-302-34 p. 0043 00-10, step 13"
+quote = "Minimum thickness of worn standard connecting rod bearing shell should not be less than 0.1215 in (3.086 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, wear limit for used parts"
+
+[[fact]]
+key = "limit.cylinder_head.resurface.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.762
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 274
+locator = "TM 9-2320-302-34 p. 0034 00-12, caution"
+quote = "Maximum amount of resurfacing is 0.030 in (0.762 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, total stock removed from fire deck"
+
+[[fact]]
+key = "limit.valve.recess.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.6
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 287
+locator = "TM 9-2320-302-34 p. 0034 00-25, step 46"
+quote = "Replace valve seat if not between 0.055-0.067 in (1.4-1.6 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, valve head recess from fire deck"
+notes = "6SE483 Table 1-38 prints 1.4-1.8 mm (0.055-0.071 in); the inch value 0.067 in here is 1.70 mm, so the TM mm value may be a conversion error."
+
+[[fact]]
+key = "limit.cylinder_block.main_bearing_bore.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 133.025
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 327
+locator = "TM 9-2320-302-34 p. 0038 00-5, step 6"
+quote = "Dimension should be 5.236- 5.237 in (133.000-133.025 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, new part, standard size, vertical axis"
+notes = "6SE483 Table 1-17 prints 133.020 mm."
+
+[[fact]]
+key = "limit.cylinder_block.resurface.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 328
+locator = "TM 9-2320-302-34 p. 0038 00-6, note"
+quote = "Limit resurfacing on cylinder block to maximum of 0.01 in (0.25 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine"
+
+[[fact]]
+key = "limit.turbocharger.axial_clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.081
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 389
+locator = "TM 9-2320-302-34 p. 0045 00-3, note"
+quote = "Bearing axial clearance must be 0.0020-0.0032 in (0.051-0.081 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 turbocharger shaft end play"
+
+[[fact]]
+key = "limit.turbocharger.axial_clearance.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.051
+unit = "mm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 389
+locator = "TM 9-2320-302-34 p. 0045 00-3, note"
+quote = "Bearing axial clearance must be 0.0020-0.0032 in (0.051-0.081 mm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 turbocharger shaft end play"
+
+[[fact]]
+key = "limit.turbocharger.axial_clearance.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.2286
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1397
+locator = "p. 6-41, section 6.6.3.1 Inspection of Turbocharger"
+quote = "The total indicator reading (thrust float) should be 0.004-0.009 in. (0.1016-0.2286 mm) for TMF turbochargers."
+confidence = "A"
+verification = "quote"
+condition = "TMF turbocharger rotating assembly, thrust float"
+notes = "TM 9-2320-302-34 gives 0.051-0.081 mm for the M915A3 turbocharger; the two documents disagree and neither names the other."
+
+[[fact]]
+key = "limit.turbocharger.axial_clearance.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.1016
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1397
+locator = "p. 6-41, section 6.6.3.1"
+quote = "The total indicator reading (thrust float) should be 0.004-0.009 in. (0.1016-0.2286 mm) for TMF turbochargers."
+confidence = "A"
+verification = "quote"
+condition = "TMF turbocharger rotating assembly, thrust float"
+
+[[fact]]
+key = "limit.turbocharger.radial_movement.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.007
+unit = "in"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1398
+locator = "p. 6-42, section 6.6.3.1 step 5"
+quote = "The total indicator reading (radial movement) should be 0.005 -0.007 in. for TMF turbochargers."
+confidence = "A"
+verification = "quote"
+condition = "TMF turbocharger shaft radial movement"
+derived = true
+derivation = "Upper end of the printed range \"0.005 -0.007 in.\"; the space before the dash makes the quote checker read the 0.007 as negative."
+
+[[fact]]
+key = "limit.turbocharger.radial_movement.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.005
+unit = "in"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1398
+locator = "p. 6-42, section 6.6.3.1 step 5"
+quote = "The total indicator reading (radial movement) should be 0.005 -0.007 in. for TMF turbochargers."
+confidence = "A"
+verification = "quote"
+condition = "TMF turbocharger shaft radial movement"
+
+[[fact]]
+key = "limit.valve_seat.width.intake.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.48
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 771
+locator = "p. 1-705, Table 1-34 Intake Valve Seat Inserts (Diesel)"
+quote = "Seat Width 0.48 mm (0.019 in.) 2.14 mm (0.084 in.)"
+confidence = "A"
+verification = "quote"
+notes = "Minimum of the new standard-size band. The manual prints each table caption below its table; checked on the page image: the table above the caption 'Table 1-34 Intake Valve Seat Inserts (Diesel)'."
+
+[[fact]]
+key = "limit.valve_seat.width.intake.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 2.14
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 771
+locator = "p. 1-705, Table 1-34 Intake Valve Seat Inserts (Diesel)"
+quote = "Seat Width 0.48 mm (0.019 in.) 2.14 mm (0.084 in.)"
+confidence = "A"
+verification = "quote"
+notes = "Maximum of the new standard-size band. Caption below the table; checked on the page image."
+
+[[fact]]
+key = "limit.valve_seat.width.exhaust.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.67
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 772
+locator = "p. 1-706, Table 1-36 Exhaust Valve Seat Inserts (Diesel)"
+quote = "Seat Width 0.67 mm (0.026 in.) 2.66 mm (0.105 in.)"
+confidence = "A"
+verification = "quote"
+notes = "Minimum of the new standard-size band. Caption below the table; checked on the page image. The 0.83-4.24 mm and 0.92-3.37 mm bands on the same page belong to the natural-gas inserts (Tables 1-35 and 1-37)."
+
+[[fact]]
+key = "limit.valve_seat.width.exhaust.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 2.66
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 772
+locator = "p. 1-706, Table 1-36 Exhaust Valve Seat Inserts (Diesel)"
+quote = "Seat Width 0.67 mm (0.026 in.) 2.66 mm (0.105 in.)"
+confidence = "A"
+verification = "quote"
+notes = "Maximum of the new standard-size band. Caption below the table; checked on the page image."

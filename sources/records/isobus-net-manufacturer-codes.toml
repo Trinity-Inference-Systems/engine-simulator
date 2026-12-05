@@ -1,0 +1,14 @@
+id = "isobus-net-manufacturer-codes"
+title = "ISOBUS Data Dictionary — Manufacturer ID Codes"
+publisher = "VDMA (ISOBUS Data Dictionary, isobus.net)"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["datalink"]
+url = "https://www.isobus.net/isobus/manufacturerCode"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:778aac75b9258ad8d9c382862c6dd3a67f79a30479eb3de62b318e7aa3c19ee6"
+blob_ext = "html"
+evidence = "Deere Power Systems Group"
+notes = "Public online dictionary of the 11-bit manufacturer codes used in the ISO 11783 / SAE J1939 NAME; first page of the list (codes 0 to 99 of 1694 entries). Lists four Deere entries: 12 Deere & Company, Precision Farming; 33 John Deere; 66 John Deere Construction Equipment Division; 75 Deere & Co, Agricultural Division; 77 Deere Power Systems Group. It assigns codes to companies; it does not say which code a given controller claims with."

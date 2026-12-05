@@ -1,0 +1,14 @@
+id = "kubota-v2403-m-e3b-spec-sheet-2007"
+title = "Industrial Diesel Engine V2403-M-E3B (Kubota 03-M Series)"
+publisher = "Kubota Corporation"
+published = "2007-01"
+kind = "spec-sheet"
+engines = ["kubota-v-series"]
+topics = ["geometry", "performance"]
+url = "https://boyaequip.com.au/sites/default/files/2020-06/v2403.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The V2403-M naturally aspirated engine complies with EPA Interim Tier 4 emissions regulations that are effective through the end of 2012."
+variants = ["V2403-M-E3B IDI naturally aspirated, 36.5 kW at 2700 rpm gross intermittent"]
+notes = "Torque, power and BSFC curve 1300-2700 rpm as graphic (axis labels extractable only), general specification. Hosted by an Australian equipment dealer."

@@ -1,0 +1,15 @@
+id = "deere-ctm104-preview-2024"
+title = "Component Technical Manual 4.5L and 6.8L Diesel Engines - Base Engine (Preview)"
+publisher = "John Deere Power Systems"
+doc_number = "CTM104"
+published = "2024-03-07"
+kind = "service-manual"
+engines = ["deere-4045"]
+topics = ["geometry", "maintenance"]
+url = "https://techpubs.deere.com/api/preview/get/ctm104"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This manual covers the base engine for PowerTech 4.5L and 6.8L engines including PowerTech \"Plus\", PowerTech \"E\", and PowerTech \"M\" engine models. It is one of eight volumes on 4.5L and 6.8L engines."
+variants = ["4045 Tier 1/Stage I through current PowerTech, Plus, E and M base engines"]
+notes = "Publisher's free preview of the 07MAR24 edition (front matter and identification views only, marked 'Preview Only'). Full manual is sold through the Deere technical publications store (paywalled). Confirms the companion list now includes CTM502 (Level 16)."

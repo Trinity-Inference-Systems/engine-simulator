@@ -1,0 +1,14 @@
+id = "vw-19tdi-industrial-engine-brochure-1999"
+title = "1,9 ltr-TDI-Industrial Engine, Technical Status 4/1999"
+publisher = "Volkswagen AG"
+published = "1999-04"
+kind = "training-material"
+engines = ["vw-tdi19"]
+topics = ["sensors", "fuel-system", "air-system", "combustion"]
+url = "https://pics.tdiclub.com/data/529/13523tdi-technik-eng.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = false
+evidence = ""
+variants = ["1.9 TDI industrial engine (VW Industrial Motor), distributor-pump generation"]
+notes = "The PDF opened but is a scan without an extractable text layer, so no content could be quoted. Contents list (visible only in a search-result snippet) names injectors, needle lift sender, air-mass flow meter. Also mirrored at vaglinks.com/Docs/VW/Misc/VW_1.9l_TDI-Industrial_Engine.pdf. Needs page rendering in a later pass."

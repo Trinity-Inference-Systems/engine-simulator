@@ -1,0 +1,17 @@
+id = "koszalka-2011-ein-prc-durability-prediction"
+title = "Predicting the durability of the piston-rings-cylinder assembly of a diesel engine using a piston ring pack model"
+publisher = "Eksploatacja i Niezawodnosc - Maintenance and Reliability"
+authors = ["Grzegorz Koszałka"]
+published = "2011"
+kind = "paper"
+engines = []
+topics = ["wear-limits", "degradation", "reliability", "modeling"]
+url = "https://archive.ein.org.pl/sites/default/files/2011-03-05.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "In the method presented here, wear limits are determined on the basis of an analytical model of the piston ring pack."
+pages = 5
+blob = "sha256:e8b014259d6e91a35872d8970dc0c7866cdfd18691b78596525373f06d6d4f81"
+blob_ext = "pdf"
+notes = "Nr 3/2011. Six-cylinder 6.8 L, 110 kW at 2800 rpm truck diesel, five engines in 12 t trucks; liner wear linear after run-in; blowby +22 % from 50,000 to 150,000 km; limit blowby 2.5x gives predicted durability over 620,000 km against 500,000-800,000 km observed."

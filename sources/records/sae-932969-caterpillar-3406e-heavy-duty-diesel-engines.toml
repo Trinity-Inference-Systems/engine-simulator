@@ -1,0 +1,15 @@
+id = "sae-932969-caterpillar-3406e-heavy-duty-diesel-engines"
+title = "Caterpillar 3406E Heavy Duty Diesel Engines"
+publisher = "SAE International"
+doc_number = "932969"
+published = "1993-11-01"
+kind = "paper"
+engines = ["cat-c15"]
+topics = ["geometry", "fuel-system", "performance"]
+url = "https://saemobilus.sae.org/papers/caterpillar-3406e-heavy-duty-diesel-engines-932969"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["3406E 14.6 L, 1993 launch"]
+notes = "Only the abstract page was listed in search results; the paper is sold by SAE (a JSTOR copy also requires access). Development paper for the 3406E (EUI fuel system, electronics). Not opened."

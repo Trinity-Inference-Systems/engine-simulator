@@ -1,0 +1,16 @@
+id = "gm-17obdg04-engine-diagnostics"
+title = "17 OBDG04 Engine Diagnostics"
+publisher = "General Motors"
+doc_number = "17OBDG04"
+published = "2017"
+kind = "obd-summary"
+engines = ["gm-duramax66"]
+topics = ["diagnostics", "dtc", "sensors", "air-system", "fuel-system", "aftertreatment", "ecu"]
+url = "https://gsi.ext.gm.com/gmspo/mode6/pdf/2017/17OBDG04%20Engine%20Diagnostics.pdf"
+landing_url = "https://gsi.ext.gm.com/gmspo/mode6/index.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "17 OBDG04 ECM Summary Tables (Initial)"
+variants = ["2017 MY 6.6L L5P (Silverado/Sierra HD, VIN Y)", "same file also covers 1.6L LH7 and 2.8L LWN diesels"]
+notes = "Very large summary-table document (about 960 distinct DTC references) shared by GM diesels of group 4; engine-specific rows must be filtered. Later years: 20OBDG04 covers L5P for 2020 per the 2020 OBD Group Summary."

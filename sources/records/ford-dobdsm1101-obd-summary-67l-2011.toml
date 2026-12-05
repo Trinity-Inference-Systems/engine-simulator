@@ -1,0 +1,15 @@
+id = "ford-dobdsm1101-obd-summary-67l-2011"
+title = "2011 MY OBD System Operation Summary for 6.7L Diesel Engines"
+publisher = "Ford Motor Company"
+doc_number = "DOBDSM1101"
+published = "2011"
+kind = "obd-summary"
+engines = ["ford-psd67"]
+topics = ["sensors", "diagnostics", "dtc", "air-system", "turbocharger", "fuel-system", "aftertreatment", "emissions", "datalink", "ecu"]
+url = "https://www.fordtechservice.dealerconnection.com/vdirs/diagnostics/pdf/DOBDSM1101.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The dynamometer certified application of the 6.7L diesel engine has a similar layout to the chassis certified version. The main differences are the use of a single compressor stage on the boost system, lack of a wastegate, and a change in the order of the aftertreatment systems."
+variants = ["2011 MY 6.7L chassis-certified (F-250 to F-550): twin-compressor VGT with wastegate, cooled EGR with cooler bypass, piezo common rail, DOC + SCR + DPF", "2011 MY 6.7L dynamometer-certified: single compressor stage, no wastegate, different aftertreatment order"]
+notes = "Monitor-by-monitor description with DTCs, malfunction thresholds, enable conditions and monitoring times; system schematic with actuator and sensor list; EGT sensor transfer table (volts vs ohms), DEF pressure and DPF pressure transfer functions, circuit range limits for temperature and pressure sensors; CAN/J1962 statement. Also listed at fordservicecontent.com (not opened at that host)."

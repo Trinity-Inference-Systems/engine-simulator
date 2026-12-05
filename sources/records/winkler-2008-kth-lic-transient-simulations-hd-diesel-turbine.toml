@@ -1,0 +1,19 @@
+id = "winkler-2008-kth-lic-transient-simulations-hd-diesel-turbine"
+title = "Transient simulations of heavy-duty diesel engines with focus on the turbine"
+publisher = "KTH Royal Institute of Technology"
+published = "2008-04"
+authors = ["Niklas Winkler"]
+kind = "thesis"
+engines = []
+topics = ["turbocharger", "modeling"]
+url = "https://www.diva-portal.org/smash/get/diva2:13413/FULLTEXT01.pdf"
+landing_url = "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-4685"
+archive_url = "https://web.archive.org/web/20240602133052id_/https://www.diva-portal.org/smash/get/diva2:13413/FULLTEXT01.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "turbine efficiency multiplier was raised by 30%"
+pages = 43
+blob = "sha256:4fda4ff1c606a0649de44c923472df043a466d9e30dec4090523b263fb647dbc"
+blob_ext = "pdf"
+notes = "Stored from the archived copy; the repository refuses automated access. Licentiate thesis summary (appended papers not included). One-dimensional simulation of heavy-duty diesels with twin-entry turbines: with the turbine maker's map, the turbine efficiency multiplier had to be raised by 30 % to reproduce measured turbocharger speed in a load transient; the author notes this may compensate wrong exhaust energy (file page 36)."

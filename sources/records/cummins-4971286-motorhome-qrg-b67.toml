@@ -1,0 +1,15 @@
+id = "cummins-4971286-motorhome-qrg-b67"
+title = "Motorhome Maintenance and Operation B6.7, ISB6.7, ISB5.9, B5.9 Engines (200-360 hp) Quick Reference Guide"
+publisher = "Cummins Inc."
+doc_number = "4971286"
+kind = "operators-manual"
+engines = ["cummins-b67"]
+topics = ["maintenance", "fluids", "lube", "cooling"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0032369.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "All coolants used in the B5.9, ISB5.9, ISB6.7, or B6.7 must meet the Cummins CES14603 or CES14439 specification."
+pages = 2
+variants = ["ISB5.9 motorhome 1998-2001 (sibling, not B6.7)", "ISB6.7 and B6.7 motorhome built 2007-2020", "ISB6.7/B6.7 motorhome built 2021+"]
+notes = "Two-page quick reference: maintenance intervals by build year (oil and filter, fuel filter, valve lash 150,000 mi, DPF 200,000 mi, DEF filter), Fleetguard filter part numbers by build year, oil CK-4 15W-40 to CES20086, coolant CES14603/CES14439, DEF ISO 22241-1. The 2002-2006 column heading is garbled in the text layer; check the rendered page before using it."

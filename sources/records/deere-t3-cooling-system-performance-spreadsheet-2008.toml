@@ -1,0 +1,17 @@
+id = "deere-t3-cooling-system-performance-spreadsheet-2008"
+title = "Tier-3 Cooling System Performance Spreadsheet (worksheets 4045TF285 and 4045HF285)"
+publisher = "Deere & Company (John Deere Power Systems)"
+published = "2008-08-08"
+kind = "dataset"
+engines = ["deere-4045"]
+topics = ["cooling", "validation-data"]
+url = "https://partslookup.frontierpower.com/vendorcd/deereeascd/Acrobat/misc/engapp/Acc/Acc07.pdf#T3_Cooling.xlsx"
+landing_url = "https://partslookup.frontierpower.com/vendorcd/deereeascd/Acrobat/misc/engapp/Acc/accindex.htm"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "4045HF285|56||Cooling Package:||||97AG_RE533619"
+blob = "sha256:005cc35c05cc2eaa07b547f26e53e49ad2f8e8401ba487d7d2965156b8291b11"
+blob_ext = "csv"
+variants = ["4045HF285 industrial with cooling package 97AG (RE533619) and 22 in suction fan 97EE (RE532346) at 115, 125 and 140 hp; 4045HF285 generator sets; 4045TF285"]
+notes = "Cell-for-cell export to pipe-delimited text (fields separated by |) of two worksheets of T3_Cooling.xlsx, the workbook embedded in Acc07.pdf (deere-acc07-cooling-system-performance-2007): one line per non-empty worksheet row, first two fields the worksheet name and its row number, then the cells in column order with trailing empty cells dropped; numbers at full stored precision. Per rating and fan drive ratio, for three enclosure restrictions: air-to-boil / limiting ambient temperature, charge air cooler outlet temperature, core, fan and enclosure pressure drops. Blower-fan figures assume a 10 degC air temperature rise to the core. No core dimensions, air flow or fan power."

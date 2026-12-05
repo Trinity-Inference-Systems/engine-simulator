@@ -1,0 +1,15 @@
+id = "kvaser-j1708-introduction"
+title = "Introduction to SAE J1708"
+publisher = "Kvaser AB"
+published = "2014-02-06"
+kind = "web-page"
+engines = []
+topics = ["datalink"]
+url = "https://kvaser.com/about-can/can-standards/j1708/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A bus access time is determined as the shortest idle time (at least 10 bit times) plus two times the priority of the message."
+blob = "sha256:0a7489b7e8aa2b9baf3044fd544ea1dd6a5140e895d9ebcf8abc8d428dad23c3"
+blob_ext = "html"
+notes = "Vendor primer on J1708: RS-485 based, 9600 bit/s, 40 m, 10-bit characters, message of MID, data and checksum up to 21 bytes, bus access time, collision handling, at most two bit times between characters, MID ranges, checksum worked example."

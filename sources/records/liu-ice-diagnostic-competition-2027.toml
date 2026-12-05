@@ -1,0 +1,12 @@
+id = "liu-ice-diagnostic-competition-2027"
+title = "LiU-ICE Industrial Fault Diagnosis Benchmark (Competition IFAC SafeProcess 2027)"
+publisher = "Linköping University, Vehicular Systems"
+kind = "dataset"
+engines = []
+topics = ["diagnostics", "sensors", "air-system", "validation-data"]
+url = "https://vehsys.gitlab-pages.liu.se/diagnostic_competition/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Data is sampled in 20 Hz and stored in csv-format"
+notes = "Training data zip (trainingdata_2027.zip), Python model (engine_model.py) and evaluation environment linked. Faults: intake manifold leak (orifice diameter), multiplicative sensor faults y=(1+f)x on W_af, p_ic, p_im. Three nominal and 38 faulty datasets mentioned; scoring = mean of (1-FAR), TDR, FIA. Page marked under construction. SI engine."

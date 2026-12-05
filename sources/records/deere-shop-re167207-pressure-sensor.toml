@@ -1,0 +1,15 @@
+id = "deere-shop-re167207-pressure-sensor"
+title = "RE167207: Pressure Sensor (John Deere parts shop product page)"
+publisher = "Deere & Company (Shop.Deere.com)"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["sensors"]
+url = "https://shop.deere.com/us/product/RE167207%3A-Engine-Oil-Pressure-Sensor%2C-7-Bar/p/RE167207"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:9fa8270c3dc874c9f986d3dcc2539419c59f4879d02b66c548651911a268e9cd"
+blob_ext = "txt"
+evidence = "RE167207: Pressure Sensor ... Thread Size"
+variants = ["Deere part RE167207, the oil pressure sensor of the 4045HF285"]
+notes = "Maker's product page, stored as the page text as served on the retrieval date. The page prints the name 'RE167207: Pressure Sensor', marketing bullets and one specification (thread size 0.125 in); it prints no pressure range, output or supply data. A web search index lists this page under an address whose last part reads 'Engine-Oil-Pressure-Sensor,-7-Bar'; the page accepts any text in that part of the address and repeats it in its canonical link, the words '7-Bar' appear nowhere in the page text or its embedded product data, Deere's current site map lists the product as 'RE167207: Pressure Sensor', and no archived copy of the indexed address exists. The '7-Bar' wording is therefore a lead for a 0 to 7 bar sensor, probably a former product name, not a printed rating. The product pages of RE52722, RE525016, RE516336, RE519144, DZ128626 and RE520930 were read the same day: thread sizes only, no rating."

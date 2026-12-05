@@ -1,0 +1,16 @@
+id = "cummins-5410582-x15-efficiency-series-brochure"
+title = "2020 X15 Efficiency Series for Truck Applications"
+publisher = "Cummins Inc."
+doc_number = "5410582"
+published = "2024-11"
+kind = "spec-sheet"
+engines = ["cummins-x15"]
+topics = ["performance", "maintenance", "duty-cycle"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0032306.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "With peak torque starting at 950 rpm, base engine improvements, downspeeding and powertrain optimization, the 2020 X15 Efficiency Series delivers UP TO 3.5% fuel economy compared to the 2017 X15."
+pages = 8
+variants = ["X15 Efficiency Series 2020, 400-500 hp, 1450-1850 lb-ft, EX/ST ratings"]
+notes = "Torque and power curves (image) for 400/450/500 hp ratings, rating table with peak torque, engine braking power curve vs 2013 ISX15, maintenance intervals by duty cycle (oil drain 25,000-75,000 mi, up to 100,000 mi with OilGuard), warranty 2 years/250,000 mi. No fuel consumption map."

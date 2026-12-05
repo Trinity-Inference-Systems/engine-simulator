@@ -1,0 +1,14 @@
+id = "scania-dc13-074a-331kw-spec-sheet"
+title = "DC13 074A. 331 kW (450 hp), EU Stage II, China Phase II and Russia Stage I"
+publisher = "Scania CV AB"
+kind = "spec-sheet"
+engines = ["scania-dc13"]
+topics = ["performance", "energy-balance", "geometry", "fuel-system"]
+url = "https://www.scania.com/content/dam/scanianoe/market/master/products-and-services/engines/pdf/specs/industry/DC1374A_331kW.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The injection system is based on electronically controlled unit injectors that give low exhaust emissions with good fuel economy and a high torque."
+pages = 2
+variants = ["DC13 074A industrial, 331 kW (ICFN), PDE unit injectors, fixed-geometry turbo, no EGR, no aftertreatment, EU Stage II, Edition 05"]
+notes = "Gross power, torque, BSFC at full, 3/4 and 1/2 load, and heat rejection to coolant at 1200/1500/1800/2100 rpm; full-load torque/power/BSFC curves; CR 17.3:1; ISO 3046 test conditions."

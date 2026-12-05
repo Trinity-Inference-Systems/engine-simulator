@@ -1,0 +1,17 @@
+id = "cummins-3666132-coolant-requirements-maintenance-2004"
+title = "Cummins Coolant Requirements and Maintenance"
+publisher = "Cummins Inc."
+doc_number = "Service Bulletin 3666132-03"
+published = "2004-04-26"
+kind = "service-bulletin"
+engines = []
+topics = ["cooling", "fluids", "maintenance", "degradation"]
+url = "http://elrus-group.ru/upload/file/Recomendations/3666132_Coolant.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "This service bulletin outlines the proper application and maintenance of coolant for all Cummins engines"
+pages = 43
+blob = "sha256:04c1eac7207407c281aed2928ed94df85fea66c8b4b6a49d5f09152b5322c4dc"
+blob_ext = "pdf"
+notes = "Engine maker's coolant bulletin for another make, hosted by a dealer. Liner-pitting protection is measured in SCA units: at least 0.3 units per litre (1.2 units per gallon) at all times, at most 1.3 units per litre (5.0 units per gallon); below the minimum the bulletin warns of liner pitting. Test at 240,000 km (150,000 mi), 4000 hours or once a year; replenish at every oil change. States that nitrite depletes faster than phosphate. No depletion rate and no pitting rate."

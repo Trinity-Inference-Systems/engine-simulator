@@ -1,0 +1,17 @@
+id = "zhu-2022-modified-multi-wiebe"
+title = "Development and Validation of a Modeling and Calibration Method for Diesel-Like Multistage Combustion Based On a Modified Multi-Wiebe Function"
+publisher = "ACS Omega"
+authors = ["Jingyu Zhu", "Pengzhu Du", "Genyuan Zhang", "Hui Song", "Bo Li", "Wuqiang Long", "Dongsheng Dong"]
+published = "2022-04"
+kind = "paper"
+engines = []
+topics = ["modeling", "combustion", "validation-data"]
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC9016855/"
+doi = "10.1021/acsomega.1c06858"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This paper presents a modified multi-Wiebe function with a concise parameter structure"
+license = "CC BY-NC-ND 4.0"
+variants = ["Single-cylinder prototype diesel research engine (not a registry engine), 15-100% load"]
+notes = "ACS Omega 7(14) 11756-11769. Multi-Wiebe parameterised by stage centre point and form factor; backward-stepwise recursion calibration from measured heat release; reviews double/multi-Wiebe fitting methods."

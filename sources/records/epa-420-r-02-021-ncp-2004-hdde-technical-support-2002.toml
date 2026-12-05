@@ -1,0 +1,19 @@
+id = "epa-420-r-02-021-ncp-2004-hdde-technical-support-2002"
+title = "Final Technical Support Document: Nonconformance Penalties for 2004 and later Highway Heavy-Duty Diesel Engines"
+publisher = "United States Environmental Protection Agency"
+doc_number = "EPA420-R-02-021"
+published = "2002-08"
+kind = "report"
+engines = []
+topics = ["emissions", "air-system", "turbocharger"]
+url = "https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P10006I6.PDF"
+archive_url = "https://web.archive.org/web/20190915154013/https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P10006I6.PDF"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "the intake manifold pressure is greater than the exhaust pressure, and therefore no EGR will flow into the intake manifold without some additional mechanism to change the pressure differential"
+blob = "sha256:c395475befcd10c472963a2b1fd25fd8cd64befbab7586209304d873b75eeed6"
+blob_ext = "pdf"
+pages = 61
+variants = ["Class: 2004 model year on-highway heavy-duty diesel engines (light, medium and heavy heavy-duty) meeting the 2.5 g/bhp-h NMHC+NOx standard with cooled EGR and variable geometry turbochargers"]
+notes = "Chapter 2 describes the technologies expected for the 2004 standard: cooled EGR driven by a variable geometry turbocharger, improved injection, electronic control. Qualitative on EGR: prints no EGR rate by speed or load. The copy was read from the web archive because the agency's document server refused the connection on the retrieval day."

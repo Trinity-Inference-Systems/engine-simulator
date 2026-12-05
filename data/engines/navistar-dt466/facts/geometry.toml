@@ -1,0 +1,828 @@
+[[fact]]
+key = "geometry.valves_per_cylinder"
+variant = "navistar-dt466-epa04"
+value = 4
+unit = "count"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Configuration Four valves per cylinder"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "\"Four valves per cylinder\" printed as a word"
+
+[[fact]]
+key = "geometry.displacement"
+variant = "navistar-dt466-epa04"
+value = 7.6
+unit = "L"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Displacement 7.6 L (466 in3)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.bore"
+variant = "navistar-dt466-epa04"
+value = 116.6
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Bore (sleeve diameter) 116.6 mm (4.59 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.stroke"
+variant = "navistar-dt466-epa04"
+value = 119
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "DT 466 119 mm (4.68 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "navistar-dt466-epa04"
+value = 16.5
+unit = "ratio"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "DT 466 16.5 : 1"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valves_per_cylinder"
+variant = "navistar-dt466-epa04"
+value = 4
+unit = "count"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Configuration Four valves per cylinder"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "\"Four valves per cylinder\" printed as a word"
+
+[[fact]]
+key = "geometry.displacement"
+variant = "navistar-dt466-epa04"
+value = 7.6
+unit = "L"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Displacement 7.6 L (466 in3)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.bore"
+variant = "navistar-dt466-epa04"
+value = 116.6
+unit = "mm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Bore (sleeve diameter) 116.6 mm (4.59 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.stroke"
+variant = "navistar-dt466-epa04"
+value = 119
+unit = "mm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "DT 466 119 mm (4.68 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "navistar-dt466-epa04"
+value = 16.5
+unit = "ratio"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "DT 466 16.5 : 1"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.cam_lobe_lift.intake"
+variant = "navistar-dt466-epa04"
+value = 6.68
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Camshaft lobe lift Intake: 6.68 mm (0.263 in) Exhaust: 6.91 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.cam_lobe_lift.exhaust"
+variant = "navistar-dt466-epa04"
+value = 6.91
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Camshaft lobe lift Intake: 6.68 mm (0.263 in) Exhaust: 6.91 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_face_angle.intake"
+variant = "navistar-dt466-epa04"
+value = "59.75- 60.00°"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve face angle Intake: 59.75- 60.00° Exhaust: 44.75-45.00°"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_face_angle.exhaust"
+variant = "navistar-dt466-epa04"
+value = "44.75-45.00°"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve face angle Intake: 59.75- 60.00° Exhaust: 44.75-45.00°"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_lash.intake"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve lash (cold), intake and exhaust 0.48 mm (0.019 in)"
+confidence = "A"
+verification = "quote"
+condition = "cold"
+canonical = true
+notes = "The operation and maintenance manual 1171809R5 prints 0.483 mm (0.019 in); same 0.019 in."
+
+[[fact]]
+key = "geometry.valve_lash.exhaust"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve lash (cold), intake and exhaust 0.48 mm (0.019 in)"
+confidence = "A"
+verification = "quote"
+condition = "cold"
+canonical = true
+notes = "The operation and maintenance manual 1171809R5 prints 0.483 mm (0.019 in); same 0.019 in."
+
+[[fact]]
+key = "geometry.valve_stem_diameter.intake"
+variant = "navistar-dt466-epa04"
+value = 7.928
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve stem diameter (new condition) Intake: 7.928 ± 0.0089 mm (0.3121 ± 0.00035"
+confidence = "A"
+verification = "quote"
+condition = "new, tolerance ± 0.0089 mm"
+
+[[fact]]
+key = "geometry.valve_stem_diameter.exhaust"
+variant = "navistar-dt466-epa04"
+value = 7.908
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Exhaust: 7.908 ± 0.0089 mm (0.3113 ± 0.00035"
+confidence = "A"
+verification = "quote"
+condition = "new, tolerance ± 0.0089 mm"
+
+[[fact]]
+key = "geometry.valve_spring.free_length"
+variant = "navistar-dt466-epa04"
+value = 52.35
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 61 Valve Spring Specifications"
+quote = "Free length 52.35 mm (2.061 in)"
+confidence = "A"
+verification = "quote"
+condition = "intake and exhaust valve springs"
+
+[[fact]]
+key = "geometry.valve_spring.test_load"
+variant = "navistar-dt466-epa04"
+value = 410.1
+unit = "N"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 61 Valve Spring Specifications"
+quote = "Valve closed test length @ 410.1 ± 24.5 N (92.2 ± 5.5 40 mm"
+confidence = "A"
+verification = "quote"
+condition = "at 40 mm test length (valve closed), tolerance ± 24.5 N"
+
+[[fact]]
+key = "geometry.valve_spring.test_load"
+variant = "navistar-dt466-epa04"
+value = 764.2
+unit = "N"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 61 Valve Spring Specifications"
+quote = "Valve closed test length @ 764.2 ± 48.9 N (171.8 ± 29.3 mm"
+confidence = "A"
+verification = "quote"
+condition = "at 29.3 mm test length, tolerance ± 48.9 N"
+notes = "Labelled \"Valve closed test length\" in the table; 29.3 mm is presumably the open-valve length [INFERENCE]."
+
+[[fact]]
+key = "geometry.cylinder_head.thickness"
+variant = "navistar-dt466-epa04"
+value = 160.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Cylinder head thickness New: 160.48 mm (6.318 in) Minimum: 159.97 mm"
+confidence = "A"
+verification = "quote"
+condition = "new"
+
+[[fact]]
+key = "geometry.valve_guide.bore_diameter"
+variant = "navistar-dt466-epa04"
+value = 14.308
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve guide bore diameter 14.308 ± 0.017 mm (0.5633 ± 0.0007 in)"
+confidence = "A"
+verification = "quote"
+condition = "tolerance ± 0.017 mm"
+
+[[fact]]
+key = "geometry.valve_guide.inside_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 7.98
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve guide insert inside diameter (installed) 7.98 - 8.00 mm (0.314 - 0.315 in)"
+confidence = "A"
+verification = "quote"
+condition = "installed"
+
+[[fact]]
+key = "geometry.valve_guide.inside_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 8.0
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve guide insert inside diameter (installed) 7.98 - 8.00 mm (0.314 - 0.315 in)"
+confidence = "A"
+verification = "quote"
+condition = "installed"
+
+[[fact]]
+key = "geometry.valve_seat_angle.intake"
+variant = "navistar-dt466-epa04"
+value = "59.75 - 60°"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve seat angles Intake: 59.75 - 60° Exhaust: 44.75 - 45°"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_seat_angle.exhaust"
+variant = "navistar-dt466-epa04"
+value = "44.75 - 45°"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve seat angles Intake: 59.75 - 60° Exhaust: 44.75 - 45°"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.connecting_rod_length.min"
+variant = "navistar-dt466-epa04"
+value = 219.4
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Center-to-center distance between connecting rod bearing bore and 219.4 - 219.5 mm (8.638 - 8.642 in)"
+confidence = "A"
+verification = "quote"
+condition = "centre-to-centre, rod bearing bore to piston pin bushing bore"
+
+[[fact]]
+key = "geometry.connecting_rod_length.max"
+variant = "navistar-dt466-epa04"
+value = 219.5
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Center-to-center distance between connecting rod bearing bore and 219.4 - 219.5 mm (8.638 - 8.642 in)"
+confidence = "A"
+verification = "quote"
+condition = "centre-to-centre, rod bearing bore to piston pin bushing bore"
+
+[[fact]]
+key = "geometry.piston.material"
+variant = "navistar-dt466-epa04"
+value = "Aluminum alloy"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 66 Piston Specifications"
+quote = "466 piston configuration Piston material Aluminum alloy"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.piston.ring_type"
+variant = "navistar-dt466-epa04"
+value = "Top ring - keystone cross section; Intermediate - rectangular cross section"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "225 bhp and below Top ring - keystone cross section"
+confidence = "A"
+verification = "quote"
+condition = "225 bhp and below"
+derived = true
+derivation = "Joined from the two lines printed for 225 bhp and below."
+
+[[fact]]
+key = "geometry.piston.ring_type"
+variant = "navistar-dt466-epa04-245hp"
+value = "Top ring - keystone cross section; Intermediate - keystone cross section"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "230 bhp and above Top ring - keystone cross section Intermediate - keystone cross"
+confidence = "A"
+verification = "quote"
+condition = "230 bhp and above"
+derived = true
+derivation = "Joined from the two lines printed for 230 bhp and above."
+
+[[fact]]
+key = "geometry.piston_pin.diameter.min"
+variant = "navistar-dt466-epa04"
+value = 46.352
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 68 Piston Pin Specifications"
+quote = "Diameter 46.352 - 46.357 mm (1.8249 - 1.8251 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.piston_pin.diameter.max"
+variant = "navistar-dt466-epa04"
+value = 46.357
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 68 Piston Pin Specifications"
+quote = "Diameter 46.352 - 46.357 mm (1.8249 - 1.8251 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.liner_protrusion.min"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Cylinder sleeve protrusion 0.05 - 0.13 mm (0.002 - 0.005"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.liner_protrusion.max"
+variant = "navistar-dt466-epa04"
+value = 0.13
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Cylinder sleeve protrusion 0.05 - 0.13 mm (0.002 - 0.005"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.crankshaft.main_journal_diameter"
+variant = "navistar-dt466-epa04"
+value = 107.95
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 70 Crankshaft Specifications"
+quote = "Standard size 107.95 ± 0.015 mm (4.250 ± 0.0006 in)"
+confidence = "A"
+verification = "quote"
+condition = "standard size, tolerance ± 0.015 mm"
+
+[[fact]]
+key = "geometry.main_bearing.width"
+variant = "navistar-dt466-epa04"
+value = 34.19
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Main bearing width (except rear thrust) 34.19 ± 0.13 mm (1.346 ± 0.005 in)"
+confidence = "A"
+verification = "quote"
+condition = "except rear thrust, tolerance ± 0.13 mm"
+
+[[fact]]
+key = "geometry.main_bearings"
+variant = "navistar-dt466-epa04"
+value = 7
+unit = "count"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Number of main bearings 7"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.crankshaft.rod_journal_diameter"
+variant = "navistar-dt466-epa04"
+value = 80.0
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Standard Size 80.0 ± 0.0152 mm (3.1500 ± 0.0006 in)"
+confidence = "A"
+verification = "quote"
+condition = "standard size, tolerance ± 0.0152 mm"
+
+[[fact]]
+key = "geometry.deck_height"
+variant = "navistar-dt466-epa04"
+value = 368.3
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Center line of main bearing bore to head deck 368.3 ± 0.05 mm (14.50 ± 0.002 in)"
+confidence = "A"
+verification = "quote"
+condition = "main bearing bore centre line to head deck, tolerance ± 0.05 mm"
+
+[[fact]]
+key = "geometry.rod_bearing.width"
+variant = "navistar-dt466-epa04"
+value = 40.01
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Connecting rod bearing width 40.01 mm (1.575 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.piston_cooling_jet.diameter.min"
+variant = "navistar-dt466-epa04"
+value = 1.91
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Piston cooling tube dia. (spray hole) DT 466 1.91 - 2.06 mm (0.075 - 0.081 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.piston_cooling_jet.diameter.max"
+variant = "navistar-dt466-epa04"
+value = 2.06
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Piston cooling tube dia. (spray hole) DT 466 1.91 - 2.06 mm (0.075 - 0.081 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.engine_brake.actuator_lash"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 75 Engine Brake Specifications"
+quote = "Brake actuator lash (cold) 0.48 mm (0.019 in)"
+confidence = "A"
+verification = "quote"
+condition = "cold, optional Diamond Logic engine brake"
+
+[[fact]]
+key = "geometry.valve_lash.intake"
+variant = "navistar-dt466-epa04"
+value = 0.483
+unit = "mm"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "cold"
+canonical = false
+notes = "Printed \"Intake valve tappet clearance (cold): 0.483 mm (0.019 in.)\"; EGES-265-2 Table 60 prints 0.48 mm (0.019 in), taken as canonical as the stored, verified source. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "geometry.valve_lash.exhaust"
+variant = "navistar-dt466-epa04"
+value = 0.483
+unit = "mm"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "cold"
+canonical = false
+notes = "Printed \"Exhaust valve tappet clearance (cold): 0.483 mm (0.019 in.)\"; EGES-265-2 Table 60 prints 0.48 mm, taken as canonical. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+
+[[fact]]
+key = "geometry.valve_seat_insert.outside_diameter.intake"
+variant = "navistar-dt466-epa04"
+value = 40.2
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 159
+locator = "p. 155, Table 15 Cylinder Head Specifications (cont.)"
+quote = "Intake valve seat outside diameter Standard: 40.20 mm (1.583 in)"
+confidence = "A"
+verification = "quote"
+condition = "standard size insert"
+notes = "The valve head is smaller than the insert that carries its seat, so this bounds the intake valve head diameter from above. The counterbore line printed just before it reads 33.50 ± 0.03 mm (1.319 ± 0.001 in), which does not fit a 40.20 mm insert (a misprint in one of the two lines)."
+
+[[fact]]
+key = "geometry.valve_seat_insert.outside_diameter.exhaust"
+variant = "navistar-dt466-epa04"
+value = 37.56
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 158
+locator = "p. 154, Table 15 Cylinder Head Specifications"
+quote = "Exhaust valve seat outside diameter Standard: 37.56 mm (1.479 in)"
+confidence = "A"
+verification = "quote"
+condition = "standard size insert"
+notes = "The valve head is smaller than the insert that carries its seat, so this bounds the exhaust valve head diameter from above. Counterbore 37.503 mm on the same page."
+
+[[fact]]
+key = "geometry.gear_train_timing_check.scribe_arc_distance"
+variant = "navistar-dt466-epa04"
+value = 82.5
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Checking Gear Train Timing without Removing Front Cover, Method One, step 2"
+quote = "Scribe a mark on the damper pulley at a radial distance of 82.5 mm (3.25 in) or a straight line distance of 81 mm (3.188 in) clockwise from"
+confidence = "A"
+verification = "quote"
+condition = "gear train timing check, DT 466 engines only, No. 1 intake valve, lash first set to 0.48 mm at No. 1 top dead centre compression"
+notes = "Measured along the damper rim clockwise from the damper timing notch as viewed from the front of the engine (the sentence continues in the next column); Figure 210 labels 82.5 mm the radial distance and 81 mm the straight line."
+
+[[fact]]
+key = "geometry.gear_train_timing_check.feeler_gauge"
+variant = "navistar-dt466-epa04"
+value = 0.28
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method One, step 3"
+quote = "Place a 0.28 mm (0.011 in) feeler gauge between the rocker arm and the valve bridge of the No. 1 intake valve. Slowly rotate the engine forward (clockwise) until the intake valve starts to lift and the feeler gauge becomes tight."
+confidence = "A"
+verification = "quote"
+condition = "gear train timing check, DT 466 engines only, No. 1 intake valve, lash first set to 0.48 mm at No. 1 top dead centre compression"
+notes = "With the lash at 0.48 mm the gauge leaves 0.20 mm of free travel at the valve bridge; the gauge is tight when the rocker has taken that up."
+
+[[fact]]
+key = "geometry.gear_train_timing_check.tolerance"
+variant = "navistar-dt466-epa04"
+value = 3.5
+unit = "deg_crank"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method One, step 3"
+quote = "The mark should line up with the TDC arrow on the front cover or be within 3.5 crankshaft degrees of it. 3.5 degrees is equivalent to a radial (or straight) line distance of 6.8 mm (0.27 in) at the damper pulley."
+confidence = "A"
+verification = "quote"
+condition = "gear train timing check, DT 466 engines only, No. 1 intake valve, lash first set to 0.48 mm at No. 1 top dead centre compression"
+
+[[fact]]
+key = "geometry.gear_train_timing_check.arc_per_tolerance"
+variant = "navistar-dt466-epa04"
+value = 6.8
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method One, step 3"
+quote = "3.5 degrees is equivalent to a radial (or straight) line distance of 6.8 mm (0.27 in) at the damper pulley."
+confidence = "A"
+verification = "quote"
+condition = "gear train timing check, DT 466 engines only, No. 1 intake valve, lash first set to 0.48 mm at No. 1 top dead centre compression"
+notes = "Rim distance for 3.5 crankshaft degrees: 1.94 mm per degree, a rim radius of 111 mm. The note on the same page gives 21.4 mm for 11 degrees (one gear tooth), the same scale."
+
+[[fact]]
+key = "geometry.valve_timing.intake_lash_takeup_angle"
+variant = "navistar-dt466-epa04"
+value = 42.5
+unit = "deg_crank"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method One, steps 2 and 3, Figure 210"
+quote = "Scribe a mark on the damper pulley at a radial distance of 82.5 mm (3.25 in) or a straight line distance of 81 mm (3.188 in) clockwise from"
+confidence = "A"
+verification = "quote"
+condition = "crank angle before gas-exchange top dead centre of cylinder 1 at which the intake rocker has taken up 0.20 mm at the valve bridge (lash set to 0.48 mm, 0.28 mm feeler gauge tight); tolerance ± 3.5 degrees"
+derived = true
+derivation = "82.5 mm of rim distance at 6.8 mm per 3.5 crankshaft degrees (same page) is 82.5 / 6.8 x 3.5 = 42.5 degrees. The mark is clockwise of the notch and the engine turns clockwise seen from the front, so the mark reaches the TDC arrow 42.5 degrees before the notch does."
+notes = "A point on the cam's opening ramp (0.20 mm of rocker take-up at the valve bridge), not the valve opening at running lash. The angle scale is printed twice on the page and agrees: 6.8 mm per 3.5 degrees and 21.4 mm per 11 degrees are both 1.94 mm per degree (rim radius 111 mm). The chord that goes with 82.5 mm of arc on that radius is 80.6 mm, against the printed 81 mm (3.188 in, a sixteenth-inch figure); taking the angle from the printed arc and chord alone gives 38 to 39 degrees, but that rests on the 1.5 mm difference of two rounded numbers and is not preferred. The DT 570 procedure on the next page (100.0 mm arc, 97.8 mm chord, 8.1 mm per 3.5 degrees) gives 43 degrees by scale and 42 by arc and chord. Method Two on the same page: with the same lash and gauge, the intake rocker tip has moved 0.13 to 0.25 mm at gas-exchange top dead centre. Either reading of that (tip travel including or excluding the 0.20 mm of free lash) leaves the travel at top dead centre below the 0.48 mm cold lash, so with the cold lash the intake valve has not left its seat at top dead centre. The lash of the warm running engine is not printed."
+
+[[fact]]
+key = "geometry.gear_train_timing_check.dial_indicator_reading.min"
+variant = "navistar-dt466-epa04"
+value = 0.13
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method Two, step 5"
+quote = "The dial indicator should read within the range of 0.13-0.25 mm (0.005-0.010 in) from the starting position for proper gear train timing."
+confidence = "A"
+verification = "quote"
+condition = "No. 1 intake rocker arm tip; lash set to 0.48 mm and a 0.28 mm feeler gauge installed at No. 1 top dead centre compression, indicator zeroed, engine turned 360 degrees"
+
+[[fact]]
+key = "geometry.gear_train_timing_check.dial_indicator_reading.max"
+variant = "navistar-dt466-epa04"
+value = 0.25
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method Two, step 5"
+quote = "The dial indicator should read within the range of 0.13-0.25 mm (0.005-0.010 in) from the starting position for proper gear train timing."
+confidence = "A"
+verification = "quote"
+condition = "No. 1 intake rocker arm tip; lash set to 0.48 mm and a 0.28 mm feeler gauge installed at No. 1 top dead centre compression, indicator zeroed, engine turned 360 degrees"
+
+[[fact]]
+key = "geometry.gear_train_timing_check.one_tooth"
+variant = "navistar-dt466-epa04"
+value = 11
+unit = "deg_crank"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 166
+locator = "p. 162, Method One, note after step 3"
+quote = "equals approximately 11 degrees of movement or 21.4 mm (27/32 in) of radial distance of damper pulley."
+confidence = "A"
+verification = "quote"
+condition = "one gear tooth out of time on the gear train"
+
+[[fact]]
+key = "geometry.valve_head_diameter.intake"
+variant = "navistar-dt466-epa04"
+value = 1.564
+unit = "in"
+source = "heavy-duty-pros-navistar-intake-valve-1839968c1"
+page = 1
+locator = "Product Details & Specifications"
+quote = "Head Diameter 1.564 Length 5.826 Seat Angle 30 Stem Diameter 0.3121"
+confidence = "D"
+verification = "quote"
+condition = "replacement valve for intake valve 1839968C1"
+notes = "Seller listing of an aftermarket valve; the unit is not printed and is inches by the stem diameter (0.3121 in in the service manual, EGES-265-2 p. 158). 1.564 in is 39.73 mm, below the 40.20 mm outside diameter of the intake seat insert (EGES-265-2 p. 159). The parts maker's catalogue lists 1839968C1 as the intake valve of the 2004-2006 engine (geometry.valve.part_number.intake)."
+
+[[fact]]
+key = "geometry.valve_head_diameter.exhaust"
+variant = "navistar-dt466-epa04"
+value = 1.439
+unit = "in"
+source = "heavy-duty-pros-navistar-exhaust-valve-1842145c2"
+page = 1
+locator = "Product Details & Specifications"
+quote = "Head Diameter 1.439 Length 5.811 Seat Angle 45 Stem Diameter 0.3113"
+confidence = "D"
+verification = "quote"
+condition = "replacement valve for exhaust valve 1842145C2, which replaces 1842145C1 and 1839970C1"
+notes = "Seller listing of an aftermarket valve; the unit is not printed and is inches by the stem diameter (0.3113 in in the service manual, EGES-265-2 p. 158). 1.439 in is 36.55 mm, below the 37.56 mm outside diameter of the exhaust seat insert (EGES-265-2 p. 158). The parts maker's catalogue lists 1839970C1, new number 1842145C2, as the exhaust valve of the 2004-2006 engine (geometry.valve.part_number.exhaust)."
+
+[[fact]]
+key = "geometry.valve.part_number.intake"
+variant = "navistar-dt466-epa04"
+value = "1839968C1"
+unit = "text"
+source = "interstate-mcbee-navistar-replacement-parts-catalog-2024"
+page = 26
+locator = "p. 26, DT466E/570E MY 2004-2006 >2000000 ESN, Cylinder Head Parts"
+quote = "M-1839968C1 12 12 Intake Valve"
+confidence = "C"
+verification = "quote"
+notes = "The catalogue's numbers are the engine maker's with the prefix M-; 12 valves per engine, the same valve for the DT 570. Intake seat 1842137C1."
+
+[[fact]]
+key = "geometry.valve.part_number.exhaust"
+variant = "navistar-dt466-epa04"
+value = "1839970C1"
+unit = "text"
+source = "interstate-mcbee-navistar-replacement-parts-catalog-2024"
+page = 26
+locator = "p. 26, DT466E/570E MY 2004-2006 >2000000 ESN, Cylinder Head Parts"
+quote = "M-1839970C1 12 12 Exhaust Valve New P/N M-1842145C2"
+confidence = "C"
+verification = "quote"
+notes = "The catalogue's numbers are the engine maker's with the prefix M-; superseded by 1842145C2. Exhaust seat 1842138C1."
+
+[[fact]]
+key = "geometry.piston_pin.part_number"
+variant = "navistar-dt466-epa04"
+value = "1874253C1"
+unit = "text"
+source = "interstate-mcbee-navistar-replacement-parts-catalog-2024"
+page = 24
+locator = "p. 24, DT466E/570E MY 2004-2006 >2000000 ESN, Cylinder Components, cylinder kit M-1842554C95"
+quote = "M-1842227C1 6 Piston * M-1830724C92 6 Ring Set * M-1874253C1 6 Piston Pin *"
+confidence = "C"
+verification = "quote"
+notes = "Cylinder kit of piston 1842227C1 (the 210-225 hp piston of the certification parts list): ring set 1830724C92, piston pin 1874253C1, pin retainer 1818702C1. The same pin is listed with the other three DT 466 pistons of 2004-2006."
+
+[[fact]]
+key = "geometry.piston.package_weight"
+variant = "navistar-dt466-epa04"
+value = 4.76
+unit = "lb"
+source = "gt-engine-parts-navistar-piston-1842227c1"
+locator = "product page, weight line"
+confidence = "D"
+verification = "none"
+condition = "piston 1842227C1 as shipped"
+notes = "Seller listing: 'Weight: 4.76 lbs (2.16 kg)', package 6.2 x 5.45 x 5.55 in. A package weight, an upper bound for the bare aluminium piston. Aftermarket versions are listed elsewhere at 3.6 to 4.8 lb. No stored file."
+
+[[fact]]
+key = "geometry.piston_pin.package_weight"
+variant = "navistar-dt466-epa04"
+value = 2
+unit = "lb"
+source = "gt-engine-parts-navistar-piston-pin-1874253c1"
+locator = "product page, weight line"
+confidence = "D"
+verification = "none"
+condition = "piston pin 1874253C1 as shipped"
+notes = "Seller listing: 'Weight: 2 lbs (0.91 kg)', package 4 x 2 x 2 in. An aftermarket pin of the same number is listed elsewhere at 0.8 lb, so this figure is uncertain. No stored file."

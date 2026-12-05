@@ -1,0 +1,14 @@
+id = "ford-obd-summary-diesel-2023"
+title = "2023 MY OBD System Operation Summary for Diesel Engines"
+publisher = "Ford Motor Company"
+published = "2023-08-25"
+kind = "obd-summary"
+engines = ["ford-psd67"]
+topics = ["sensors", "diagnostics", "dtc", "fuel-system", "aftertreatment", "emissions", "ecu"]
+url = "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/obd-summary-diesel-2023.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The 6.7L diesel in the F650-F750 chassis cab uses a fuel pump that is directly controlled from the PCM. The 6.7L diesel in the F250-F550 pickup and chassis cab and all 3.0L products use a fuel pump that is controlled from a fuel pump controller module."
+variants = ["2023 MY 6.7L F-250 to F-550 (standard and High Output)", "2023 MY 6.7L F-650/F-750", "also covers Ford 3.0L diesel"]
+notes = "An update file OBD_Operation_Summary_Diesel_Update.pdf exists on the same host (not opened)."

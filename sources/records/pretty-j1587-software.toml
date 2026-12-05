@@ -1,0 +1,14 @@
+id = "pretty-j1587-software"
+title = "pretty_j1587"
+publisher = "Assured Information Security (GitHub ainfosec)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/ainfosec/pretty_j1587/tree/31ac605d1c0dbcf4fde366e278d20382e3617476"
+landing_url = "https://github.com/ainfosec/pretty_j1587"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This is a tool for getting detailed decodings of J1587/J1708 (and J2497) messages using the J1587 and J1708 specification PDFs as a reference."
+license = "MIT"
+notes = "J1708/J1587 decoder with checksum check, MID/PID/SID naming and per-PID resolution, range, period and priority. Definitions are parsed at run time from the user's own copies of the SAE J1587 and J1708 PDFs (pdftotext -layout); none are bundled. A JSON custom database can override PIDs. Last commit 2022. File not stored."

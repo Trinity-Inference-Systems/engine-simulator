@@ -1,0 +1,17 @@
+id = "deere-parts-catalog-pc8684-166k-fuel-injection-system"
+title = "PowerTech 4.5L 4045HF475 OEM Engine - PC8684, 160 Fuel Injection Pump: 166K Fuel Injection System - ST616127"
+publisher = "Deere & Company (John Deere Parts Catalog)"
+doc_number = "PC8684"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors", "fuel-system"]
+url = "https://partscatalog.deere.com/jdrc/sidebyside/equipment/1692/referrer/navigation/pgId/1706257"
+landing_url = "https://partscatalog.deere.com/jdrc/navigation/equipment/1692"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:4cd9cdb9e03dcdf916bf015496f0e0f7c916f78e6c7c6360128e88b695096166"
+blob_ext = "txt"
+evidence = "166K Fuel Injection System - ST616127"
+variants = ["PowerTech 4.5L 4045HF475 OEM engine (Tier 2, Level 11 controller), parts catalogue PC8684"]
+notes = "Maker's online parts catalogue page of the Tier 2 common rail sibling, stored as the page text. Lists the rail pressure sensor DZ128626 (substitute for RE515635 or RE520930), the common rail DZ128619 (substitute for RE507972 or RE520929) and the fuel temperature sensor RE516336: the same rail, rail pressure sensor and fuel temperature sensor part numbers as on the Tier 3 4045HF285. Option group 161V of the same catalogue lists RE520930 (substitute for RE515635) and RE520929."

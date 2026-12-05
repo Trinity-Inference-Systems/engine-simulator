@@ -1,0 +1,14 @@
+id = "py-hv-networks-software"
+title = "py-hv-networks"
+publisher = "SystemsCyber (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/SystemsCyber/py-hv-networks/tree/24474e9da2be8ce8b7de3397e396c4727c3fa048"
+landing_url = "https://github.com/SystemsCyber/py-hv-networks"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Easy-ish Python interfaces to TruckDuck network interfaces"
+license = "GPL-3.0"
+notes = "Python drivers J1708Driver, J1587Driver and J1939Driver for the TruckDuck BeagleBone hardware; input format used by pretty_j1587. Last commit 2020-11. File not stored."

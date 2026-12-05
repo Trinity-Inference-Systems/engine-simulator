@@ -1,0 +1,14 @@
+id = "defy-isb67-cm2250-wiring-diagram"
+title = "Heavy & Medium Duty / Freightliner / Cummins ISB6.7 CM2250 wiring diagram"
+publisher = "Defy Diagnostics"
+kind = "wiring-diagram"
+engines = ["cummins-b67"]
+topics = ["wiring", "ecu", "sensors"]
+url = "https://defydiagnostics.com/wp-content/uploads/2025/10/ISB6.7-CM2250.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Variable geometry turbine control module"
+pages = 6
+variants = ["ISB6.7 CM2250 (EPA 2010) as installed in Freightliner medium-duty chassis"]
+notes = "Third-party redrawn vehicle-level wiring diagram (component legend with codes such as E1 engine management control unit, E54 aftertreatment ECU, E194 VGT control module, fuses, switches). Pages are images; the text layer holds only the legend. Not a Cummins publication; pin numbers must be read from the rendered pages."

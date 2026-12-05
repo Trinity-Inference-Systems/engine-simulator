@@ -1,0 +1,13 @@
+id = "deere-oem-engine-service-dvd-ctm-index"
+title = "OEM Engine Service DVD — Engine Component Technical Manuals"
+publisher = "John Deere Power Systems"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["maintenance", "diagnostics"]
+url = "http://partslookup.frontierpower.com/vendorcd/deereoemcd/Acrobat/publications/ctm/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "PowerTech™ E 4.5 & 6.8L Diesel Engines - Level 16 Electronic Fuel Systems with Denso HPCR"
+variants = ["All 4045 generations: CTM104, CTM207, CTM170, CTM220, CTM284, CTM320, CTM331, CTM502, CTM114619, CTM120119, CTM132219"]
+notes = "Index page of a Deere engine distributor's online copy of the OEM engine service DVD (2016). Links to complete CTM PDFs for every 4045 fuel-system level and Tier 4 platform; CTM170 (VP44), CTM284 (DP201), CTM331 (DE10) and CTM132219 (EWX) listed but not opened."

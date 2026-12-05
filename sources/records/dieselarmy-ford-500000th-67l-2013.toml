@@ -1,0 +1,15 @@
+id = "dieselarmy-ford-500000th-67l-2013"
+title = "Ford Installs 500,000th 6.7L Power Stroke Engine"
+publisher = "Diesel Army"
+authors = ["Nicole Girkey"]
+published = "2013-10-07"
+kind = "web-page"
+engines = ["ford-psd67"]
+topics = ["population"]
+url = "https://www.dieselarmy.com/news/ford-installs-500000th-6-7l-power-stroke-engine/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Ford just announced the installation of its 500,000th 6.7-liter Power Stroke V-8 turbocharged diesel engine, which went into a new 2014 Ford Super Duty F-350 Lariat pickup truck."
+variants = ["2011-2014 MY 6.7L, cumulative installations to October 2013"]
+notes = "Secondary report of a Ford announcement. No later official cumulative production figure found."

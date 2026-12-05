@@ -1,0 +1,17 @@
+id = "nrel-sr-510-31461-biodiesel-ddc-series-60-2003"
+title = "The Effect of Biodiesel Composition on Engine Emissions from a DDC Series 60 Diesel Engine"
+publisher = "National Renewable Energy Laboratory"
+authors = ["M.S. Graboski", "R.L. McCormick", "T.L. Alleman", "A.M. Herring"]
+doc_number = "NREL/SR-510-31461"
+published = "2003-02"
+kind = "report"
+engines = ["ddc-s60"]
+topics = ["emissions", "combustion", "validation-data"]
+url = "https://docs.nlr.gov/docs/fy03osti/31461.pdf"
+landing_url = "https://www.osti.gov/biblio/15003583"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Regulated pollutant emissions, along with certain non-regulated pollutants, were measured on a 1991 DDC Series 60 engine via the heavy-duty transient test (40 CFR Part 86 Subpart N)."
+variants = ["1991 model year DDC Series 60 (displacement and rating to be read from the report body)"]
+notes = "Heavy-duty FTP transient emissions for 28 neat biodiesels and B20 blends bracketed with certification diesel; tabulated results. Engine-out emissions and fuel effects, not a performance map."

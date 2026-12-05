@@ -1,0 +1,20 @@
+id = "nuszkowski-2008-wvu-fuel-additives-diesel-emissions"
+title = "The Effects of Fuel Additives on Diesel Engine Emissions during Steady State and Transient Operation"
+publisher = "West Virginia University"
+authors = ["John P. Nuszkowski"]
+published = "2008"
+kind = "thesis"
+engines = ["ddc-s60"]
+topics = ["combustion", "emissions", "geometry", "validation-data"]
+url = "https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=3734&context=etd"
+landing_url = "https://researchrepository.wvu.edu/etd/2730/"
+doi = "10.33915/etd.2730"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "The DDC engine was fitted with two in-cylinder pressure transducers (cylinder No. 3 and 5) located in the engine head and fitted by the Detroit Diesel Corporation."
+pages = 163
+blob = "sha256:8f880efc68eb157922d6c0be1a6ecd934a8030dc8365aea49335e0897e81ee04"
+blob_ext = "pdf"
+variants = ["1992 DDC Series 60 12.7 L, 360 hp at 1810 rpm, compression ratio 15.0 (laboratory engine)", "2004 Cummins ISM 370", "1991 DDC Series 60 11.1 L (comparison)"]
+notes = "Doctoral dissertation. Table 3-1 gives bore, stroke, connecting rod length and compression ratio of the 1992 Series 60. Cylinder pressure, heat release rate, start of injection and start of combustion are shown as figures for steady-state modes and FTP transients on fuels with and without cetane improver; the text gives the premixed fraction at high load. The appendix tables are correlation coefficients, not the measured values. A companion thesis of the same laboratory (R. R. Tincher, 2007, doi 10.33915/etd.4343) tabulates the same engine at 15:1 and a 1991 11.1 L Series 60 at 16.5:1 but misprints the 12.7 L bore and stroke."

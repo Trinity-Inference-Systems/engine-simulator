@@ -1,0 +1,16 @@
+id = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+title = "International DT 466, DT 570, and HT 570 Diesel Engines Equipped With Diamond Logic Engine Control II, Beginning 2004 Model Year, Truck and Derivative Vehicle Applications, Engine Operation and Maintenance Manual"
+publisher = "International Truck and Engine Corporation"
+doc_number = "1171809R5"
+published = "2005"
+kind = "operators-manual"
+engines = ["navistar-dt466"]
+topics = ["maintenance", "fluids", "lube", "cooling", "fuel-system"]
+url = "https://www.scribd.com/document/397525112/1171809r5"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Table 1 International® DT 466 Diesel Engine Beginning 2004 MY"
+variants = ["DT 466 7.6 L beginning 2004 model year (EPA04, Diamond Logic Engine Control II), DT 570 and HT 570 9.3 L siblings"]
+pages = 117
+notes = "Text of the 117-page manual as shown on the Scribd document page; no page images, and two-column pages are interleaved in that text, so table cells must be read with care. The page HTML downloaded through the browser carries the text only in script-loaded per-page files, so no file is stored and facts from this manual are unverified (verification none). Specifications (Table 1 DT 466, Table 2 DT 570/HT 570), fuel, coolant and oil requirements, maintenance schedule (Table 3 DT 466, Table 4 DT 570/HT 570). Navistar sells the digital copy (manuals-navistar.mybrightsites.com, SKU 1171809R5)."

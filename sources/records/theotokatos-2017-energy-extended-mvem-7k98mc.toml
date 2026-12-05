@@ -1,0 +1,15 @@
+id = "theotokatos-2017-energy-extended-mvem-7k98mc"
+title = "Development of an extended mean value engine model for predicting the marine two-stroke engine operation at varying settings"
+publisher = "Energy (Elsevier); author copy at University of Strathclyde"
+authors = ["Gerasimos Theotokatos", "Cong Guan", "Hui Chen", "Iraklis Lazakis"]
+published = "2017"
+kind = "paper"
+engines = ["manbw-2stroke"]
+topics = ["modeling", "combustion", "air-system", "turbocharger", "performance", "validation-data"]
+url = "https://strathprints.strath.ac.uk/62222/1/Theotokatos_etal_Energy_2017_Development_of_an_extended_mean_value_engine.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The two-stroke marine diesel engine MAN Diesel & Turbo 7K98MC steady state operation was simulated by using both the zero-dimensional model and the MVEM developed in MATLAB/Simulink environment."
+variants = ["MAN B&W 7K98MC, constant-pressure turbocharging with three turbochargers and three electric auxiliary blowers"]
+notes = "Accepted manuscript. Zero-dimensional (Woschni-Anisits Wiebe, Woschni heat transfer, two-zone scavenging) and mean value models in MATLAB/Simulink, validated against shop-trial measurements; main engine parameters and combustion constants in tables; extended MVEM for varying injection timing, turbine area and exhaust bypass. Shop-trial data as tables/plots only."

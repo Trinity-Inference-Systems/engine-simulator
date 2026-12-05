@@ -1,0 +1,13 @@
+id = "kubota-v3800-cr-ti-e4b-spec-sheet"
+title = "V3800-CR-TI-E4B Industrial Diesel Engine (Kubota V3 Series)"
+publisher = "Kubota Corporation"
+kind = "spec-sheet"
+engines = ["kubota-v-series"]
+topics = ["geometry", "performance"]
+url = "https://engine.kubota.com/en/products/product_pdf/84_pdf_1.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "V3800-CR-TI-E4B engines have been designed to comply with stringent regulations: EPA / CARB interim Tier 4 level + EU Stage IIIB level."
+variants = ["V3800-CR-TI-E4B, 84.8 kW at 2600 rpm, 375.1 Nm at 1500 rpm, turbo + aftercooler, DOC+DPF"]
+notes = "Rated values and dimensions as text; performance curve is an image only."

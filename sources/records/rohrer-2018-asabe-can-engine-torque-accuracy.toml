@@ -1,0 +1,20 @@
+id = "rohrer-2018-asabe-can-engine-torque-accuracy"
+title = "Evaluation of the Accuracy of Machine Reported CAN Data for Engine Torque and Speed"
+publisher = "Transactions of the ASABE (American Society of Agricultural and Biological Engineers)"
+authors = ["R. A. Rohrer", "J. D. Luck", "S. K. Pitla", "R. Hoy"]
+published = "2018"
+doi = "10.13031/trans.12754"
+kind = "paper"
+engines = ["deere-4045"]
+topics = ["datalink", "performance", "validation-data"]
+url = "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1589&context=biosysengfacpub"
+landing_url = "https://digitalcommons.unl.edu/biosysengfacpub/580/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:27cfe356371b7cffd3b6961bd2203483ab11f6c9492c11bd5f9911b23a6df5dc"
+blob_ext = "pdf"
+pages = 12
+evidence = "a Tier 3, four-cylin- ... der, industrial diesel engine (4045HG485, John Deere"
+variants = ["John Deere 4.5 L Tier 3 industrial engine, printed as 4045HG485, 115 kW at 2400 rpm, on an eddy current dynamometer at the University of Nebraska-Lincoln"]
+notes = "Peer-reviewed bench study, open-access copy in the university repository (Trans. ASABE 61(5): 1547-1557). The engine's J1939 messages were logged and compared with dynamometer torque: content of the engine configuration message (PGN 65251) with a reference torque of 700 N m and six map points (file p.5), the definitions of actual percent torque (SPN 513) and nominal friction percent torque (SPN 514) as quoted from the SAE documents (file p.6), torque mode codes 0, 1 and 9 in a no-load speed sweep (file p.9), net torque from the two percent torques within a mean of 15 N m of the dynamometer. The engine is a PowerTech Plus sibling (4 valves, VGT, cooled EGR, Level 14 controller family), not the 4045HF285."

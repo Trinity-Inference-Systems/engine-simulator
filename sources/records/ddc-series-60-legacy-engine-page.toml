@@ -1,0 +1,13 @@
+id = "ddc-series-60-legacy-engine-page"
+title = "Series 60 Engine"
+publisher = "Detroit Diesel Corporation (Daimler Truck North America)"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["population"]
+url = "https://www.demanddetroit.com/engines/legacy-engines/series-60"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "With more than 1.2 million units sold since 1987, the Series 60 was the most widely used heavy-duty truck engine in North America by 1992."
+variants = ["All Series 60, 1987-2011"]
+notes = "Manufacturer production statement."

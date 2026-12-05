@@ -1,0 +1,16 @@
+id = "ddc-7sa747-series-60-50-ci-marine-application-installation-2004"
+title = "Series 60 and Series 50 Construction and Industrial and Marine Application and Installation"
+publisher = "Detroit Diesel Corporation"
+doc_number = "7SA747"
+published = "2004"
+kind = "application-guide"
+engines = ["ddc-s60"]
+topics = ["air-system", "cooling", "fuel-system", "energy-balance"]
+url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2060/S60%20Installation%20A%20and%20I%20(2).pdf"
+landing_url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2060/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Information on the data to be found in the PowerEvolution Network (PEN), a web based computer system that provides information such as technical data and installation drawings."
+variants = ["Series 60 and Series 50 construction, industrial and marine applications, Rev. 10/04"]
+notes = "Installation limits for air inlet, exhaust, cooling, fuel, lube, electrical systems. States that heat rejection, engine air flow and other rating data are only in PEN (dealer extranet, not public); a blank cooling-system data form lists the needed quantities."

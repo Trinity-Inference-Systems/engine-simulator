@@ -1,0 +1,16 @@
+id = "pestana-2020-3500-default-dataset"
+title = "Diesel Engine Faults Features Dataset (3500-DEFault)"
+publisher = "Mendeley Data"
+authors = ["Denys Pestana"]
+published = "2020-04-29"
+kind = "dataset"
+engines = []
+topics = ["diagnostics", "combustion", "validation-data"]
+url = "https://data.mendeley.com/datasets/k22zxz29kr/1"
+doi = "10.17632/k22zxz29kr.1"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The entire database comprises a total of 3500 different fault scenarios for 4 distinct operational conditions."
+variants = ["Six-cylinder diesel at 2500 rpm (engine model not named on the page); simulated by a 0D thermodynamic + torsional model validated against manufacturer data"]
+notes = "Simulated, not measured. Classes: normal (250), intake manifold pressure reduction (250), compression ratio reduction per cylinder (1500), injected fuel reduction per cylinder (1500), severities 1-50%. Features: max and mean cylinder pressures for 6 cylinders and 24 half-order torsional vibration harmonics (84 columns) plus severity labels. Licence not shown on the page read."

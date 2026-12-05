@@ -1,0 +1,377 @@
+[[fact]]
+key = "geometry.bore"
+variant = "ddc-s60-12.7-ddec4"
+value = 130
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Bore (mm) 130 130 133"
+confidence = "A"
+verification = "quote"
+notes = "Columns in the quote are 11.1L, 12.7L and 14L families; the 12.7L column (second value) checked on the rendered page."
+canonical = true
+
+[[fact]]
+key = "geometry.bore"
+variant = "ddc-s60-12.7-ddec4"
+value = 5.12
+unit = "in"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Bore (in.) 5.12 5.12 5.24"
+confidence = "A"
+verification = "quote"
+notes = "Columns in the quote are 11.1L, 12.7L and 14L families; 12.7L column checked on the rendered page."
+canonical = false
+
+[[fact]]
+key = "geometry.stroke"
+variant = "ddc-s60-12.7-ddec4"
+value = 160
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Stroke (mm) 139 160 168"
+confidence = "A"
+verification = "quote"
+canonical = true
+
+[[fact]]
+key = "geometry.stroke"
+variant = "ddc-s60-12.7-ddec4"
+value = 6.3
+unit = "in"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Stroke (in.) 5.47 6.30 6.61"
+confidence = "A"
+verification = "quote"
+canonical = false
+
+[[fact]]
+key = "geometry.displacement"
+variant = "ddc-s60-12.7-ddec4"
+value = 12.7
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Total Displacement (L) 11.1 12.7 14.0"
+confidence = "A"
+verification = "quote"
+canonical = true
+
+[[fact]]
+key = "geometry.displacement"
+variant = "ddc-s60-12.7-ddec4"
+value = 775
+unit = "in3"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Total Displacement (in.3) 677 775 855"
+confidence = "A"
+verification = "quote"
+canonical = false
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "ddc-s60-12.7-ddec4"
+value = "15.0:1 or 16.5:1"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Compression Ratio 16.0:1 15.0:1 or 16.5:1 15.0:1 or 16.5:1"
+confidence = "A"
+verification = "quote"
+notes = "Two compression ratios are listed for the 12.7L family without saying which ratings or model years use which; which applies to a given 1999-2002 DDEC IV rating is not stated."
+
+[[fact]]
+key = "geometry.main_bearings"
+variant = "ddc-s60-12.7-ddec4"
+value = 7
+unit = "count"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Number of Main Bearings 7 7 7"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valves_per_cylinder"
+variant = "ddc-s60-12.7-ddec4"
+value = 4
+unit = "count"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "The camshaft actuates all the valves (two intake, two exhaust per cylinder), and operates the fuel injectors."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "two intake plus two exhaust valves per cylinder"
+
+[[fact]]
+key = "geometry.valve_train_settings"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["model", "year", "camshaft_part_numbers", "injector_height", "intake_valve_lash", "exhaust_valve_lash", "jake_brake_model", "jake_brake_lash", "cam_timing_min", "cam_timing_max"]
+units = ["text", "text", "text", "mm", "mm", "mm", "text", "mm", "mm", "mm"]
+value = [["PK, TK", "1998", "23521680 / 681, 23524907 / 908", 80.3, 0.203, 0.66, "765A", 0.584, 5.36, 6.76], ["MK, BK", "1999", "23524291 / 292, 23524911 / 912", 81.0, 0.203, 0.66, "770", 0.584, 5.03, 6.1], ["MK, BK **", "2000", "23524291 / 292, 23524911 / 912", 81.0, 0.203, 0.66, "790", 0.66, 5.03, 6.1], ["MK, BK", "2000-02", "23528308 / 309", 82.1, 0.203, 0.66, "795", 0.813, 6.527, 7.594], ["BK", "2002", "23528308 / 309", 82.1, 0.203, 0.508, "797A", 0.508, 6.527, 7.594], ["MK", "2002", "23528605 / 606", 82.1, 0.203, 0.66, "797", 0.508, 5.893, 6.96]]
+source = "ddc-04ts43rev4-series-60-50-camshaft-timing-specs-2021"
+page = 2
+locator = "p. 2, Series 60 Diesel Valve Lash, Jake Brake Lash and Cam Timing Specs, 12.7 L DDEC IV rows"
+quote = "MK, BK 12.7 2000-02 IV 23528308 / 309 82.1 (3.230) 0.203 (0.008) 0.660 (0.026) a 795 0.813 (0.032) 6.527-7.594 (0.257-0.299)"
+confidence = "A"
+verification = "visual"
+condition = "12.7 L DDEC IV vehicle engines by model code and model year; settings with engine cold"
+notes = "Row model \"MK, BK **\": MK and BK models with 0712 valve mechanism use a Model 770 Jake Brake. The 1998 PK/TK row is included for context; the registry variant covers 1999-2002. Camshaft part numbers spanning two printed lines are joined with a comma and verified visually against the rendered page."
+
+[[fact]]
+key = "geometry.valve_lash.intake"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.203
+unit = "mm"
+source = "ddc-04ts43rev4-series-60-50-camshaft-timing-specs-2021"
+page = 2
+locator = "p. 2, camshaft timing chart"
+quote = "MK, BK 12.7 2000-02 IV 23528308 / 309 82.1 (3.230) 0.203 (0.008) 0.660 (0.026)"
+confidence = "A"
+verification = "quote"
+condition = "12.7 L DDEC IV MK/BK 1999-2002, engine cold"
+
+[[fact]]
+key = "geometry.valve_lash.exhaust"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.66
+unit = "mm"
+source = "ddc-04ts43rev4-series-60-50-camshaft-timing-specs-2021"
+page = 2
+locator = "p. 2, camshaft timing chart"
+quote = "MK, BK 12.7 2000-02 IV 23528308 / 309 82.1 (3.230) 0.203 (0.008) 0.660 (0.026)"
+confidence = "A"
+verification = "quote"
+condition = "12.7 L DDEC IV MK/BK 1999-2002 except BK 2002 with 797A brake, engine cold"
+
+[[fact]]
+key = "geometry.valve_lash.exhaust"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.508
+unit = "mm"
+source = "ddc-04ts43rev4-series-60-50-camshaft-timing-specs-2021"
+page = 2
+locator = "p. 2, camshaft timing chart"
+quote = "BK 12.7 2002 IV 23528308 / 309 82.1 (3.230) 0.203 (0.008) 0.508 (0.020) b 797A"
+confidence = "A"
+verification = "quote"
+condition = "12.7 L DDEC IV BK 2002 (797A Jake Brake), engine cold"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 16.0
+unit = "ratio"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 3
+locator = "6063HV35 performance data 06N04M8144 p. 3, Additional Information"
+quote = "Compression Ratio 16.0"
+confidence = "C"
+verification = "visual"
+condition = "all ratings"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "geometry.piston_type"
+variant = "ddc-s60-12.7-ddec4"
+value = "cast iron domes and skirts"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 380
+locator = "p. 1-..., section 1.17 Piston and Piston Ring"
+quote = "Non-premium engines use pistons with cast iron domes and skirts and open-end connecting rods."
+confidence = "A"
+verification = "quote"
+condition = "non-premium engines, open-end connecting rods"
+
+[[fact]]
+key = "geometry.piston_type"
+variant = "ddc-s60-12.7-ddec4-premium"
+value = "forged steel domes, aluminum skirts"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 380
+locator = "p. 1-..., section 1.17 Piston and Piston Ring"
+quote = "use pistons with forged steel domes, aluminum skirts, and closed-end connecting rods."
+confidence = "A"
+verification = "quote"
+condition = "premium engines (PK, BK) built on or after March 16, 1998, closed-end connecting rods"
+
+[[fact]]
+key = "geometry.valve_seat_angle"
+variant = "ddc-s60-12.7-ddec4"
+value = 31
+unit = "deg"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 167
+locator = "p. 1-101, section 1.4.5.4 Inspection of Valve Seat Inserts"
+quote = "incorrect seat angle, which should be 31 degrees"
+confidence = "A"
+verification = "quote"
+notes = "One angle for the valve seat inserts; the section does not separate intake and exhaust."
+
+[[fact]]
+key = "geometry.connecting_rod_length.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 269.25
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 460
+locator = "p. 1-394, section 1.20.4.1, step 5[b]"
+quote = "The acceptable rod length specification for both 12.7 Liter and 14 Liter connecting rods is: 269.25-269.35 mm (10.6004-10.6043 in.)."
+confidence = "A"
+verification = "quote"
+condition = "centre distance between the piston-pin bore and the crankpin bore (E1 to E2, Figure 1-320), acceptable range on inspection"
+
+[[fact]]
+key = "geometry.connecting_rod_length.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 269.35
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 460
+locator = "p. 1-394, section 1.20.4.1, step 5[b]"
+quote = "The acceptable rod length specification for both 12.7 Liter and 14 Liter connecting rods is: 269.25-269.35 mm (10.6004-10.6043 in.)."
+confidence = "A"
+verification = "quote"
+condition = "centre distance between the piston-pin bore and the crankpin bore (E1 to E2, Figure 1-320), acceptable range on inspection"
+
+[[fact]]
+key = "geometry.cylinder_kit_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23524596"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 41
+locator = "p. 10-1, Figure 10 Rod, Piston and Pin, item 1"
+quote = "1 PAHZZ 72582 23524596 CYLINDER SLEEVE AND"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, cylinder kit of liner, ring set, piston (dome and skirt assembly 23524098, pin 23521649, two retaining rings 23521781); connecting rod 23523195"
+notes = "The kit holds a piston pin with two retaining rings, the floating-pin build that 6SE483 describes for forged-steel domes with closed-end rods, not the bolted pin of the cast-iron cross-head piston (see geometry.piston_pin_retention)."
+
+[[fact]]
+key = "geometry.piston_pin_retention"
+variant = "ddc-s60-12.7-ddec4"
+value = "secure piston pin in piston with two retaining rings"
+unit = "text"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 376
+locator = "WP 0043 00-16, step 19"
+quote = "Install connecting rod (12) inside dome (14) and slide piston pin (11) through piston skirt (13) bore and crown. Using retaining ring pliers, secure piston pin in piston with two retaining rings (10)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, piston assembly"
+notes = "A floating pin through skirt, dome and the rod eye, held by retaining rings: the closed-end (trunk) rod build. 6SE483 section 1.20 assigns this build to forged-steel pistons and the bolt-on pin with an open-end rod to cast-iron pistons [ddc-6se483-series-60-service-manual-2004 p.449]. It contradicts the reading that the M915A3 engine has the cast-iron cross-head piston with open-end rods."
+
+[[fact]]
+key = "geometry.cylinder_kit_replacement"
+variant = "ddc-s60-12.7-ddec4"
+value = "DDE R23532554"
+unit = "text"
+source = "dtna-excelerator-dde-23524596"
+page = 1
+locator = "part page of DDE 23524596, Replaced by"
+quote = "Replaced by: [DDE R23532554](javascript:void(0)) Sup to: DDE 23529171"
+confidence = "C"
+verification = "quote"
+condition = "cylinder kit 23524596 of the M915A3 engine: superseded to 23529171, replacement R23532554 'KIT - CYLINDER, BUSHLESS, 3MM RING, LINER S60'"
+notes = "Manufacturer's parts site; the page states the supersession, not a compression ratio."
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "ddc-s60-12.7-ddec4"
+value = 16.5
+unit = "ratio"
+source = "dsg-series-60-parts-catalog-2025"
+page = 8
+locator = "p. 8, Cylinder components - 12.7 Liters engines, articulated piston"
+quote = "Cylinder kit CR: 16.5:1 (Replaces 23532562 in sets of 6) 6 DSG-23532554"
+confidence = "D"
+verification = "quote"
+condition = "engines built with cylinder kit 23532554, the replacement of the M915A3 kit 23524596 (geometry.cylinder_kit_replacement)"
+notes = "Aftermarket catalogue keyed to the Detroit Diesel kit number; the same page lists the articulated 15.0:1 kit as 23533204 and the catalogue's cross-head kit 23532555 as 15.0:1. The chain to the M915A3 engine is parts manual, manufacturer's supersession, aftermarket catalogue; no Detroit Diesel document found prints the ratio per kit or per rating."
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "ddc-s60-12.7-1992-360hp"
+value = 15.0
+unit = "ratio"
+source = "nuszkowski-2008-wvu-fuel-additives-diesel-emissions"
+page = 43
+locator = "p. 30, Table 3-1 Engine Specifications, DDC S60 column"
+quote = "Compression Ratio 15.0 16.1"
+confidence = "B"
+verification = "quote"
+condition = "1992 model year 12.7 L laboratory engine, 360 hp at 1810 rpm"
+notes = "First value of the row (DDC S60); the second is the 2004 Cummins ISM 370."
+
+[[fact]]
+key = "geometry.connecting_rod_length"
+variant = "ddc-s60-12.7-1992-360hp"
+value = 269.3
+unit = "mm"
+source = "nuszkowski-2008-wvu-fuel-additives-diesel-emissions"
+page = 43
+locator = "p. 30, Table 3-1 Engine Specifications, DDC S60 column"
+quote = "Connecting Rod Length (mm) 269.3 218"
+confidence = "B"
+verification = "quote"
+condition = "1992 model year 12.7 L laboratory engine"
+notes = "Agrees with the 269.25-269.35 mm inspection range of the service manual (geometry.connecting_rod_length.min and .max of ddc-s60-12.7-ddec4)."
+
+[[fact]]
+key = "geometry.intake_valve.head_diameter"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.732
+unit = "in"
+source = "usseal-v01567-series-60-intake-valve"
+page = 1
+locator = "product description and dimension table"
+quote = "this intake valve features 1.732\" head diameter, 8.498\" overall length, .3435\" stem diameter, 30° seat angle"
+confidence = "C"
+verification = "quote"
+condition = "replacement intake valve for Series 50 and Series 60, 8.5 to 14.0 L, all years"
+notes = "Aftermarket valve maker's dimension (44.0 mm), one valve for the whole family; not a Detroit Diesel drawing. The stem diameter agrees with the service manual's limits."
+
+[[fact]]
+key = "geometry.exhaust_valve.head_diameter"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.556
+unit = "in"
+source = "usseal-v01566-series-60-exhaust-valve"
+page = 1
+locator = "product description and dimension table"
+quote = "this exhaust valve features 1.556\" head diameter, 8.497\" overall length, .343\" stem diameter, 30° seat angle"
+confidence = "C"
+verification = "quote"
+condition = "replacement exhaust valve cross-referenced to Detroit Diesel 23506350, 23507504, 23524521 and 8929590; 23507504 is the exhaust valve of the M915A3 parts manual"
+notes = "Aftermarket valve maker's dimension (39.5 mm); not a Detroit Diesel drawing. The valve face is 30 degrees where the service manual gives 31 degrees for the seat insert."
+
+[[fact]]
+key = "geometry.cylinder_kit_supersession"
+variant = "ddc-s60-12.7-ddec4"
+value = "DDE R23532554"
+unit = "text"
+source = "dtna-excelerator-dde-23532562"
+page = 1
+locator = "part page of DDE 23532562, title"
+quote = "Sup to: DDE R23532554"
+confidence = "B"
+verification = "quote"
+condition = "Detroit Diesel cylinder kit 23532562, which aftermarket catalogues give as the 16.5:1 articulated-piston kit"
+notes = "The manufacturer's parts site supersedes 23532562 to R23532554, the kit it also names as replacement of the M915A3 kit 23524596 (geometry.cylinder_kit_replacement). No page of that site prints a compression ratio for 23532562, R23532554, 23532554, 23533204, 23529171 or 23532555; the ratio of these kits is printed only in aftermarket catalogues (dsg-series-60-parts-catalog-2025 p.8, ipd-tb0020-detroit-diesel-series-60-parts-guide-2009 p.3)."

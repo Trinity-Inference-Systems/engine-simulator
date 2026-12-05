@@ -1,0 +1,15 @@
+id = "truckspring-577-23513-turbo-map-sensor"
+title = "577.23513 | Turbo MAP Sensor | Detroit Diesel"
+publisher = "TruckSpring.com"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://www.truckspring.com/products/Turbo-MAP-Sensor-Detroit-Diesel__577-prd-23513.aspx"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Detroit Diesel Number:16070629, 23528418, DDE23528418"
+blob = "sha256:4e93a1ab41a35da6b03e1e362d91f71ade5f35d763279f7f659e61fcd0ac20a8"
+blob_ext = "md"
+variants = ["Replacement turbo boost (manifold absolute pressure) sensor for Detroit Diesel 16070629 and 23528418"]
+notes = "Seller's listing: one replacement sensor for the Detroit Diesel numbers 16070629 and 23528418. No range or characteristic. Other sellers describe the same pair as a 3 bar sensor (web query 'GM 16070629 MAP sensor Detroit Diesel turbo boost sensor bar range'). Used to cross-reference part numbers only."

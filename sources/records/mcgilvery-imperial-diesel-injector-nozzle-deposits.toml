@@ -1,0 +1,16 @@
+id = "mcgilvery-imperial-diesel-injector-nozzle-deposits"
+title = "Characterisation of Carbonaceous Deposits on Diesel Injector Nozzles"
+publisher = "Imperial College London (Spiral repository) with Shell Global Solutions"
+authors = ["Catriona M. McGilvery", "Jun Jiang", "Nicholas J. Rounthwaite", "Rod Williams", "Finn Giuliani", "T. Ben Britton"]
+kind = "paper"
+engines = []
+topics = ["fuel-system", "degradation"]
+url = "https://spiral.imperial.ac.uk/server/api/core/bitstreams/04ddb513-66a7-41ee-98b5-c688d793ebdb/content"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Characterisation of Carbonaceous Deposits on Diesel Injector Nozzles"
+pages = 24
+blob = "sha256:1fa2d022d0bc85f2c79915711544c83d07d4cb62e55b67ff89ed5daf5b3d1a74"
+blob_ext = "pdf"
+notes = "Author manuscript; journal and year not printed on this copy. Electron microscopy of nozzle-hole deposits from a CEC F-098 DW10B 32 h dirty-up test and a second test; power loss of at least 5 % in both tests (Table 1 values from their ref. 15)."

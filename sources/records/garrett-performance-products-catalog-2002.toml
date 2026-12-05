@@ -1,0 +1,17 @@
+id = "garrett-performance-products-catalog-2002"
+title = "Garrett Performance Products Catalog"
+publisher = "Honeywell Turbo Technologies (Garrett)"
+published = "2002"
+kind = "parts-catalog"
+engines = ["ddc-s60"]
+topics = ["turbocharger", "air-system"]
+url = "https://stealth316.com/misc/garrett-performance-catalog.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "In addition to the GT products contained in the 2002 Garrett Performance catalog"
+pages = 48
+blob = "sha256:c8ff97689722dfa48f63150b29ca8d1005e41840127c00193e655e71d1ab0fc6"
+blob_ext = "pdf"
+variants = ["Garrett GT42 catalogue turbocharger 731376-1 (CHRA 712402-7), file page 32; map conventions on file pages 41 and 42"]
+notes = "The manufacturer's 2002 performance catalogue (PDF title 'Garrett Performance Products Catalog', created September 2002), fetched from a third party's copy; Garrett's own site no longer carries it. File page 32 (printed 27): GT42 731376-1 with CHRA 712402-7, compressor 94 mm, 56 trim, 0.60 A/R, turbine 82 mm, 84 trim, 1.15 A/R, free float, turbine 'Max Efficiency 69%' (the 2005 sheet prints 74 %). File pages 41 and 42 (printed 34 and 35) define the corrected flows of the maps: compressor flow referred to 545 degR and 13.95 psi, turbine flow to 519 degR and 14.7 psi. Copyright Honeywell, no licence stated."

@@ -1,0 +1,17 @@
+id = "abarham-2011-deer-egr-cooler-thermophoretic-deposition"
+title = "Eulerian CFD Models to Predict Thermophoretic Deposition of Soot Particles in EGR Coolers"
+publisher = "US Department of Energy, Directions in Engine-Efficiency and Emissions Research (DEER) Conference"
+authors = ["Mehdi Abarham", "Parsa Zamankhan", "John Hoard", "Dennis Assanis", "Dan Styles", "Scott Sluder", "John Storey"]
+published = "2011-10"
+kind = "paper"
+engines = []
+topics = ["air-system", "degradation", "modeling"]
+url = "https://www.energy.gov/sites/prod/files/2014/03/f8/deer11_abarham.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Eulerian CFD Models to Predict Thermophoretic Deposition of Soot Particles in EGR Coolers"
+pages = 16
+blob = "sha256:3f59f74e252c168ae71b24c23fe4df79c213a3a56246c6e695bdde96853f9350"
+blob_ext = "pdf"
+notes = "Conference slides (University of Michigan, Ford, ORNL). 1D and axisymmetric fouling models: Talbot thermophoretic velocity, deposit conductivity from 98 % porosity soot cluster, effectiveness drop over 3 h exposure; motivation slide gives 20-30 % heat-transfer loss and about doubled pressure drop for fouled coolers."

@@ -1,0 +1,15 @@
+id = "scania-im-engine-installation-issue9"
+title = "Installation manual: Engine, Industrial engines DC09, DC13, DC16, OC16"
+publisher = "Scania CV AB"
+doc_number = "01:01 Issue 9.0"
+published = "2018"
+kind = "application-guide"
+engines = ["scania-dc13"]
+topics = ["geometry", "maintenance"]
+url = "https://www.scania.com/content/dam/scanianoe/market/au/products-and-services/engines/industrial-and-genset/september-2018/Industrial-and-Genset-Engines-Issue-9.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "In section Insulators, maximum and minimum loads and dimensions for Scania insulators have been added."
+variants = ["DC09/DC13/DC16 and OC16 industrial engines"]
+notes = "Mechanical installation: suspension, insulators, permissible angles, flywheel housing loads, alignment, PTO capacities, torsional-oscillation data requirements, general tightening torques. No internal engine service data."

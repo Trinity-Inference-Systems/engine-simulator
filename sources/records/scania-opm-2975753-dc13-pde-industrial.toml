@@ -1,0 +1,14 @@
+id = "scania-opm-2975753-dc13-pde-industrial"
+title = "Operator's manual DC13 PDE Industrial engine"
+publisher = "Scania CV AB"
+doc_number = "2 975 753, Issue 9.0"
+kind = "operators-manual"
+engines = ["scania-dc13"]
+topics = ["maintenance", "fluids", "duty-cycle"]
+url = "https://test-til.scania.com/groups/opm_pub/documents/opm/xzaw/mda2/~edisp/opm_0000693_01.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "When an 80 litre oil sump is selected, the oil change interval can be extended from 500 hours to 750 hours, see table below:"
+variants = ["DC13 PDE (unit-injector) industrial engines"]
+notes = "Power classes, start/run checks, maintenance schedule, oil change intervals (500 h; 750 h with 80 l sump), oil grades (ACEA E5/E7, API CI-4; low-ash E9/CJ-4 not recommended), fuel and coolant specifications, technical data. Hosted on a Scania TIL server without login."

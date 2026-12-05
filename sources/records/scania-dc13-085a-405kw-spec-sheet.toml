@@ -1,0 +1,16 @@
+id = "scania-dc13-085a-405kw-spec-sheet"
+title = "DC13 085A. 405 kW (550 hp), EU Stage IV, US Tier 4f"
+publisher = "Scania CV AB"
+kind = "spec-sheet"
+engines = ["scania-dc13"]
+topics = ["performance", "geometry", "aftertreatment", "sensors", "fuel-system"]
+url = "https://www.scania.com/content/dam/www/market/master/products/power-solutions/engine-pdfs/industrial/DC13-085A_405kW_SCR.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The injection system is Scania’s XPI (Extra High Pressure Injection), a common rail system that in combination with SCR (Selective Catalytic Reduction) and EGR (Exhaust Gas Recirculation) gives low exhaust emissions with good fuel economy and a high torque."
+blob = "sha256:9b9ddfca42f8937bf6bf5f42ac8c443ec1ee48e276a8078fec01e8087d908810"
+blob_ext = "pdf"
+pages = 4
+variants = ["DC13 085A industrial, 405 kW at 1800 rpm (IFN), XPI common rail, VGT, EGR + SCR (no DOC), EU Stage IV / US Tier 4f, Edition 11"]
+notes = "Gross power, torque, BSFC at full, 3/4 and 1/2 load and reductant consumption at 1200/1500/1800/2100 rpm; full-load curves; bore x stroke 130 x 160 mm, CR 17.5:1, firing order, oil capacity; ISO 3046 test conditions. SCR mechanical and electrical layout (NOx sensors, exhaust temperature sensor, doser). No heat rejection, airflow or exhaust flow."

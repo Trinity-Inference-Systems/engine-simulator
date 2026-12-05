@@ -1,0 +1,15 @@
+id = "apache-arrow-pyarrow-parquet-docs"
+title = "Reading and Writing the Apache Parquet Format"
+publisher = "The Apache Software Foundation (Apache Arrow)"
+kind = "web-page"
+engines = []
+topics = ["numerics"]
+url = "https://arrow.apache.org/docs/python/parquet"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Apache Arrow is an ideal in-memory transport layer for data that is being read or written with Parquet files."
+blob = "sha256:375ad3aa975e0de5278a43afe56eb438c03fdded0317ec0488fc0e3be03ccba4"
+blob_ext = "html"
+license = "Apache-2.0 (Apache Arrow project)"
+notes = "pyarrow.parquet: read_table, write_table, file and key-value metadata."

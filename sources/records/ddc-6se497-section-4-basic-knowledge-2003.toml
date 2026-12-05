@@ -1,0 +1,16 @@
+id = "ddc-6se497-section-4-basic-knowledge-2003"
+title = "DDEC III/IV Single ECM Troubleshooting Guide, Section 4 Basic Knowledge Required (Bulletin 1-SECM-03)"
+publisher = "Detroit Diesel Corporation"
+doc_number = "6SE497 0207"
+published = "2003"
+kind = "troubleshooting-manual"
+engines = ["ddc-s60"]
+topics = ["dtc", "diagnostics", "sensors", "air-system", "turbocharger", "datalink"]
+url = "http://wanderlodgegurus.com/database/Theory/S60-1-SECM-03-04.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The system response to specific sensor failures, as required for proper EGR operation, are listed below:"
+pages = 20
+variants = ["Series 60 EGR on-highway (October 2002 and later build) with DDEC IV, plus DDEC III/IV generally"]
+notes = "Section 4 only. MID assignments (128 engine), J1587 code display format, EGR-era sensor failure responses (PID 102, 103, 106, 108, 110, 171, 351, 354, 404, 411, 412) and EGR valve / VNT fault logic (SID 146 and SID 147 FMIs 2, 7, 12, 14) with the conditions that set each code."

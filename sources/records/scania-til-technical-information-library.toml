@@ -1,0 +1,12 @@
+id = "scania-til-technical-information-library"
+title = "Scania Technical Information Library (TIL)"
+publisher = "Scania CV AB"
+kind = "web-page"
+engines = ["scania-dc13"]
+topics = ["maintenance", "diagnostics", "wiring"]
+url = "https://til.scania.com/"
+retrieved = 2026-12-05
+access = "free-registration"
+fetched = false
+evidence = ""
+notes = "Landing page of Scania's workshop information portal for importers, dealers and workshops; content requires signing in with a Scania account. Operator's manuals are reachable by direct link without login (see scania-opm-* records); workshop manuals, wiring diagrams and SDP3 fault-code descriptions were not reachable. Whether accounts are available to the public was not established."

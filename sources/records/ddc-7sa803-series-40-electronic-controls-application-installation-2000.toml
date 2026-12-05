@@ -1,0 +1,16 @@
+id = "ddc-7sa803-series-40-electronic-controls-application-installation-2000"
+title = "Series 40 Electronic Controls Application and Installation"
+publisher = "Detroit Diesel Corporation"
+doc_number = "7SA803 0002"
+published = "2000-02"
+kind = "application-guide"
+engines = ["navistar-dt466"]
+topics = ["sensors", "wiring", "ecu", "datalink", "dtc", "performance"]
+url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2040/S40_ElecCon.pdf"
+landing_url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2040/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "If the CTS signal is less than .127 V for more than 0.1 seconds, Code 114 will be activated."
+variants = ["Detroit Diesel Series 40 7.6 L and 8.7 L HEUI engines (International DT 466E / DT 530E hardware with DDC-marketed calibration), Rev. 02/00"]
+notes = "Sensor transfer tables: CTS voltage and resistance vs temperature (Table 3-48), injection pressure sensor voltage vs pressure (Table 3-50), OTS (Table 3-56), ATS (Table 3-60), plus fault thresholds and default values; ECM operating range; 60-pin VIH-to-ECM pin assignments; J1708/J1587 data link; rating list (7.6LTA 175-230 hp at 2300 rpm). Sensors carry Navistar part numbers (C1 suffix). Sibling of the International-branded DT 466E: same hardware, different ECM calibration and feature set."

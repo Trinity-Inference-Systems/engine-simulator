@@ -1,0 +1,20 @@
+id = "mit-ocw-2-61-2017-lec18-engine-heat-transfer"
+title = "Internal Combustion Engines, Lecture 18: Engine heat transfer"
+publisher = "MIT OpenCourseWare"
+authors = ["Wai Cheng"]
+doc_number = "2.61 Spring 2017"
+published = "2017"
+kind = "training-material"
+engines = []
+topics = ["cooling", "modeling"]
+url = "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/df96f507776900c0dde50a4b50f422ce_MIT2_61S17_lec18.pdf"
+landing_url = "https://ocw.mit.edu/courses/2-61-internal-combustion-engines-spring-2017/pages/lecture-notes/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Heat transfer scaling ... Time available (per cycle) ... Thus Heat Transfer/Fuel energy"
+license = "CC BY-NC-SA 4.0; reproduced textbook figures excluded"
+blob = "sha256:13175dcb658a5aa07e9600f61f45e559431497462ab2c57ae84d91a565328fef"
+blob_ext = "pdf"
+pages = 15
+notes = "Lecture slides. p.7: in-cylinder convection as Nu = a Re^0.8 with bore as length. p.10: heat transfer rate proportional to rho^0.8 N^0.8, so heat transfer per fuel energy scales as BMEP^-0.2 N^-0.2."

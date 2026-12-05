@@ -1,0 +1,15 @@
+id = "hairer-lubich-wanner-2006-geometric-numerical-integration"
+title = "Geometric Numerical Integration: Structure-Preserving Algorithms for Ordinary Differential Equations, 2nd edition"
+publisher = "Springer"
+authors = ["Ernst Hairer", "Christian Lubich", "Gerhard Wanner"]
+published = "2006"
+kind = "textbook"
+engines = []
+topics = ["numerics"]
+url = "https://link.springer.com/book/10.1007/3-540-30666-8"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+doi = "10.1007/3-540-30666-8"
+notes = "Springer Series in Computational Mathematics 31. Cited for the preservation of linear first integrals by all Runge-Kutta methods (chapter IV, first section). Content not opened for this project."

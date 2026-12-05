@@ -1,0 +1,14 @@
+id = "astm-d341-viscosity-temperature-equations"
+title = "Standard Practice for Viscosity-Temperature Equations and Charts for Liquid Petroleum or Hydrocarbon Products"
+publisher = "ASTM International"
+doc_number = "ASTM D341-20(2025)"
+published = "2025"
+kind = "standard"
+engines = []
+topics = ["lube", "fluids", "modeling"]
+url = "https://store.astm.org/d0341-20r25.html"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+notes = "The standard defining the Walther-type relation log log Z = A - B log T used for oil viscosity against temperature. Seen only as a catalogue entry; the equations are taken from the open restatement technicaltoolboxes-astm-d341-knowledge-base."

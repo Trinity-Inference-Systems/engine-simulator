@@ -1,0 +1,16 @@
+id = "swri-2021-engine-efficiency-technology-study"
+title = "Engine Efficiency Technology Study, Final Report"
+publisher = "Southwest Research Institute"
+authors = ["Thomas E. Reinhart"]
+doc_number = "SwRI Project No. 03.26457"
+published = "2021-11-30"
+kind = "report"
+engines = ["cummins-b67"]
+topics = ["modeling", "performance", "energy-balance", "air-system", "combustion"]
+url = "https://downloads.regulations.gov/EPA-HQ-OAR-2022-0829-0230/attachment_17.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The B6.7 engine was evaluated with the 2019 baseline configuration and with 8 additional technology options."
+variants = ["Cummins B6.7 2019 medium-duty truck baseline (GT-Power model calibrated against test data)"]
+notes = "Prepared for Argonne National Laboratory and filed in EPA docket EPA-HQ-OAR-2022-0829. GT-Power models of four engines (Cummins B6.7, Detroit DD15, GM Duramax 3.0, Ford 7.3 gasoline) calibrated against SwRI or OEM test data; BSFC maps over speed and load for the baseline and technology options (cylinder deactivation, friction reduction, Miller, EGR pump). Model parameters are described; the measured calibration data are not published as tables."

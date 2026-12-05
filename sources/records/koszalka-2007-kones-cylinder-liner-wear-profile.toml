@@ -1,0 +1,17 @@
+id = "koszalka-2007-kones-cylinder-liner-wear-profile"
+title = "Wear profile of the cylinder liner in a motor truck diesel engine"
+publisher = "Journal of KONES Powertrain and Transport"
+authors = ["Grzegorz Koszałka", "Andrzej Niewczas"]
+published = "2007"
+kind = "paper"
+engines = []
+topics = ["wear-limits", "degradation"]
+url = "https://bibliotekanauki.pl/articles/244295.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "It was stated that increments of diameter during the first period of operation are several times higher than during the later periods, when the wear intensity is constant."
+pages = 8
+blob = "sha256:da1f2d3654347562e448a795f4a3036549aa9a5d575c12b1d4760b881c32ec62"
+blob_ext = "pdf"
+notes = "Vol. 14, No. 4. Same 6.8 L truck engine population as the 2011 durability paper; liner bore measured every 50,000 km; wear intensity at the top-ring TDC position in um per 10,000 km during and after run-in."

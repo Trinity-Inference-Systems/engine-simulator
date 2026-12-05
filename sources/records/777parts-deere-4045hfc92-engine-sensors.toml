@@ -1,0 +1,15 @@
+id = "777parts-deere-4045hfc92-engine-sensors"
+title = "John Deere 4045HFC92 — ENGINE, POWERTECH: 6761 Engine Sensors (parts catalogue page)"
+publisher = "777parts.net"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors"]
+url = "https://777parts.net/johndeere/4045HFC92+-+ENGINE%2C+POWERTECH/s1920449.html"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+blob = "sha256:61b670f7bda689afa26c19536b8b8eae2cf3149cdb5ab0877e010653be41055f"
+blob_ext = "md"
+evidence = "PowerTech PWX 4.5L 4045HFC92 Diesel OEM Industrial OEM Engine (IT4)"
+variants = ["PowerTech PWX 4.5L 4045HFC92 (Interim Tier 4), option group 6761 Engine Sensors"]
+notes = "Third-party copy of the Deere parts catalogue page, stored as page text. Part numbers are shown masked (prefix and last two digits only): temperature sensors RE***36 and RE***35, coolant temperature RE***37, manifold air pressure RE***39, speed sensor RE***34, engine oil pressure sensor RE***98, pressure sensor RE***03, timing wheel R5***71. None of the sensor numbers ends like those of the Tier 3 4045HF285 (RE***16, RE***22, RE***07, RE***44); the timing wheel ends alike. A lead for cross-referencing only."

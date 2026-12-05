@@ -1,0 +1,15 @@
+id = "fortpro-f238810-coolant-temperature-sensor-23514708"
+title = "Fortpro Coolant Temperature Sensor Replacement for Detroit Diesel 23514708 | F238810"
+publisher = "Fortpro USA"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://www.fortprousa.com/products/fortpro-coolant-temperature-sensor-replacement-for-detroit-diesel-23514708-f238810"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "**Detroit Diesel**: 23514708, 23515251"
+blob = "sha256:5a3dfbf61e771991a0bf1ff4f2cb6d100c79d30dad40a6ec41f5c3bde7f9065d"
+blob_ext = "md"
+variants = ["Replacement for Detroit Diesel coolant temperature sensors 23514708 and 23515251"]
+notes = "Aftermarket seller's listing. Cross-references one replacement part to both coolant temperature sensor numbers of the certification data and prints 'Resistance: 1.25 K ohms' without the temperature it holds at. No maker of the original sensor is named. Used to cross-reference part numbers only."

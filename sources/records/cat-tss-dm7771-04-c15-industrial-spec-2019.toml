@@ -1,0 +1,16 @@
+id = "cat-tss-dm7771-04-c15-industrial-spec-2019"
+title = "Cat C15 Industrial Diesel Engine specifications with Technical Spec Sheet DM7771-04 (C15 ACERT 433 bkW @ 2100 rpm)"
+publisher = "Caterpillar Inc."
+doc_number = "SS-8903178 / TSS-DM7771-04"
+published = "2019"
+kind = "spec-sheet"
+engines = ["cat-c15"]
+topics = ["performance", "geometry"]
+url = "https://emc.cat.com/pubdirect.ashx?media_string_id=SS-8903178-18396631-023.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The Cat® C15 Industrial Diesel Engine is offered in ratings ranging from 328-444 bkW (440-595 bhp) @ 1800-2100 rpm."
+pages = 5
+variants = ["C15 ACERT industrial, Tier 3 / Stage IIIA equivalent, MEUI, ADEM A4, IND-D 433 bkW @ 2100 rpm"]
+notes = "Full-load power and torque by speed 1100-2100 rpm for one rating. Inconsistency: technical spec sheet lists displacement 14.6 L while the cover lists 15.2 L and 137 x 171 mm. No fuel consumption, heat rejection or flows in this sheet."

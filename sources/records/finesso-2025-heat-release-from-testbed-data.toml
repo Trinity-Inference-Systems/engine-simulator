@@ -1,0 +1,18 @@
+id = "finesso-2025-heat-release-from-testbed-data"
+title = "Estimation of Heat Release and In-Cylinder Pressure in Diesel Engines from Basic Testbed Data"
+publisher = "Energies (MDPI)"
+authors = ["Roberto Finesso", "Francesco Guidotti", "Stefano d'Ambrosio"]
+published = "2025-11"
+kind = "paper"
+engines = []
+topics = ["modeling", "combustion", "validation-data"]
+url = "https://www.mdpi.com/1996-1073/18/22/5912"
+doi = "10.3390/en18225912"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This paper introduces a novel methodology to estimate the in-cylinder pressure trace from commonly acquired testbed data for a 3 L diesel engine."
+blob = "sha256:fda5715586853cb1b3448053dca2a084eebc8ce2037974a162e70dfc75dd7d7c"
+blob_ext = "html"
+variants = ["3 L four-cylinder light-duty diesel with HP cooled EGR (Politecnico di Torino test rig; not a registry engine); an 11 L engine for the exhaust-temperature correlation"]
+notes = "Energies 18(22) 5912. Accumulated-fuel-mass heat release model, single-zone pressure, published engine-specific PMEP correlation (Eq. 15), Chen-Flynn-type FMEP = -0.2679 + 6.177e-4 n - 5.164e-8 n^2 + 0.00584 PFP (Eq. 16), exhaust manifold temperature correlation T_exh = 1.6205 T_EVO^0.7501 n^0.1207 (Eq. 18). 123-point map plus EGR, SOI and rail-pressure sweeps; data not published."

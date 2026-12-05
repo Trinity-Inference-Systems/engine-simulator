@@ -1,0 +1,15 @@
+id = "deere-shop-re531075-turbocharger"
+title = "RE531075: Turbocharger"
+publisher = "Deere & Company"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://shop.deere.com/us/product/RE531075%3A-Turbocharger/p/RE531075"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Part Number: RE531075"
+blob = "sha256:89071dd5a9c7d70eaa0126e3380a60c76d6fdc94083b997adcdaf97f1b37fb87"
+blob_ext = "md"
+variants = ["Turbocharger part RE531075, one of the part numbers certified for the 4045HF285 in the EPA archive"]
+notes = "Deere online parts store product page, stored as page text. States one substitute part, RE548751. Weight and box dimensions; no make, model or wastegate statement. The compatible-equipment list on the page is short and does not name the 4045HF285; the link to that engine is the EPA certification parts list."

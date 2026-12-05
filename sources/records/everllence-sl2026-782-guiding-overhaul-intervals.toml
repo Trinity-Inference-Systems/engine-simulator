@@ -1,0 +1,15 @@
+id = "everllence-sl2026-782-guiding-overhaul-intervals"
+title = "Service Letter SL2026-782/SRJ: Guiding overhaul intervals, updated tables"
+publisher = "Everllence"
+doc_number = "SL2026-782/SRJ"
+published = "2026-04"
+kind = "service-bulletin"
+engines = ["manbw-2stroke"]
+topics = ["maintenance", "reliability", "wear-limits", "degradation", "fluids"]
+url = "https://www.everllence.com/docs/default-source/service-letters/sl2026-782.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Guiding overhaul intervals and expected service life of components on two-stroke engines."
+variants = ["ME/ME-C (diesel and HFO), ME-B, ME-C methane (GA, GI), ethane (GIE), methanol (LGIM) and LPG (LGIP) engines; EGR/HPSCR/LPSCR equipment; intervals by bore size and fuel sulphur class (HSFO, VLSFO, ULSFO)"]
+notes = "Replaces SL2023-744. Per engine family, overhaul interval and expected service life (hours) for cylinder liner, piston rings, piston crown, piston skirt, stuffing box, exhaust valve spindle and bottom piece, non-return valve in liner, fuel valve and fuel booster parts, cylinder lubricator and accumulator, plus EGR/SCR components (valves, sensors, blowers), with remarks. States the effect of sulphur, biofuel, WHR/EGB/EGR/SCR and slow steaming on wear. Everllence is the renamed MAN Energy Solutions."

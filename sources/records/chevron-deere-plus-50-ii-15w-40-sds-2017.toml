@@ -1,0 +1,17 @@
+id = "chevron-deere-plus-50-ii-15w-40-sds-2017"
+title = "Safety Data Sheet: John Deere Plus-50 II Premium Engine Oil SAE 15W-40"
+publisher = "Chevron Products Company"
+doc_number = "SDS 43914"
+published = "2017-04-24"
+kind = "datasheet"
+engines = ["deere-4045"]
+topics = ["lube", "fluids"]
+url = "https://archpdfs.lps.org/Chemicals/Motor_oil_Plus_50_II_John_Deere.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "John Deere Plus-50 II Premium Engine Oil SAE 15W-40"
+pages = 9
+blob = "sha256:0c5d4291a01c3ae561de0d642b4b95547c89650ca1d5a19dc76ee658c71e5878"
+blob_ext = "pdf"
+notes = "Safety data sheet of the blender (Chevron) for the Deere-branded oil the 4045 operator's manual recommends, product number 257007, hosted by a school district's chemical inventory. Section 9: specific gravity 0.8750-0.90, density 0.8795 kg/l at 15 degC (typical), viscosity 15.40 mm2/s at 100 degC (minimum). No TBN."

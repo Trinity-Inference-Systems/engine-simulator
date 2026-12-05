@@ -1,0 +1,16 @@
+id = "krishnan-2014-chalmers-friction-strip-test"
+title = "Simulation of an Engine Friction Strip Test"
+publisher = "Chalmers University of Technology"
+authors = ["Akhil Krishnan"]
+doc_number = "Master's Thesis 2014:39"
+published = "2014"
+kind = "thesis"
+engines = []
+topics = ["modeling", "lube", "wear-limits"]
+url = "https://odr.chalmers.se/server/api/core/bitstreams/c3d9b223-e796-4110-8c26-78d9104cfa1e/content"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The model was validated against various other simulation approaches and against strip tests of the Volvo MD13 Euro 4 DST Engine."
+variants = ["Volvo MD13 Euro 4 (not a registry engine)"]
+notes = "GT-Suite cranktrain friction model (rings, skirts, rod and main journal bearings, mixed lubrication, oil thermal and shear-thinning models) compared with strip tests; abstract states FMEP is 7-15% of indicated power for large truck diesels."

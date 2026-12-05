@@ -1,0 +1,16 @@
+id = "deere-cf-wear-metals-contaminants-reference-guidelines-2012"
+title = "John Deere Construction and Forestry Reference Guidelines For Wear Metals, Contaminants, Lubricants, Coolant and Fuel, Version 24 July 2012"
+publisher = "Deere & Company"
+published = "2012-07"
+kind = "training-material"
+engines = []
+topics = ["lube", "fluids", "cooling", "maintenance", "diagnostics", "wear-limits"]
+url = "https://www.scribd.com/document/947981029"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "ALS lab has complete and detailed guidelines by component and model that sometimes may trigger alarms at different levels than indicated on tables within this document."
+pages = 1
+blob = "sha256:4877ef3fd16d63f391072ff9cc42355019fa8a5dfe420fac01e4ff1e073022fe"
+blob_ext = "md"
+notes = "The stored file is the text of the upload's reader page as a browser renders it without an account, saved as one Markdown file (one page): the first four pages of the 17-page document, table cells in reading order, a few characters dropped by the page (for example '1.-2%' where the 2010 version prints '1.6-2%'). It holds the 'Medium and Large Engines' (500 h readings) and 'Small Deere Engines' (250 h readings) tables of wear metals, fuel, water and soot, and the table of estimated engine oil viscosity at 100 degC against hours (new, 50, 125, 250, 350, 500, 550 h) with the remark that the oil reaches its lowest viscosity at 125 h. The later pages (TBN with 15 ppm fuel, oxidation, nitration, coolant bands) are not in the stored text; values quoted from them elsewhere in the project were read from another script-rendered upload (academia.edu/18450279, 'Quick Reference Manual and Guidelines - Hitachi') and stay unverified. The 4045 is not named: whether it counts as a small or a medium engine is not stated. Marked for training purposes; a Construction and Forestry dealer document. The dealer document server that the Deere parts-marketing index links to answers only to dealers."

@@ -1,0 +1,15 @@
+id = "movinout-ddec-iii-iv-temperature-sensor-mismatch-2018"
+title = "Going from a DDEC III to DDEC IV ECM? Do Yourself A Favor And Verify Your Temperature Sensor Readings"
+publisher = "Movin' Out"
+authors = ["Fernando DeMoura"]
+published = "2018-02"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors", "ecu", "degradation"]
+url = "https://www.movinout.com/magazine/article/going-from-a-ddec-iii-to-ddec-iv-ecm-do-yourself-a-favor-and-verify-your-temperature-sensor-readings-1155.php"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A correction factor for each sensor is programmed into the DDEC to correct for the different sensor generations."
+variants = ["Series 60 12.7 L GK60 (DDEC III sensors) with replacement DDEC IV ECM"]
+notes = "Repair-shop article: an uncorrected sensor-generation mismatch makes a DDEC IV read 200 F where the DDEC III read 224 F for the same coolant sensor signal. Unverified; useful as a realistic sensor-calibration fault scenario."

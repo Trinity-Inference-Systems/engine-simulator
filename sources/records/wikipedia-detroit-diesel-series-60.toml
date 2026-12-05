@@ -1,0 +1,13 @@
+id = "wikipedia-detroit-diesel-series-60"
+title = "Detroit Diesel Series 60"
+publisher = "Wikipedia"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["population", "reliability", "ecu"]
+url = "https://en.wikipedia.org/wiki/Detroit_Diesel_Series_60"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Detroit Diesel prescribed overhaul intervals of 500,000 miles (800,000 km), then raised that to 750,000 miles (1,210,000 km) after more experience was gained with the new engine."
+variants = ["All Series 60, 1987-2011"]
+notes = "Secondary source. History by displacement and DDEC generation; overhaul interval statement; one million engines by 2008. Some DDEC generation dates conflict with DDC bulletin 04 TS-43Rev4."

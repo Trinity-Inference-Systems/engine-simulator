@@ -1,0 +1,16 @@
+id = "cat-sebu7695-06-omm-c11-c13-c15-onhighway-2005"
+title = "Operation and Maintenance Manual C11, C13, and C15 On-highway Engines"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU7695-06"
+published = "2005-10"
+kind = "operators-manual"
+engines = ["cat-c15"]
+topics = ["maintenance", "fluids", "sensors", "geometry"]
+url = "https://ec.cranesville.com/pdf.files/operations/EngineManuals/C13ServiceManual.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "PM Level 3 - Every 483 000 km (300 000 miles) or 190 000 L"
+pages = 277
+variants = ["C15 ACERT on-highway BXS, MXS (2004-2006, 15.2 L, 137.2 x 171.5 mm, MEUI)", "siblings C11 KCA, C13 KCB/JAM"]
+notes = "Full OMM hosted by a crane company. Maintenance interval schedule PM1-PM4 by km, litres of fuel, hours and calendar time; fluid recommendations (ECF-1, EC-1/ELC), refill capacities, engine specifications table. No overhaul life figure; states fuel consumption determines overhaul interval."

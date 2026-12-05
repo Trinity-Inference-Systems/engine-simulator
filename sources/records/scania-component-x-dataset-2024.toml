@@ -1,0 +1,17 @@
+id = "scania-component-x-dataset-2024"
+title = "SCANIA Component X Dataset: A Real-World Multivariate Time Series Dataset for Predictive Maintenance (version 3)"
+publisher = "Scania CV AB / Stockholm University (Swedish National Data Service)"
+authors = ["Tony Lindgren", "Olof Steinert", "Oskar Andersson Reyna", "Zahra Kharazian", "Sindri Magnússon"]
+published = "2025-04-09"
+kind = "dataset"
+engines = []
+topics = ["reliability", "degradation", "validation-data", "duty-cycle"]
+url = "https://researchdata.se/en/catalogue/dataset/2024-34"
+doi = "10.5878/bnh5-ka77"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This data is a real-world, multivariate time series dataset collected from an anonymized engine component (called Component X) of a fleet of trucks from SCANIA, Sweden."
+license = "CC BY 4.0"
+variants = ["Anonymised engine component across a Scania truck fleet; engine types anonymised as categorical specification features"]
+notes = "11 files, 1.54 GiB: train/validation/test operational readouts (histograms and counters), time-to-event repair labels, specifications; documentation PDFs. Data files not downloaded in this pass. Earlier versions: doi 10.58141/1w9m-yz81 (v1), 10.5878/jvb5-d390 (v2)."

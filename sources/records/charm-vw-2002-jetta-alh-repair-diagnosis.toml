@@ -1,0 +1,13 @@
+id = "charm-vw-2002-jetta-alh-repair-diagnosis"
+title = "2002 Volkswagen Jetta GL Sedan (9M2) L4-1.9L DSL Turbo (ALH) Service Manual: Repair and Diagnosis"
+publisher = "Volkswagen of America, Inc. (factory content as republished in a dealer-information database)"
+kind = "service-manual"
+engines = ["vw-tdi19"]
+topics = ["sensors", "wiring", "ecu", "dtc", "diagnostics", "datalink", "maintenance", "fluids", "geometry", "wear-limits"]
+url = "https://lemon-manuals.la/Volkswagen/2002/Jetta%20GL%20Sedan%20%289M2%29%20L4-1.9L%20DSL%20Turbo%20%28ALH%29/Repair%20and%20Diagnosis/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Scale A shows resistance values for temperature range 0 to 50 degree C and scale B the values for temperature range 50 to 100 degree C."
+variants = ["ALH 1.9 TDI with diesel direct injection control module J248 (121-pin; GST procedures also cover earlier 80-pin modules), US 1999-2003 A4 platform (Golf, Jetta, New Beetle)"]
+notes = "Evidence is from Sensors and Switches > Coolant Temperature Sensor (For Computer) > Testing and Inspection > With Manufacturer's Scan Tool: G62 resistance chart (30 degC 1500-2000 ohm, 80 degC 275-375 ohm), measured-value block 7, test-box sockets 104/112 of the 121-pin J248. Tree contains sensor tests (air flow meter, coolant and fuel temperature, engine speed, manifold pressure, throttle/accelerator position, vehicle speed), DTC descriptions P0010-P1866 with VAG 5-digit equivalents and P-code charts, wiring diagrams and connector views, maintenance intervals, TSBs, and engine mechanical specification pages (crankshaft and connecting rod specifications, main bearing clearance standard and limit, piston dimensions and clearances, ring gap and groove clearances, cylinder bore diameter, head bolt torque and sequence, oil pump specifications). Specification pages were listed, not opened. The same site lists sibling ALH trees for Golf and New Beetle and for model year 2004. Mirror of a commercial database (CHARM DVD set); copyright Volkswagen Group of America."

@@ -1,0 +1,12 @@
+id = "liu-vehsys-software-index"
+title = "Software packages from Vehicular Systems"
+publisher = "Linköping University, Vehicular Systems"
+kind = "web-page"
+engines = []
+topics = ["modeling", "diagnostics"]
+url = "https://vehsys.gitlab-pages.liu.se/www/software/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The list below contains models related to Modeling and Control of Engines and Powertrains that have been developed at Vehicular Systems and are freely available."
+notes = "Index of free LiU packages: Fault Diagnosis Toolbox (Python/Matlab), TCSI Engine Simulation Testbed (SI engine), LiU Diesel (EGR/VGT), LiU Diesel 2, CHEPP (on request), Modelica-MVEMLib, psPack, LiU-D-El, LiU-D-El+Benchmark, LiU CPgui, TruckBenchmarkModel (HD truck with EGR/VGT diesel), ECCV platform."

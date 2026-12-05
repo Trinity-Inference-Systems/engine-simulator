@@ -1,0 +1,15 @@
+id = "deere-ctm120119-4045-ft4-2015"
+title = "4045 PowerTech OEM Diesel Engines (Final Tier 4/Stage IV platform)"
+publisher = "John Deere Power Systems"
+doc_number = "CTM120119"
+published = "2015-10-22"
+kind = "service-manual"
+engines = ["deere-4045"]
+topics = ["geometry", "fuel-system", "air-system", "aftertreatment", "ecu", "sensors", "wiring", "dtc", "diagnostics", "maintenance"]
+url = "http://partslookup.frontierpower.com/vendorcd/deereoemcd/Acrobat/publications/ctm/CTM120119.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This repair manual covers the 4045 PowerTech™ engines for Final Tier 4/Stage IV platform."
+variants = ["4045HF/HFC Final Tier 4/Stage IV (PowerTech PWL/PWS/PWX): HPCR, cooled EGR, VGT or series turbos, DOC/DPF and/or SCR"]
+notes = "Combined repair, theory, diagnostics and wiring manual (about 93,000 extracted lines). Opened front matter only; contents per foreword. Distributor-hosted DVD copy."

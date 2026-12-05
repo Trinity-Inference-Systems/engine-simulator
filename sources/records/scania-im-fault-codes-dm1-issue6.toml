@@ -1,0 +1,15 @@
+id = "scania-im-fault-codes-dm1-issue6"
+title = "Installation manual: Fault codes DM1, Industrial engines DC09, DC13, DC16, Marine engines DI09, DI13, DI16"
+publisher = "Scania CV AB"
+doc_number = "03:10 Issue 6.0"
+published = "2016"
+kind = "troubleshooting-manual"
+engines = ["scania-dc13"]
+topics = ["dtc", "datalink", "diagnostics"]
+url = "https://www.scania.com/content/dam/scanianoe/market/au/products-and-services/engines/electrical-system/Fault-codes-DM1_Issue-6.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Fault codes generated in the CAN network are sent via CAN message DM1. This document describes how to interpret these fault codes from the DM1 message."
+variants = ["DC09/DC13/DC16 industrial and DI09/DI13/DI16 marine engines (EMS S6/S8)"]
+notes = "FMI table (0-21) and list of SPNs the EMS reports with SAE names and descriptions. No trigger thresholds, no per-SPN FMI combinations, no setting conditions."

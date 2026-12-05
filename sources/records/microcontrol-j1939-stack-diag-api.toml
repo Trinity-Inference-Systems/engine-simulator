@@ -1,0 +1,14 @@
+id = "microcontrol-j1939-stack-diag-api"
+title = "J1939 Protocol Stack: j1939_diag.h File Reference"
+publisher = "MicroControl GmbH & Co. KG"
+kind = "web-page"
+engines = []
+topics = ["datalink", "dtc"]
+url = "https://microcontrol-germany.github.io/j1939-stack/j1939__diag_8h.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The DM11 handler clears active diagnostic trouble codes and responds with an ACK message"
+blob = "sha256:fa46e03c9246bc07d046a4c8725f6baed74821ff99286f92b84e92d32d409252"
+blob_ext = "html"
+notes = "API documentation of a commercial stack (version 4.18.00). Table of J1939-73 PGNs handled: DM1 65226, DM2 65227, DM3 65228, DM5 65230, DM11 65235, DM13 57088; DTC field ranges SPN 0-524287, FMI 0-31, OC 0-127. The stack source is not open."

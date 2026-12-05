@@ -1,0 +1,17 @@
+id = "nrel-mp-540-40554-biodiesel-blends-vehicle-emissions-2006"
+title = "Effects of Biodiesel Blends on Vehicle Emissions: Fiscal Year 2006 Annual Operating Plan Milestone 10.4"
+publisher = "National Renewable Energy Laboratory"
+authors = ["R.L. McCormick", "A. Williams", "J. Ireland", "M. Brimhall", "R.R. Hayes"]
+doc_number = "NREL/MP-540-40554"
+published = "2006-10"
+kind = "report"
+engines = ["ddc-s60", "navistar-dt466"]
+topics = ["emissions", "validation-data"]
+url = "https://www.osti.gov/servlets/purl/894987"
+landing_url = "https://www.osti.gov/biblio/894987"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "nearly half of the observations (44%) were for DDC engines in the 1991to 1997 model year range, and a large majority of these are for the Series 60 model."
+variants = ["DDC Series 60 1991-1997 (literature review)", "International DT466 4 g/bhp-h NOx (literature review, Hot FTP with DOC/DPF/EGR)"]
+notes = "Review plus chassis tests. States that the EPA biodiesel emissions database is dominated by Series 60 engines; cites SwRI 1994 and SAE 961166 Series 60 transient tests and a DT466 B20 study."

@@ -1,0 +1,16 @@
+id = "alliedsystems-80-1235-cummins-tier4-fault-codes"
+title = "Cummins Tier 4 Fault Codes"
+publisher = "Allied Systems Company"
+doc_number = "80-1235 Rev 11/10/2020"
+published = "2020-11"
+kind = "troubleshooting-manual"
+engines = ["cummins-b67", "cummins-x15"]
+topics = ["dtc", "datalink"]
+url = "https://www.alliedsystems.com/pdf/Wagner/Forms/80/80-1235.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Engine Control Module Critical Internal Failure-Bad intelligent device or component"
+pages = 30
+variants = ["QSB6.7 Tier 4 (CM2350 era) industrial", "QSX15 Tier 4 industrial (sibling of ISX15/X15, not the on-highway engine)"]
+notes = "Equipment manufacturer (Wagner loaders) fault code list: Cummins fault code, J1939 SPN/FMI, lamp, SPN description, Cummins description, applicability columns for QSB6.7, QSL9, QSX15, QSB4.5, QSF3.8, QSG12. No trigger conditions."

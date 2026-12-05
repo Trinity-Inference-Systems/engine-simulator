@@ -1,0 +1,16 @@
+id = "bosch-motorsport-pss-10-datasheet"
+title = "Pressure Sensor Fluid PSS-10"
+publisher = "Bosch Engineering GmbH"
+kind = "datasheet"
+engines = []
+topics = ["sensors"]
+url = "https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_69547659_Pressure_Sensor_Fluid_PSS-10.pdf"
+landing_url = "https://www.bosch-motorsport.com/products/sensors/fluid-pressure/pressure-sensor-fluid-pss-10/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The sensor uses stainless steel measuring cells with piezo-resistive measuring bridges"
+blob = "sha256:044c1e086c59a9bd72df2b1556ac87a8fa1082f9e03291e90d900c90923fa1cf"
+blob_ext = "pdf"
+pages = 2
+notes = "Generic automotive 3-wire absolute pressure sensor, 1 to 11 bar; not a Deere part. Supply 4.75 to 5.25 V, full-scale output 10 to 90 % of supply, ratiometric; response time T10/90 1.5 ms; tolerance ±1 % of full scale."

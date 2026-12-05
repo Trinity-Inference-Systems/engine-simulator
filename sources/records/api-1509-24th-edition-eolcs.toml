@@ -1,0 +1,16 @@
+id = "api-1509-24th-edition-eolcs"
+title = "Engine Oil Licensing and Certification System, API 1509, Twenty-fourth Edition"
+publisher = "American Petroleum Institute"
+doc_number = "API 1509"
+kind = "standard"
+engines = []
+topics = ["lube", "fluids", "degradation"]
+url = "https://www.api.org/-/media/Files/Certification/Engine-Oil-Diesel/Publications/API%201509%20-%2024th%20Edition.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Kinematic Viscosity after shearing, mm2/s at 100°C, min"
+pages = 268
+blob = "sha256:5417c4311aa2a2e31fac912bcbe574a166a051d4bb699c89a63005629ebfecae"
+blob_ext = "pdf"
+notes = "Open copy of the licensing standard on the publisher's site. Annex tables of the diesel categories: CH-4 (file p.191-192) and CI-4 (p.195-196) engine and bench limits, among them Mack T-8E relative viscosity 2.1 at 4.8 % soot and viscosity increase 11.5 mm2/s at 3.8 % soot, 15W-40 viscosity after 30 shear cycles at least 12.5 mm2/s, Mack T-11 soot at least 6.00 % at a 12.0 mm2/s increase; CK-4 T-11 limits (p.201); CI-4 PLUS annex J (p.213): stay in grade after 90 shear passes. Pass limits of accelerated tests, not field rates."

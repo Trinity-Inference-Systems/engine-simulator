@@ -1,0 +1,16 @@
+id = "cummins-5410810-motorhome-qrg-x15-isx15-isx"
+title = "Motorhome Maintenance and Operation X15, ISX15, and ISX Engines (550-605 hp) Quick Reference Guide"
+publisher = "Cummins Inc."
+doc_number = "5410810"
+published = "2022-03"
+kind = "operators-manual"
+engines = ["cummins-x15"]
+topics = ["maintenance", "fluids", "lube", "cooling"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0043185.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The ISX15 and X15 compression brake can produce up to 600 braking horsepower."
+pages = 2
+variants = ["ISX built 1998-2006 (sibling)", "ISX15 built 2007-2009", "ISX15 built 2010-2016", "X15 built 2017-2020", "X15 built 2021+"]
+notes = "Maintenance intervals for five build-year generations side by side (oil, fuel filters, coolant, breather, valve lash 500,000 mi, DPF, DEF filter), filter part numbers per generation, oil 15W-40/10W-30 CK-4 to CES 20086, coolant CES14603/14439. Useful for the generation timeline."

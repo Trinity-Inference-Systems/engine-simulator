@@ -1,0 +1,14 @@
+id = "rosstech-tdi-vcds-info-2013"
+title = "TDI VCDS Info"
+publisher = "Ross-Tech, LLC"
+published = "2013-04-11"
+kind = "web-page"
+engines = ["vw-tdi19"]
+topics = ["diagnostics", "datalink", "air-system", "turbocharger", "fuel-system", "ecu"]
+url = "https://www.ross-tech.com/vag-com/cars/tdi.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Note: The following advanced operations are intended for a stock 90-hp A4 TDI (ALH engine)."
+variants = ["ALH 66 kW (90 hp), distributor-pump TDI, A4 platform"]
+notes = "Diagnostic-tool vendor page. Measuring-block groups for MAF (group 003) and boost (group 011) with expected values, injection-timing check (group 000), adaptation channels behind login 12233 (idle quantity, idle speed, EGR, start quantity). States the procedures do not apply to PD engines. Third-party, not OEM."

@@ -1,0 +1,432 @@
+[[fact]]
+key = "lube.oil_pump"
+variant = "ddc-s60-12.7-ddec4"
+value = "gear-type pump"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "A gear-type pump draws oil from the oil pan through a screen and delivers it to the oil filters."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "lube.oil_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 345
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Lubrication System Rated 345 (50) 345 (50)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, rated speed"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 345
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Lubrication System Rated 345 (50) 345 (50)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, rated speed"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 290
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Lubricating oil pressure (at idle speed) - kPa (lb/in.2) 290 (42) 255 (37)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, idle speed"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 255
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Lubricating oil pressure (at idle speed) - kPa (lb/in.2) 290 (42) 255 (37)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, idle speed"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 110
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "In gallery oil temperature, maximum - C ( F) 110 (230) 110 (230)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, in gallery"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 110
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "In gallery oil temperature, maximum - C ( F) 110 (230) 110 (230)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, in gallery"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 113
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "In pan oil temperature - C ( F) 113 (235) 113 (235)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, in pan"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 113
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "In pan oil temperature - C ( F) 113 (235) 113 (235)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, in pan"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_flow"
+variant = "ddc-s60-12.7-ddec4"
+value = 136
+unit = "L_per_min"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Oil flow - liters/minute (gallons/minute) 136 (36) 136 (36)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_flow"
+variant = "ddc-s60-12.7-ddec4"
+value = 136
+unit = "L_per_min"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Oil flow - liters/minute (gallons/minute) 136 (36) 136 (36)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 30
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "High - liters (quarts) 30 (32) 30 (32)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, oil pan, high mark"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 30
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "High - liters (quarts) 30 (32) 30 (32)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, oil pan, high mark"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 25
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Low - liters (quarts) 25 (26) 25 (26)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, oil pan, low mark"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 25
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Low - liters (quarts) 25 (26) 25 (26)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, oil pan, low mark"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 36
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Total engine oil capacity (with 2 filters) - liters (quarts) 36 (38) 36 (38)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, total, with 2 filters"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 36
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Total engine oil capacity (with 2 filters) - liters (quarts) 36 (38) 36 (38)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, total, with 2 filters"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 39
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Total engine oil capacity (with 3 filters) - liters (quarts) 39 (41) 39 (41)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, total, with 3 filters"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 39
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1680
+locator = "p. 11-12, Table 11-1 Series 60 Engine Lubrication System Parameters"
+quote = "Total engine oil capacity (with 3 filters) - liters (quarts) 39 (41) 39 (41)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, total, with 3 filters"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 41
+unit = "qt_us"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 40
+locator = "p. 0002 00-10, Equipment Data, Capacities"
+quote = "Engine Oil 41 qt (38.81 l) 41 qt (38.81 l) 41 qt (38.81 l) 41 qt (38.81 l) 41 qt (38.81 l) (Refill w/Filters)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 installation, refill with filters"
+
+[[fact]]
+key = "lube.regulator_valve.opening_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 310
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1102
+locator = "p. 3-24, section 3.3 Oil Pressure Regulator Valve"
+quote = "When conditions are such that the oil pressure at the valve exceeds 310 kPa (45 lb/in.2), the valve begins to be forced from its seat"
+confidence = "A"
+verification = "quote"
+condition = "gallery oil pressure regulator, bypasses to oil pan"
+
+[[fact]]
+key = "lube.relief_valve.opening_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 724
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1108
+locator = "p. 3-30, section 3.4 Oil Pressure Relief Valve"
+quote = "The spring-loaded valve opens when the pressure exceeds 724 kPa (105 lb/in.2) and directs the excess oil to the oil pan."
+confidence = "A"
+verification = "quote"
+condition = "pump outlet pressure relief valve (on oil pump outlet tube, 1991 and later)"
+notes = "The same section later states the valve begins to open above 689 kPa (100 lb/in.2), apparently text copied from the regulator section; 724 kPa is the value stated for this valve first."
+
+[[fact]]
+key = "lube.filter_bypass.opening_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 124
+unit = "kPa"
+pressure_ref = "differential"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1119
+locator = "p. 3-41, section 3.6 Oil Filter Adaptor"
+quote = "A bypass valve in the filter adaptor opens at approximately 124-145 kPa (18-21 lb/in.2) pressure differential"
+confidence = "A"
+verification = "quote"
+condition = "full-flow filter bypass, lower end of range (1992 and later adaptor)"
+
+[[fact]]
+key = "lube.filter_bypass.opening_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 145
+unit = "kPa"
+pressure_ref = "differential"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1119
+locator = "p. 3-41, section 3.6 Oil Filter Adaptor"
+quote = "A bypass valve in the filter adaptor opens at approximately 124-145 kPa (18-21 lb/in.2) pressure differential"
+confidence = "A"
+verification = "quote"
+condition = "full-flow filter bypass, upper end of range (1992 and later adaptor)"
+
+[[fact]]
+key = "lube.oil_viscosity"
+variant = "ddc-s60-12.7-ddec4"
+value = "SAE 15W-40"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1331
+locator = "6SE483 p. 5-13, section 5.2.1"
+quote = "when sufficient starter speed cannot be achieved with SAE 15W-40 oils, the use of 5W-XX and 10W-XX oils"
+confidence = "A"
+verification = "quote"
+condition = "normal grade implied; 5W-XX/10W-XX (HT/HS 3.7 minimum) allowed below -20 C"
+
+[[fact]]
+key = "lube.oil_hths.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.7
+unit = "cP"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1331
+locator = "6SE483 p. 5-13, section 5.2.1"
+quote = "These oils must possess a HT/HS of 3.7 minimum."
+confidence = "A"
+verification = "quote"
+condition = "5W-XX and 10W-XX oils used below -20 C"
+
+[[fact]]
+key = "lube.oil_consumption"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 0.18
+unit = "lb_per_h"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 3
+locator = "6063HV35 performance data 06N04M8144 p. 3, Lubrication System"
+quote = "Oil Consumption (mass) 0.18"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "lube.oil_consumption.per_mile.min"
+variant = "ddc-s60-1998-430hp-fleet"
+value = 0.0002
+unit = "qt_us"
+source = "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003"
+page = 19
+locator = "printed p. 12, Engine Oil Consumption and Cost"
+quote = "All four study groups consumed 0.0002–0.0003 quarts of engine oil per mile."
+confidence = "B"
+verification = "quote"
+condition = "make-up oil per mile driven, group averages of 5 trucks each over 12 months (March 2000 to February 2001), grocery distribution, 6.5-6.7 miles per gallon"
+notes = "Quarts per mile: the unit list has no per-distance volume, so the unit is the numerator. Make-up oil added between changes, from fleet records; trucks at 139,000-304,000 miles."
+
+[[fact]]
+key = "lube.oil_consumption.per_mile.max"
+variant = "ddc-s60-1998-430hp-fleet"
+value = 0.0003
+unit = "qt_us"
+source = "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003"
+page = 19
+locator = "printed p. 12, Engine Oil Consumption and Cost"
+quote = "All four study groups consumed 0.0002–0.0003 quarts of engine oil per mile."
+confidence = "B"
+verification = "quote"
+condition = "make-up oil per mile driven, group averages of 5 trucks each over 12 months (March 2000 to February 2001), grocery distribution, 6.5-6.7 miles per gallon"
+notes = "Quarts per mile: the unit list has no per-distance volume, so the unit is the numerator. The highest group (0.0003) ran on CARB diesel without a particulate filter."
+
+[[fact]]
+key = "lube.oil_kinematic_viscosity_40c"
+variant = "ddc-s60-12.7-ddec4"
+value = [95, 115]
+unit = "cSt"
+source = "ddc-7se270-lubricating-oil-fuel-filters-2007"
+page = 16
+locator = "Table 3-2 Typical Properties of Detroit Diesel Recommended Engine Oil, 15W-40 CH-4, CI-4 Plus column"
+quote = "Viscosity, Kinematic, cSt: 40°C 95 – 115 95 – 115"
+confidence = "A"
+verification = "quote"
+condition = "typical properties of SAE 15W-40 API CH-4 / CI-4 Plus four-stroke oil, new"
+notes = "The table is 'for information purposes only', not a specification."
+
+[[fact]]
+key = "lube.oil_kinematic_viscosity_100c"
+variant = "ddc-s60-12.7-ddec4"
+value = [12.5, 16.3]
+unit = "cSt"
+source = "ddc-7se270-lubricating-oil-fuel-filters-2007"
+page = 16
+locator = "Table 3-2 Typical Properties of Detroit Diesel Recommended Engine Oil, 15W-40 CH-4, CI-4 Plus column"
+quote = "Viscosity, Kinematic, cSt: 100°C 12.5 – 16.3 12.5 – 16.3"
+confidence = "A"
+verification = "quote"
+condition = "typical properties of SAE 15W-40 API CH-4 / CI-4 Plus four-stroke oil, new; the SAE J300 band of grade 40"

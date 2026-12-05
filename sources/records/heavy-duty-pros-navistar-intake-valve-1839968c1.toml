@@ -1,0 +1,15 @@
+id = "heavy-duty-pros-navistar-intake-valve-1839968c1"
+title = "Navistar Intake Valve, 1839968C1"
+publisher = "Heavy Duty Pros"
+kind = "web-page"
+engines = ["navistar-dt466"]
+topics = ["geometry"]
+url = "https://www.heavydutypros.com/navistar-intake-valve-1839968c1.aspx"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Head Diameter 1.564 ... Seat Angle 30 ... Stem Diameter 0.3121"
+blob = "sha256:b7bd2f1c36464c087beb0e94ddccb0279f20191f7eb792c41dbbc5aaa275999a"
+blob_ext = "html"
+variants = ["Replacement intake valve for Navistar 1839968C1 and 1842144C1 (DT 466 and DT 570 of 2004-2006, MaxxForce DT, 9 and 10)"]
+notes = "Seller listing of an aftermarket valve with its specification list: head diameter 1.564, length 5.826, seat angle 30, stem diameter 0.3121, tip length 0.4681 (inches, unit not printed). Low grade, but the stem diameter equals the service manual's 0.3121 in and the seat angle its 60 degree face angle measured from the stem. Listed under the seller's MaxxForce 9 and 10 category; the parts maker's catalogue interstate-mcbee-navistar-replacement-parts-catalog-2024 lists 1839968C1 for the 2004-2006 engine."

@@ -1,0 +1,15 @@
+id = "ddc-svc-man-0006-epa07-series-60-operators-manual-2009"
+title = "EPA07 Series 60 Engine Operator's Manual"
+publisher = "Detroit Diesel Corporation"
+doc_number = "DDC-SVC-MAN-0006"
+published = "2009"
+kind = "operators-manual"
+engines = ["ddc-s60"]
+topics = ["maintenance", "fluids", "lube", "cooling", "dtc"]
+url = "https://dtnacontent-dtna.prd.freightliner.com/content/dam/public/dtna-servicelit/ddc/pdfs/OperatorsManual/Series40_50_60/DDC-SVC-MAN-0006.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This guide contains instructions on the safe operation and preventive maintenance of your Detroit Diesel Series 60® engine used in vehicle, or fire fighting apparatus applications."
+variants = ["EPA07 Series 60 14.0 L, DDEC VI, DPF aftertreatment (on-highway, fire and crane)"]
+notes = "Maintenance interval tables by service application (long haul, short haul, severe; fire/crash/rescue; crane), lube oil and filter change intervals (30,000 / 20,000 / 15,000 miles; 6,000 miles or 300 h for emergency vehicles), CJ-4 oil requirement, coolant drain and inhibitor test intervals."

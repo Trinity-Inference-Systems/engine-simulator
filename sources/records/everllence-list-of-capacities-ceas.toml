@@ -1,0 +1,16 @@
+id = "everllence-list-of-capacities-ceas"
+title = "Calculation of List of Capacities (project guide section 6.01)"
+publisher = "Everllence (formerly MAN Energy Solutions)"
+doc_number = "199 04 08-6.1"
+published = "2025-06-17"
+kind = "application-guide"
+engines = ["manbw-2stroke"]
+topics = ["performance", "energy-balance", "cooling"]
+url = "https://man-es.com/applications/projectguides/2stroke/content/199040861.pdf"
+landing_url = "https://www.everllence.com/marine/products/planning-tools-and-downloads/ceas-engine-calculations"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Updated engine and capacities data is available from the CEAS application at"
+variants = ["MAN B&W two-stroke engines, generic project-guide chapter (footer: 95-30 engines dot 5 and higher); high-efficiency and conventional turbocharger versions"]
+notes = "Explains that derated capacities, available heat, exhaust gas amounts and temperatures are computed in the online CEAS tool (cooler heat, mass flows per SMCR). CEAS itself is an interactive web application; no output was generated in this pass."

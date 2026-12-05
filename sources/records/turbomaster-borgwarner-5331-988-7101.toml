@@ -1,0 +1,15 @@
+id = "turbomaster-borgwarner-5331-988-7101"
+title = "5331-988-7101 \u00b7 BorgWarner K31-3971QXAKB/24.92 turbocharger"
+publisher = "TurboMaster"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://www.turbomaster.com/en/turbo/borgwarner/5331-988-7101/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "BorgWarner K31-3971QXAKB/24.92 turbocharger"
+blob = "sha256:7baae4fdaa60c3785dd3cb222e826ef8c8e80fd33c2a1c1ffa71d6c1b9a70b51"
+blob_ext = "md"
+variants = ["BorgWarner (3K) K31 5331-988-7101, OEM number Detroit Diesel 23522188"]
+notes = "Distributor's catalogue page (official BorgWarner distributor): BorgWarner K31-3971QXAKB/24.92, part 5331-988-7101, CHRA 5331-710-0011, turbine wheel 5331-120-5000, compressor wheel 5333-123-2014, OEM number 23522188 Detroit Diesel, replaced by 172743. This is the 'Warner type' of 23522188 in the M915A3 parts manual. No map."

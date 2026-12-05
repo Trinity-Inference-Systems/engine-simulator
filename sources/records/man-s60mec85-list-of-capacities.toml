@@ -1,0 +1,15 @@
+id = "man-s60mec85-list-of-capacities"
+title = "List of Capacities for 5S60ME-C8.5-TII at NMCR (project guide section 6.03)"
+publisher = "MAN Diesel & Turbo"
+doc_number = "198 93 65-0.0"
+kind = "application-guide"
+engines = ["manbw-2stroke"]
+topics = ["energy-balance", "cooling", "lube", "air-system", "turbocharger"]
+url = "https://www.man-es.com/applications/projectguides/2stroke/content/198936500.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "List of Capacities for 5S60ME-C8.5-TII at NMCR"
+pages = 4
+variants = ["5S60ME-C8.5-TII at NMCR, seawater and central cooling, conventional and high-efficiency turbochargers (TCA66-21, A270-L, MET60-MA, A175-L37)"]
+notes = "Pump capacities, cooler heat dissipations (scavenge air, lube oil, jacket water), scavenge air and exhaust gas amounts and temperatures at NMCR, per turbocharger make and cooling layout. One chapter of the online project guide."

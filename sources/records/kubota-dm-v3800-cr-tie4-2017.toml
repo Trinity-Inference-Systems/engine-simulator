@@ -1,0 +1,15 @@
+id = "kubota-dm-v3800-cr-tie4-2017"
+title = "Diagnosis Manual Common Rail System V3800-CR-TE4, V3800-CR-TIE4, V3800-CR-TE4C, V3800-CR-TIE4C, V3800-TIE4, V3800-TIE4C (DOC only) (OEM Engine)"
+publisher = "Kubota Corporation"
+doc_number = "9Y110-02263"
+published = "2017-07"
+kind = "troubleshooting-manual"
+engines = ["kubota-v-series"]
+topics = ["fuel-system", "ecu", "sensors", "wiring", "dtc", "diagnostics"]
+url = "http://hd.buyaftermarketparts.com/all-7-urls_data/url_data_2/eng/parts/sm/ENGINE/Fork%20Lift/KUBOTA%20V3800-TIER%204%20C%20,%20RAIL%20SYSTEM%20DM.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Added the information of V3800-TIE4, V3800-TIE4C (DOC only)"
+variants = ["V3800-CR-TE4/TIE4/TE4C/TIE4C Tier 4 Final common rail", "V3800-TIE4/TIE4C (DOC only)"]
+notes = "About 16,600 extracted lines; opened front matter and revision table only. Same structure as the 07-CR diagnosis manual is expected but not verified. Hosted on a parts-reseller file server."

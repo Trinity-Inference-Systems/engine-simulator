@@ -1,0 +1,16 @@
+id = "cat-sebu7005-14-omm-3406e-c15-marine-2018"
+title = "Operation and Maintenance Manual 3406E and C15 Marine Engines"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU7005-14"
+published = "2018-09"
+kind = "operators-manual"
+engines = ["cat-c15"]
+topics = ["maintenance", "fluids", "duty-cycle"]
+url = "https://data.ntsb.gov/Docket/Document/docBLOB?ID=40468948&FileExtension=.PDF&FileName=1%20-%20IIC%20Island%20Lady%20Cat%203406E%20Operation%20and%20Maintenance%20Manual-Master.PDF"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The engine may be operated at a load factor up to 80 percent and at rated load and at rated rpm for 80 percent of the duty cycle or for 10 hours out of every 12 hours."
+pages = 117
+variants = ["3406E marine 9WR", "C15 marine RLA"]
+notes = "Filed in an NTSB accident docket. Hours-based marine maintenance schedule, major overhaul component list, marine duty ratings A-E defined by load factor and hours per year. No numeric overhaul hours."

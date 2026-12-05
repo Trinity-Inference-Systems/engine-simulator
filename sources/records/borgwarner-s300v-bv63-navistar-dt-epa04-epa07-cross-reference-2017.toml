@@ -1,0 +1,19 @@
+id = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+title = "Explore our Technologies: S300V and BV63 Turbochargers for Navistar DT Series EPA04 and EPA07 engines"
+publisher = "BorgWarner Turbo Systems"
+doc_number = "ITECS300V"
+published = "2017-10"
+kind = "parts-catalog"
+engines = ["navistar-dt466"]
+topics = ["turbocharger", "air-system"]
+url = "https://www.borgwarner.com/docs/default-source/iam/boosting-technologies/bwts_aftermarketfolder_770_897---s300v-and-bv63-turbochargers-for-navistar-dt-series-epa04-and-epa07-engines.pdf?sfvrsn=8980b63c_18"
+landing_url = "https://www.borgwarner.com/aftermarket/boosting-technologies/downloads"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "S300V and BV63 Turbochargers for Navistar DT Series EPA04 and EPA07 engines"
+blob = "sha256:325e83b0990086654f96cb7e4eaa6963fa3eb61d81d6531b2b50ef7fa22c4c59"
+blob_ext = "pdf"
+pages = 2
+variants = ["Navistar DT series EPA04 and EPA07 engines (DT 466, DT 570, HT 570, MaxxForce DT/9/10): S300V and BV63 turbochargers"]
+notes = "Two-page aftermarket folder from the turbocharger manufacturer: cross reference from International OE part numbers to BorgWarner aftermarket part numbers and turbocharger model (S300V110, S300V111, S300V118, S300V129, BV63-B2V). No compressor or turbine maps."

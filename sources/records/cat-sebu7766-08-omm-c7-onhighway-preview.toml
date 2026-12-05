@@ -1,0 +1,15 @@
+id = "cat-sebu7766-08-omm-c7-onhighway-preview"
+title = "Operation and Maintenance Manual C7 On-highway Engine (publisher preview)"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU7766-08"
+published = "2019-02"
+kind = "operators-manual"
+engines = ["cat-c7"]
+topics = ["maintenance"]
+url = "https://catpublications.com/previews/SEBU7766.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "KAL 1-UP (Engine) SAP 1-UP (Engine) WAX 1-UP (Engine) LBM 1-UP (Engine) NPH 1-UP (Engine)"
+variants = ["C7 on-highway KAL, SAP, WAX, LBM, NPH"]
+notes = "Publisher preview: only the cover text is extractable. Full manual sold by Caterpillar. Used only for the serial-prefix list."

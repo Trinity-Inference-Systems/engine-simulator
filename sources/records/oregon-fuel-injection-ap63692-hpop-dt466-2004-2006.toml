@@ -1,0 +1,15 @@
+id = "oregon-fuel-injection-ap63692-hpop-dt466-2004-2006"
+title = "HPOP 12CC 04-06 DT466 INTERNATIONAL"
+publisher = "Oregon Fuel Injection"
+kind = "web-page"
+engines = ["navistar-dt466"]
+topics = ["fuel-system"]
+url = "https://oregonfuelinjection.com/shop/heavy-duty/international-navistar-truck-ag-and-industrial/high-pressure-oil-pump-ih-12cc-04-06-dt466-dt570-ht570/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "12cc Re-manufactured High Pressure Oil Pump AP63692, includes AP63512 Injection Pressure Regulator (IPR) Valve and Fuel Supply Pump. Fits 2004, 2005, 2006 DT466 ESN 2,000,001 to 2,999,999"
+blob = "sha256:2b6934c7c5a8a5d2fb589cea2675579f5e33331d69ca9bc13ac646b4e28e2d69"
+blob_ext = "html"
+variants = ["DT 466, DT 570 and HT 570 2004-2006, engine serial numbers 2,000,001 to 2,999,999: remanufactured high-pressure oil pump Alliant Power AP63692"]
+notes = "Seller listing of a fuel-injection shop for a remanufacturer's pump (Alliant Power AP63692). Prints the pump size as 12cc and cross-references OEM part numbers 1883888C93, 1842424C2, 1871291C4, 1842423C97, 1871292C96, 1842614C91, 5011334R92. Low-grade evidence: a lead and a part-number cross reference, not a maker's datasheet; the listing does not say per revolution, and gives no drive ratio or efficiency."

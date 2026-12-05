@@ -1,0 +1,399 @@
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 28
+unit = "L"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Lube system capacity (including filter) 28 L (30 qts US)"
+confidence = "A"
+verification = "quote"
+condition = "including filter"
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 34
+unit = "L"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "(overhaul only, with 34 L (36 qts US)"
+confidence = "A"
+verification = "quote"
+condition = "overhaul only, with filter"
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 28
+unit = "L"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Lube system capacity (including filter) 28 L (30 qts US)"
+confidence = "A"
+verification = "quote"
+condition = "including filter"
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 34
+unit = "L"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Lube system capacity (overhaul only, with filter) 34 L (36 qts US)"
+confidence = "A"
+verification = "quote"
+condition = "overhaul only, with filter"
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 138
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Minimum oil pressure/voltage 138 kPa (20 psi) / 0.9 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, engine cranking"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 205
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, low idle, no load, stabilized operating temperature"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 480
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at high idle, no load, stabilized operating temperature Air cleaner restriction, maximum 3.1 kPa (12.5 in H2O) Injection Control Pressure/voltage 15 ± 2 MPa (2175 ± 300 psi) / 2.5 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 480 kPa (70 psi) / 4.1 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, high idle, no load, stabilized operating temperature"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "lube.oil_temp.max"
+variant = "navistar-dt466-epa04"
+value = 118
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Lube oil temperature (oil gallery), maximum 118 °C (245 °F)"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, oil gallery, stabilized operating temperature"
+notes = "Printed 118 °C on every rating page except 12NPR, which prints 1187 °C (245 °F), a misprint."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 138
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Minimum oil pressure/voltage 138 kPa (20 psi) / 0.9 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, engine cranking"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 205
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, low idle, no load, stabilized operating temperature"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 480
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at high idle, no load, stabilized operating temperature Air cleaner restriction, maximum 3.1 kPa (12.5 in H2O) Injection Control Pressure/voltage 15 ± 2 MPa (2175 ± 300 psi) / 2.5 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 480 kPa (70 psi) / 4.1 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, high idle, no load, stabilized operating temperature"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "lube.oil_temp.max"
+variant = "navistar-dt466-epa04-245hp"
+value = 118
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Lube oil temperature (oil gallery), maximum 118 °C (245 °F)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, oil gallery, stabilized operating temperature"
+notes = "Printed 118 °C on every rating page except 12NPR, which prints 1187 °C (245 °F), a misprint."
+
+[[fact]]
+key = "lube.oil_specification"
+variant = "navistar-dt466-epa04"
+value = "API category CI-4, CI-4 PLUS"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Oil quality API category CI-4, CI-4 PLUS"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings"
+
+[[fact]]
+key = "lube.oil_viscosity"
+variant = "navistar-dt466-epa04"
+value = "15W-40 preferred above -6 °C (20 °F); 10W-30 preferred between -6 and -17 °C; 5W-40 synthetic or 0W-30 synthetic below -17 °C"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Oil viscosity recommendations 15W-40 preferred above -6 °C (20 °F) 10W-30 preferred between -6 and -17 °C (20 and 0 °F) 5W-40 synthetic or 0W-30 synthetic below -17 °C (0 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings"
+derived = true
+derivation = "Joined from the three rows of the viscosity recommendation; values as printed."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 34
+unit = "L"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 64 Oil Fill Specifications"
+quote = "Dry engine (after rebuild and new filter) 34 L (36 quarts US)"
+confidence = "A"
+verification = "quote"
+condition = "overhaul only, with filter"
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 28
+unit = "L"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 64 Oil Fill Specifications"
+quote = "Wet engine (after oil drain and filter change) 28 L (30 quarts US)"
+confidence = "A"
+verification = "quote"
+condition = "including filter"
+
+[[fact]]
+key = "lube.oil_cooler.plates"
+variant = "navistar-dt466-epa04"
+value = 23
+unit = "count"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 72 Oil System Module and Secondary Filter Specifications"
+quote = "Cooler heat exchanger, DT 466 23 plates"
+confidence = "A"
+verification = "quote"
+notes = "Engines with front drive axle use 33 plates."
+
+[[fact]]
+key = "lube.pressure_regulator.opening_pressure"
+variant = "navistar-dt466-epa04"
+value = 380
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 72 Oil System Module and Secondary Filter Specifications"
+quote = "Oil pressure regulating valve, opening pressure 380 kPa (55 psi) @ 38° C (100° F)"
+confidence = "A"
+verification = "quote"
+condition = "oil pressure regulating valve opening"
+canonical = true
+notes = "Table 72 prints 380 kPa (55 psi) @ 38 °C (100 °F); the engine systems text of EGES-270-1 (p. 39) prints 379 kPa (55 psi). Both are 55 psi; the specification table is taken as canonical."
+
+[[fact]]
+key = "lube.filter_bypass.opening_pressure"
+variant = "navistar-dt466-epa04"
+value = 345
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 72 Oil System Module and Secondary Filter Specifications"
+quote = "Oil filter bypass valve, opening pressure 345 kPa (50 psi)"
+confidence = "A"
+verification = "quote"
+condition = "oil filter bypass valve opening"
+
+[[fact]]
+key = "lube.thermal_valve.opening_temp"
+variant = "navistar-dt466-epa04"
+value = 111
+unit = "degC"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 72 Oil System Module and Secondary Filter Specifications"
+quote = "Oil thermal valve, opening temperature 111° C (232° F)"
+confidence = "A"
+verification = "quote"
+condition = "oil cooler thermal (temperature control) valve"
+
+[[fact]]
+key = "lube.filter_bypass.opening_pressure"
+variant = "navistar-dt466-epa04"
+value = 345
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 43
+locator = "p. 39, Engine Systems, Engine Lubrication System"
+quote = "Oil bypass occurs within the module when differential filter pressure reaches 345 kPa (50 psi)"
+confidence = "A"
+verification = "quote"
+condition = "oil filter bypass valve opening"
+
+[[fact]]
+key = "lube.pressure_regulator.opening_pressure"
+variant = "navistar-dt466-epa04"
+value = 379
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 43
+locator = "p. 39, Engine Systems, Engine Lubrication System"
+quote = "The pressure regulator valve opens at 379 kPa (55 psi)"
+confidence = "A"
+verification = "quote"
+condition = "oil pressure regulating valve opening"
+canonical = false
+notes = "EGES-265-2 Table 72 prints 380 kPa (55 psi) at 38 °C, taken as canonical."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 103
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "low idle, operating temperature, SAE 10W-30 oil"
+notes = "Printed \"Low idle: 103 kPa (15 psi), minimum\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 276
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "high idle, operating temperature, SAE 10W-30 oil"
+notes = "Printed \"High idle: 276–689 kPa (40–100 psi)\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "lube.oil_pressure.max"
+variant = "navistar-dt466-epa04"
+value = 689
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "high idle, operating temperature, SAE 10W-30 oil"
+notes = "Printed \"High idle: 276–689 kPa (40–100 psi)\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 26.4
+unit = "L"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "crankcase, without oil filter"
+notes = "Printed 26.4 liters (27 quarts US). Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 28.4
+unit = "L"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "crankcase, with standard oil filter part number 1841606C1"
+notes = "Printed 28.4 liters (30 quarts US); EGES-265-2 and EGES-270-1 print 28 L (30 qts US) including filter. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "navistar-dt466-epa04"
+value = 27.4
+unit = "L"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "crankcase, with front drive/steering axle oil filter part number 1842543C1"
+notes = "Printed 27.4 liters (29 quarts US). Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "lube.oil_pump.type"
+variant = "navistar-dt466-epa04"
+value = "8 lobe gerotor up to late model year 2006; 10 lobe gerotor later in model year 2006 (DT 466 210 to 245 hp)"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 163
+locator = "p. 159, Front Cover, Gerotor Oil Pump Assembly"
+quote = "Up to late Model Year 2006, all International® DT 466, DT 570 and HT 570 Diesel Engines were equipped with an 8 lobe gerotor oil pump. Later in Model Year 2006, International® DT 466 (210 to 245 horsepower) Diesel Engines were equipped with a 10 lobe gerotor oil pump."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Paraphrase of the quote."
+

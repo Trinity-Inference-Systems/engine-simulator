@@ -1,0 +1,20 @@
+id = "epa-420-r-08-005-pems-measurement-allowance-2008"
+title = "Determination of PEMS Measurement Allowances for Gaseous Emissions Regulated Under the Heavy-Duty Diesel Engine In-Use Testing Program: Revised Final Report"
+publisher = "U.S. Environmental Protection Agency"
+authors = ["Southwest Research Institute"]
+doc_number = "EPA420-R-08-005"
+published = "2008"
+kind = "report"
+engines = ["ddc-s60"]
+topics = ["performance", "validation-data", "emissions", "datalink"]
+url = "https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P10024XU.PDF"
+archive_url = "http://web.archive.org/web/20260118030826/https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P10024XU.PDF"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Prepared for EPA by Southwest Research Institute EPA Contract No. EP-C-05-018"
+pages = 754
+blob = "sha256:16602163006455af3262c66df346e1702c4f93f7f6f8103e8de6e665808193c8"
+blob_ext = "pdf"
+variants = ["Engine 1 (HHD): 2005 model year 14 L DDC Series 60 with EGR, serial 06R0767368, peak torque 2195 N-m, tested with diesel particulate filters fitted for the programme"]
+notes = "SwRI report 03.12024.06. The Series 60 of this programme is a 2005 model year 14 L EGR engine, not the 12.7 L DDEC IV. Appendix E (file pages 469-470) tabulates its 40-point map: ECM speed and laboratory torque as measured, ECM fuel rate as a percentage of the maximum fuel rate (98 L/h, file page 174) and BSFC as a percentage of the largest BSFC of the map; absolute BSFC was withheld at the manufacturers' request. Section 4.3 describes how the map was run (lug curve per 40 CFR 1065, 10-minute modes). File page 378 compares the ECM torque from the J1939 percent torque, percent friction torque and reference torque with the in-line torque meter. The publisher's server refused connections on the day of retrieval; the archived copy of 18 January 2026 was fetched."

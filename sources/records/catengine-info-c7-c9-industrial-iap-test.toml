@@ -1,0 +1,14 @@
+id = "catengine-info-c7-c9-industrial-iap-test"
+title = "C7 and C9 Industrial Engines Troubleshooting: Injection Actuation Pressure - Test"
+publisher = "Caterpillar Inc."
+published = "2020-10-28"
+kind = "troubleshooting-manual"
+engines = ["cat-c7"]
+topics = ["fuel-system", "diagnostics", "dtc"]
+url = "https://www.catengine.info/workshop/c7/c7-and-c9-industrial-engines-troubleshooting-injection-actuation-pressure-test.html"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Use the steps that follow to check the operation of the HEUI fuel system."
+variants = ["C7 industrial HEUI (ACERT, ADEM A4 era; prefixes not stated on the page)"]
+notes = "Web transcription of one Cat SIS troubleshooting procedure, part of a site that reproduces many C7/C9 industrial troubleshooting pages (CAN data link test, power supply test, etc.). Gives cranking criteria (above 100 rpm with at least 6 MPa actuation pressure, oil pressure above 14 kPa, fuel pressure above 175 kPa), J500/P500 IAP control valve connector, fuel system codes 94-1/94-11."

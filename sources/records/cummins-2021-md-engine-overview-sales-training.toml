@@ -1,0 +1,14 @@
+id = "cummins-2021-md-engine-overview-sales-training"
+title = "2021 Truck Medium-duty Engine Overview"
+publisher = "Cummins Inc."
+published = "2021"
+kind = "training-material"
+engines = ["cummins-b67"]
+topics = ["population", "performance", "geometry", "maintenance"]
+url = "https://machinery.fi/wp-content/uploads/b6-7-ja-l9-presentaatio.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "38 years of production with over 13 million B-Series produced globally and over 2.25 million miles of pre-production experience"
+variants = ["B6.7 EPA 2021 truck (with L9 sibling in the same deck)"]
+notes = "Cummins sales-training deck marked Public, hosted by a Finnish equipment dealer. B-series history timeline (1983 B-series, 1998 ISB, 2002 24V head, 2007 6.7 L and DPF, 2010 SCR, 2017 single-module aftertreatment, 2021), technical specifications (bore x stroke 107 x 124 mm, weights), list of 2021 changes including an added exhaust manifold pressure sensor. Production figure is for all B-series engines."

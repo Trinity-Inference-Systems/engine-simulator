@@ -1,0 +1,13 @@
+id = "cummins-b101-isb67-fuel-system-training"
+title = "Fuel System ISB6.7 CM2350 B101, Version 1.1"
+publisher = "Cummins Inc."
+kind = "training-material"
+engines = ["cummins-b67"]
+topics = ["fuel-system", "diagnostics", "maintenance"]
+url = "https://www.scannerdanner.com/media/kunena/attachments/13193/7-FuelSystemISB6.7.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The fuel system on the ISB6.7 CM2350 B101 engine is a Bosch high-pressure common rail (HPCR) system 1800 Bar with full authority electronic control."
+variants = ["ISB6.7 CM2350 B101 (EPA 2013 on-highway); states fuel system identical to 2007 and 2010 ISB6.7 CM2150/CM2250"]
+notes = "Technician training module posted as a forum attachment. HPCR 1800 bar, single-stage relief valve, 5 micron pressure-side and 25 micron suction-side filtration, fuel quality (ULSD, B20), fuel system specifications and test procedures."

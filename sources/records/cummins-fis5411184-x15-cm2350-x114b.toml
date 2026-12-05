@@ -1,0 +1,15 @@
+id = "cummins-fis5411184-x15-cm2350-x114b"
+title = "Fault Information System, X15 CM2350 X114B (FIS5411184.chm)"
+publisher = "Cummins Inc."
+doc_number = "FIS5411184"
+kind = "troubleshooting-manual"
+engines = ["cummins-x15"]
+topics = ["dtc", "diagnostics", "sensors", "wiring"]
+url = "https://insite.cummins.com/FIS/English/FIS5411184.chm"
+landing_url = "https://www.cummins.com/en-na/support/digital-products-and-services-support/insite-fault-information-system-fis-support"
+retrieved = 2026-12-05
+access = "open"
+fetched = false
+evidence = ""
+variants = ["X15 CM2350 X114B (EPA 2017 Efficiency Series)"]
+notes = "The URL serves a 2.0 MB binary compiled-HTML help file without login (download confirmed), but its content was not opened in this pass because the CHM format was not extracted. Per the Cummins page it is the fault code troubleshooting manual for this engine; expected to contain fault code trees with set/clear conditions and pin-level checks. Storing and extracting it is the next step."

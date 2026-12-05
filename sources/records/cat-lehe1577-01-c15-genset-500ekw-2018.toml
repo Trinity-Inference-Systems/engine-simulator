@@ -1,0 +1,16 @@
+id = "cat-lehe1577-01-c15-genset-500ekw-2018"
+title = "Cat C15 Diesel Generator Sets, Standby & Prime 60 Hz (500 ekW / 455 ekW)"
+publisher = "Caterpillar Inc."
+doc_number = "LEHE1577-01"
+published = "2018-11"
+kind = "spec-sheet"
+engines = ["cat-c15"]
+topics = ["performance", "energy-balance", "emissions"]
+url = "https://carolinacat.com/content/uploads/sites/4/2020/06/C15_500kW-Spec-Sheet.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Governor Electronic ADEM™ A4"
+pages = 2
+variants = ["C15 ACERT genset 1800 rpm, Tier II nonroad fuelling, DM8155-04 (standby) and DM8154-05 (prime)"]
+notes = "Hosted by a Cat dealer. Fuel consumption at 25/50/75/100 % load, combustion air flow, exhaust flow and stack temperature, heat rejection to jacket water, exhaust, aftercooler and atmosphere, nominal NOx/CO/HC/PM at full load. Constant-speed operating line only."

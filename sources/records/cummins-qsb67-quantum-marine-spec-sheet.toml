@@ -1,0 +1,14 @@
+id = "cummins-qsb67-quantum-marine-spec-sheet"
+title = "QSB6.7 Quantum Series Engine (marine specification sheet)"
+publisher = "Cummins Inc."
+kind = "spec-sheet"
+engines = ["cummins-b67"]
+topics = ["performance", "fuel-system", "geometry"]
+url = "https://marine-diesel-engine-manuals.com/minxyzpdf/cu/cupdf48.pdf"
+landing_url = "https://marine-diesel-engine-manuals.com/preview/preview_1.php?url=cupdf48"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Fuel System: Bosch HPCR with hardened components to safely operate alternative fuels such as kerosene and JP8/JP5"
+variants = ["QSB6.7 marine propulsion, EPA Tier 3 / IMO2, ratings 250-550 mhp at 2600-3300 rpm"]
+notes = "Marine sheet (SmartCraft/Zeus references). Bore x stroke 107 x 124 mm, 6.7 L; rating table with peak torque and speed; fuel consumption along a propeller curve (kW and L/h at several rpm per rating); dry weight. Propeller-curve fuel data only, no full-load BSFC map."

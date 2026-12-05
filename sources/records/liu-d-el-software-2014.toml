@@ -1,0 +1,15 @@
+id = "liu-d-el-software-2014"
+title = "LiU-D-El: Matlab model for a Turbocharged Diesel-Electric Powertrain, version 1.0"
+publisher = "Linköping University, Vehicular Systems"
+authors = ["Martin Sivertsson", "Lars Eriksson"]
+published = "2014-10-22"
+kind = "software"
+engines = []
+topics = ["modeling", "air-system"]
+url = "https://vehsys.gitlab-pages.liu.se/www/software//LiU-D-El/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "provides Matlab implementations of two models for a Turbocharged Diesel-Electric Powertrain"
+license = "LGPL"
+notes = "Validated models with complete parameter files; described in SIMS 55 (2014) pp. 49-58. Engine identity not stated on the page."

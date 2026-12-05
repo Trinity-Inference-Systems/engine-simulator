@@ -1,0 +1,14 @@
+id = "socketcan-rs-software"
+title = "Rust SocketCAN"
+publisher = "socketcan-rs (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/socketcan-rs/socketcan-rs/tree/cfa0d101a8c2fbaed1d5d1e7e11eb6fbdcfc30bd"
+landing_url = "https://github.com/socketcan-rs/socketcan-rs"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This Rust library implements Controller Area Network (CAN) communications on Linux using the SocketCAN subsystem, which provides a network socket interface to the CAN bus."
+license = "MIT"
+notes = "Crate socketcan 4.0.0, Rust edition 2024, MSRV 1.89; raw CAN sockets, frame types, candump log support. File not stored."

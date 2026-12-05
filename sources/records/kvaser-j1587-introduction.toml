@@ -1,0 +1,15 @@
+id = "kvaser-j1587-introduction"
+title = "Introduction to SAE J1587"
+publisher = "Kvaser AB"
+published = "2014-02-06"
+kind = "web-page"
+engines = []
+topics = ["datalink", "dtc"]
+url = "https://kvaser.com/about-can/can-standards/j1587/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This transport protocol can handle messages up to 3825 bytes."
+blob = "sha256:c5aba0a0657ca3b225c4c16b7f41cd9e89f3f2fcf63a96b765ea152402b428d3"
+blob_ext = "html"
+notes = "Vendor primer on J1587: MID 128-255, PID data-length blocks (0-127 one byte, 128-191 two bytes, 192-253 variable with count byte), PID 255 page extension, PIDs 194-196 diagnostics with SID and FMI, byte order, temperatures in degF, COTS segmented transfer (PIDs 197 and 198). One worked PID definition (PID 21). No PID 194 bit layout."

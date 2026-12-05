@@ -1,0 +1,15 @@
+id = "jung-2024-liu-ice-benchmark"
+title = "The LiU-ICE Benchmark: An Industrial Fault Diagnosis Case Study"
+publisher = "arXiv (Linköping University)"
+authors = ["Daniel Jung", "Erik Frisk", "Mattias Krysander"]
+published = "2024-08"
+kind = "paper"
+engines = []
+topics = ["diagnostics", "air-system", "sensors", "validation-data", "modeling"]
+url = "https://arxiv.org/pdf/2408.13269"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The case study is a four-cylinder turbocharged internal combustion engine."
+variants = ["Four-cylinder turbocharged engine with throttle and wastegate, stoichiometric control (spark-ignition; not a diesel)"]
+notes = "25 datasets (2 fault-free, 23 faulty) on WLTP; 8 sensors (p_ic, p_im, p_amb, T_ic, T_amb, W_af, engine speed, throttle position) and 2 actuators (wastegate, injected fuel); model with 94 equations, 14 differential constraints, parameters not provided; Fault Diagnosis Toolbox implementation."

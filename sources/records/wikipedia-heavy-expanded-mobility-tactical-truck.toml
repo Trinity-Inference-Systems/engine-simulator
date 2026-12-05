@@ -1,0 +1,14 @@
+id = "wikipedia-heavy-expanded-mobility-tactical-truck"
+title = "Heavy Expanded Mobility Tactical Truck"
+publisher = "Wikipedia"
+kind = "web-page"
+engines = ["cat-c15"]
+topics = ["population"]
+url = "https://en.wikipedia.org/wiki/Heavy_Expanded_Mobility_Tactical_Truck"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "An EPA 2004 compliant Caterpillar (CAT) C-15 six-cylinder, 15.2-liter diesel developing a peak of 515 hp (384 kW) is fitted to HEMTT A4 models."
+license = "CC BY-SA 4.0"
+variants = ["HEMTT A4: C15 ACERT 15.2 L EPA 2004, 515 hp peak"]
+notes = "Military application; about 35,800 HEMTTs produced by 2021 across all variants (most A0-A2 use Detroit 8V92TA, so this is not a C15 count)."

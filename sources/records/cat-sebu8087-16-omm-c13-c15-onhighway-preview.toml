@@ -1,0 +1,15 @@
+id = "cat-sebu8087-16-omm-c13-c15-onhighway-preview"
+title = "Operation and Maintenance Manual C13 and C15 On-Highway Engines (publisher preview)"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU8087-16"
+published = "2023-01"
+kind = "operators-manual"
+engines = ["cat-c15"]
+topics = ["maintenance"]
+url = "https://catpublications.com/previews/SEBU8087.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "LEE 1-UP (C13) SDP 1-UP (C15) S3C 1-UP (C13) B5R 1-UP (C15)"
+variants = ["C15 on-highway SDP and B5R (EPA 2007-2010 generation)"]
+notes = "Publisher preview with cover and safety pages only. Full manual sold. Used only for the serial-prefix list."

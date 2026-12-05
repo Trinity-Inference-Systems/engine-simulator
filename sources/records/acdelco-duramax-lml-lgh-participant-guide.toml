@@ -1,0 +1,13 @@
+id = "acdelco-duramax-lml-lgh-participant-guide"
+title = "6.6L Duramax LGH and LML Diesel Engines Participant Guide"
+publisher = "ACDelco (General Motors)"
+kind = "training-material"
+engines = ["gm-duramax66"]
+topics = ["fuel-system", "aftertreatment", "diagnostics"]
+url = "https://manuals.plus/m/51b20c2217473497fda1274661c41af03680a4bee1e07b70e6c606ece087708a.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = false
+evidence = ""
+variants = ["LML 2011-2016", "LGH 2010-2016"]
+notes = "Only the aggregator's converted summary page (module list: fuel return, aftertreatment fuel injector, reductant pump circuit, DEF diagnosis, reductant composition; 64 pages) was returned; the PDF content itself was not opened."

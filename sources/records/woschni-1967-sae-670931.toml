@@ -1,0 +1,16 @@
+id = "woschni-1967-sae-670931"
+title = "A Universally Applicable Equation for the Instantaneous Heat Transfer Coefficient in the Internal Combustion Engine"
+publisher = "SAE International"
+authors = ["G. Woschni"]
+doc_number = "SAE 670931"
+published = "1967"
+kind = "paper"
+engines = []
+topics = ["modeling", "cooling", "combustion"]
+url = "https://www.sae.org/papers/a-universally-applicable-equation-instantaneous-heat-transfer-coefficient-internal-combustion-engine-670931"
+doi = "10.4271/670931"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+notes = "Original Woschni correlation; seen only as a catalogue entry. Correlation restated in open course notes (csu-woschni-heat-transfer-notes)."

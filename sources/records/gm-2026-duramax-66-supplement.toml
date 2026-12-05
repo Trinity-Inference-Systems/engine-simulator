@@ -1,0 +1,14 @@
+id = "gm-2026-duramax-66-supplement"
+title = "2026 6.6L Duramax Diesel Engine Supplement"
+publisher = "General Motors"
+published = "2026-06-26"
+kind = "operators-manual"
+engines = ["gm-duramax66"]
+topics = ["maintenance", "fluids", "aftertreatment"]
+url = "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/26_MUL_Duramax_Diesel_6.6L_SUP_en_US_U_86595977C_2026JUN26_3P.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Use only engine oils that have the designation CJ-4 or CK-4 for the diesel engine."
+variants = ["2026 MY 6.6L L5P"]
+notes = "Same structure as the 2020 supplement; 15W-40, 5W-40 below -18 C. Supplements exist for other model years on the same host."

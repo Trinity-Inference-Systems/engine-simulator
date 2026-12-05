@@ -1,0 +1,15 @@
+id = "ford-dobdsm1900-obd-summary-diesel-2019"
+title = "2019 MY OBD System Operation Summary for Diesel Engines"
+publisher = "Ford Motor Company"
+doc_number = "DOBDSM1900"
+published = "2019"
+kind = "obd-summary"
+engines = ["ford-psd67"]
+topics = ["sensors", "diagnostics", "dtc", "air-system", "fuel-system", "aftertreatment", "emissions", "ecu"]
+url = "https://www.fordservicecontent.com/Ford_Content/catalog/motorcraft/DOBDSM1900.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The dynamometer certified application of the 6.7L diesel engine has a similar layout to the chassis certified version. The main difference is a change in the order of the aftertreatment systems."
+variants = ["2019 MY 6.7L F-250 to F-550 (chassis-certified)", "2019 MY 6.7L F-650/F-750 (dynamometer-certified)", "also covers Ford 3.0L and 3.2L diesels in the same document"]
+notes = "Shared document for all Ford diesels of the model year; 6.7L-specific sections are labelled. Feedgas and tailpipe NOx sensor sections split by application."

@@ -1,0 +1,17 @@
+id = "perkins-1104a-44tg2-technical-data"
+title = "Technical Data 1100 Series Gen Set 1104A-44TG2"
+publisher = "Perkins Engines Company"
+kind = "spec-sheet"
+engines = []
+topics = ["geometry", "performance", "energy-balance"]
+url = "https://bluepowergenerators.com/wp-content/uploads/2019/09/Perkins-1104A-44TG2.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Moment of inertia (mk²) ... Flywheel (polar) ... 1,14 kgm²"
+evidence_verification = "visual"
+blob = "sha256:5796b02f2df1a492f5e3fecba77ba02414521cf0ed58f8b3d062af58b8141fdc"
+blob_ext = "pdf"
+pages = 8
+variants = ["1104A-44TG2 four-cylinder turbocharged generator-set engine, 105 x 127 mm, 4.4 L, 79.1 kWm at 1500 rev/min and 90.2 kWm at 1800 rev/min"]
+notes = "Scanned pages without a text layer; values read from the rendered pages. p.1: bore 105 mm, stroke 127 mm, 4.4 L, compression ratio 17.25:1, flywheel polar moment of inertia 1.14 kg m2. p.2: energy balance at four generator ratings. Not a registry engine; used only as a comparable engine for flywheel inertia. Hosted by a generator dealer."

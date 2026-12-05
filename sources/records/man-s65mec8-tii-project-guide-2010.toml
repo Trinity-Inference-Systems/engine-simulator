@@ -1,0 +1,14 @@
+id = "man-s65mec8-tii-project-guide-2010"
+title = "MAN B&W S65ME-C8-TII Project Guide, Electronically Controlled Two-stroke Engines"
+publisher = "MAN Diesel A/S"
+published = "2010-04"
+kind = "application-guide"
+engines = ["manbw-2stroke"]
+topics = ["performance", "energy-balance", "geometry", "air-system", "turbocharger", "fuel-system", "lube", "cooling", "fluids", "sensors", "ecu", "emissions"]
+url = "https://engine.od.ua/ufiles/MAN-S65me-c8.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This Project Guide is intended to provide the information necessary for the layout of a marine propulsion plant."
+variants = ["S65ME-C8-TII (IMO Tier II), 1st edition April 2010; tables cover 5-8 cylinders and high-efficiency/conventional turbochargers"]
+notes = "Complete project guide: layout/load diagrams, SFOC curves and reference conditions, list of capacities, exhaust gas amount and temperature calculation, cooler heat dissipation, fuel/lube/cylinder-oil/cooling-water systems with oil grades (BN 70 / BN 40-50 cylinder oils), Engine Control System (ch. 16), instrumentation (ch. 18) with CoCoS-EDS sensor list, alarm/slow-down/shut-down tables and sensor codes (PT 8401, TE 8106, ...). Data marked preliminary/for guidance. Current editions of single chapters are hosted openly on man-es.com."

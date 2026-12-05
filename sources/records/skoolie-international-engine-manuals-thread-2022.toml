@@ -1,0 +1,15 @@
+id = "skoolie-international-engine-manuals-thread-2022"
+title = "International Engine Manuals"
+publisher = "Skoolie Forum"
+authors = ["jjaj823"]
+published = "2022-09-20"
+kind = "forum-post"
+engines = ["navistar-dt466"]
+topics = ["diagnostics", "maintenance"]
+url = "https://www.skoolie.net/threads/international-engine-manuals.695774"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "NOTE: these are PRE-2004 emissions models."
+variants = ["DT 466 / DT 466E / DT 530 / HT 530 / DT 570 manuals index"]
+notes = "Index of manual numbers and coverage: EGES-210-1 (DT 466/466E 2000-2003 service), EGES-215 (diagnostics), EGES-265-2 (2004-2007 service), EGES-270-1 (diagnostics). Links point to a cloud file host (not opened). A reply notes the linked EGES-210-1 holds only 68 of 350+ pages."

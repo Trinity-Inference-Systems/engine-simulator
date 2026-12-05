@@ -1,0 +1,15 @@
+id = "deere-ctm207-mechanical-fuel-2004"
+title = "POWERTECH 4.5 L & 6.8 L Diesel Engines — Mechanical Fuel Systems"
+publisher = "John Deere Power Systems"
+doc_number = "CTM207"
+published = "2004-10-06"
+kind = "service-manual"
+engines = ["deere-4045"]
+topics = ["fuel-system", "diagnostics", "fluids"]
+url = "https://dealers.doosanportablepower.com/emea/documents/Service/01_Portable%20Compressors/Engine%20Manuals/07_7-71,12-56_4IRD5N%20JD/CTM207%20JD_4045_6068_Mechanical_Fuel.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This manual (CTM207) covers only mechanical fuel systems. It is one of six volumes on 4.5 L and 6.8 L engines."
+variants = ["4045D/T/H mechanical injection (Stanadyne DB2/DB4, Delphi/Lucas, Motorpal, Bosch rotary/in-line pumps), Tier 0 to Tier 2"]
+notes = "Mechanical fuel system repair, operation and observable diagnostics. Hosted on an equipment OEM's dealer portal. Distributor DVD index lists a 10APR13 edition."

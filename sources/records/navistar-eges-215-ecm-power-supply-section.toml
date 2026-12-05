@@ -1,0 +1,14 @@
+id = "navistar-eges-215-ecm-power-supply-section"
+title = "EGES-215, 3 Electronic Control System Diagnostics: Electronic Control Module Power Supply (ECM PWR) (excerpt)"
+publisher = "International Truck and Engine Corporation"
+doc_number = "EGES-215"
+kind = "troubleshooting-manual"
+engines = ["navistar-dt466"]
+topics = ["ecu", "wiring", "dtc", "diagnostics"]
+url = "https://www.skoolie.net/attachments/ecm-control-wiring-eges-215-dt466-and-530-diagnostics-manual-2001-2003-pdf.1340653"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The ECM internally monitors battery voltage. If the ECM continuously receives less than 6.5V or more than 18V a Diagnostic Trouble Code will be set."
+variants = ["DT 466E / DT 530E HEUI (attachment name says 2001-2003; a forum index says EGES-215 covers pre-2000 engines)"]
+notes = "Forum attachment with only the ECM power-supply pages (Table 59, ECM pins 1, 2, 21-25, 41, 42; DTC 112, 113, 626). The full EGES-215 is on a file host and on Scribd (not opened)."

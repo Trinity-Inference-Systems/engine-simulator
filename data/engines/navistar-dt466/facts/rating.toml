@@ -1,0 +1,1342 @@
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04"
+value = 210
+unit = "hp"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Rated power @ rpm DT 466* 210 bhp @ 2600 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Rated power @ rpm DT 466* 210 bhp @ 2600 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+canonical = false
+notes = "Engine description table (base rating). Conflicts with Appendix A of EGES-270-1, which lists the 210 hp rating (12NPL) at 2300 rpm and is taken as canonical."
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04"
+value = 520
+unit = "lbf_ft"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Peak torque @ rpm DT 466* 520 lbf•ft @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Peak torque @ rpm DT 466* 520 lbf•ft @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04"
+value = 210
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Rated power @ rpm • DT 466 210 bhp @ 2600 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Rated power @ rpm • DT 466 210 bhp @ 2600 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+canonical = false
+notes = "Engine description table (base rating). Conflicts with Appendix A of EGES-270-1, which lists the 210 hp rating (12NPL) at 2300 rpm and is taken as canonical."
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04"
+value = 520
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Peak torque @ rpm • DT 466 520 lbf•ft @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Peak torque @ rpm • DT 466 520 lbf•ft @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04"
+value = 210
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "Engine rating 210 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "Engine rating 210 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+canonical = true
+notes = "Appendix A gives every 2004 MY DT 466 rating at 2300 rpm and checks full-load ICP, boost and back pressure at 2300 rpm; the engine description tables of EGES-265-2 and EGES-270-1 print the base rating at 2600 rpm. The per-rating specification is taken as canonical."
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04"
+value = 520
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "DT 466/210 hp @ 2300 rpm / 520 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "DT 466/210 hp @ 2300 rpm / 520 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04"
+value = 220
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "Engine rating 220 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "Engine rating 220 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04"
+value = 540
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "DT 466/220 hp @ 2300 rpm / 540 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "DT 466/220 hp @ 2300 rpm / 540 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04"
+value = 225
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "Engine rating 225 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "Engine rating 225 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04"
+value = 560
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "DT 466/225 hp @ 2300 rpm / 560 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "DT 466/225 hp @ 2300 rpm / 560 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04-245hp"
+value = 245
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "Engine rating 245 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "Engine rating 245 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04-245hp"
+value = 620
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "DT 466/245 hp @ 2300 rpm / 620 ft•lb @1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "DT 466/245 hp @ 2300 rpm / 620 ft•lb @1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2770
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "High idle speed - manual transmission 2770 rpm High idle speed - automatic transmission 2770 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04"
+value = 225
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "Engine rating 225 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "Engine rating 225 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04"
+value = 620
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "DT 466/225 hp @ 2300 rpm / 620 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "DT 466/225 hp @ 2300 rpm / 620 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04-245hp"
+value = 245
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "Engine rating 245 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "Engine rating 245 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04-245hp"
+value = 660
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "DT 466/245 hp @ 2300 rpm / 660 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "DT 466/245 hp @ 2300 rpm / 660 ft•lb @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04-245hp"
+value = 255
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "Engine rating 255 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "Engine rating 255 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04-245hp"
+value = 660
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "DT 466/255 hp @ 2300 rpm / 660 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "DT 466/255 hp @ 2300 rpm / 660 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2775
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "High idle speed - manual transmission 2775 rpm High idle speed - automatic transmission 2775 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2775
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "High idle speed - manual transmission 2775 rpm High idle speed - automatic transmission 2775 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "High idle speed - manual transmission 2775 rpm High idle speed - automatic transmission 2775 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04-245hp"
+value = 260
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "Engine rating 260 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "Engine rating 260 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04-245hp"
+value = 800
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "DT 466/260 hp @ 2300 rpm / 800 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "DT 466/260 hp @ 2300 rpm / 800 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04-245hp"
+value = 285
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "Engine rating 285 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "Engine rating 285 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04-245hp"
+value = 800
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "DT 466/285 hp @ 2300 rpm / 800 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "DT 466/285 hp @ 2300 rpm / 800 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.power"
+variant = "navistar-dt466-epa04-245hp"
+value = 300
+unit = "hp"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "Engine rating 300 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2300
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "Engine rating 300 bhp @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "navistar-dt466-epa04-245hp"
+value = 860
+unit = "lbf_ft"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "DT 466/300 hp @ 2300 rpm / 860 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+notes = "Printed as ft•lb."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 1400
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "DT 466/300 hp @ 2300 rpm / 860 ft•lbs @ 1400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration, manual transmission"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 2600
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration, automatic transmission"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04-245hp"
+value = 700
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "High idle speed - manual transmission 2600 rpm High idle speed - automatic transmission 2600 rpm Low idle speed 700 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04"
+value = [
+  ["rated speed", 2300, 23, 1, 3.7, 345, 2.4, 420, 2.95, 152, 14, 3.27, 0.2, 170],
+  ["peak torque", 1400, 17, 1, 2.8, 345, 2.4, 420, 2.95, 90, 14, 2.2, 0.2, 95],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL), full-load data"
+quote = "17 ± 1 MPa (2466 ± 145 psi) / 2.8 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.95 V Intake manifold pressure/voltage (full load, rated speed) 152 ± 14 kPa (22 ± 2 psi) / 3.27 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 90 ± 14 kPa (13 ± 2 psi) / 2.2 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 170 kPa (25 psi) / 2.4 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 95 kPa"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04"
+value = [
+  ["rated speed", 2300, 23, 1, 3.7, 345, 2.4, 420, 2.9, 152, 14, 3.2, 0.2, 172],
+  ["peak torque", 1400, 17, 1, 2.8, 345, 2.4, 420, 2.9, 88, 14, 2.2, 0.2, 105],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 604
+locator = "p. 600, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM), full-load data"
+quote = "17 ± 1 MPa (2466 ± 145 psi) / 2.8 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure/voltage (full load, rated speed) 152 ± 14 kPa (22 ± 2 psi) / 3.2 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 88 ± 14 kPa (13 ± 2 psi) / 2.2 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 172 kPa (25 psi) / 2.4 V @ 2300 rpm speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 105 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04"
+value = [
+  ["rated speed", 2300, 23, 1, 3.7, 345, 2.4, 420, 2.95, 144, 14, 3.7, 0.2, 159],
+  ["peak torque", 1400, 17, 1, 2.8, 345, 2.4, 420, 2.95, 98, 14, 2.3, 0.2, 103],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 606
+locator = "p. 602, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN), full-load data"
+quote = "17 ± 1 MPa (2466 ± 145 psi) / 2.8 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.95 V Intake manifold pressure/voltage (full load, rated speed) 144 ± 14 kPa (21 ± 2 psi) / 3.7 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 98 ± 14 kPa (14 ± 2 psi) / 2.3 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 159 kPa (23 psi) / 2.3 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 103 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block. The MAP voltage printed for rated speed (3.7 V at 144 kPa) is higher than on neighbouring ratings; kept as printed."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04-245hp"
+value = [
+  ["rated speed", 2300, 25, 1, 4.0, 345, 2.4, 420, 2.9, 171, 14, 3.5, 0.2, 200],
+  ["peak torque", 1400, 16, 1, 2.7, 345, 2.4, 420, 2.9, 128, 14, 2.8, 0.2, 145],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP), full-load data"
+quote = "16 ± 1 MPa (2320 ± 145 psi) / 2.7 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure (full load, rated speed) 171 ± 14 kPa (25.3 ± 2 psi) / 3.5 ± 0.2 V @ 2300 rpm Intake manifold pressure (full load, peak torque) 128 ± 14 kPa (18.5 ± 2 psi) / 2.8 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), maximum (full 200 kPa (29 psi) / 2.7 V load, rated speed) Exhaust Back Pressure/voltage (sensor), maximum (full 145 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block. Exhaust back pressure is labelled \"maximum\" on this page."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04"
+value = [
+  ["rated speed", 2300, 23, 1, 3.7, 345, 2.4, 420, 2.9, 145, 14, 3.0, 0.2, 165],
+  ["peak torque", 1400, 17, 1, 2.8, 345, 2.4, 420, 2.9, 110, 14, 2.5, 0.2, 110],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 610
+locator = "p. 606, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR), full-load data"
+quote = "17 ± 1 MPa (1466 ± 145 psi) / 2.8 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure/voltage (full load, rated speed) 145 ± 14 kPa (21 ± 2 psi) / 3.0 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 110 ± 14 kPa (16 ± 2 psi) / 2.5 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 165 kPa (24 psi) / 2.4 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 110 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block. The peak-torque ICP line prints 1466 psi beside 17 MPa (other pages print 2466 psi for 17 MPa); the MPa value is used."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04-245hp"
+value = [
+  ["rated speed", 2300, 25, 1, 4.0, 345, 2.4, 420, 2.9, 173, 14, 3.4, 0.2, 200],
+  ["peak torque", 1400, 16, 1, 2.7, 345, 2.4, 420, 2.9, 142, 14, 3.0, 0.2, 165],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 612
+locator = "p. 608, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS), full-load data"
+quote = "16 ± 1 MPa (2320 ± 145 psi) / 2.7 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure/voltage (full load, rated speed) 173 ± 14 kPa (25 ± 2 psi) 3.4 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 142 ± 14 kPa (20.6 ± 2 psi) 3.0 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 200 kPa (29 psi) / 2.7 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 165 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04-245hp"
+value = [
+  ["rated speed", 2300, 25, 1, 4.0, 345, 2.4, 420, 2.9, 173, 14, 3.4, 0.2, 205],
+  ["peak torque", 1400, 16, 1, 2.65, 345, 2.4, 420, 2.9, 139, 14, 2.9, 0.2, 165],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 614
+locator = "p. 610, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT), full-load data"
+quote = "16 ± 1 MPa (2320 ± 145 psi) / 2.65 V @ 2300 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure/voltage (full load, rated speed) 173 ± 14 kPa (25 ± 2 psi) / 3.4 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 139 ± 14 kPa (20.1 ± 2 psi) 2.9 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 205 kPa (30 psi) / 2.8 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 165 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block. The peak-torque ICP line prints \"@ 2300 rpm\"; the peak-torque intake manifold line on the same page prints 1400 rpm, which the row uses."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04-245hp"
+value = [
+  ["rated speed", 2300, 25, 1, 4.0, 345, 2.4, 420, 2.9, 189, 14, 3.5, 0.2, 215],
+  ["peak torque", 1400, 16, 1, 2.65, 345, 2.4, 420, 2.9, 179, 14, 3.5, 0.2, 193],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 616
+locator = "p. 612, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU), full-load data"
+quote = "16 ± 1 MPa (2320 ± 145 psi) / 2.65 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure/voltage (full load, rated speed) 189 ± 14 kPa (27.5 ± 2 psi) 3.5 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 179 ± 14 kPa (26 ± 2 psi) 3.5 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 215 kPa (31 psi) / 2.9 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 193 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04-245hp"
+value = [
+  ["rated speed", 2300, 25, 1, 4.0, 345, 2.4, 420, 2.9, 191, 14, 3.79, 0.2, 225],
+  ["peak torque", 1400, 15.6, 1, 2.6, 345, 2.4, 420, 2.9, 174, 14, 3.4, 0.2, 193],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 618
+locator = "p. 614, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV), full-load data"
+quote = "15.6 ± 1 MPa (2260 ± 145 psi) / 2.6 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.9 V Intake manifold pressure/voltage (full load, rated speed) 191 ± 14 kPa (27.7 ± 2 psi) / 3.79 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 174 ± 14 kPa (25.2 ± 2 psi) / 3.4 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 225 kPa (32.5 psi) / 3.0 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 193 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block."
+
+[[fact]]
+key = "rating.performance_spec"
+variant = "navistar-dt466-epa04-245hp"
+value = [
+  ["rated speed", 2300, 25, 1, 4.0, 345, 2.4, 420, 2.95, 202, 14, 3.8, 0.2, 230],
+  ["peak torque", 1400, 17.2, 1, 2.8, 345, 2.4, 420, 2.95, 187, 14, 3.6, 0.2, 213],
+]
+columns = ["operating_point", "engine_speed", "injection_control_pressure", "injection_control_pressure_tolerance", "icp_sensor_voltage", "fuel_pressure_min", "efp_sensor_voltage", "oil_pressure_min", "eop_sensor_voltage", "intake_manifold_pressure", "intake_manifold_pressure_tolerance", "map_sensor_voltage", "map_sensor_voltage_tolerance", "exhaust_back_pressure"]
+units = ["text", "rpm", "MPa", "MPa", "V", "kPa", "V", "kPa", "V", "kPa", "kPa", "V", "V", "kPa"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 620
+locator = "p. 616, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX), full-load data"
+quote = "17.2 ± 1 MPa (2495 ± 145 psi) / 2.8 V @ 1400 rpm Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Fuel inlet restriction, maximum 152 mm Hg (6 in Hg) Oil pressure/voltage, minimum 420 kPa (61 psi) / 2.95 V Intake manifold pressure/voltage (full load, rated speed) 202 ± 14 kPa (29.2 ± 2 psi) / 3.8 ± 0.2 V @ 2300 rpm Intake manifold pressure/voltage (full load, peak torque) 187 ± 14 kPa (27.2 ± 2 psi) / 3.6 ± 0.2 V @ 1400 rpm Exhaust Back Pressure/voltage (sensor), (full load, rated 230 kPa (33.5 psi) / 3.0 V speed) Exhaust Back Pressure/voltage (sensor), (full load, peak 213 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration, full load, stabilized operating temperature, chassis dynamometer or highway"
+notes = "Gauge pressures. Intake manifold pressure is the boost pressure the service tool reads as \"Boost Pres (MAP)\": the MAP operational voltage table reads 0 kPa at key-on engine-off (EGES-270-1 p. 506), and peak-torque values below 101 kPa could not be absolute. EBP reads 0 kPa at key-on engine-off (p. 365). Fuel and oil pressure columns are the minimums printed for full load, rated speed; the page prints them once for the full-load block."
+
+[[fact]]
+key = "rating.cranking_speed.min"
+variant = "navistar-dt466-epa04"
+value = 130
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Engine cranking Minimum recommended battery voltage 10 V Minimum cranking rpm 130 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "rating.cranking_speed.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 130
+unit = "rpm"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Engine cranking Minimum battery voltage 10 V Minimum cranking rpm 130 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "navistar-dt466-epa04"
+value = 700
+unit = "rpm"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "no load, nonadjustable, tolerance ± 50 rpm"
+notes = "Printed \"Idle speed no-load: 700 rpm ± 50 (nonadjustable)\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "rating.power_standard"
+variant = "navistar-dt466-epa04"
+value = "SAE J1995"
+unit = "text"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+notes = "Printed \"NOTE: SAE J1995 Horsepower. No deration required up to 3,048 meters (10,000 ft.)\"; ratings themselves are referred to the engine emission label. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "rating.altitude_derate_threshold"
+variant = "navistar-dt466-epa04"
+value = 3048
+unit = "m"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+notes = "No deration required up to 3,048 meters (10,000 ft.). Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+
+[[fact]]
+key = "rating.certification_fuel_rate"
+variant = "navistar-dt466-epa04"
+value = [["D210", 210, 2300, 107.7, 83.0, 520, 1400, 110.9, 52.0], ["D220", 220, 2300, 107.7, 83.0, 540, 1400, 111.1, 52.1], ["D225", 225, 2300, 111.1, 85.6, 560, 1400, 111.7, 52.4], ["DH225", 225, 2300, 116.0, 89.4, 620, 1400, 130.1, 61.0]]
+columns = ["engine_model", "rated_power", "rated_speed", "fuel_rate_at_rated_power", "fuel_mass_rate_at_rated_power", "peak_torque", "peak_torque_speed", "fuel_rate_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["text", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 88497 to 88500 (lines beginning 'Models Info;88497' to 'Models Info;88500')"
+quote = "Models Info;88500;2004;4NVXH0466AEA;D210;D210;210 @  2300;107.7;83.0;520 @ 1400;110.9;52.0"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA; manufacturer's declared average fuel rates at peak power and at peak torque"
+notes = "Columns as headed in the sheet: BHP@RPM, fuel rate MM/stroke@peak HP, lbs/hr@peak HP, Torque@RPM, mm/stroke@peak torq, lbs/hr@peak torq. By rated power and peak torque the models are the unit codes of EGES-270-1 Appendix A: D210 12NPL, D220 12NPM, D225 12NPN, DH225 12NPR. The 2005 and 2006 families (rows 81172-81175 and 72869-72872) print the same fuel rates; their D220CFF row prints 220 @ 2200. D210 and D220 carry the same fuel rate at rated power. The mass and volume rates agree at a fuel density of 0.844 kg/L."
+
+[[fact]]
+key = "rating.certification_fuel_rate"
+variant = "navistar-dt466-epa04-245hp"
+value = [["D245", 245, 2300, 124.7, 96.1, 620, 1400, 130.1, 61.0], ["DH245", 245, 2300, 128.5, 99.0, 660, 1400, 138.6, 65.0], ["D255", 255, 2300, 128.5, 99.0, 660, 1400, 136.5, 64.0], ["D260", 260, 2300, 131.6, 101.4, 800, 1400, 160.3, 75.2], ["D285", 285, 2300, 142.1, 109.5, 800, 1400, 161.0, 75.5], ["D300", 300, 2300, 153.9, 118.6, 860, 1400, 177.0, 83.0]]
+columns = ["engine_model", "rated_power", "rated_speed", "fuel_rate_at_rated_power", "fuel_mass_rate_at_rated_power", "peak_torque", "peak_torque_speed", "fuel_rate_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["text", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 88491 to 88496 (lines beginning 'Models Info;88491' to 'Models Info;88496')"
+quote = "Models Info;88491;2004;4NVXH0466AEA;D300;D300;300 @  2300;153.9;118.6;860 @ 1400;177.0;83.0"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA; manufacturer's declared average fuel rates at peak power and at peak torque"
+notes = "Columns as headed in the sheet: BHP@RPM, fuel rate MM/stroke@peak HP, lbs/hr@peak HP, Torque@RPM, mm/stroke@peak torq, lbs/hr@peak torq. By rated power and peak torque the models are the unit codes of EGES-270-1 Appendix A: D245 12NPP, DH245 12NPS, D255 12NPT, D260 12NPU, D285 12NPV, D300 12NPX. The 2005 and 2006 families (rows 81166-81171 and 72863-72868) print the same values. D300 is the certification test engine (sheet Family Info, row 7112)."
+
+[[fact]]
+key = "rating.certification_fuel_rate"
+variant = "navistar-dt466-e-2002"
+value = [["C175", 175, 2300, 86.9, 67.0, 460, 1400, 91.0, 42.7], ["C195", 195, 2300, 93.4, 72.0, 520, 1400, 100.6, 47.2], ["CH195", 195, 2300, 98.0, 75.5, 560, 1400, 108.4, 50.8], ["CL215", 215, 2300, 106.9, 82.4, 540, 1400, 108.4, 50.8], ["C215", 215, 2300, 106.9, 82.4, 560, 1400, 108.4, 50.8], ["CH215", 215, 2300, 108.0, 83.3, 620, 1400, 117.1, 54.9], ["C230", 230, 2300, 125.8, 96.9, 620, 1400, 121.7, 57.1], ["CH230", 230, 2300, 119.4, 92.0, 660, 1400, 130.0, 61.0], ["C250", 250, 2300, 129.8, 100.0, 660, 1400, 130.0, 61.0], ["CH250", 250, 2300, 134.0, 103.2, 800, 1400, 158.8, 74.5]]
+columns = ["engine_model", "rated_power", "rated_speed", "fuel_rate_at_rated_power", "fuel_mass_rate_at_rated_power", "peak_torque", "peak_torque_speed", "fuel_rate_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["text", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 93396 to 93401 (family 3NVXH0466ANA) and 93410 to 93413 (family 3NVXH0466ANB)"
+quote = "Models Info;93397;2003;3NVXH0466ANA;C195;C195;195 @ 2300;93.4;72.0;520 @ 1400;100.6;47.2"
+confidence = "C"
+verification = "quote"
+condition = "2003 model year engine families 3NVXH0466ANA and 3NVXH0466ANB (emission control DI, ECM, TC, CAC: no EGR); manufacturer's declared average fuel rates"
+notes = "Sibling: DT 466E before cooled EGR. The 2002 families 2NVXH0466ANA/ANB print the same values (rows 100850-100860)."
+
+[[fact]]
+key = "rating.clutch_engagement_torque"
+variant = "navistar-dt466-e-2002"
+value = [[520, 1400, 195, 2300, 390], [540, 1400, 218, 2200, 400], [560, 1400, 225, 2200, 400], [620, 1400, 225, 2200, 420], [620, 1400, 237, 2300, 400], [660, 1400, 242, 2100, 420], [800, 1400, 260, 1900, 420]]
+columns = ["peak_torque", "peak_torque_speed", "peak_power", "peak_power_speed", "clutch_engagement_torque_at_800_rpm"]
+units = ["lbf_ft", "rpm", "hp", "rpm", "lbf_ft"]
+source = "international-cge-533-2-dt466-dt530-brochure-2002"
+page = 3
+locator = "p. 3, International DT 466 Performance Data"
+quote = "Peak Torque (lb-ft) 520 540 560 620 620 660 800 Peak Torque rpm 1400 1400 1400 1400 1400 1400 1400 Peak hp 195 218 225 225 237 242 260 Peak hp rpm 2300 2200 2200 2200 2300 2100 1900 Clutch Engagement Torque @ 800 rpm 390 400 400 420 400 420 420"
+confidence = "C"
+verification = "quote"
+condition = "full load; the seven ratings in the printed column order (rated 195, 215, 215, 215, 230, 230, 250 hp at 2300 rpm)"
+notes = "Sibling: 2002-2003 DT 466E (wastegated or fixed turbocharger, no EGR). The only printed full-load torque below peak-torque speed for the family: 0.75 of peak torque at 800 rpm for the 520 lb-ft rating, 0.74, 0.71, 0.68, 0.65, 0.64 and 0.53 for the others. The same page draws full-load torque and power curves for each rating (graphics, not read here)."

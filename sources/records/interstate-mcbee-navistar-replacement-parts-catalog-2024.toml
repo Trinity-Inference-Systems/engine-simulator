@@ -1,0 +1,17 @@
+id = "interstate-mcbee-navistar-replacement-parts-catalog-2024"
+title = "Replacement Parts for Navistar / International Engine DT360 / DT408 / DT466 / I530 / 466E / 570E / Maxxforce DT, 9 & 10"
+publisher = "Interstate-McBee"
+published = "2024-03-04"
+kind = "parts-catalog"
+engines = ["navistar-dt466"]
+topics = ["geometry", "fuel-system", "cooling"]
+url = "https://interstate-mcbee.com/wp-content/uploads/2024/03/nav-catalog-3-4-2024.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "M-1839968C1 12 12 Intake Valve"
+blob = "sha256:4025298c4493fa5a68e06e525db69a1221a970ea8d4583dd64c2076a5331ab75"
+blob_ext = "pdf"
+pages = 36
+variants = ["DT466E/570E MY 2004-2006 >2000000 ESN (catalogue pages 24-26)", "Siblings: DT360, DT408, DT466 and DT466E before 2004, MaxxForce DT, 9 and 10 of 2007 and later"]
+notes = "Catalogue of an aftermarket engine parts maker: its part numbers are the engine maker's numbers with the prefix M-. For the 2004-2006 engine it lists cylinder kits (pistons 1842227C1, 1842622C2, 1847682C2, 1858121C1 with their ring sets, piston pin 1874253C1), bearings, gasket sets, thermostat kit 1842130C93 (190 degF), water pump 1842665C3, intake valve 1839968C1 and seat 1842137C1, exhaust valve 1839970C1 (new number 1842145C2) and seat 1842138C1. Part numbers and quantities only: no dimensions or masses."

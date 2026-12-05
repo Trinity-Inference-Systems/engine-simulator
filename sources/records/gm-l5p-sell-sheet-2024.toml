@@ -1,0 +1,15 @@
+id = "gm-l5p-sell-sheet-2024"
+title = "6.6L V-8 Duramax Turbo Diesel, L5P (GM Powered Solutions sell sheet)"
+publisher = "General Motors (GM Powered Solutions)"
+published = "2024-09"
+kind = "spec-sheet"
+engines = ["gm-duramax66"]
+topics = ["geometry", "performance"]
+url = "https://poweredsolutions.gm.com/content/dam/gmpoweredsolutions/na/us/en/index/products/engines/l5p-engine/02-pdfs/6.6L%20V-8_L5P_Duramax%20Turbo%20Diesel_GM%20Powered%20Solutions%20Sell%20Sheet.pdf"
+landing_url = "https://poweredsolutions.gm.com/products/engines/l5p-diesel-engine"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The latest L5P is even more capable with an impressive power rating of 470 horsepower and 975 lb-ft of torque."
+variants = ["2024+ L5P 470 hp @ 2800 rpm / 975 lb-ft @ 1600 rpm"]
+notes = "Rated values only (SAE J1349), bore x stroke 103 x 99 mm, CR 16.0:1, firing order 1-2-7-8-4-5-6-3, max powered speed 3450 rpm; dyno chart placeholder not populated."

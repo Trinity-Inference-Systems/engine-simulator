@@ -1,0 +1,208 @@
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "navistar-dt466-epa04"
+value = 12.8
+unit = "L"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Cooling system capacity (engine only) 12.8 L (13.5 qts US)"
+confidence = "A"
+verification = "quote"
+condition = "engine only"
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "navistar-dt466-epa04"
+value = 12.8
+unit = "L"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Cooling system capacity (engine only) 12.8 L (13.5 qts US)"
+confidence = "A"
+verification = "quote"
+condition = "engine only"
+
+[[fact]]
+key = "cooling.radiator_delta_temp.min"
+variant = "navistar-dt466-epa04"
+value = 3
+unit = "delta_degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Water temperature differential across radiator 3 to 7 °C (6 to 12 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, chassis dynamometer, full load, ambient 26.7 °C (80 °F) or above, across radiator"
+
+[[fact]]
+key = "cooling.radiator_delta_temp.max"
+variant = "navistar-dt466-epa04"
+value = 7
+unit = "delta_degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Water temperature differential across radiator 3 to 7 °C (6 to 12 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, chassis dynamometer, full load, ambient 26.7 °C (80 °F) or above, across radiator"
+
+[[fact]]
+key = "cooling.thermostat.type"
+variant = "navistar-dt466-epa04"
+value = "Balanced pressure, wax pellet"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Thermostat Type Balanced pressure, wax pellet"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings"
+
+[[fact]]
+key = "cooling.coolant_temp.min"
+variant = "navistar-dt466-epa04"
+value = 60
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Minimum recommended coolant operating temperature 60 °C (140 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, minimum recommended operating temperature"
+
+[[fact]]
+key = "cooling.thermostat.start_open.min"
+variant = "navistar-dt466-epa04"
+value = 86
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Nominal opening temperature, 0.38 mm (0.015 in) 86 °C (187 °F) Minimum 88 °C (192 °F) Maximum"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, nominal opening at 0.38 mm (0.015 in) lift"
+
+[[fact]]
+key = "cooling.thermostat.start_open.max"
+variant = "navistar-dt466-epa04"
+value = 88
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Nominal opening temperature, 0.38 mm (0.015 in) 86 °C (187 °F) Minimum 88 °C (192 °F) Maximum"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, nominal opening at 0.38 mm (0.015 in) lift"
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "navistar-dt466-epa04"
+value = 96
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Full open temperature, 8 mm (0.315 in) stroke 96 °C (205 °F)"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings, 8 mm (0.315 in) stroke"
+
+[[fact]]
+key = "cooling.coolant_heater.power"
+variant = "navistar-dt466-epa04"
+value = 1250
+unit = "W"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Coolant heater rating 1250 W, 120 V"
+confidence = "A"
+verification = "quote"
+condition = "optional coolant heater, 120 V"
+
+[[fact]]
+key = "cooling.thermostat.start_open"
+variant = "navistar-dt466-epa04"
+value = 88
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 45
+locator = "p. 41, Engine Systems, Cooling System, Thermostat Operation"
+quote = "The thermostat begins to open at 88 °C (190 °F) and is fully open at 96 °C (205 °F)"
+confidence = "A"
+verification = "quote"
+notes = "Appendix A of the same manual prints a nominal opening range of 86-88 °C at 0.38 mm lift."
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "navistar-dt466-epa04"
+value = 96
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 45
+locator = "p. 41, Engine Systems, Cooling System, Thermostat Operation"
+quote = "The thermostat begins to open at 88 °C (190 °F) and is fully open at 96 °C (205 °F)"
+confidence = "A"
+verification = "quote"
+condition = "engine systems description"
+
+[[fact]]
+key = "cooling.thermostat.start_open"
+variant = "navistar-dt466-epa04"
+value = 88
+unit = "degC"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 56-57, Section 6, Table 1 International DT 466 Diesel Engine Beginning 2004 MY"
+confidence = "C"
+verification = "none"
+condition = "operating temperature range 88 °C-96 °C"
+notes = "Printed \"Thermostat operating temperature: 88 °C-96 °C (190 °F-205 °F)\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "cooling.coolant_freeze_protection"
+variant = "navistar-dt466-epa04"
+value = -36
+unit = "degC"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 63-64, Section 6, Cooling System Specifications and Inhibitor Concentration Maintenance"
+confidence = "C"
+verification = "none"
+condition = "50/50 ethylene glycol/water mixture"
+notes = "Printed \"provides freeze protection down to minus -36 °C (-34 °F)\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "navistar-dt466-epa04"
+value = 103
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 446
+locator = "p. 442, EWPS, DTC 321"
+quote = "For high altitude applications (103 kPa [15 psi] radiator cap), as the temperature is reduced, the compensation level is reduced until the temperature drops below 111 °C (232 °F) and normal operation is resumed. DTC 321 is set by the ECM when the engine coolant temperature is above 110 °C (230 °F). The ECM illuminates the red ENGINE lamp and sounds the audible alarm. When the temperature drops below 110 °C (230 °F) the DTC will become inactive. For diagnostics, see “Engine Symptoms Diagnostics” – Section 4 (page 101). For high altitude applications (103 kPa [15 psi] radiator cap), DTC 321"
+confidence = "A"
+verification = "quote"
+condition = "high altitude applications; standard cap rating not printed"
+
+
+[[fact]]
+key = "cooling.fan_drive.ratio"
+variant = "navistar-dt466-epa04"
+value = [["466 high-mount, (Horton DriveMaster)", 508, 242.8, 0.894], ["466 high-mount, (Horton DriveMaster)", 465, 219.4, 1.2], ["466 high-mount, (Horton DriveMaster)", 465, 219.4, 0.99], ["466 mid-mount, (Horton DriveMaster)", 411, 201.2, 1.08], ["466 high-mount, (spin-on)", 465, 201.2, 1.08], ["466 mid-mount, (spin-on)", 411, 201.2, 1.08], ["466 low-mount, (spin-on)", 310, 201.2, 1.08], ["466 low-mount, (bolt-on)", 310, 201.2, 1.08]]
+columns = ["configuration", "fan_centre_to_crankshaft_centre", "pulley_diameter", "drive_ratio"]
+units = ["text", "mm", "mm", "ratio"]
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 204
+locator = "p. 200-201, Table 19, Fan Drive Configurations Diameters and Ratios"
+quote = "466 high-mount, (Horton DriveMaster) 508 (20) 242.8 (9.56) 0.894 : 1"
+confidence = "A"
+verification = "quote"
+notes = "DT 466 rows only, as printed; the low-mount rows are on the next page, where a low-mount Horton row prints the same 310 mm, 201.2 mm and 1.08 : 1. The table prints two different ratios (1.2 : 1 and 0.99 : 1) for the same 465 mm, 219.4 mm high-mount Horton configuration. Fan speed over crankshaft speed by pulley sizes; no fan diameter, blade or power is printed."

@@ -1,0 +1,15 @@
+id = "fev-dt466-methanol-egr-final-report-1992"
+title = "Application of exhaust gas recirculation to the Navistar DT-466 methanol engine. Final report, 1990-1992"
+publisher = "FEV of America, Inc."
+doc_number = "PB-96-181185/XAB"
+published = "1992-06"
+kind = "report"
+engines = ["navistar-dt466"]
+topics = ["emissions", "air-system"]
+url = "https://www.osti.gov/biblio/270522"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["Navistar DTM-466 methanol engine (sibling, not diesel)"]
+notes = "Only the OSTI citation record was seen; full text available from NTIS for a fee. CARB contract A097-193. Methanol variant, not usable for diesel data."

@@ -1,0 +1,13 @@
+id = "man-pg-16-01-ecs-interface"
+title = "MAN B&W 16.01 Engine Control System Interface to Surrounding Systems (project guide section)"
+publisher = "MAN Diesel & Turbo"
+kind = "application-guide"
+engines = ["manbw-2stroke"]
+topics = ["ecu", "datalink", "sensors"]
+url = "https://man-es.com/applications/projectguides/2stroke/content/198853103.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The alarm system has no direct effect on the ECS. The alarm alerts the operator of an abnormal condition."
+variants = ["ME/ME-C electronically controlled engines (generic project-guide chapter)"]
+notes = "Describes the split between Engine Control System, alarm, slow-down and safety (shut-down) systems, telegraph and remote control; lists approved safety-panel and remote-control suppliers. No protocol or message definitions."

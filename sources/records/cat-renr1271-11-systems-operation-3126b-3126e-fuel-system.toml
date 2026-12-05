@@ -1,0 +1,16 @@
+id = "cat-renr1271-11-systems-operation-3126b-3126e-fuel-system"
+title = "Systems Operation 3126B and 3126E Truck Engine: Fuel System"
+publisher = "Caterpillar Inc."
+doc_number = "RENR1271-11"
+published = "2006-02"
+kind = "service-manual"
+engines = ["cat-c7"]
+topics = ["fuel-system", "ecu", "sensors"]
+url = "https://gershon.ucoz.com/ISUZU/HEUI/HEUI_Systems_Operation_3126.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The surface area of intensifier piston (6) is six times larger than the surface area of plunger (7)."
+pages = 26
+variants = ["3126B and 3126E truck, HEUI"]
+notes = "SIS print of the HEUI fuel-system chapter: actuation pressure 6-27.5 MPa, injection pressure up to 162 MPa, intensifier area ratio 6, fuel supply 450 kPa, IAP control valve loop at 67 Hz, injector operating phases. Useful for an HEUI hydraulic model. Rest of the systems operation / testing and adjusting manual not present."

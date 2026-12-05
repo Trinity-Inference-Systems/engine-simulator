@@ -1,0 +1,15 @@
+id = "bigrigworld-sensor-assembly-23522322"
+title = "Turbo Boost Sensor Assembly S60 14L DDEC IV 23522322"
+publisher = "Big Rig World"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://bigrigworld.com/sensor-assy-23522322.html"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Function: Turbo boost pressure sensing"
+blob = "sha256:f7d4f98a70358ef697fdd61b9516ddbaf9cbce0cad9a7c3c86c2b5789007329f"
+blob_ext = "md"
+variants = ["Detroit Diesel turbo boost sensor 23522322"]
+notes = "Seller's listing of the Detroit Diesel part: supply 'Voltage: 5.10 V', 'Burst Pressure: 174 psi'; no measuring range, output characteristic or maker. Used as a lead only."

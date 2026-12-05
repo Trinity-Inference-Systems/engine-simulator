@@ -1,0 +1,1222 @@
+[[fact]]
+key = "limit.thrust_bearing_load.forward_intermittent.max"
+variant = "deere-4045-hf285-t3"
+value = 4000
+unit = "N"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Intermittent............................899 (4000) .....450 (2000)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.thrust_bearing_load.rearward_intermittent.max"
+variant = "deere-4045-hf285-t3"
+value = 2000
+unit = "N"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Intermittent............................899 (4000) .....450 (2000)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.thrust_bearing_load.forward_continuous.max"
+variant = "deere-4045-hf285-t3"
+value = 2200
+unit = "N"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Continuous ...........................495 (2200) .....225 (1000)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.thrust_bearing_load.rearward_continuous.max"
+variant = "deere-4045-hf285-t3"
+value = 1000
+unit = "N"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Continuous ...........................495 (2200) .....225 (1000)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.torsional_vibration.max"
+variant = "deere-4045-hf285-t3"
+value = 0.25
+unit = "deg"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Max. Front of Crank. Torsional Vibration--DDA............ 0.25"
+confidence = "A"
+verification = "quote"
+condition = "front of crankshaft"
+notes = "Unit printed as DDA (double degree amplitude)."
+
+[[fact]]
+key = "limit.flywheel_housing_bending_moment.max"
+variant = "deere-4045-hf285-t3"
+value = 814
+unit = "N_m"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "of Flywhl Hsg w/ 5-G Load--lb-ft (N•m) ........600 (814)"
+confidence = "A"
+verification = "quote"
+condition = "static, rear face of flywheel housing, 5-G load"
+
+[[fact]]
+key = "limit.turbo_outlet_bending_moment.max"
+variant = "deere-4045-hf285-t3"
+value = 7
+unit = "N_m"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Exhaust System"
+quote = "Max. Bend. Moment on Turbo Out.--lb-ft (N•m)........ 5.2 (7)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.turbo_outlet_shear.max"
+variant = "deere-4045-hf285-t3"
+value = 11
+unit = "kg"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Exhaust System"
+quote = "Max. Shear on Turbo Outlet--lb (kg) ........................ 24 (11)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.blowby_oil_carryover.max"
+variant = "deere-4045-hf285-t3"
+value = 0.002
+unit = "lb_per_h"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Lubrication System"
+quote = "Max. Oil Carryover in Blow-by--lb/hr (g/hr) ........ 0.002 (1.0)"
+confidence = "A"
+verification = "quote"
+notes = "Also printed as 1.0 g/hr; g/h is not in the unit list."
+
+[[fact]]
+key = "limit.blowby.max"
+variant = "deere-4045-hf285-t3"
+value = 100
+unit = "L_per_min"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Lubrication System"
+quote = "Max. Airflow in Blow-by--gal/min (l/min)................. 26 (100)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankcase_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 0.5
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Lubrication System"
+quote = "Max. Crankcase Pressure--in. H2O (kPa)................. 2 (0.5)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankcase_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 0.5
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 542
+locator = "p. 06-200-4, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design)"
+quote = "Max. Crank Pressure 0.5 kPa 0.5 kPa 0.5 kPa"
+confidence = "A"
+verification = "quote"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page."
+
+[[fact]]
+key = "limit.valve_lift.intake.min"
+variant = "deere-4045-hf285-t3"
+value = 7.76
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "HPCR/2-Valve Head ”H” Engines Lift 8.20—8.64 mm (0.320—0.340 in.) Wear Limit 7.76 mm (0.305 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+notes = "HPCR/2-valve head \"H\" engines (4045HF285 is an H engine with HPCR and 2-valve head); intake lift differs from T engines and from the generic two-valve value on p. 06-200-19."
+
+[[fact]]
+key = "limit.valve_lift.exhaust.min"
+variant = "deere-4045-hf285-t3"
+value = 11.0
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "HPCR/2-Valve Head ”H” Engines Lift 11.44—11.88 mm (0.450—0.468 in.) Wear Limit 11.0 mm (0.433 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+notes = "HPCR/2-valve head \"H\" engines (4045HF285 is an H engine with HPCR and 2-valve head); intake lift differs from T engines and from the generic two-valve value on p. 06-200-19."
+
+[[fact]]
+key = "limit.rocker_shaft.od.min"
+variant = "deere-4045-hf285-t3"
+value = 19.99
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Shaft OD 19.99—20.02 mm (0.787—0.788 in.) Wear Limit 19.94 mm (0.785 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.rocker_shaft.od.max"
+variant = "deere-4045-hf285-t3"
+value = 20.02
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Shaft OD 19.99—20.02 mm (0.787—0.788 in.) Wear Limit 19.94 mm (0.785 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.rocker_shaft.od.min"
+variant = "deere-4045-hf285-t3"
+value = 19.94
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Shaft OD 19.99—20.02 mm (0.787—0.788 in.) Wear Limit 19.94 mm (0.785 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.valve.recession.intake.min"
+variant = "deere-4045-hf285-t3"
+value = 0.61
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valves Recess in Cylinder Head 0.61—1.11 mm (0.024—0.044 in.) Wear Limit 1.63 mm (0.064 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve.recession.intake.max"
+variant = "deere-4045-hf285-t3"
+value = 1.11
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valves Recess in Cylinder Head 0.61—1.11 mm (0.024—0.044 in.) Wear Limit 1.63 mm (0.064 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve.recession.intake.max"
+variant = "deere-4045-hf285-t3"
+value = 1.63
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valves Recess in Cylinder Head 0.61—1.11 mm (0.024—0.044 in.) Wear Limit 1.63 mm (0.064 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.valve.recession.exhaust.min"
+variant = "deere-4045-hf285-t3"
+value = 1.22
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valves Recess in Cylinder Head 1.22—1.72 mm (0.048—0.068 in.) Wear Limit 2.26 mm (0.089 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve.recession.exhaust.max"
+variant = "deere-4045-hf285-t3"
+value = 1.72
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valves Recess in Cylinder Head 1.22—1.72 mm (0.048—0.068 in.) Wear Limit 2.26 mm (0.089 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve.recession.exhaust.max"
+variant = "deere-4045-hf285-t3"
+value = 2.26
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valves Recess in Cylinder Head 1.22—1.72 mm (0.048—0.068 in.) Wear Limit 2.26 mm (0.089 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.valve_spring.free_length"
+variant = "deere-4045-hf285-t3"
+value = 54.0
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Spring Free Length 0 N (0 lb-force)1 Length 54.0 mm (2.125 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+notes = "Free length may vary slightly between valve springs (footnote)."
+
+[[fact]]
+key = "limit.valve_spring.compressed_length"
+variant = "deere-4045-hf285-t3"
+value = 46.0
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Spring Compressed 240—280 N Length 46.0 mm (1.81 in.)"
+confidence = "A"
+verification = "quote"
+condition = "load 240-280 N"
+
+[[fact]]
+key = "limit.valve_spring.compressed_length"
+variant = "deere-4045-hf285-t3"
+value = 34.5
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Spring Compressed 590—680 N Length 34.5 mm (1.36 in.)"
+confidence = "A"
+verification = "quote"
+condition = "load 590-680 N"
+
+[[fact]]
+key = "limit.valve_stem.intake.od.min"
+variant = "deere-4045-hf285-t3"
+value = 7.864
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valve Stem OD 7.864—7.884 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_stem.intake.od.max"
+variant = "deere-4045-hf285-t3"
+value = 7.884
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valve Stem OD 7.864—7.884 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_stem.exhaust.od.min"
+variant = "deere-4045-hf285-t3"
+value = 7.848
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valve Stem OD 7.848—7.874 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_stem.exhaust.od.max"
+variant = "deere-4045-hf285-t3"
+value = 7.874
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valve Stem OD 7.848—7.874 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_face.runout.max"
+variant = "deere-4045-hf285-t3"
+value = 0.038
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valve Face Maximum Runout 0.038 mm (0.0015 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.cylinder_head.flatness.max"
+variant = "deere-4045-hf285-t3"
+value = 0.08
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Cylinder Head Flatness Maximum Acceptable Out-of-Flat for 0.08 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "entire length or width"
+
+[[fact]]
+key = "limit.cylinder_head.thickness.min"
+variant = "deere-4045-hf285-t3"
+value = 104.24
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Minimum Acceptable Thickness 104.24 mm (4.104 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.valve_guide.clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valve Guide-to-Valve Stem (New) Clearance 0.05—0.10 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_guide.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.1
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valve Guide-to-Valve Stem (New) Clearance 0.05—0.10 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_guide.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.15
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 546
+locator = "p. 06-200-8, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Wear Limit 0.15 mm (0.006 in.) Valve Seat Grinding"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+notes = "Continuation of the valve guide-to-valve stem clearance entry from p. 06-200-7."
+
+[[fact]]
+key = "limit.valve_seat.width.min"
+variant = "deere-4045-hf285-t3"
+value = 1.5
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 546
+locator = "p. 06-200-8, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valve Seat Width 1.50—2.00 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.valve_seat.width.max"
+variant = "deere-4045-hf285-t3"
+value = 2.0
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 546
+locator = "p. 06-200-8, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valve Seat Width 1.50—2.00 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.piston_skirt.diameter.min"
+variant = "deere-4045-hf285-t3"
+value = 106.38
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 550
+locator = "p. 06-200-12, Cylinder Block, Liners, Pistons, and Rods Specifications"
+quote = "Piston Skirt (Measurement Taken Diameter 106.38—106.40 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification); 28 mm from bottom of skirt"
+
+[[fact]]
+key = "limit.piston_skirt.diameter.max"
+variant = "deere-4045-hf285-t3"
+value = 106.4
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 550
+locator = "p. 06-200-12, Cylinder Block, Liners, Pistons, and Rods Specifications"
+quote = "Piston Skirt (Measurement Taken Diameter 106.38—106.40 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification); 28 mm from bottom of skirt"
+
+[[fact]]
+key = "limit.piston_ring.groove_clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.2
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 550
+locator = "p. 06-200-12, Cylinder Block, Liners, Pistons, and Rods Specifications"
+quote = "Piston Ring-to-Groove Maximum Clearance 0.20 mm (0.008 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new ring, second compression ring groove"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.min"
+variant = "deere-4045-hf285-t3"
+value = 106.48
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Liner ID 106.48—106.52 mm (4.192—4.194 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.max"
+variant = "deere-4045-hf285-t3"
+value = 106.52
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Liner ID 106.48—106.52 mm (4.192—4.194 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.cylinder_liner.out_of_round.max"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Liner (Top or Bottom) Maximum Out-of-Round 0.05 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.cylinder_liner.taper.max"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Liner Maximum Taper 0.05 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_to_liner.clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.08
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Piston-to-Liner Clearance (Measured Clearance 0.08—0.15 mm at Bottom of Piston Skirt) (0.003—0.006 in.) (Turbocharged Engines)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification); turbocharged engines, bottom of skirt"
+
+[[fact]]
+key = "limit.piston_to_liner.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.15
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Piston-to-Liner Clearance (Measured Clearance 0.08—0.15 mm at Bottom of Piston Skirt) (0.003—0.006 in.) (Turbocharged Engines)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification); turbocharged engines, bottom of skirt"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal.min"
+variant = "deere-4045-hf285-t3"
+value = 77.8
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Crankshaft Journal OD 77.800—77.826 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal.max"
+variant = "deere-4045-hf285-t3"
+value = 77.826
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Crankshaft Journal OD 77.800—77.826 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Connecting Rod Bearing-to-Journal Oil Clearance 0.050—0.127 mm (New Parts) (0.0020—0.0050 in.) Wear Limit 0.152 mm (0.0600 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.127
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Connecting Rod Bearing-to-Journal Oil Clearance 0.050—0.127 mm (New Parts) (0.0020—0.0050 in.) Wear Limit 0.152 mm (0.0600 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.152
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Connecting Rod Bearing-to-Journal Oil Clearance 0.050—0.127 mm (New Parts) (0.0020—0.0050 in.) Wear Limit 0.152 mm (0.0600 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+notes = "Inch value printed as 0.0600 in., inconsistent with 0.152 mm (0.0060 in.); the mm value is used."
+
+[[fact]]
+key = "limit.piston_pin_bushing.clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.02
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Piston Pin-to-Bushing Oil Clearance 0.020—0.056 mm (0.0008—0.0022 in.) Wear Limit 0.102 mm (0.0040 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.piston_pin_bushing.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.056
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Piston Pin-to-Bushing Oil Clearance 0.020—0.056 mm (0.0008—0.0022 in.) Wear Limit 0.102 mm (0.0040 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.piston_pin_bushing.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.102
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 551
+locator = "p. 06-200-13, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Piston Pin-to-Bushing Oil Clearance 0.020—0.056 mm (0.0008—0.0022 in.) Wear Limit 0.102 mm (0.0040 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.main_bearing_bore.min"
+variant = "deere-4045-hf285-t3"
+value = 84.455
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 552
+locator = "p. 06-200-14, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Block Main Bearing Bore ID 84.455—84.481 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.main_bearing_bore.max"
+variant = "deere-4045-hf285-t3"
+value = 84.481
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 552
+locator = "p. 06-200-14, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Block Main Bearing Bore ID 84.455—84.481 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.cam_follower.clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.06
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 552
+locator = "p. 06-200-14, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Camshaft Follower-to-Bore Clearance 0.06—0.13 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.cam_follower.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.13
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 552
+locator = "p. 06-200-14, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Camshaft Follower-to-Bore Clearance 0.06—0.13 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.cylinder_liner.wear.max"
+variant = "deere-4045-hf285-t3"
+value = 0.1
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 553
+locator = "p. 06-200-15, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Maximum Wear 0.10 mm (0.004 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.cylinder.taper.max"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 553
+locator = "p. 06-200-15, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Maximum Taper 0.05 mm (0.002 in.) Cylinder Maximum Out-of-Round"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.cylinder.out_of_round.max"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 553
+locator = "p. 06-200-15, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Cylinder Maximum Out-of-Round 0.05 mm (0.002 in.)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.block_deck.flatness.max"
+variant = "deere-4045-hf285-t3"
+value = 0.08
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 553
+locator = "p. 06-200-15, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Maximum Acceptable Out-of-Flat, Measurement 0.08 mm (0.003 in.)"
+confidence = "A"
+verification = "quote"
+condition = "entire length or width, used block"
+
+[[fact]]
+key = "limit.crankshaft.end_play.min"
+variant = "deere-4045-hf285-t3"
+value = 0.029
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 555
+locator = "p. 06-200-17, Crankshaft, Main Bearings, and Flywheel Specifications"
+quote = "Crankshaft End Play 0.029—0.357 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.end_play.max"
+variant = "deere-4045-hf285-t3"
+value = 0.357
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 555
+locator = "p. 06-200-17, Crankshaft, Main Bearings, and Flywheel Specifications"
+quote = "Crankshaft End Play 0.029—0.357 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.main_bearing.clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.041
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 555
+locator = "p. 06-200-17, Crankshaft, Main Bearings, and Flywheel Specifications"
+quote = "Crankshaft Main Bearing-to-Journal Oil Clearance 0.041—0.109 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.main_bearing.clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.109
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 555
+locator = "p. 06-200-17, Crankshaft, Main Bearings, and Flywheel Specifications"
+quote = "Crankshaft Main Bearing-to-Journal Oil Clearance 0.041—0.109 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+notes = "No separate wear limit printed for main bearing clearance."
+
+[[fact]]
+key = "limit.damper.radial_runout.max"
+variant = "deere-4045-hf285-t3"
+value = 1.5
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 555
+locator = "p. 06-200-17, Crankshaft, Main Bearings, and Flywheel Specifications"
+quote = "Damper Maximum Radial Runout 1.50 mm (0.060 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.main_journal.min"
+variant = "deere-4045-hf285-t3"
+value = 79.324
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 556
+locator = "p. 06-200-18, Crankshaft, Main Bearings, and Flywheel Specifications, continued"
+quote = "Crankshaft Main Journal OD 79.324—79.350 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.crankshaft.main_journal.max"
+variant = "deere-4045-hf285-t3"
+value = 79.35
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 556
+locator = "p. 06-200-18, Crankshaft, Main Bearings, and Flywheel Specifications, continued"
+quote = "Crankshaft Main Journal OD 79.324—79.350 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "limit.crankshaft.journal_taper.max"
+variant = "deere-4045-hf285-t3"
+value = 0.01
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 556
+locator = "p. 06-200-18, Crankshaft, Main Bearings, and Flywheel Specifications, continued"
+quote = "Crankshaft Main or Rod Journal Maximum Taper 0.010 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.journal_out_of_round.max"
+variant = "deere-4045-hf285-t3"
+value = 0.005
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 556
+locator = "p. 06-200-18, Crankshaft, Main Bearings, and Flywheel Specifications, continued"
+quote = "Crankshaft Main or Rod Journal Maximum Out-of-Round 0.005 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.end_play.min"
+variant = "deere-4045-hf285-t3"
+value = 0.08
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 557
+locator = "p. 06-200-19, Camshaft, Balancer Shafts and Timing Gear Train Specifications"
+quote = "Camshaft End Play 0.08—0.23 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.end_play.max"
+variant = "deere-4045-hf285-t3"
+value = 0.23
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 557
+locator = "p. 06-200-19, Camshaft, Balancer Shafts and Timing Gear Train Specifications"
+quote = "Camshaft End Play 0.08—0.23 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.balancer_shaft.end_play.min"
+variant = "deere-4045-hf285-t3"
+value = 0.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 557
+locator = "p. 06-200-19, Camshaft, Balancer Shafts and Timing Gear Train Specifications"
+quote = "Balancer Shaft End Play 0.05—0.26 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.balancer_shaft.end_play.max"
+variant = "deere-4045-hf285-t3"
+value = 0.26
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 557
+locator = "p. 06-200-19, Camshaft, Balancer Shafts and Timing Gear Train Specifications"
+quote = "Balancer Shaft End Play 0.05—0.26 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.bearing_clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.088
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 558
+locator = "p. 06-200-20, Camshaft, Balancer Shafts and Timing Gear Train Specifications, continued"
+quote = "Camshaft Journal-to-Bushing, All Oil Clearance 0.088—0.140 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification); all bores except No. 1"
+
+[[fact]]
+key = "limit.camshaft.bearing_clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.14
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 558
+locator = "p. 06-200-20, Camshaft, Balancer Shafts and Timing Gear Train Specifications, continued"
+quote = "Camshaft Journal-to-Bushing, All Oil Clearance 0.088—0.140 mm"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification); all bores except No. 1"
+
+[[fact]]
+key = "limit.oil_pump.axial_clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.045
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 561
+locator = "p. 06-200-23, Lubrication System Specifications"
+quote = "Oil Pump Gears Axial Clearance 0.045—0.165 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.axial_clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.165
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 561
+locator = "p. 06-200-23, Lubrication System Specifications"
+quote = "Oil Pump Gears Axial Clearance 0.045—0.165 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.radial_clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.131
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 562
+locator = "p. 06-200-24, Lubrication System Specifications, continued"
+quote = "Oil Pump Gears Radial Clearance 0.131—0.211 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.radial_clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.211
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 562
+locator = "p. 06-200-24, Lubrication System Specifications, continued"
+quote = "Oil Pump Gears Radial Clearance 0.131—0.211 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.coolant_pump.impeller_clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.27
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 563
+locator = "p. 06-200-25, Cooling System Specifications"
+quote = "Coolant Pump Housing-to-Impeller Minimum Clearance 0.27 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.turbocharger.axial_end_play.min"
+variant = "deere-4045-hf285-t3"
+value = 0.025
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 566
+locator = "p. 06-200-28, Air Intake and Exhaust System Specifications"
+quote = "Turbocharger (AiResearch/Garret) Axial Bearing End Play 0.025—0.102 mm"
+confidence = "C"
+verification = "quote"
+condition = "AiResearch/Garrett turbocharger"
+notes = "Applies if the fitted turbocharger is an AiResearch/Garrett unit. Deere documents seen do not name the make for 4045HF285; aftermarket cross-references give Garrett 471049-5004S for RE548726."
+
+[[fact]]
+key = "limit.turbocharger.axial_end_play.max"
+variant = "deere-4045-hf285-t3"
+value = 0.102
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 566
+locator = "p. 06-200-28, Air Intake and Exhaust System Specifications"
+quote = "Turbocharger (AiResearch/Garret) Axial Bearing End Play 0.025—0.102 mm"
+confidence = "C"
+verification = "quote"
+condition = "AiResearch/Garrett turbocharger"
+notes = "Applies if the fitted turbocharger is an AiResearch/Garrett unit. Deere documents seen do not name the make for 4045HF285; aftermarket cross-references give Garrett 471049-5004S for RE548726."
+
+[[fact]]
+key = "limit.turbocharger.radial_clearance.min"
+variant = "deere-4045-hf285-t3"
+value = 0.08
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 566
+locator = "p. 06-200-28, Air Intake and Exhaust System Specifications"
+quote = "Turbocharger (AiResearch/Garret) Radial Bearing Clearance 0.08—0.18 mm"
+confidence = "C"
+verification = "quote"
+condition = "AiResearch/Garrett turbocharger"
+notes = "Applies if the fitted turbocharger is an AiResearch/Garrett unit. Deere documents seen do not name the make for 4045HF285; aftermarket cross-references give Garrett 471049-5004S for RE548726."
+
+[[fact]]
+key = "limit.turbocharger.radial_clearance.max"
+variant = "deere-4045-hf285-t3"
+value = 0.18
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 566
+locator = "p. 06-200-28, Air Intake and Exhaust System Specifications"
+quote = "Turbocharger (AiResearch/Garret) Radial Bearing Clearance 0.08—0.18 mm"
+confidence = "C"
+verification = "quote"
+condition = "AiResearch/Garrett turbocharger"
+notes = "Applies if the fitted turbocharger is an AiResearch/Garrett unit. Deere documents seen do not name the make for 4045HF285; aftermarket cross-references give Garrett 471049-5004S for RE548726."
+
+[[fact]]
+key = "limit.compression_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 2825
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 455
+locator = "p. 04-150-17, Test Engine Compression Pressure"
+quote = "PowerTech “E” engine—Pressure.................................... 2825—2965 kPa (410-430 psi)"
+confidence = "A"
+verification = "quote"
+condition = "cranking with starter, engine not able to start, 183 m altitude; minimum cranking speed 150 rpm cold / 200 rpm hot"
+canonical = true
+notes = "PowerTech E value. CTM104 p. 06-210-1 gives 2380-2800 kPa for engines generally; the PowerTech E entry is specific to this engine. Reduce 3.6 % per additional 300 m altitude."
+
+[[fact]]
+key = "limit.compression_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 2965
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 455
+locator = "p. 04-150-17, Test Engine Compression Pressure"
+quote = "PowerTech “E” engine—Pressure.................................... 2825—2965 kPa (410-430 psi)"
+confidence = "A"
+verification = "quote"
+condition = "cranking with starter, engine not able to start, 183 m altitude; minimum cranking speed 150 rpm cold / 200 rpm hot"
+canonical = true
+notes = "PowerTech E value; see the .min fact."
+
+[[fact]]
+key = "limit.compression_pressure.spread.max"
+variant = "deere-4045-hf285-t3"
+value = 350
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-ctm104-base-engine-2014"
+page = 455
+locator = "p. 04-150-17, Test Engine Compression Pressure"
+quote = "Cylinders—Pressure...................................................... 350 kPa (50 psi)"
+confidence = "A"
+verification = "quote"
+condition = "maximum difference between cylinders"
+
+[[fact]]
+key = "limit.cranking_speed.min"
+variant = "deere-4045-hf285-t3"
+value = 150
+unit = "rpm"
+source = "deere-ctm104-base-engine-2014"
+page = 455
+locator = "p. 04-150-17, Test Engine Compression Pressure"
+quote = "speed—150 rpm cold/200 rpm hot)"
+confidence = "A"
+verification = "quote"
+condition = "compression test, cold engine"
+
+[[fact]]
+key = "limit.cranking_speed.min"
+variant = "deere-4045-hf285-t3"
+value = 200
+unit = "rpm"
+source = "deere-ctm104-base-engine-2014"
+page = 455
+locator = "p. 04-150-17, Test Engine Compression Pressure"
+quote = "speed—150 rpm cold/200 rpm hot)"
+confidence = "A"
+verification = "quote"
+condition = "compression test, hot engine"
+
+[[fact]]
+key = "limit.compression_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 2380
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 569
+locator = "p. 06-210-1, Engine Diagnostic Specifications"
+quote = "Engine Compression Pressure Test Minimum Engine Compression 2380—2800 kPa (24—28 bar)"
+confidence = "A"
+verification = "quote"
+condition = "cranking with starter, engine not able to start, 183 m altitude; minimum cranking speed 150 rpm cold / 200 rpm hot"
+canonical = false
+notes = "General diagnostic table, not specific to PowerTech E; superseded for this engine by the PowerTech E entry on p. 04-150-17."
+
+[[fact]]
+key = "limit.compression_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 2800
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 569
+locator = "p. 06-210-1, Engine Diagnostic Specifications"
+quote = "Engine Compression Pressure Test Minimum Engine Compression 2380—2800 kPa (24—28 bar)"
+confidence = "A"
+verification = "quote"
+condition = "cranking with starter, engine not able to start, 183 m altitude; minimum cranking speed 150 rpm cold / 200 rpm hot"
+canonical = false
+notes = "General diagnostic table, not specific to PowerTech E."

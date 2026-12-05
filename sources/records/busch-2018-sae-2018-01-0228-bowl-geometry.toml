@@ -1,0 +1,17 @@
+id = "busch-2018-sae-2018-01-0228-bowl-geometry"
+title = "Experimental and Numerical Studies of Bowl Geometry Impacts on Thermal Efficiency in a Light-Duty Diesel Engine"
+publisher = "SAE International (author manuscript via OSTI)"
+authors = ["S. Busch", "K. Zha", "E. Kurtz", "A. Warey", "R. Peterson"]
+doc_number = "2018-01-0228"
+published = "2018"
+kind = "paper"
+engines = ["ford-psd67"]
+topics = ["combustion", "modeling", "validation-data"]
+url = "https://www.osti.gov/servlets/purl/1513728"
+doi = "10.4271/2018-01-0228"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The stepped-lip bowl is adapted from Ford's 6.7 L Scorpion engine [4]."
+variants = ["single-cylinder optical engine (82 mm bore, 90.4 mm stroke) with a stepped-lip bowl adapted from the 6.7L piston; not the production engine"]
+notes = "Combustion-chamber geometry study only; engine is GM 1.9L-based. Data at record sandia-ecn-piston-bowl-geometry-study. Cites SAE 2011-01-0415."

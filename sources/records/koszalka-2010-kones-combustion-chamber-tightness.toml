@@ -1,0 +1,17 @@
+id = "koszalka-2010-kones-combustion-chamber-tightness"
+title = "Changes in the tightness of the combustion chamber of an diesel engine during long-term operation"
+publisher = "Journal of KONES Powertrain and Transport"
+authors = ["Grzegorz Koszałka"]
+published = "2010"
+kind = "paper"
+engines = []
+topics = ["degradation", "diagnostics", "validation-data"]
+url = "https://bibliotekanauki.pl/articles/244031.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Maximum compression pressure changed the slowest and blowby the fastest together with mileage."
+pages = 6
+blob = "sha256:886749450291309448ed0436a609a106a0a45e317da2d9e07e6b60489b921dcb"
+blob_ext = "pdf"
+notes = "Vol. 17, No. 3. Five 6.8 L six-cylinder truck engines, 0-450,000 km: linear regressions of blowby (idle and full load at 1570-2800 rpm, dm3/min), leak-down and compression pressure versus mileage."

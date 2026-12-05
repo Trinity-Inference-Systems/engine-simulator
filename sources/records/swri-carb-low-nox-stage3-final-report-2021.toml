@@ -1,0 +1,16 @@
+id = "swri-carb-low-nox-stage3-final-report-2021"
+title = "Further Development and Validation of Technologies to Lower Oxides of Nitrogen Emissions from Heavy-Duty Vehicles, Low NOx Demonstration Program – Stage 3, Final Report"
+publisher = "Southwest Research Institute"
+authors = ["Christopher A. Sharp"]
+doc_number = "ARB Contract 16MSC010; SwRI Project 03.23379"
+published = "2021-04-16"
+kind = "report"
+engines = ["cummins-x15"]
+topics = ["emissions", "aftertreatment", "performance", "validation-data", "air-system", "degradation"]
+url = "https://ww2.arb.ca.gov/sites/default/files/BARCU/barcu-attach/79-hdomnibus2020-Uj4AaQB2Aj8FbAhw.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The test engine for this program was a 2017 Cummins X15 Efficiency Series engine."
+variants = ["2017 X15 Efficiency Series, 500 hp (373 kW) at 1800 rpm, 2500 N·m at 1000 rpm, VGT, cooled EGR, intake throttle, stock DOC/DPF/SCR baseline"]
+notes = "Report for the California Air Resources Board. Baseline engine parameters (Table 1), description of air path (asymmetric exhaust manifold driving EGR), baseline transient and steady-state emissions (FTP, RMC, low-load cycle), torque map, cylinder deactivation hardware, aged aftertreatment results. The report states that, in deference to the engine manufacturer, the full baseline GHG Phase 2 fuel map is not presented; fuel data appear as relative comparisons."

@@ -1,0 +1,14 @@
+id = "linux-can-can-utils-software"
+title = "can-utils: Linux-CAN / SocketCAN user space applications"
+publisher = "linux-can (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/linux-can/can-utils/tree/a9e156a9d329e686179b43010f21e3b03af7e307"
+landing_url = "https://github.com/linux-can/can-utils"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "j1939acd: An SAE J1939 address claiming daemon"
+license = "GPL-2.0-only (SPDX header of j1939acd.c and j1939spy.c); other tools carry their own SPDX headers"
+notes = "candump, canplayer, cansend, cangen, canbusload and the J1939 tools j1939acd (address claim daemon), j1939cat, j1939spy, j1939sr, testj1939 built on the kernel J1939 sockets. candump format is the format of the CSU heavy-vehicle logs. File not stored."

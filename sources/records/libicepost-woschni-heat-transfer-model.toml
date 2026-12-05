@@ -1,0 +1,16 @@
+id = "libicepost-woschni-heat-transfer-model"
+title = "Source code for libICEpost.src.engineModel.HeatTransferModel.Woschni"
+publisher = "Politecnico di Milano (libICEpost documentation)"
+authors = ["Federico Ramognino"]
+published = "2023-06"
+kind = "software"
+engines = []
+topics = ["modeling", "cooling"]
+url = "https://libice-post.readthedocs.io/en/latest/_modules/libICEpost/src/engineModel/HeatTransferModel/Woschni.html"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "h = C1 * (p/1000.)^.8 * T^(-0.53) * D^(-0.2) * uwos^(0.8)"
+blob = "sha256:6bdaa01f70ae13b1b4ed2b84657f62daf1323bb92e6c88f822d4f7267afd4780"
+blob_ext = "html"
+notes = "Documented source of an open engine post-processing library restating Woschni (1967) with its constants as defaults: C1 3.26 with pressure in kPa, temperature exponent -0.53, bore exponent -0.2; gas velocity C2 6.18 during gas exchange and 2.28 with closed valves, combustion term C3 3.24e-3 m/(s K) during combustion and expansion and 0 during compression, motored pressure from the state at intake valve closing with exponent 1.32."

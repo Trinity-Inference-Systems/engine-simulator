@@ -1,0 +1,15 @@
+id = "deere-shop-r524029-exhaust-manifold"
+title = "R524029: Exhaust Manifold"
+publisher = "Deere & Company"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["air-system"]
+url = "https://shop.deere.com/us/product/R524029%3A-Exhaust-Manifold/p/R524029"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Part Number: R524029"
+blob = "sha256:4c25f4e7511510cd96b8827385066f3a0ed180c1f53639f7092d4e59c46346a2"
+blob_ext = "md"
+variants = ["Exhaust manifold part R524029; compatible-equipment list names the 4045HF285"]
+notes = "Deere online parts store product page, stored as page text. Weight 25.59 lb and box dimensions 18.2 x 6.5 x 4.5 in; no runner bore, wall thickness or material. Which exhaust manifold option of the 4045HF285 (2887 or 2888 in the parts catalogue) this part belongs to is not stated on the page."

@@ -1,0 +1,16 @@
+id = "cummins-4021570-cm2150-trm-coolant-sensor"
+title = "CM2150 Electronic Control System, ISB, ISC, ISL, ISLe, ISDe, and QSB3.3 Engines - Troubleshooting and Repair Manual, 019-019 Engine Coolant Temperature Sensor"
+publisher = "Cummins Inc."
+doc_number = "4021570"
+published = "2010-08"
+kind = "troubleshooting-manual"
+engines = ["cummins-b67"]
+topics = ["sensors", "dtc", "diagnostics", "wiring", "ecu"]
+url = "http://www.dieselmotors.info/cummins/4021570/4021570-08-019-019.html"
+landing_url = "http://www.dieselmotors.info/category/cummins/4021570"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Measure the resistance across the sensor signal and return terminals to be sure they are within the specifications listed in the table below."
+variants = ["ISB6.7 CM2150 on-highway (2007-2009); same manual covers ISB4.5/ISD/ISC/ISL CM2150"]
+notes = "HTML transcription of QuickServe content (page marked Last Modified 06-Aug-2010). The coolant temperature sensor page gives a resistance table at 0, 25, 50, 80 and 100 °C and the install torque. The site mirrors the rest of the manual: fault code trees with set/clear conditions (e.g. FC 196, 2964, 3738), sensor procedures (EGR temperature, crankcase pressure, DPF differential pressure, aftertreatment temperature), datalink checks, engine diagrams page 100-002 listing ISB6.7L CM2150 component locations."

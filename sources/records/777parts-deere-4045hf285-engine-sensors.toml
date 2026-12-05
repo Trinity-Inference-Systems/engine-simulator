@@ -1,0 +1,15 @@
+id = "777parts-deere-4045hf285-engine-sensors"
+title = "John Deere 4045HF285 — ENGINE, POWERTECH: 6733 Engine Sensors (parts catalogue page)"
+publisher = "777parts.net"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors"]
+url = "https://777parts.net/johndeere/4045HF285+-+ENGINE%2C+POWERTECH/s1718024.html"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+blob = "sha256:7cf30af3b1d5e58b9af9f3b97c4ab5b158bc9058e7421542afd3872b2fb838aa"
+blob_ext = "md"
+evidence = "Sensor (B: COOLANT TEMPERATURE) ALSO ORDER 51M7041"
+variants = ["PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285, option group 6733 Engine Sensors"]
+notes = "Third-party copy of the Deere parts catalogue page, stored as page text. Part numbers are shown masked (prefix and last two digits only): air temperature sensor RE***16, coolant temperature sensor RE***22, oil pressure RE***07, engine speed sensor RE***44 (quantity 2), fuel pressure sensor RE***94, timing wheel R5***71. A lead for cross-referencing only; the full numbers were not confirmed against Deere's own catalogue. Option group 6730 lists the same sensors without the fuel pressure sensor."

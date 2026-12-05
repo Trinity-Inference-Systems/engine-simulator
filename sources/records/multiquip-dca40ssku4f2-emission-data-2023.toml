@@ -1,0 +1,14 @@
+id = "multiquip-dca40ssku4f2-emission-data-2023"
+title = "Exhaust Emission Data Sheet MQ Power Generator Set Model DCA40SSKU4F2"
+publisher = "Multiquip Inc."
+published = "2023-02-10"
+kind = "regulatory-filing"
+engines = ["kubota-v-series"]
+topics = ["emissions", "performance", "energy-balance", "reliability"]
+url = "https://service.multiquip.com/pdfs/DCA40SSKU4F2_Emission_Data_Sheet_2023.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "2023 PKBXL02.4EMC 1.826, 2.435 Diesel 5000"
+variants = ["Kubota V2403 Tier 4 Final generator engine (turbo, ECM, EGR, DOC, electronic direct injection, charge air cooler, CR 16.0:1), 48.3 hp at 1800 rpm"]
+notes = "Rated-load fuel consumption, exhaust gas flow (155 cfm) and temperature (918 F); attached EPA certificate PKBXL02.4EMC-009 and CARB Executive Order U-R-025-1074 with certification levels and useful life 5000 h (emission durability period, not a B-life)."

@@ -1,0 +1,13 @@
+id = "cummins-insite-fis-download-page"
+title = "INSITE Fault Information System (FIS)"
+publisher = "Cummins Inc."
+kind = "web-page"
+engines = ["cummins-b67", "cummins-x15"]
+topics = ["dtc", "diagnostics", "sensors", "wiring", "ecu"]
+url = "https://www.cummins.com/en-na/support/digital-products-and-services-support/insite-fault-information-system-fis-support"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "FIS is a downloadable version of the fault code troubleshooting manual. It provides information about fault codes, procedure numbers to perform repairs, and step by step troubleshooting on the engine."
+variants = ["ISB6.7 CM2150 AN, CM2250, CM2350 B101/B103/B142; B6.7 CM2350 B121B/B141B/B135B/B148B; B6.7 CM2670 B153B; RAM ISB6.7 CM2350; QSB6.7 CM2250/CM2350", "ISX15 CM2250 SN; ISX12/11.9/15 CM2250; ISX15 CM2350 X101/X104/X109; X15 CM2350 X114B/X116B; QSX15 (sibling)"]
+notes = "Cummins page linking compiled-HTML (CHM) fault code troubleshooting manuals by product, served from insite.cummins.com without login. Relevant English files: ISB6.7 CM2250 FIS4022225, ISB6.7 CM2350 B101 FIS4310800, B103 FIS4332644, B142 FIS5411134, B6.7 CM2350 B121B/B141B FIS5411226, B6.7 CM2670 B153B FIS5504366, RAM ISB6.7 CM2350 FIS4022225, QSB6.7 CM2350 B105 FIS4332777; ISX15 CM2250 SN FIS4310737, ISX15 CM2350 X101/X104/X109 FIS4310637, X15 CM2350 X114B FIS5411184, X15 CM2350 X116B FIS5411189. The page itself has no technical content."

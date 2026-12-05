@@ -1,0 +1,13 @@
+id = "cummins-isx15-2013-product-page"
+title = "Engines | ISX15 (2013)"
+publisher = "Cummins Inc."
+kind = "web-page"
+engines = ["cummins-x15"]
+topics = ["performance"]
+url = "https://www.cummins.com/en-na/engines/products/isx15-2013"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "400 - 600 hp 298 - 447 kW"
+variants = ["ISX15 EPA 2013 (CM2350), heavy-duty truck, fire and emergency, motorhome applications"]
+notes = "Product page: power 400-600 hp, torque 1450-2050 lb-ft, application tabs (heavy-duty truck, fire and emergency, motorhome). No downloadable data sheet was linked in the reader view."

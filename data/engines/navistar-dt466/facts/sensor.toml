@@ -1,0 +1,1885 @@
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 2.4
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 170 kPa (25 psi) / 2.4 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, full load, rated speed, EBP 170 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 1.6
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 95 kPa (14 psi) / 1.6 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, full load, peak torque, EBP 95 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 2.4
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 604
+locator = "p. 600, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 172 kPa (25 psi) / 2.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration, full load, rated speed, EBP 172 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 1.75
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 604
+locator = "p. 600, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 105 kPa (15 psi) / 1.75 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration, full load, peak torque, EBP 105 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 2.3
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 606
+locator = "p. 602, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 159 kPa (23 psi) / 2.3 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration, full load, rated speed, EBP 159 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 1.7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 606
+locator = "p. 602, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 103 kPa (15 psi) / 1.7 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration, full load, peak torque, EBP 103 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), maximum (full 200 kPa (29 psi) / 2.7 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, full load, rated speed, EBP 200 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.2
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), maximum (full 145 kPa (21 psi) / 2.2 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, full load, peak torque, EBP 145 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 2.4
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 610
+locator = "p. 606, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 165 kPa (24 psi) / 2.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration, full load, rated speed, EBP 165 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 1.8
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 610
+locator = "p. 606, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 110 kPa (16 psi) / 1.8 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration, full load, peak torque, EBP 110 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 612
+locator = "p. 608, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 200 kPa (29 psi) / 2.7 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration, full load, rated speed, EBP 200 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.4
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 612
+locator = "p. 608, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 165 kPa (24 psi) / 2.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration, full load, peak torque, EBP 165 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.8
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 614
+locator = "p. 610, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 205 kPa (30 psi) / 2.8 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration, full load, rated speed, EBP 205 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.4
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 614
+locator = "p. 610, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 165 kPa (24 psi) / 2.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration, full load, peak torque, EBP 165 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 616
+locator = "p. 612, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 215 kPa (31 psi) / 2.9 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration, full load, rated speed, EBP 215 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 616
+locator = "p. 612, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 193 kPa (28 psi) / 2.7 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration, full load, peak torque, EBP 193 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 3.0
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 618
+locator = "p. 614, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 225 kPa (32.5 psi) / 3.0 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration, full load, rated speed, EBP 225 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.7
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 618
+locator = "p. 614, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 193 kPa (28 psi) / 2.7 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration, full load, peak torque, EBP 193 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 3.0
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 620
+locator = "p. 616, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, rated 230 kPa (33.5 psi) / 3.0 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration, full load, rated speed, EBP 230 kPa gauge"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 2.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 620
+locator = "p. 616, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX), full-load data"
+quote = "Exhaust Back Pressure/voltage (sensor), (full load, peak 213 kPa (31 psi) / 2.9 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration, full load, peak torque, EBP 213 kPa gauge"
+
+[[fact]]
+key = "sensor.injection_control_pressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 1.0
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Minimum ICP pressure/voltage 5 MPa (725 psi) / 1.0 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, engine cranking, ICP 5 MPa gauge"
+
+[[fact]]
+key = "sensor.injection_control_pressure.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 0.925
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, low idle, ICP 4.5 MPa gauge"
+
+[[fact]]
+key = "sensor.injection_control_pressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 1.0
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Minimum ICP pressure/voltage 5 MPa (725 psi) / 1.0 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, engine cranking, ICP 5 MPa gauge"
+
+[[fact]]
+key = "sensor.injection_control_pressure.signal_voltage"
+variant = "navistar-dt466-epa04-245hp"
+value = 0.925
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, low idle, ICP 4.5 MPa gauge"
+
+[[fact]]
+key = "sensor.coolant_temp.resistance_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [108, 1.605, 0.37],
+  [87.7, 3, 0.65],
+  [0, 91.1, 3.86],
+  [-17.8, 208, 4.25],
+]
+columns = ["temperature", "resistance", "signal_voltage"]
+units = ["degC", "kohm", "V"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 401
+locator = "p. 397, ECT Operational Voltage Checks"
+quote = "X1–8 to X1–6 108 °C (228 °F) 1.605 kΩ 0.37 V"
+confidence = "A"
+verification = "quote"
+notes = "Signal voltage measured X1-8 to X1-6 with the ECM connected (5 V pull-up inside the ECM)."
+
+[[fact]]
+key = "sensor.coolant_temp.type"
+variant = "navistar-dt466-epa04"
+value = "thermistor"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 395
+locator = "p. 391, ECT Sensor, Function"
+quote = "The ECT sensor is a thermistor sensor installed in the water supply housing (Freon® compressor bracket), right of the flat idler pulley assembly"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.coolant_temp.location"
+variant = "navistar-dt466-epa04"
+value = "right of the flat idler pulley assembly"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 395
+locator = "p. 391, ECT Sensor, Function"
+quote = "The ECT sensor is a thermistor sensor installed in the water supply housing (Freon® compressor bracket), right of the flat idler pulley assembly"
+confidence = "A"
+verification = "quote"
+notes = "Installed in the water supply housing (Freon compressor bracket)."
+
+[[fact]]
+key = "sensor.coolant_temp.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "signal X1-8, signal ground X1-6"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 397
+locator = "p. 393, ECT Circuit Operation"
+quote = "The ECT sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–8. The sensor is grounded at Pin 1 through the signal ground at the ECM Pin X1–6"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote, dash normalised."
+
+[[fact]]
+key = "sensor.coolant_temp.supply_voltage"
+variant = "navistar-dt466-epa04"
+value = 5
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 397
+locator = "p. 393, ECT Circuit Operation"
+quote = "The ECT sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–8"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.coolant_temp.fault.dtc114"
+variant = "navistar-dt466-epa04"
+value = 0.127
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 397
+locator = "p. 393, ECT Circuit Operation"
+quote = "DTC 114 set by the ECM when the ECT signal is less than 0.127 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 second sets DTC 114 (out of range low); amber ENGINE lamp"
+
+[[fact]]
+key = "sensor.coolant_temp.fault.dtc115"
+variant = "navistar-dt466-epa04"
+value = 4.6
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 397
+locator = "p. 393, ECT Circuit Operation"
+quote = "DTC 115 set by the ECM when the ECT signal is more than 4.6 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 second sets DTC 115 (out of range high); amber ENGINE lamp"
+
+[[fact]]
+key = "sensor.coolant_temp.default_value"
+variant = "navistar-dt466-epa04"
+value = -20
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 397
+locator = "p. 393, ECT Circuit Operation"
+quote = "assume an engine coolant temperature of -20 °C (-4 °F) for starting and 82 °C (180 °F) for engine running conditions"
+confidence = "A"
+verification = "quote"
+condition = "ECT out of range, starting"
+
+[[fact]]
+key = "sensor.coolant_temp.default_value"
+variant = "navistar-dt466-epa04"
+value = 82
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 397
+locator = "p. 393, ECT Circuit Operation"
+quote = "assume an engine coolant temperature of -20 °C (-4 °F) for starting and 82 °C (180 °F) for engine running conditions"
+confidence = "A"
+verification = "quote"
+condition = "ECT out of range, engine running"
+notes = "EWPS, CAP, IST, cold idle advance and coolant temperature compensation are disabled while the default is used."
+
+[[fact]]
+key = "sensor.oil_temp.resistance_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [0, 91.1, 4.348],
+  [20, 35.5, 3.782],
+  [100, 2.0, 0.819],
+]
+columns = ["temperature", "resistance", "signal_voltage"]
+units = ["degC", "kohm", "V"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 443
+locator = "p. 439, EOT Operational Voltage Checks"
+quote = "X2–1 to X1–6 0 °C (32 °F) 91.1 kΩ 4.348 V"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_temp.type"
+variant = "navistar-dt466-epa04"
+value = "thermistor"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 437
+locator = "p. 433, EOT Sensor, Function"
+quote = "The EOT sensor is a thermistor sensor installed in the rear of the front cover, left of the high-pressure oil"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_temp.location"
+variant = "navistar-dt466-epa04"
+value = "rear of the front cover, left of the high-pressure oil pump assembly"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 437
+locator = "p. 433, EOT Sensor, Function"
+quote = "The EOT sensor is a thermistor sensor installed in the rear of the front cover, left of the high-pressure oil pump assembly"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_temp.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "signal X2-1, signal ground X1-6"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 439
+locator = "p. 435, EOT Circuit Operation"
+quote = "The EOT sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X2–1. The sensor is grounded at Pin 1 through the signal ground at ECM Pin X1–6"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote, dash normalised."
+
+[[fact]]
+key = "sensor.oil_temp.default_value"
+variant = "navistar-dt466-epa04"
+value = -20
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 439
+locator = "p. 435, EOT Circuit Operation"
+quote = "the ECM will ignore the EOT signal and assume an engine oil temperature of –20 °C (–4 °F) for starting and 100 °C (212 °F) for engine running conditions"
+confidence = "A"
+verification = "quote"
+condition = "EOT out of range, starting"
+
+[[fact]]
+key = "sensor.oil_temp.default_value"
+variant = "navistar-dt466-epa04"
+value = 100
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 439
+locator = "p. 435, EOT Circuit Operation"
+quote = "the ECM will ignore the EOT signal and assume an engine oil temperature of –20 °C (–4 °F) for starting and 100 °C (212 °F) for engine running conditions"
+confidence = "A"
+verification = "quote"
+condition = "EOT out of range, engine running"
+
+[[fact]]
+key = "sensor.oil_temp.fault.dtc311"
+variant = "navistar-dt466-epa04"
+value = 0.2
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 443
+locator = "p. 439, EOT Operational Voltage Checks"
+quote = "DTC 311 = Signal voltage was < 0.2 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 second sets DTC 311 (out of range low)"
+
+[[fact]]
+key = "sensor.oil_temp.fault.dtc312"
+variant = "navistar-dt466-epa04"
+value = 4.78
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 443
+locator = "p. 439, EOT Operational Voltage Checks"
+quote = "DTC 312 = Signal voltage was > 4.78 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 second sets DTC 312 (out of range high)"
+
+[[fact]]
+key = "sensor.intake_air_temp.resistance_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [0, 91.1, 3.846],
+  [20, 35.5, 3.041],
+  [100, 2.0, 0.446],
+]
+columns = ["temperature", "resistance", "signal_voltage"]
+units = ["degC", "kohm", "V"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 460
+locator = "p. 456, IAT Operational Voltage Checks"
+quote = "X4–24 to X1–7 0 °C (32 °F) 91.1 kΩ 3.846 V"
+confidence = "A"
+verification = "quote"
+notes = "Resistances equal the EOT table; voltages differ."
+
+[[fact]]
+key = "sensor.intake_air_temp.location"
+variant = "navistar-dt466-epa04"
+value = "chassis mounted on the air filter housing"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 455
+locator = "p. 451, IAT Sensor, Function"
+quote = "thermistor sensor that is chassis mounted on the air filter housing"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_air_temp.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "signal X1-7 (through 12-pin connector pin 5), ground X4-24"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 456
+locator = "p. 452, IAT Circuit Operation"
+quote = "The IAT sensor is supplied with a 5 V reference signal at Pin 1 through 12–pin connector (Pin 5) from ECM Pin X1–7. The sensor is grounded at Pin 2 through the signal ground at ECM Pin X4–24"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.intake_air_temp.default_value"
+variant = "navistar-dt466-epa04"
+value = 25
+unit = "degC"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 456
+locator = "p. 452, IAT Circuit Operation"
+quote = "the ECM will ignore the IAT signal and assume an ambient temperature of 25 °C (77 °F)"
+confidence = "A"
+verification = "quote"
+condition = "IAT out of range"
+
+[[fact]]
+key = "sensor.intake_air_temp.fault.dtc154"
+variant = "navistar-dt466-epa04"
+value = 0.127
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 460
+locator = "p. 456, IAT Operational Voltage Checks"
+quote = "DTC 154 = Signal voltage was < 0.127 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 second sets DTC 154"
+
+[[fact]]
+key = "sensor.intake_air_temp.fault.dtc155"
+variant = "navistar-dt466-epa04"
+value = 4.6
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 460
+locator = "p. 456, IAT Operational Voltage Checks"
+quote = "DTC 155 = Signal voltage was > 4.6 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 second sets DTC 155"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.resistance_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [0, 93.8, 4.36],
+  [15, 47.6, 4.0],
+  [40, 15.8, 2.98],
+  [100, 2.3, 0.93],
+]
+columns = ["temperature", "resistance", "signal_voltage"]
+units = ["degC", "kohm", "V"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 517
+locator = "p. 513, MAT Operational Voltage Checks"
+quote = "X2–14 to X1–6 0 °C (32 °F) 93.8 kΩ 4.36 V"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.location"
+variant = "navistar-dt466-epa04"
+value = "right of the MAP sensor in the intake manifold"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 512
+locator = "p. 508, MAT Sensor, Function"
+quote = "The MAT sensor is a thermistor sensor installed right of the MAP sensor in the intake manifold"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "signal X2-14, signal ground X1-6"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 513
+locator = "p. 509, MAT Circuit Operation"
+quote = "The MAT sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X2–14. The sensor is grounded at Pin 1 through the signal ground at ECM Pin X1–6"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.intake_manifold_temp.fault.dtc161"
+variant = "navistar-dt466-epa04"
+value = 0.098
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 517
+locator = "p. 513, MAT Operational Voltage Checks"
+quote = "DTC 161 = Signal voltage was < 0.098 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 second sets DTC 161"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.fault.dtc162"
+variant = "navistar-dt466-epa04"
+value = 4.58
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 517
+locator = "p. 513, MAT Operational Voltage Checks"
+quote = "DTC 162 = Signal voltage was > 4.58 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 second sets DTC 162"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [0, 0.92],
+  [55, 1.73],
+  [129, 2.72],
+  [193, 3.71],
+]
+columns = ["pressure", "signal_voltage"]
+units = ["kPa", "V"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 510
+locator = "p. 506, MAP Operational Voltage Checks"
+quote = "X2–3 to X1–6 1.73 V 55 kPa (8 psi)"
+confidence = "A"
+verification = "quote"
+notes = "0 kPa row is key-on engine-off (atmospheric, dependent on altitude), so the pressure is boost (gauge) although the sensor is named manifold absolute pressure."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.type"
+variant = "navistar-dt466-epa04"
+value = "variable capacitance"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 504
+locator = "p. 500, MAP Sensor, Function"
+quote = "The MAP sensor is a variable capacitance sensor installed left of the MAT sensor in the intake manifold"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.location"
+variant = "navistar-dt466-epa04"
+value = "left of the MAT sensor in the intake manifold"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 504
+locator = "p. 500, MAP Sensor, Function"
+quote = "The MAP sensor is a variable capacitance sensor installed left of the MAT sensor in the intake manifold"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X1-14, ground X1-6, signal X2-3"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 505
+locator = "p. 501, MAP Circuit Operation"
+quote = "The MAP sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–14. The MAP sensor is grounded at Pin 1 from ECM Pin X1–6. The MAP sensor returns a variable voltage signal from Pin 3 to ECM Pin X2–3"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.supply_voltage"
+variant = "navistar-dt466-epa04"
+value = 5
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 505
+locator = "p. 501, MAP Circuit Operation"
+quote = "The MAP sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–14"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.fault.dtc121"
+variant = "navistar-dt466-epa04"
+value = 4.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 511
+locator = "p. 507, MAP Diagnostic Trouble Codes"
+quote = "DTC 121 = Signal voltage was > 4.9 V for more than 0.4 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.4 second sets DTC 121"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.fault.dtc122"
+variant = "navistar-dt466-epa04"
+value = 0.039
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 511
+locator = "p. 507, MAP Diagnostic Trouble Codes"
+quote = "DTC 122 = Signal voltage was < 0.039 V for more than 0.4 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.4 second sets DTC 122"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.fault.dtc123"
+variant = "navistar-dt466-epa04"
+value = 115
+unit = "kPa"
+pressure_ref = "absolute"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 511
+locator = "p. 507, MAP Diagnostic Trouble Codes"
+quote = "DTC 123 = Detected boost signal voltage was > 115 kPa (17 psi) absolute at low idle."
+confidence = "A"
+verification = "quote"
+condition = "MAP above this absolute pressure at low idle sets DTC 123 (in-range fault)"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [0, 0.63],
+  [55, 1.2],
+  [124, 1.92],
+]
+columns = ["pressure", "signal_voltage"]
+units = ["kPa", "V"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 369
+locator = "p. 365, EBP Operational Voltage Checks"
+quote = "X2–8 to X1–6 0.63 V 0 kPa (0 psi)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.type"
+variant = "navistar-dt466-epa04"
+value = "variable capacitance"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 363
+locator = "p. 359, EBP Sensor, Function"
+quote = "The EBP sensor is a variable capacitance sensor installed in a bracket mounted on the water supply housing (Freon® compressor bracket)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.location"
+variant = "navistar-dt466-epa04"
+value = "installed in a bracket mounted on the water supply housing"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 363
+locator = "p. 359, EBP Sensor, Function"
+quote = "The EBP sensor is a variable capacitance sensor installed in a bracket mounted on the water supply housing (Freon® compressor bracket)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X1-14, ground X1-6, signal X2-8"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 364
+locator = "p. 360, EBP Circuit Operation"
+quote = "The EBP sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–14. The EBP sensor is grounded at Pin 1 from ECM Pin X1–6. The EBP sensor returns a variable voltage signal from Pin 3 to ECM Pin X2–8"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.exhaust_backpressure.fault.dtc341"
+variant = "navistar-dt466-epa04"
+value = 0.039
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 369
+locator = "p. 365, EBP Operational Voltage Checks"
+quote = "DTC 341 = Signal voltage was < 0.039 V for more than 0.5 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.5 second sets DTC 341"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.fault.dtc342"
+variant = "navistar-dt466-epa04"
+value = 4.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 369
+locator = "p. 365, EBP Operational Voltage Checks"
+quote = "DTC 342 = Signal voltage was > 4.9 V for more than 0.5 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.5 second sets DTC 342"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.fault.dtc344"
+variant = "navistar-dt466-epa04"
+value = "Exhaust back pressure was > expected with key-on engine-off"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 369
+locator = "p. 365, EBP Operational Voltage Checks"
+quote = "DTC 344 = Exhaust back pressure was > expected with key-on engine-off"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.fault_response"
+variant = "navistar-dt466-epa04"
+value = "EGR valve closes; ECM relies on VGT pre-programmed values"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 364
+locator = "p. 360, EBP Circuit Operation"
+quote = "When the EBP signal voltage is detected out of range high or low, the ECM will cause the engine to ignore the EBP signal. The EGR valve will close and the ECM will rely on the VGT pre-programmed values"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quoted fault management text."
+
+[[fact]]
+key = "sensor.barometric_pressure.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [105, 4.89],
+  [100, 4.6],
+  [60, 2.6],
+]
+columns = ["pressure", "signal_voltage"]
+units = ["kPa", "V"]
+pressure_ref = "absolute"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 321
+locator = "p. 317, BAP Operational Voltage Checks"
+quote = "X3–24 to X4–24 4.89 V 105 kPa (31 in Hg) High atmospheric pressure."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.barometric_pressure.type"
+variant = "navistar-dt466-epa04"
+value = "variable capacitance"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 318
+locator = "p. 314, BAP Sensor, Function"
+quote = "The BAP sensor is a variable capacitance sensor and is located in the cab"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.barometric_pressure.location"
+variant = "navistar-dt466-epa04"
+value = "in the cab"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 318
+locator = "p. 314, BAP Sensor, Function"
+quote = "The BAP sensor is a variable capacitance sensor and is located in the cab"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.barometric_pressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X4-4, ground X4-24, signal X3-24"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 319
+locator = "p. 315, BAP Circuit Operation"
+quote = "The BAP sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X4–4 . The BAP sensor is grounded at Pin 1 from ECM Pin X4–24. The BAP sensor returns a variable voltage signal from Pin 3 to ECM at Pin X3–24"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.barometric_pressure.fault.dtc151"
+variant = "navistar-dt466-epa04"
+value = 4.95
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 321
+locator = "p. 317, BAP Operational Voltage Checks"
+quote = "DTC 151 = Signal voltage was > 4.95 V for more than 0.5 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.5 second sets DTC 151"
+
+[[fact]]
+key = "sensor.barometric_pressure.fault.dtc152"
+variant = "navistar-dt466-epa04"
+value = 1.0
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 321
+locator = "p. 317, BAP Operational Voltage Checks"
+quote = "DTC 152 = Signal voltage was < 1.0 V for more than 0.5 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.5 second sets DTC 152"
+
+[[fact]]
+key = "sensor.barometric_pressure.default_value"
+variant = "navistar-dt466-epa04"
+value = 101
+unit = "kPa"
+pressure_ref = "absolute"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 319
+locator = "p. 315, BAP Circuit Operation"
+quote = "will default to barometric pressure at sea level, 101 kPa (29.8 in Hg)"
+confidence = "A"
+verification = "quote"
+condition = "BAP out of range and MAP also faulted"
+notes = "With only BAP faulted the ECM uses the MAP signal at low idle as barometric pressure."
+
+[[fact]]
+key = "sensor.oil_pressure.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [34, 0.89],
+  [69, 1.15],
+  [241, 2.4],
+  [414, 3.61],
+]
+columns = ["pressure", "signal_voltage"]
+units = ["kPa", "V"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 436
+locator = "p. 432, EOP Operational Voltage Checks"
+quote = "X2–7 to X1–6 0.89 V 34 kPa (5 psi)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_pressure.type"
+variant = "navistar-dt466-epa04"
+value = "variable capacitance"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 430
+locator = "p. 426, EOP Sensor, Function"
+quote = "The EOP sensor is a variable capacitance sensor installed in the left side of the crankcase below and"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_pressure.location"
+variant = "navistar-dt466-epa04"
+value = "left side of the crankcase below and left of the fuel filter housing"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 430
+locator = "p. 426, EOP Sensor, Function"
+quote = "The EOP sensor is a variable capacitance sensor installed in the left side of the crankcase below and"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "The sentence continues in the other column of the same page: \"left of the fuel filter housing.\""
+
+[[fact]]
+key = "sensor.oil_pressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X1-14, ground X1-6, signal X2-7"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 431
+locator = "p. 427, EOP Circuit Operation"
+quote = "The EOP sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–14. The EOP sensor is grounded at Pin 1 from ECM Pin X1–6. The EOP sensor returns a variable voltage signal from Pin 3 to ECM Pin X2–7"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.oil_pressure.fault.dtc211"
+variant = "navistar-dt466-epa04"
+value = 0.039
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 436
+locator = "p. 432, EOP Operational Voltage Checks"
+quote = "DTC 211 = Signal voltage was < 0.039 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 second sets DTC 211"
+
+[[fact]]
+key = "sensor.oil_pressure.fault.dtc212"
+variant = "navistar-dt466-epa04"
+value = 4.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 436
+locator = "p. 432, EOP Operational Voltage Checks"
+quote = "DTC 212 = Signal voltage was > 4.9 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 second sets DTC 212"
+
+[[fact]]
+key = "sensor.oil_pressure.fault.dtc225"
+variant = "navistar-dt466-epa04"
+value = 207
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 436
+locator = "p. 432, EOP Operational Voltage Checks"
+quote = "DTC 225 = Engine oil pressure was > 207 kPa (30 psi) for more than 8 seconds with key-on engine-off"
+confidence = "A"
+verification = "quote"
+condition = "oil pressure above this value for more than 8 seconds with key on engine off sets DTC 225 (in-range fault)"
+
+[[fact]]
+key = "sensor.fuel_pressure.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [5, 0.66],
+  [138, 1.65],
+  [345, 3.13],
+  [483, 4.1],
+]
+columns = ["pressure", "signal_voltage"]
+units = ["kPa", "V"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 415
+locator = "p. 411, EFP Operational Voltage Checks"
+quote = "X2–3 to X1–6 0.66 V 5 kPa (0.75 psi) Voltage with key-on engine-off."
+confidence = "A"
+verification = "quote"
+notes = "Optional sensor. The breakout-box rows name X2-3 (the MAP signal pin) while the circuit description gives the EFP signal at X2-16; one of the two is a misprint."
+
+[[fact]]
+key = "sensor.fuel_pressure.type"
+variant = "navistar-dt466-epa04"
+value = "variable capacitance"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 410
+locator = "p. 406, EFP Sensor, Function"
+quote = "The EFP sensor is a variable capacitance sensor installed in the rear of the fuel filter assembly (crankcase side)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.fuel_pressure.location"
+variant = "navistar-dt466-epa04"
+value = "rear of the fuel filter assembly (crankcase side)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 410
+locator = "p. 406, EFP Sensor, Function"
+quote = "The EFP sensor is a variable capacitance sensor installed in the rear of the fuel filter assembly (crankcase side)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.fuel_pressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X1-14, ground X1-6, signal X2-16"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 411
+locator = "p. 407, EFP Circuit Operation"
+quote = "The EFP sensor is supplied with a 5 V reference voltage at Pin 2 from ECM Pin X1–14. The EFP sensor is grounded at Pin 1 from ECM Pin X1–6. The EFP sensor returns a variable voltage signal from Pin 3 to ECM Pin X2–16"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+notes = "The operational voltage table on p. 411 names X2-3 instead."
+
+[[fact]]
+key = "sensor.fuel_pressure.fault.dtc136"
+variant = "navistar-dt466-epa04"
+value = 0.039
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 415
+locator = "p. 411, EFP Operational Voltage Checks"
+quote = "DTC 136 = Signal voltage was < 0.039 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 second sets DTC 136"
+
+[[fact]]
+key = "sensor.fuel_pressure.fault.dtc137"
+variant = "navistar-dt466-epa04"
+value = 4.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 415
+locator = "p. 411, EFP Operational Voltage Checks"
+quote = "DTC 137 = Signal voltage was > 4.9 V for more than 0.35 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 second sets DTC 137"
+
+[[fact]]
+key = "sensor.fuel_pressure.fault.dtc371"
+variant = "navistar-dt466-epa04"
+value = 100
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 415
+locator = "p. 411, EFP Operational Voltage Checks"
+quote = "DTC 371 = Measured fuel pressure was greater than expected pressure by 100 kPa (15 psi) for more than 60 seconds."
+confidence = "A"
+verification = "quote"
+condition = "measured fuel pressure above expected by this amount for more than 60 seconds sets DTC 371"
+
+[[fact]]
+key = "sensor.fuel_pressure.fault.dtc372"
+variant = "navistar-dt466-epa04"
+value = 103
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 415
+locator = "p. 411, EFP Operational Voltage Checks"
+quote = "DTC 372 = Measured fuel pressure was greater than expected pressure by 103 kPa (15 psi) for more than 30 seconds."
+confidence = "A"
+verification = "quote"
+condition = "DTC 372 (below normal operating range), 30 seconds"
+notes = "Printed \"greater than expected pressure by 103 kPa (15 psi) for more than 30 seconds\" although DTC 372 is the below-range code (p. 412); wording as printed."
+
+[[fact]]
+key = "sensor.injection_control_pressure.type"
+variant = "navistar-dt466-epa04"
+value = "Micro Strain Gauge (MSG)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 461
+locator = "p. 457, ICP Sensor, Function"
+quote = "The ICP sensor is a Micro Strain Gauge (MSG) sensor. The ICP sensor is under the valve cover, forward of the No. 6 fuel injector in the high-pressure oil rail"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.injection_control_pressure.location"
+variant = "navistar-dt466-epa04"
+value = "under the valve cover, forward of the No. 6 fuel injector in the high-pressure oil rail"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 461
+locator = "p. 457, ICP Sensor, Function"
+quote = "The ICP sensor is a Micro Strain Gauge (MSG) sensor. The ICP sensor is under the valve cover, forward of the No. 6 fuel injector in the high-pressure oil rail"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.injection_control_pressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X1-14 (valve cover gasket pin B), ground X1-6 (pin C), signal X1-20 (pin A)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 462
+locator = "p. 458, ICP Circuit Operation"
+quote = "The ICP sensor is supplied a 5 V reference signal at Pin 2 through valve cover gasket Pin B from ECM Pin X1–14. The ICP sensor is supplied a signal ground at Pin 1 through valve cover gasket Pin C from ECM Pin X1–6. The ECM monitors the ICP signal from sensor Pin 3 through valve cover gasket Pin A to ECM Pin X1–20."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+
+[[fact]]
+key = "sensor.injection_control_pressure.signal_voltage.min"
+variant = "navistar-dt466-epa04"
+value = 0.15
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 471
+locator = "p. 467, ICP Operational Voltage Checks"
+quote = "X1–20 to 0.15 V to 0.3 V 0 kPa (0 psi)"
+confidence = "A"
+verification = "quote"
+condition = "0 kPa gauge, key on engine off"
+
+[[fact]]
+key = "sensor.injection_control_pressure.signal_voltage.max"
+variant = "navistar-dt466-epa04"
+value = 0.3
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 471
+locator = "p. 467, ICP Operational Voltage Checks"
+quote = "X1–20 to 0.15 V to 0.3 V 0 kPa (0 psi)"
+confidence = "A"
+verification = "quote"
+condition = "0 kPa gauge, key on engine off"
+
+[[fact]]
+key = "sensor.injection_control_pressure.fault.dtc124"
+variant = "navistar-dt466-epa04"
+value = 0.039
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 471
+locator = "p. 467, ICP Operational Voltage Checks"
+quote = "DTC 124 = Signal voltage was < 0.039 V for more than 0.1 second"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.1 second sets DTC 124"
+
+[[fact]]
+key = "sensor.injection_control_pressure.fault.dtc125"
+variant = "navistar-dt466-epa04"
+value = 4.9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 472
+locator = "p. 468, ICP Diagnostic Trouble Codes"
+quote = "DTC 125 = Signal voltage was > 4.9 V for more than 0.1 second"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.1 second sets DTC 125"
+
+[[fact]]
+key = "sensor.injection_control_pressure.fault.dtc332"
+variant = "navistar-dt466-epa04"
+value = 1.625
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 472
+locator = "p. 468, ICP Diagnostic Trouble Codes"
+quote = "DTC 332 = Signal voltage was > 1.625 V, key-on engine-off 7.99 kPa (1160 psi)"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage with key on engine off sets DTC 332"
+notes = "Printed \"7.99 kPa (1160 psi)\"; 1160 psi is 7.99 MPa, so kPa is a misprint."
+
+[[fact]]
+key = "sensor.injection_control_pressure.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  [4.5, 0.925],
+  [15, 2.5],
+  [23, 3.7],
+  [17, 2.8],
+]
+columns = ["pressure", "signal_voltage"]
+units = ["MPa", "V"]
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL): ICP pressure/voltage pairs"
+quote = "Injection Control Pressure/voltage (full load, rated speed) 23 ± 1 MPa (3335 ± 145 psi) / 3.7 V @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "pairs printed as specification pressure / sensor voltage at low idle, high idle, full load rated speed and peak torque"
+notes = "Not a sensor calibration table: pressure/voltage pairs printed together in the performance specification. The cranking pair 5 MPa / 1.0 V is on p. 597."
+
+[[fact]]
+key = "sensor.brake_control_pressure.type"
+variant = "navistar-dt466-epa04"
+value = "Micro Strain Gauge (MSG)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 322
+locator = "p. 318-320, BCP Sensor"
+quote = "The BCP sensor is a Micro Strain Gauge (MSG) sensor. The BCP sensor is under the valve cover, forward of the No. 2 fuel injector in the high-pressure"
+confidence = "A"
+verification = "quote"
+condition = "optional Diamond Logic engine brake"
+
+[[fact]]
+key = "sensor.brake_control_pressure.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X1-14, ground X1-6, signal X2-11"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 324
+locator = "p. 320, BCP Circuit Operation"
+quote = "The BCP sensor is supplied with a 5 V reference signal at Pin 2 through the valve cover gasket Pin B from ECM Pin X1–14. The BCP sensor is supplied a signal ground at Pin 1 through the valve cover gasket Pin C from ECM Pin X1–6. The BCP sensor sends a signal from sensor Pin 3 through valve cover gasket Pin A to ECM Pin X2–11."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote."
+notes = "The harness resistance table on p. 329 lists X1-20 to A (signal) and X2-11 to C (ground), which disagrees; X1-20 is the ICP signal pin."
+
+[[fact]]
+key = "sensor.brake_control_pressure.fault.dtc546"
+variant = "navistar-dt466-epa04"
+value = 4
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 334
+locator = "p. 330, BCP Diagnostic Trouble Codes"
+quote = "DTC 546 = Brake control pressure was < 4 MPa (580 psi) for more than 3.0 seconds"
+confidence = "A"
+verification = "quote"
+condition = "brake control pressure below this for more than 3.0 seconds sets DTC 546"
+
+[[fact]]
+key = "sensor.brake_control_pressure.fault.dtc547"
+variant = "navistar-dt466-epa04"
+value = 4.5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 334
+locator = "p. 330, BCP Diagnostic Trouble Codes"
+quote = "DTC 547 = Brake control pressure was > 4.5 MPa (653 psi) for more than 3.0 seconds"
+confidence = "A"
+verification = "quote"
+condition = "brake control pressure above this for more than 3.0 seconds sets DTC 547"
+
+[[fact]]
+key = "sensor.crank_position.teeth"
+variant = "navistar-dt466-epa04"
+value = 60
+unit = "count"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 355
+locator = "p. 351, CKP Sensor, Function"
+quote = "the CKP sensor detects a 60 tooth timing disk on the crankshaft. Teeth 59 and 60 are missing"
+confidence = "A"
+verification = "quote"
+notes = "Teeth 59 and 60 are missing."
+
+[[fact]]
+key = "sensor.crank_position.missing_teeth"
+variant = "navistar-dt466-epa04"
+value = 2
+unit = "count"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 355
+locator = "p. 351, CKP Sensor, Function"
+quote = "the CKP sensor detects a 60 tooth timing disk on the crankshaft. Teeth 59 and 60 are missing"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Teeth 59 and 60 are missing."
+
+[[fact]]
+key = "sensor.crank_position.type"
+variant = "navistar-dt466-epa04"
+value = "magnetic pickup"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 54
+locator = "p. 50, Engine Systems, Magnetic Pickup Sensors"
+quote = "Magnetic Pickup Sensors • CKP • CMP • VSS A magnetic pickup sensor generates an alternating frequency that indicates speed"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.crank_position.location"
+variant = "navistar-dt466-epa04"
+value = "top left side of the flywheel housing"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 355
+locator = "p. 351, CKP Sensor, Function"
+quote = "The CKP is installed in the top left side of the flywheel housing"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.crank_position.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "CKP negative X1-2, CKP positive X1-1"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 356
+locator = "p. 352, CKP Circuit Operation"
+quote = "The ECM pins for the CKP sensor are CKP negative X1-2 and CKP positive X1-1."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote, reformatted."
+
+[[fact]]
+key = "sensor.crank_position.frequency_table"
+variant = "navistar-dt466-epa04"
+value = [
+  ["engine cranking", 130, 225, 130, 225],
+  ["low idle", 650, 700, 700, 700],
+]
+columns = ["condition", "frequency_min", "frequency_max", "engine_speed_min", "engine_speed_max"]
+units = ["text", "Hz", "Hz", "rpm", "rpm"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 358
+locator = "p. 354, Operational Checks for CKP Sensor"
+quote = "Operational Checks for CKP Sensor (Check with breakout box connected to ECM and engine harness.) Test Point Engine Cranking Low Idle High Idle Comment X1–1 to X1–6 130 Hz - 225 Hz @ 650–700 Hz @ 2.80 kHZ - 3.00 Set DMM to 130–225 rpm 700 rpm kHz @ 2950 rpm"
+confidence = "A"
+verification = "quote"
+notes = "High idle row printed as 2.80 kHz - 3.00 kHz @ 2950 rpm."
+
+[[fact]]
+key = "sensor.cam_position.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "CMP positive X1-9, CMP negative X1-10"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 360
+locator = "p. 356, CMP Circuit Operation"
+quote = "The ECM pins for the CMP sensor are CMP positive X1-9 and CMP negative X1-10."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote, reformatted."
+
+[[fact]]
+key = "sensor.cam_position.location"
+variant = "navistar-dt466-epa04"
+value = "front cover, above and to the right of the water pump pulley"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 55
+locator = "p. 51, Engine Systems, Camshaft Position (CMP)"
+quote = "The CMP is installed in the front cover, above and to the right of the water pump pulley"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Location sentence of the quote."
+
+[[fact]]
+key = "sensor.cam_position.teeth"
+variant = "navistar-dt466-epa04"
+value = 1
+unit = "count"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 55
+locator = "p. 51, Engine Systems, Camshaft Position (CMP)"
+quote = "As the cam rotates, the sensor identifies the position of the cam by locating a peg on the cam"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "The sensor locates \"a peg on the cam\": one target per camshaft revolution."
+
+[[fact]]
+key = "sensor.vehicle_speed.teeth"
+variant = "navistar-dt466-epa04"
+value = 16
+unit = "count"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 55
+locator = "p. 51, Engine Systems, Vehicle Speed Sensor (VSS)"
+quote = "The VSS provides the ECM with transmission tail shaft speed by sensing the rotation of a 16 tooth gear"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.vehicle_speed.fault.dtc215"
+variant = "navistar-dt466-epa04"
+value = 4365
+unit = "Hz"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 552
+locator = "p. 548, VSS Diagnostic Trouble Codes"
+quote = "DTC 215 = ECM detected VSS frequency signal > 4365 Hz"
+confidence = "A"
+verification = "quote"
+condition = "VSS frequency above this sets DTC 215"
+
+[[fact]]
+key = "sensor.vehicle_speed.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "X4-10 to sensor A, X4-9 to sensor B"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 552
+locator = "p. 548, VSS Harness Resistance Checks"
+quote = "X4–10 to A <5Ω If > 5 Ω, check for open circuit. X4–9 to B"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins in the quote, dash normalised."
+
+[[fact]]
+key = "sensor.accelerator_pedal.transfer_table"
+variant = "navistar-dt466-epa04"
+value = [
+  ["Low idle", 0.64, 0.66, 0, 0],
+  ["High idle", 3.84, 3.86, 98, 102],
+]
+columns = ["position", "signal_voltage_min", "signal_voltage_max", "aps_percent_min", "aps_percent_max"]
+units = ["text", "V", "V", "percent", "percent"]
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 312
+locator = "p. 308, APS/IVS Operational Voltage Checks"
+quote = "Operational Voltage Checks for APS/IVS Sensor with Breakout Box (Check with breakout box connected [X-4 only] to ECM and chassis harness with key-on engine-off.) • APS test points: (+) X4–18 to (-) X4–24 • IVS test points: (+) X4–12 to (-) X4–24 Position Voltage % APS IVS Voltage Comment Low idle 0.64 V to 0.66 V 0% 0V IVS toggles only off idle High idle 3.84 V to 3.86 V 98% to 102% B+"
+confidence = "A"
+verification = "quote"
+notes = "IVS reads 0 V at low idle and B+ off idle. The ECM auto-calibrates the pedal end points at each key on (p. 301)."
+
+[[fact]]
+key = "sensor.accelerator_pedal.type"
+variant = "navistar-dt466-epa04"
+value = "potentiometer"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 304
+locator = "p. 300, APS/IVS, Function"
+quote = "The APS/IVS sensor is a cab mounted potentiometer sensor."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.accelerator_pedal.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "VREF X4-4 to pedal pin C, signal X4-18 from pin A, ground X4-24 at pin B, IVS X4-12 from pin D"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 305
+locator = "p. 301, APS/IVS Circuit Operation"
+quote = "The ECM supplies a regulated 5 V signal from ECM chassis connector Pin X4–4 to APS connector Pin C. The APS returns a variable voltage signal (depending on pedal position) from the APS connector Pin A to ECM Pin X4–18. The APS is grounded at Pin B from the ECM Pin X4–24."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote, reformatted."
+
+[[fact]]
+key = "sensor.accelerator_pedal.fault.dtc131"
+variant = "navistar-dt466-epa04"
+value = 0.147
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 312
+locator = "p. 308, APS/IVS Operational Voltage Checks"
+quote = "DTC 131= APS signal voltage was < 0.147 V for more than 0.35 seconds"
+confidence = "A"
+verification = "quote"
+condition = "signal below this voltage for more than 0.35 seconds sets DTC 131"
+
+[[fact]]
+key = "sensor.accelerator_pedal.fault.dtc132"
+variant = "navistar-dt466-epa04"
+value = 4.55
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 312
+locator = "p. 308, APS/IVS Operational Voltage Checks"
+quote = "DTC 132= APS signal voltage was > 4.55 V for more than 0.35 seconds"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage for more than 0.35 seconds sets DTC 132"
+
+[[fact]]
+key = "sensor.accelerator_pedal.fault.dtc135"
+variant = "navistar-dt466-epa04"
+value = "Idle validation switch circuit fault – 50% APS only"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 312
+locator = "p. 308, APS/IVS Operational Voltage Checks"
+quote = "DTC 135= Idle validation switch circuit fault – 50% APS only"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.coolant_level.type"
+variant = "navistar-dt466-epa04"
+value = "floating ball with a magnetic switch"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 375
+locator = "p. 371, ECL Circuit Operation"
+quote = "The coolant level sensor uses a floating ball with a magnetic switch"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.coolant_level.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "X3-4"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 375
+locator = "p. 371, ECL Circuit Operation"
+quote = "This allows a 5 V signal at ECM Pin X3–4"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pin in the quote, dash normalised."
+
+[[fact]]
+key = "sensor.coolant_level.fault.dtc236.min"
+variant = "navistar-dt466-epa04"
+value = 3.4
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 375
+locator = "p. 371, ECL Circuit Operation"
+quote = "DTC 236 is set when the ECM detects an in-range fault voltage and the voltage is between 3.4 V and 4.3 V at ECM Pin X3–4 for more than 2.0 seconds"
+confidence = "A"
+verification = "quote"
+condition = "signal between 3.4 V and 4.3 V for more than 2.0 seconds sets DTC 236"
+
+[[fact]]
+key = "sensor.coolant_level.fault.dtc236.max"
+variant = "navistar-dt466-epa04"
+value = 4.3
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 375
+locator = "p. 371, ECL Circuit Operation"
+quote = "DTC 236 is set when the ECM detects an in-range fault voltage and the voltage is between 3.4 V and 4.3 V at ECM Pin X3–4 for more than 2.0 seconds"
+confidence = "A"
+verification = "quote"
+condition = "signal between 3.4 V and 4.3 V for more than 2.0 seconds sets DTC 236"
+
+[[fact]]
+key = "sensor.water_in_fuel.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "signal X2-9, VREF X1-14 at pin B"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 557
+locator = "p. 553, WIF Harness Resistance Check"
+quote = "X1–14 to B <5Ω If > 5 Ω, check for open VREF circuit. X2–9 to A"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins named in the quote, reformatted."
+
+[[fact]]
+key = "sensor.water_in_fuel.fault.dtc153"
+variant = "navistar-dt466-epa04"
+value = 4.5
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 557
+locator = "p. 553, WIF Diagnostic Trouble Codes"
+quote = "DTC 153 = Signal voltage was > 4.5 V"
+confidence = "A"
+verification = "quote"
+condition = "signal above this voltage sets DTC 153"
+
+[[fact]]
+key = "sensor.water_in_fuel.signal_voltage"
+variant = "navistar-dt466-epa04"
+value = 2.5
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 557
+locator = "p. 553, Operational Voltage Checks for WIF Sensor"
+quote = "X2–9 to gnd 0 V to 2.5 V Voltage is 2.5 V with water in fuel. Voltage 0 V without water in fuel (use breakout box)"
+confidence = "A"
+verification = "quote"
+condition = "water in fuel; 0 V without water"
+
+[[fact]]
+key = "sensor.egr_position.type"
+variant = "navistar-dt466-epa04"
+value = "three Hall effect position sensors in the actuator integrated circuit"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 417
+locator = "p. 413, EGR Actuator, Function"
+quote = "The EGR actuator consists of three major components, a valve, an actuator motor, and Integrated Circuit (IC). The IC has three Hall effect position sensors to monitor valve movement"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quote."
+
+[[fact]]
+key = "sensor.egr_position.supply_voltage"
+variant = "navistar-dt466-epa04"
+value = 9
+unit = "V"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 418
+locator = "p. 414, EGR Actuator"
+quote = "The EGR drive module provides a 9 V supply and ground to the IC in the motor of the valve."
+confidence = "A"
+verification = "quote"
+condition = "EGR drive module supply to the actuator IC"
+
+
+[[fact]]
+key = "sensor.crank_position.part_number"
+variant = "navistar-dt466-epa04"
+value = "1828345C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94522, Sensor Assemblies"
+quote = "Crank position;1828345C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.cam_position.part_number"
+variant = "navistar-dt466-epa04"
+value = "1835985C92"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94523, Sensor Assemblies"
+quote = "Cam position;1835985C92"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.part_number"
+variant = "navistar-dt466-epa04"
+value = "1839416C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94524, Sensor Assemblies"
+quote = "Int. man. press.;1839416C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.barometric_pressure.part_number"
+variant = "navistar-dt466-epa04"
+value = "1807253C1"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94525, Sensor Assemblies"
+quote = "Barometric press;1807253C1"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.injection_control_pressure.part_number"
+variant = "navistar-dt466-epa04"
+value = "1845536C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94526, Sensor Assemblies"
+quote = "Rail oil press;1845536C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.oil_temp.part_number"
+variant = "navistar-dt466-epa04"
+value = "1836537C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94527, Sensor Assemblies"
+quote = "Oil temp.;1836537C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.part_number"
+variant = "navistar-dt466-epa04"
+value = "1836539C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94528, Sensor Assemblies"
+quote = "Int. man. temp.;1836539C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.intake_air_temp.part_number"
+variant = "navistar-dt466-epa04"
+value = "1814320C1"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94529, Sensor Assemblies"
+quote = "Ambient air temp;1814320C1"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+
+[[fact]]
+key = "sensor.exhaust_backpressure.part_number"
+variant = "navistar-dt466-epa04"
+value = "1845891C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94530, Sensor Assemblies"
+quote = "Exhaust press.;1845891C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models"
+notes = "The 2006 family lists 1855177C91 (row 74790)."

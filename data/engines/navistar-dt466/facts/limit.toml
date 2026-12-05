@@ -1,0 +1,1321 @@
+[[fact]]
+key = "limit.turbocharger.shaft_axial_end_play.min"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 58 VGT Specifications"
+quote = "Turbine shaft axial end play 0.05 - 0.13 mm (0.002-0.005"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.turbocharger.shaft_axial_end_play.max"
+variant = "navistar-dt466-epa04"
+value = 0.13
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 58 VGT Specifications"
+quote = "Turbine shaft axial end play 0.05 - 0.13 mm (0.002-0.005"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.turbocharger.shaft_radial_movement.min"
+variant = "navistar-dt466-epa04"
+value = 0.52
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 58 VGT Specifications"
+quote = "Turbine shaft radial movement 0.52 - 0.74 mm (0.020-0.029"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.turbocharger.shaft_radial_movement.max"
+variant = "navistar-dt466-epa04"
+value = 0.74
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 58 VGT Specifications"
+quote = "Turbine shaft radial movement 0.52 - 0.74 mm (0.020-0.029"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.exhaust_manifold.warpage.max"
+variant = "navistar-dt466-epa04"
+value = 0.1
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 59 Exhaust Manifold Specifications"
+quote = "Allowable warpage (max.) 0.10 mm (0.004 in) overall"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.exhaust_manifold.flange_thickness.min"
+variant = "navistar-dt466-epa04"
+value = 21.59
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 59 Exhaust Manifold Specifications"
+quote = "Flange thickness (min.) 21.59 mm (0.850 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve.face_margin.intake.min"
+variant = "navistar-dt466-epa04"
+value = 1.32
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve face margin (min.) Intake: 1.32 mm (0.052 in) Exhaust: 1.16 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve.face_margin.exhaust.min"
+variant = "navistar-dt466-epa04"
+value = 1.16
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve face margin (min.) Intake: 1.32 mm (0.052 in) Exhaust: 1.16 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve.face_to_stem_runout.max"
+variant = "navistar-dt466-epa04"
+value = 0.038
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve face-to-valve stem runout (max.) 0.038 mm (0.0015 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_guide.clearance.intake.max"
+variant = "navistar-dt466-epa04"
+value = 0.1
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve stem-to-valve guide clearance (max.) Intake: 0.10 mm (0.004 in) Exhaust: 0.11 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_guide.clearance.exhaust.max"
+variant = "navistar-dt466-epa04"
+value = 0.11
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 60 Valve Specifications"
+quote = "Valve stem-to-valve guide clearance (max.) Intake: 0.10 mm (0.004 in) Exhaust: 0.11 mm (0.005 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 0.11 mm (0.005 in); 0.11 mm is 0.0043 in."
+
+[[fact]]
+key = "limit.valve_spring.solid_height.max"
+variant = "navistar-dt466-epa04"
+value = 27.43
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 61 Valve Spring Specifications"
+quote = "Solid height (max.) 27.43 mm (1.080 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.cylinder_head.flatness.max"
+variant = "navistar-dt466-epa04"
+value = 0.1
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Cylinder head gasket surface flatness 0.10 mm (0.004 in.) per 229 mm (9.0 in)"
+confidence = "A"
+verification = "quote"
+condition = "per 229 mm (9.0 in)"
+
+[[fact]]
+key = "limit.cylinder_head.thickness.min"
+variant = "navistar-dt466-epa04"
+value = 159.97
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Cylinder head thickness New: 160.48 mm (6.318 in) Minimum: 159.97 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.push_rod.runout.max"
+variant = "navistar-dt466-epa04"
+value = 0.508
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Push rod runout (maximum) 0.508 mm (0.020 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_guide.bore_out_of_round.max"
+variant = "navistar-dt466-epa04"
+value = 0.005
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve guide bore out-of-round (max.) 0.005 mm (0.0002 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_guide.bore_taper.max"
+variant = "navistar-dt466-epa04"
+value = 0.013
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve guide bore taper (max.) 0.013 mm (0.0005 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve.recession.intake.max"
+variant = "navistar-dt466-epa04"
+value = 1.02
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve recession Intake: 1.02 mm (0.040 in) Exhaust: 1.40 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve.recession.exhaust.max"
+variant = "navistar-dt466-epa04"
+value = 1.4
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 438
+locator = "p. 434, Appendix A, Table 62 Cylinder Head Specifications"
+quote = "Valve recession Intake: 1.02 mm (0.040 in) Exhaust: 1.40 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_seat.runout.max"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 62 Cylinder Head Specifications (cont.)"
+quote = "Valve seat runout (max.) 0.05 mm (0.002 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_seat.width.min"
+variant = "navistar-dt466-epa04"
+value = 1.91
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 62 Cylinder Head Specifications (cont.)"
+quote = "Valve seat width 1.91 - 2.16 mm (0.075 - 0.085 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.valve_seat.width.max"
+variant = "navistar-dt466-epa04"
+value = 2.16
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 62 Cylinder Head Specifications (cont.)"
+quote = "Valve seat width 1.91 - 2.16 mm (0.075 - 0.085 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft_gear.end_play.max"
+variant = "navistar-dt466-epa04"
+value = 0.33
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Camshaft gear end play 0.33 mm (0.013 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed without min/max qualifier."
+
+[[fact]]
+key = "limit.gear_train.backlash.camshaft_to_upper_idler"
+variant = "navistar-dt466-epa04"
+value = 0.46
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Camshaft gear-to-upper idler gear backlash 0.46 mm (0.018 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.high_pressure_pump.end_play.min"
+variant = "navistar-dt466-epa04"
+value = 0.45
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "High-pressure pump end play 0.45 - 1.22 mm (0.018-0.48 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 0.45 - 1.22 mm (0.018-0.48 in); 1.22 mm is 0.048 in."
+
+[[fact]]
+key = "limit.high_pressure_pump.end_play.max"
+variant = "navistar-dt466-epa04"
+value = 1.22
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "High-pressure pump end play 0.45 - 1.22 mm (0.018-0.48 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 0.45 - 1.22 mm (0.018-0.48 in); 1.22 mm is 0.048 in."
+
+[[fact]]
+key = "limit.gear_train.backlash.lower_idler_to_crankshaft"
+variant = "navistar-dt466-epa04"
+value = 0.36
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Lower idler gear-to-crankshaft gear backlash 0.36 mm (0.014 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.end_clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Oil pump end clearance 0.05 - 0.13 mm (0.002-0.005 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.end_clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.13
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Oil pump end clearance 0.05 - 0.13 mm (0.002-0.005 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.side_clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.36
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Oil pump side clearance 0.36 - 0.48 mm (0.014-0.019 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.oil_pump.side_clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Oil pump side clearance 0.36 - 0.48 mm (0.014-0.019 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.gear_train.backlash.upper_idler_to_high_pressure_pump"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Upper idler gear-to-high-pressure oil pump gear backlash 0.48 mm (0.019 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.gear_train.backlash.upper_idler_to_lower_idler"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Upper idler gear-to-lower idler gear backlash 0.48 mm (0.019 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.vibration_damper.face_runout.max"
+variant = "navistar-dt466-epa04"
+value = 1.52
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 439
+locator = "p. 435, Appendix A, Table 63 Front Cover, Vibration Damper, Gerotor Oil Pump, Front Engine Mount, and Gear Train Specifications"
+quote = "Vibration damper face runout (max.) 1.52 mm (0.060 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bend.max"
+variant = "navistar-dt466-epa04"
+value = 0.06
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Bend (max.) 0.06 mm (0.003 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bearing_bore.min"
+variant = "navistar-dt466-epa04"
+value = 85.13
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing bore inside diameter 85.130 - 85.156 mm (3.3516 - 3.3526 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bearing_bore.max"
+variant = "navistar-dt466-epa04"
+value = 85.156
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing bore inside diameter 85.130 - 85.156 mm (3.3516 - 3.3526 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bearing_inside_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 80.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing inside diameter (installed) 80.05 - 80.10 mm (3.1518 - 3.1536 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bearing_inside_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 80.1
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing inside diameter (installed) 80.05 - 80.10 mm (3.1518 - 3.1536 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bearing_bore_out_of_round.max"
+variant = "navistar-dt466-epa04"
+value = 0.02
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing bore out-of-round (max.) 0.02 mm (0.00078 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.bearing_bore_taper.max"
+variant = "navistar-dt466-epa04"
+value = 0.02
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing bore taper (max.) 0.02 mm (0.00078 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.03
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing running clearance 0.030 - 0.107 mm (0.0012 - 0.0042"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.rod_bearing.clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.107
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod bearing running clearance 0.030 - 0.107 mm (0.0012 - 0.0042"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.side_clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.13
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod side clearance on crankshaft 0.13 - 0.48 mm (0.005 - 0.019 in)"
+confidence = "A"
+verification = "quote"
+notes = "Table 70 prints connecting rod to crankshaft side clearance as 0.30 ± 0.11 mm."
+
+[[fact]]
+key = "limit.connecting_rod.side_clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.48
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Connecting rod side clearance on crankshaft 0.13 - 0.48 mm (0.005 - 0.019 in)"
+confidence = "A"
+verification = "quote"
+notes = "Table 70 prints connecting rod to crankshaft side clearance as 0.30 ± 0.11 mm."
+
+[[fact]]
+key = "limit.connecting_rod.pin_bushing_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 46.393
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Piston pin bushing inside diameter 46.393 - 46.401 mm (1.8265 - 1.8268 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.pin_bushing_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 46.401
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Piston pin bushing inside diameter 46.393 - 46.401 mm (1.8265 - 1.8268 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.connecting_rod.twist.max"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 440
+locator = "p. 436, Appendix A, Table 65 Connecting Rod Specifications"
+quote = "Twist (max.) 0.05 mm (0.002 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston.skirt_clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.076
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "Running clearance between piston and cylinder sleeve 466 piston: 0.076 - 0.128 mm (0.0030 - 0.0050 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston, running clearance to cylinder sleeve"
+
+[[fact]]
+key = "limit.piston.skirt_clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.128
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "Running clearance between piston and cylinder sleeve 466 piston: 0.076 - 0.128 mm (0.0030 - 0.0050 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston, running clearance to cylinder sleeve"
+
+[[fact]]
+key = "limit.piston.skirt_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 116.44
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "Skirt diameter 466 piston: 116.44 - 116.49 mm (4.584 - 4.586 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston"
+
+[[fact]]
+key = "limit.piston.skirt_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 116.49
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "Skirt diameter 466 piston: 116.44 - 116.49 mm (4.584 - 4.586 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston"
+
+[[fact]]
+key = "limit.piston.top_ring_groove.min"
+variant = "navistar-dt466-epa04"
+value = 115.68
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "Top compression ring groove width, 466 measure over 0.122 gauge 115.90 - 115.68 mm (4.563 - pins 4.554 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston, measured over 0.122 gauge pins"
+notes = "Printed 115.90 - 115.68 mm (4.563 - 4.554 in): a measurement over gauge pins, not a groove width."
+
+[[fact]]
+key = "limit.piston.top_ring_groove.max"
+variant = "navistar-dt466-epa04"
+value = 115.9
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "Top compression ring groove width, 466 measure over 0.122 gauge 115.90 - 115.68 mm (4.563 - pins 4.554 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston, measured over 0.122 gauge pins"
+notes = "Printed 115.90 - 115.68 mm (4.563 - 4.554 in): a measurement over gauge pins, not a groove width."
+
+[[fact]]
+key = "limit.piston.oil_ring_side_clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.026
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "0.076 - 0.026 mm (0.0030 - Oil control ring, side clearance, 466"
+confidence = "A"
+verification = "quote"
+condition = "466 piston"
+
+[[fact]]
+key = "limit.piston.oil_ring_side_clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.076
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 441
+locator = "p. 437, Appendix A, Table 66 Piston Specifications (cont.)"
+quote = "0.076 - 0.026 mm (0.0030 - Oil control ring, side clearance, 466"
+confidence = "A"
+verification = "quote"
+condition = "466 piston"
+
+[[fact]]
+key = "limit.piston_ring.end_gap.intermediate.min"
+variant = "navistar-dt466-epa04"
+value = 1.65
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 67 Piston Ring Specifications"
+quote = "Intermediate compression ring end gap 1.65 - 1.90 mm (0.065 - 0.075 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_ring.end_gap.intermediate.max"
+variant = "navistar-dt466-epa04"
+value = 1.9
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 67 Piston Ring Specifications"
+quote = "Intermediate compression ring end gap 1.65 - 1.90 mm (0.065 - 0.075 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_ring.end_gap.oil.min"
+variant = "navistar-dt466-epa04"
+value = 0.35
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 67 Piston Ring Specifications"
+quote = "Oil control ring end gap 0.35 - 0.66 mm (0.014 - 0.026 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_ring.end_gap.oil.max"
+variant = "navistar-dt466-epa04"
+value = 0.66
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 67 Piston Ring Specifications"
+quote = "Oil control ring end gap 0.35 - 0.66 mm (0.014 - 0.026 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_ring.end_gap.top.min"
+variant = "navistar-dt466-epa04"
+value = 0.35
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 67 Piston Ring Specifications"
+quote = "Top compression ring end gap 0.35 - 0.66 mm (0.014 - 0.026 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_ring.end_gap.top.max"
+variant = "navistar-dt466-epa04"
+value = 0.66
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 67 Piston Ring Specifications"
+quote = "Top compression ring end gap 0.35 - 0.66 mm (0.014 - 0.026 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.piston_pin.clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.0165
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 68 Piston Pin Specifications"
+quote = "Clearance in piston 466 piston: 0.0165 - 0.0292 mm (0.00065 - 0.00115 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston"
+notes = "A second line, 0.035 - 0.048 mm, is printed under the 466 entry without a label."
+
+[[fact]]
+key = "limit.piston_pin.clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.0292
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 68 Piston Pin Specifications"
+quote = "Clearance in piston 466 piston: 0.0165 - 0.0292 mm (0.00065 - 0.00115 in)"
+confidence = "A"
+verification = "quote"
+condition = "466 piston"
+notes = "A second line, 0.035 - 0.048 mm, is printed under the 466 entry without a label."
+
+[[fact]]
+key = "limit.cylinder_liner.counterbore_depth_variation.max"
+variant = "navistar-dt466-epa04"
+value = 0.03
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Allowable variation of counterbore depth between four points (max.) 0.03 mm (0.001 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.cylinder_liner.counterbore_depth.max"
+variant = "navistar-dt466-epa04"
+value = 10.49
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Counterbore depth before adding shims (max.) 10.49 mm (0.413 in)"
+confidence = "A"
+verification = "quote"
+condition = "before adding shims"
+
+[[fact]]
+key = "limit.cylinder_liner.counterbore_depth.min"
+variant = "navistar-dt466-epa04"
+value = 8.84
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Counterbore depth (including shims- if any) 8.84 - 8.89 mm (0.348 - 0.350 in)"
+confidence = "A"
+verification = "quote"
+condition = "including shims"
+
+[[fact]]
+key = "limit.cylinder_liner.counterbore_depth.max"
+variant = "navistar-dt466-epa04"
+value = 8.89
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Counterbore depth (including shims- if any) 8.84 - 8.89 mm (0.348 - 0.350 in)"
+confidence = "A"
+verification = "quote"
+condition = "including shims"
+
+[[fact]]
+key = "limit.cylinder_liner.taper.max"
+variant = "navistar-dt466-epa04"
+value = 0.1
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Cylinder sleeve taper, at top of ring travel (max.) 0.10 mm (0.004 in)"
+confidence = "A"
+verification = "quote"
+condition = "at top of ring travel"
+
+[[fact]]
+key = "limit.cylinder_liner.flange_thickness.min"
+variant = "navistar-dt466-epa04"
+value = 8.94
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Flange thickness 8.94 - 8.96 mm (0.352 - 0.353 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.cylinder_liner.flange_thickness.max"
+variant = "navistar-dt466-epa04"
+value = 8.96
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Flange thickness 8.94 - 8.96 mm (0.352 - 0.353 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.cylinder_liner.bore.min"
+variant = "navistar-dt466-epa04"
+value = 114.5
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Inside diameter 114.50 - 116.60 mm (4.590 - 4.591 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 114.50 - 116.60 mm (4.590 - 4.591 in); the inch values correspond to about 116.59-116.61 mm, so 114.50 is probably a misprint for 116.59 [INFERENCE]. Recorded as printed."
+
+[[fact]]
+key = "limit.cylinder_liner.bore.max"
+variant = "navistar-dt466-epa04"
+value = 116.6
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 69 Cylinder Sleeve Specifications"
+quote = "Inside diameter 114.50 - 116.60 mm (4.590 - 4.591 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 114.50 - 116.60 mm (4.590 - 4.591 in)."
+
+[[fact]]
+key = "limit.crankshaft.damper_mount_runout.max"
+variant = "navistar-dt466-epa04"
+value = 0.03
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 442
+locator = "p. 438, Appendix A, Table 70 Crankshaft Specifications"
+quote = "Damper mounting area runout (maximum) 0.03 mm (0.001 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.flywheel_mount_runout.max"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Flywheel mounting surface runout (maximum) 0.05 mm (0.002 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.main_journal_out_of_round.max"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Main bearing journal maximum out-of-round 0.05 mm (0.002 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.main_journal_taper.max"
+variant = "navistar-dt466-epa04"
+value = 0.071
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Main bearing journal taper (maximum per inch) 0.071 mm (0.0028 in)"
+confidence = "A"
+verification = "quote"
+condition = "per inch"
+
+[[fact]]
+key = "limit.crankshaft.thrust_face_runout.max"
+variant = "navistar-dt466-epa04"
+value = 0.03
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Main bearing thrust face runout (TIR maximum) 0.03 mm (0.001 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal_out_of_round.max"
+variant = "navistar-dt466-epa04"
+value = 0.0064
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Connecting rod journal maximum out-of-round 0.0064 mm (0.00025 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.rod_journal_taper.max"
+variant = "navistar-dt466-epa04"
+value = 0.0069
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Connecting rod journal taper (maximum per inch) 0.0069 mm (0.00027 in)"
+confidence = "A"
+verification = "quote"
+condition = "per inch"
+
+[[fact]]
+key = "limit.crankshaft.end_play.min"
+variant = "navistar-dt466-epa04"
+value = 0.15
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Crankshaft end play 0.15-0.31 mm (0.006 - 0.012 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.end_play.max"
+variant = "navistar-dt466-epa04"
+value = 0.31
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Crankshaft end play 0.15-0.31 mm (0.006 - 0.012 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.end_play.max"
+variant = "navistar-dt466-epa04"
+value = 0.51
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Crankshaft end play maximum wear limit 0.51 mm (0.020 in)"
+confidence = "A"
+verification = "quote"
+condition = "wear limit"
+
+[[fact]]
+key = "limit.crankshaft.gear_backlash.min"
+variant = "navistar-dt466-epa04"
+value = 0.08
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Crankshaft gear backlash 0.08-0.41 mm (0.003 - 0.016 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankshaft.gear_backlash.max"
+variant = "navistar-dt466-epa04"
+value = 0.41
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Crankshaft gear backlash 0.08-0.41 mm (0.003 - 0.016 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.main_bearing.clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.046
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Main bearing to crankshaft running clearance 0.046 - 0.127 mm (0.0018 - 0.0050 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.main_bearing.clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.127
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 443
+locator = "p. 439, Appendix A, Table 70 Crankshaft Specifications (cont.)"
+quote = "Main bearing to crankshaft running clearance 0.046 - 0.127 mm (0.0018 - 0.0050 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankcase.deck_flatness.max"
+variant = "navistar-dt466-epa04"
+value = 0.08
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Crankcase deck flatness 0.08 mm (0.003 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankcase.liner_counterbore_depth.max"
+variant = "navistar-dt466-epa04"
+value = 9.25
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Cylinder sleeve counterbore maximum allowable depth 9.25 mm (0.364 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.crankcase.counterbore_depth_variation.max"
+variant = "navistar-dt466-epa04"
+value = 0.025
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Maximum allowable variation of counterbore depth (between 0.025 mm (0.001 in)"
+confidence = "A"
+verification = "quote"
+notes = "Table 69 prints 0.03 mm (0.001 in) for the same check."
+
+[[fact]]
+key = "limit.tappet.outside_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 28.435
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Roller tappet outside diameter 28.435 - 28.448 mm (1.1195 -1.1200 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.tappet.outside_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 28.448
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Roller tappet outside diameter 28.435 - 28.448 mm (1.1195 -1.1200 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.tappet.bore_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 28.51
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Tappet bore diameter 28.51 - 28.55 mm (1.123 - 1.124 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.tappet.bore_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 28.55
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Tappet bore diameter 28.51 - 28.55 mm (1.123 - 1.124 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.bushing_id.min"
+variant = "navistar-dt466-epa04"
+value = 58.03
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Bushing I.D. (installed) 58.03 - 58.12 mm (2.285 - 2.288 in)"
+confidence = "A"
+verification = "quote"
+condition = "installed"
+
+[[fact]]
+key = "limit.camshaft.bushing_id.max"
+variant = "navistar-dt466-epa04"
+value = 58.12
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Bushing I.D. (installed) 58.03 - 58.12 mm (2.285 - 2.288 in)"
+confidence = "A"
+verification = "quote"
+condition = "installed"
+
+[[fact]]
+key = "limit.camshaft.end_play.min"
+variant = "navistar-dt466-epa04"
+value = 0.18
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Camshaft end play 0.18 - 0.33 mm (0.007 - 0.013 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.end_play.max"
+variant = "navistar-dt466-epa04"
+value = 0.33
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Camshaft end play 0.18 - 0.33 mm (0.007 - 0.013 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.journal_diameter.min"
+variant = "navistar-dt466-epa04"
+value = 57.95
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Camshaft journal diameter 57.95 - 58.98 mm (2.282 - 2.283 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 57.95 - 58.98 mm (2.282 - 2.283 in); the inch values correspond to 57.96-57.99 mm, so 58.98 is probably a misprint [INFERENCE]."
+
+[[fact]]
+key = "limit.camshaft.journal_diameter.max"
+variant = "navistar-dt466-epa04"
+value = 58.98
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Camshaft journal diameter 57.95 - 58.98 mm (2.282 - 2.283 in)"
+confidence = "A"
+verification = "quote"
+notes = "Printed 57.95 - 58.98 mm (2.282 - 2.283 in); the inch values correspond to 57.96-57.99 mm, so 58.98 is probably a misprint [INFERENCE]."
+
+[[fact]]
+key = "limit.camshaft.radial_clearance.min"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Camshaft radial clearance 0.05- 0.17 mm (0.002 - 0.007 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.radial_clearance.max"
+variant = "navistar-dt466-epa04"
+value = 0.17
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Camshaft radial clearance 0.05- 0.17 mm (0.002 - 0.007 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.lobe_wear.max"
+variant = "navistar-dt466-epa04"
+value = 0.25
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Maximum permissible cam lobe wear 0.25 mm (0.010 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.camshaft.thrust_plate_thickness.min"
+variant = "navistar-dt466-epa04"
+value = 6.96
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Thrust plate thickness (new) 6.96 - 7.01 mm (0.274 - 0.276 in)"
+confidence = "A"
+verification = "quote"
+condition = "new"
+
+[[fact]]
+key = "limit.camshaft.thrust_plate_thickness.max"
+variant = "navistar-dt466-epa04"
+value = 7.01
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 444
+locator = "p. 440, Appendix A, Table 71 Crankcase Specifications"
+quote = "Thrust plate thickness (new) 6.96 - 7.01 mm (0.274 - 0.276 in)"
+confidence = "A"
+verification = "quote"
+condition = "new"
+
+[[fact]]
+key = "limit.flywheel.flat_thickness.min"
+variant = "navistar-dt466-epa04"
+value = 36.32
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 74 Flywheel Resurfacing Specifications"
+quote = "Flat flywheel minimum thickness after resurfacing 36.32 mm (1.430 in)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "limit.flywheel.pot_thickness.min"
+variant = "navistar-dt466-epa04"
+value = 39.37
+unit = "mm"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 74 Flywheel Resurfacing Specifications"
+quote = "Pot flywheel minimum thickness after resurfacing 39.37 mm (1.550 in)"
+confidence = "A"
+verification = "quote"
+

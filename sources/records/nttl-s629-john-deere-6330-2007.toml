@@ -1,0 +1,18 @@
+id = "nttl-s629-john-deere-6330-2007"
+title = "Nebraska Summary: S629 John Deere 6330 (Summary of OECD Test 2417)"
+publisher = "Nebraska Tractor Test Laboratory, University of Nebraska-Lincoln"
+published = "2007"
+kind = "report"
+engines = ["deere-4045"]
+topics = ["performance", "validation-data"]
+url = "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=4025&context=tractormuseumlit"
+landing_url = "https://digitalcommons.unl.edu/tractormuseumlit/2912/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "SUMMARY OF OECD TEST 2417—NEBRASKA SUMMARY 629 JOHN DEERE 6330 POWRQUAD PLUS DIESEL"
+blob = "sha256:c098c1b226fd4debad8b830d521422fc8c7eb10f7ccf6dd5ce9a675f1754454d"
+blob_ext = "pdf"
+pages = 5
+variants = ["John Deere 6330 tractor engine: 4-cylinder 4525 mL, 106.5 x 127.0 mm, compression ratio 16.7, turbocharged and intercooled, rated 2300 rpm (Tier 3 PowerTech Plus 4045 per bore/stroke; exact engine model code not printed)"]
+notes = "PTO power, fuel consumption (gal/h, lb/hp.h) at rated, standard PTO speed, max power and part loads; max torque 400 Nm at 1500 rpm; drawbar runs; power-boost runs. PTO power, not flywheel power. Test run by DLG for OECD; the full DLG OECD report PDF exists but text extraction failed."

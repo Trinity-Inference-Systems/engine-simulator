@@ -1,0 +1,14 @@
+id = "agisostack-plus-plus-software"
+title = "AgIsoStack++"
+publisher = "The Open-Agriculture Developers (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink", "dtc"]
+url = "https://github.com/Open-Agriculture/AgIsoStack-plus-plus/tree/e891e6dec02835a2551cff294fc68743cfd0f61e"
+landing_url = "https://github.com/Open-Agriculture/AgIsoStack-plus-plus"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Other messages this protocol supports include: DM2, DM3, DM11, DM13, DM22, software ID, and Product ID."
+license = "MIT"
+notes = "C++ ISO 11783 stack with a J1939 mode: address claim, TP, ETP, and a diagnostic protocol (DM1 at 1 Hz via BAM, DM2, DM3, DM11, DM13, DM22) with J1939-73 lamp status and FMI enumerations (isobus_diagnostic_protocol.hpp). File not stored."

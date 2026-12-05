@@ -1,0 +1,13 @@
+id = "csu-heavy-vehicle-can-data"
+title = "Heavy Vehicle CAN Data: CAN and J1939 Data Collected from Various Vehicles and Operations"
+publisher = "Colorado State University"
+kind = "dataset"
+engines = []
+topics = ["datalink", "duty-cycle", "validation-data"]
+url = "https://www.engr.colostate.edu/~jdaily/J1939/candata.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The data linked on this page are stored in the SocketCAN and can-utils candump format."
+variants = ["2014 Kenworth T270 with PACCAR PX-7 (Cummins CM2350 ECU), 37.7 M messages cross-country; 2015 Kenworth T660 PACCAR MX-13; 2011 Freightliner Cascadia DD15 crash test incl. J1708; 2019 International LT and others"]
+notes = "Raw J1939 frame logs (candump), no DBC decoding supplied; tools page linked. Licence not stated on the page."

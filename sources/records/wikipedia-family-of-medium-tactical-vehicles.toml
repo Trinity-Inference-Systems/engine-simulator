@@ -1,0 +1,14 @@
+id = "wikipedia-family-of-medium-tactical-vehicles"
+title = "Family of Medium Tactical Vehicles"
+publisher = "Wikipedia"
+kind = "web-page"
+engines = ["cat-c7"]
+topics = ["population"]
+url = "https://en.wikipedia.org/wiki/Family_of_Medium_Tactical_Vehicles"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "FMTV A1 variants have an earlier 1998 EPA emissions-compliant version of this engine, the 3126 ATAAC, which produced 275 hp at 2,400 rpm and 815 Lb."
+license = "CC BY-SA 4.0"
+variants = ["FMTV A0 3116 ATAAC, A1 3126 ATAAC, A1R/A1P2 C7 (EPA 2004 / 2007)"]
+notes = "Military application history and delivery counts (more than 36,200 FMTV trucks and trailers delivered by 2017 per Oshkosh; 21,149 A1R built by Stewart & Stevenson). Counts are vehicles, not engines."

@@ -1,0 +1,14 @@
+id = "kubota-kea-07-series-news-2021"
+title = "Kubota 07 Series engines: Your source of proven reliability"
+publisher = "Kubota Engine America"
+published = "2021-07-27"
+kind = "web-page"
+engines = ["kubota-v-series"]
+topics = ["population"]
+url = "https://www.kubotaengine.com/kubota-07-series-engines-your-source-of-proven-reliability/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The Kubota 07 Series engines launched in 2005 and incorporated a unique cylinder block design, enabling larger displacement within the compact engine package."
+variants = ["07 Series V2607/V3307"]
+notes = "Launch year and typical applications (compressors, saws, pumps, chippers, pavers, compactors); no production figures."

@@ -1,0 +1,15 @@
+id = "turbomaster-garrett-471049-5004s"
+title = "471049-5004S · Garrett T300-08 turbocharger (471049-0004)"
+publisher = "TurboMaster"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://www.turbomaster.com/en/turbo/garrett/471049-5004s/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Garrett T300-08 turbocharger"
+blob = "sha256:14b5b7444dca20ef1163a6918591142296ecbd76a0c141c4c48216c4a8978d15"
+blob_ext = "html"
+variants = ["Garrett 471049-5004S, John Deere application, Tier 3"]
+notes = "Distributor catalog page for the Garrett 471049-5004S: model T300-08, A/R 0.96, CHRA 446311-5006S, OEM number RE60046. Does not list RE548726 itself; the RE548726 to 471049-5004S cross-reference comes from aftermarket resellers (turbochargersdirect.com, mydieselpro.com), which also list BorgWarner/Schwitzer 318614 as an interchange. No compressor or turbine map."

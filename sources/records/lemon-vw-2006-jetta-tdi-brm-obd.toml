@@ -1,0 +1,13 @@
+id = "lemon-vw-2006-jetta-tdi-brm-obd"
+title = "2006 Volkswagen Jetta TDI Service Manual: 1.9L On Board Diagnostic (OBD), Engine Code(s): BRM (A5 Platform)"
+publisher = "Volkswagen Group of America, Inc. (factory content as republished in a dealer-information database)"
+kind = "troubleshooting-manual"
+engines = ["vw-tdi19"]
+topics = ["sensors", "wiring", "ecu", "dtc", "diagnostics"]
+url = "https://lemon-manuals.la/Volkswagen/2006/Jetta%20TDI%2C%20Automatic%20DCT/Repair%20and%20Diagnosis/Transmission/Transmission%20Control%20Systems/1.9L%20-%20On%20Board%20Diagnostic%20%28OBD%29%20-%20Engine%20Code%28S%29%3A%20BRM%20%28A5%20Platform%29/01%20On%20Board%20Diagnostic%20%28OBD%29/Diagnosis%20And%20Testing/Engine%20Coolant%20Temperature%20Sensor%2C%20Checking/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Using a multimeter, check the Engine Coolant Temperature (ECT) Sensor -G62- terminals 1 to 2 for resistance."
+variants = ["BRM 1.9 TDI PD, EDC 16 (J248 with T60 connector), US 2005-2006 Jetta (A5 platform)"]
+notes = "Page opened: ECT sensor check with resistance examples (30 degC 1500-2000 ohm, 80 degC 275-375 ohm) and harness-to-ECM pin table (G62 pin 1 to T60/52, pin 2 to T60/53). The surrounding OBD and Generic Scan Tool manuals for BRM are linked from it. Mirror of a commercial database."

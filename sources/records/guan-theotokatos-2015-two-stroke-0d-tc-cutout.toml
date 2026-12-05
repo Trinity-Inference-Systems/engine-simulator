@@ -1,0 +1,16 @@
+id = "guan-theotokatos-2015-two-stroke-0d-tc-cutout"
+title = "Analysis of Two Stroke Marine Diesel Engine Operation Including Turbocharger Cut-Out by Using a Zero-Dimensional Model"
+publisher = "Energies (MDPI)"
+authors = ["Cong Guan", "Gerasimos Theotokatos", "Hui Chen"]
+published = "2015-06"
+kind = "paper"
+engines = ["manbw-2stroke"]
+topics = ["modeling", "combustion", "turbocharger", "performance", "validation-data"]
+url = "https://strathprints.strath.ac.uk/53389/1/Guan_etal_Energies_2015_Analysis_of_two_stroke_marine_diesel_engine_operation_including_turbocharger.pdf"
+doi = "10.3390/en8065738"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The operation of the MAN B&W 7K98MC two-stroke marine diesel engine was investigated using the described modular zero-dimensional engine model built in MATLAB/Simulink environment."
+variants = ["MAN B&W 7K98MC, three turbochargers in parallel, constant-pressure turbocharging"]
+notes = "Energies 8, 5738-5764. Modular 0D crank-angle model (one-zone closed cycle, two-zone scavenging), validated against shop-trial performance; engine parameters in Table 1; turbocharger cut-out 10-50% load. Author repository copy (University of Strathclyde)."

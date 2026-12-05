@@ -1,0 +1,14 @@
+id = "truckdevil-software"
+title = "TruckDevil"
+publisher = "LittleBlondeDevil (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/LittleBlondeDevil/TruckDevil/tree/0bef98bb9513f85863437c2408b05ea20943dd9d"
+landing_url = "https://github.com/LittleBlondeDevil/TruckDevil"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A framework for interacting with and assessing ECUs that use J1939 for communications on the CAN bus."
+license = "GPL-3.0"
+notes = "Python framework (python-can, Macchina M2 firmware) with modules read_messages, send_messages, ecu_discovery and j1939_fuzzer; tests run on a virtual CAN interface. Ships resources/json_files/pgn_list.json and spn_list.json whose provenance the README does not state. Optional pretty_j1939 rendering. File not stored."

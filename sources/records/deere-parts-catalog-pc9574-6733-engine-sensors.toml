@@ -1,0 +1,17 @@
+id = "deere-parts-catalog-pc9574-6733-engine-sensors"
+title = "PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285 - PC9574, 670 Engine Sensors: 6733 Engine Sensors - ST30511"
+publisher = "Deere & Company (John Deere Parts Catalog)"
+doc_number = "PC9574"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors"]
+url = "https://partscatalog.deere.com/jdrc/sidebyside/equipment/1691/referrer/navigation/pgId/7805371"
+landing_url = "https://partscatalog.deere.com/jdrc/navigation/equipment/1691"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:8ce14ee8faaca3c012b36513a73f32790a29f703ae9241affff36444f7ca21d5"
+blob_ext = "txt"
+evidence = "6733 Engine Sensors - ST30511"
+variants = ["PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285, parts catalogue PC9574"]
+notes = "Maker's online parts catalogue page, stored as the page text (the catalogue is a script-driven site; the illustration is not stored). Lists the full part numbers of the air temperature, coolant temperature, oil pressure, low-pressure fuel pressure and the two magnetic pickup sensors and of the crankshaft timing wheel. The catalogue gives no electrical data and names no sensor maker."

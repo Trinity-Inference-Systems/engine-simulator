@@ -1,0 +1,519 @@
+[[fact]]
+key = "general.cylinders"
+variant = "navistar-dt466-epa04"
+value = 6
+unit = "count"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Engine 4 stroke, in-line six cylinder diesel"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "\"six cylinder\" printed as a word"
+
+[[fact]]
+key = "general.cycle"
+variant = "navistar-dt466-epa04"
+value = "4 stroke"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Engine 4 stroke, in-line six cylinder diesel"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.rotation"
+variant = "navistar-dt466-epa04"
+value = "Counterclockwise"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Engine rotation (facing flywheel) Counterclockwise"
+confidence = "A"
+verification = "quote"
+condition = "facing flywheel"
+
+[[fact]]
+key = "general.firing_order"
+variant = "navistar-dt466-epa04"
+value = "1-5-3-6-2-4"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Firing order 1-5-3-6-2-4"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.aspiration"
+variant = "navistar-dt466-epa04"
+value = "VGT turbocharged and Charge Air Cooled (CAC)"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Aspiration VGT turbocharged and Charge Air Cooled (CAC)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.dry_weight"
+variant = "navistar-dt466-epa04"
+value = 671
+unit = "kg"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "671 kg (1,480 lbs)"
+confidence = "A"
+verification = "quote"
+condition = "dry, without accessories"
+
+[[fact]]
+key = "general.cylinders"
+variant = "navistar-dt466-epa04"
+value = 6
+unit = "count"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Engine 4 stroke, inline six cylinder diesel"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "\"six cylinder\" printed as a word"
+
+[[fact]]
+key = "general.arrangement"
+variant = "navistar-dt466-epa04"
+value = "inline six cylinder"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Engine 4 stroke, inline six cylinder diesel"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.cycle"
+variant = "navistar-dt466-epa04"
+value = "4 stroke"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Engine 4 stroke, inline six cylinder diesel"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.rotation"
+variant = "navistar-dt466-epa04"
+value = "Counterclockwise"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Engine rotation (facing flywheel) Counterclockwise"
+confidence = "A"
+verification = "quote"
+condition = "facing flywheel"
+
+[[fact]]
+key = "general.firing_order"
+variant = "navistar-dt466-epa04"
+value = "1-5-3-6-2-4"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Firing order 1-5-3-6-2-4"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.aspiration"
+variant = "navistar-dt466-epa04"
+value = "VGT turbocharged and Charge Air Cooled (CAC)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Aspiration VGT turbocharged and Charge Air Cooled (CAC)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.dry_weight"
+variant = "navistar-dt466-epa04"
+value = 671
+unit = "kg"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "671 kg (1,480 lbs)"
+confidence = "A"
+verification = "quote"
+condition = "dry, without accessories"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04-245hp"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04-245hp"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04-245hp"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04-245hp"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04-245hp"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04-245hp"
+value = "50 state 2004 Model Year"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "50 state 2004 Model Year (MY)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04"
+value = "4NVXH0466AEA"
+unit = "text"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table"
+quote = "2004 4NVXH0466AEA 7.6 Diesel Diesel MHDD"
+confidence = "B"
+verification = "visual"
+condition = "2004 model year, California and federal heavy-duty diesel, MHDD service class"
+notes = "Scanned order; text layer from character recognition, value read from the rendered page."
+
+[[fact]]
+key = "general.emission_control_systems"
+variant = "navistar-dt466-epa04"
+value = "DDI, TC, CAC, ECM, EGR, OC"
+unit = "text"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table"
+quote = "DDI, TC, CAC, ECM, EGR, OC"
+confidence = "B"
+verification = "visual"
+condition = "engine family 4NVXH0466AEA, 2004 model year, all ten engine models D210 to D300"
+notes = "OC = oxidizing catalyst per the order legend; EGES-265-2 lists a catalytic converter or CDPF as dependent on application."
+
+[[fact]]
+key = "general.engine_models"
+variant = "navistar-dt466-epa04"
+value = "D300 (300 hp), D285 (285 hp), D260 (260 hp), D255 (255 hp), DH245 (245 hp), D245 (245 hp), DH225 (225 hp), D225 (225 hp), D220 (220 hp), D210 (210 hp)"
+unit = "text"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table"
+quote = "D300 / D300 (300 hp), D285 / D285 (285 hp), D260 / D260 (260 hp), D255 / D255 (255 hp), DH245 / DH245 (245 hp), D245 / D245 (245 hp), DH225 / DH225 (225 hp), D225 / D225 (225 hp), D220 / D220 (220 hp), D210 / D210 (210 hp)"
+confidence = "B"
+verification = "visual"
+condition = "engine family 4NVXH0466AEA, 2004 model year, all ten engine models D210 to D300"
+notes = "The ten models match the ten Appendix A ratings of EGES-270-1 (DH = high torque). Rated speed is not given."
+
+[[fact]]
+key = "general.emission_cert.nmhc_nox"
+variant = "navistar-dt466-epa04"
+value = 2.4
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table, CERT row, FTP"
+quote = "CERT * * 0.03 * * * 2.4 * 0.9 * 0.10 * * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 4NVXH0466AEA, 2004 model year, all ten engine models D210 to D300, FTP certification level"
+notes = "Standard (DIRECT STD) 2.5 g/bhp-hr NMHC+NOx."
+
+[[fact]]
+key = "general.emission_cert.nmhc"
+variant = "navistar-dt466-epa04"
+value = 0.03
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table, CERT row, FTP"
+quote = "CERT * * 0.03 * * * 2.4 * 0.9 * 0.10 * * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 4NVXH0466AEA, 2004 model year, all ten engine models D210 to D300, FTP certification level"
+
+[[fact]]
+key = "general.emission_cert.co"
+variant = "navistar-dt466-epa04"
+value = 0.9
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table, CERT row, FTP"
+quote = "CERT * * 0.03 * * * 2.4 * 0.9 * 0.10 * * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 4NVXH0466AEA, 2004 model year, all ten engine models D210 to D300, FTP certification level"
+
+[[fact]]
+key = "general.emission_cert.pm"
+variant = "navistar-dt466-epa04"
+value = 0.1
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0290-navistar-dt466-2004"
+page = 1
+locator = "EO A-004-0290, engine family table, CERT row, FTP"
+quote = "CERT * * 0.03 * * * 2.4 * 0.9 * 0.10 * * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 4NVXH0466AEA, 2004 model year, all ten engine models D210 to D300, FTP certification level"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "navistar-dt466-epa04"
+value = "5NVXH0466AEA"
+unit = "text"
+source = "carb-eo-a-004-0297-navistar-dt466-2005"
+page = 1
+locator = "EO A-004-0297, engine family table"
+quote = "2005 5NVXH0466AEA 7.6 Diesel Diesel MHDD DDI, TC, CAC, ECM, EGR,OC"
+confidence = "B"
+verification = "visual"
+condition = "2005 model year, California heavy-duty diesel, MHDD service class"
+
+[[fact]]
+key = "general.emission_control_systems"
+variant = "navistar-dt466-epa04"
+value = "DDI, TC, CAC, ECM, EGR, OC"
+unit = "text"
+source = "carb-eo-a-004-0297-navistar-dt466-2005"
+page = 1
+locator = "EO A-004-0297, engine family table"
+quote = "DDI, TC, CAC, ECM, EGR,OC"
+confidence = "B"
+verification = "visual"
+condition = "engine family 5NVXH0466AEA, 2005 model year, all ten engine models D210CFF to D300CFF"
+
+[[fact]]
+key = "general.emission_cert.nmhc_nox"
+variant = "navistar-dt466-epa04"
+value = 2.4
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0297-navistar-dt466-2005"
+page = 1
+locator = "EO A-004-0297, engine family table, CERT row, FTP"
+quote = "CERT 0.1 0.04 * * 2.4 1.9 0.9 0.2 0.09 0.10 * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 5NVXH0466AEA, 2005 model year, all ten engine models D210CFF to D300CFF, FTP certification level"
+notes = "EURO steady-state cycle certification 1.9; NTE limit 3.125. Standard 2.5."
+
+[[fact]]
+key = "general.emission_cert.nmhc"
+variant = "navistar-dt466-epa04"
+value = 0.1
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0297-navistar-dt466-2005"
+page = 1
+locator = "EO A-004-0297, engine family table, CERT row, FTP"
+quote = "CERT 0.1 0.04 * * 2.4 1.9 0.9 0.2 0.09 0.10 * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 5NVXH0466AEA, 2005 model year, all ten engine models D210CFF to D300CFF, FTP certification level"
+
+[[fact]]
+key = "general.emission_cert.co"
+variant = "navistar-dt466-epa04"
+value = 0.9
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0297-navistar-dt466-2005"
+page = 1
+locator = "EO A-004-0297, engine family table, CERT row, FTP"
+quote = "CERT 0.1 0.04 * * 2.4 1.9 0.9 0.2 0.09 0.10 * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 5NVXH0466AEA, 2005 model year, all ten engine models D210CFF to D300CFF, FTP certification level"
+
+[[fact]]
+key = "general.emission_cert.pm"
+variant = "navistar-dt466-epa04"
+value = 0.09
+unit = "g_per_hp_h"
+source = "carb-eo-a-004-0297-navistar-dt466-2005"
+page = 1
+locator = "EO A-004-0297, engine family table, CERT row, FTP"
+quote = "CERT 0.1 0.04 * * 2.4 1.9 0.9 0.2 0.09 0.10 * *"
+confidence = "B"
+verification = "visual"
+condition = "engine family 5NVXH0466AEA, 2005 model year, all ten engine models D210CFF to D300CFF, FTP certification level"
+
+[[fact]]
+key = "general.model_years"
+variant = "navistar-dt466-epa04"
+value = "2004 MODEL YEAR AND ABOVE"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 1
+locator = "cover"
+quote = "2004 MODEL YEAR AND ABOVE FORM EGES-265-2 DIESEL ENGINE (S/N 2000001 AND ABOVE)"
+confidence = "A"
+verification = "quote"
+notes = "The 2009 printing still covers the DT 466 EPA04 engine; the 2007 MaxxForce DT is a separate engine."
+
+[[fact]]
+key = "general.serial_range"
+variant = "navistar-dt466-epa04"
+value = "S/N 2000001 AND ABOVE"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 1
+locator = "cover"
+quote = "2004 MODEL YEAR AND ABOVE FORM EGES-265-2 DIESEL ENGINE (S/N 2000001 AND ABOVE)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.serial_number_format"
+variant = "navistar-dt466-epa04"
+value = "466HM2UXXXXXXX"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 11
+locator = "p. 7, Engine Serial Number"
+quote = "DT 466 engine: 466HM2UXXXXXXX DT 570 engine: 570HM2UXXXXXXX Engine Serial Number Codes 466 – Engine displacement 570 – Engine displacement H – Diesel, turbocharged, Charge Air Cooler (CAC), and electronically controlled M2 – Motor truck U – United States 7 digit suffix – Engine serial number sequence beginning with 2,000,000"
+confidence = "A"
+verification = "quote"
+notes = "466 displacement; H diesel, turbocharged, CAC, electronically controlled; M2 motor truck; U United States; 7-digit sequence from 2,000,000."
+
+
+[[fact]]
+key = "general.envelope_dimensions"
+variant = "navistar-dt466-e-2002"
+value = [1146, 744, 1036]
+unit = "mm"
+source = "international-cge-533-2-dt466-dt530-brochure-2002"
+page = 3
+locator = "p. 3, International DT 466 Specifications, Dimensions"
+quote = "45.1\" L x 29.3\" W x 40.8\" H (1146 mm x 744 mm x 1036 mm)"
+confidence = "C"
+verification = "quote"
+notes = "Sibling: 2002-2003 DT 466E; length, width, height. A box of these dimensions has 5.6 m2 of surface. The 2004 engine adds the EGR cooler, EGR valve and VGT to the same crankcase."

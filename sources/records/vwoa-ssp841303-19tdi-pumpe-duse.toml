@@ -1,0 +1,15 @@
+id = "vwoa-ssp841303-19tdi-pumpe-duse"
+title = "1.9-Liter TDI Engine with Pump Injection (Pumpe Düse) Design and Function, Self-Study Program Course Number 841303"
+publisher = "Volkswagen of America, Inc."
+doc_number = "841303"
+published = "2003-10"
+kind = "training-material"
+engines = ["vw-tdi19"]
+topics = ["fuel-system", "sensors", "ecu", "wiring", "diagnostics", "datalink", "performance", "geometry"]
+url = "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_841303_1.9-Liter_TDI_Engine_with_Pump_Injection_EN.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The new 100 bhp (74 kW) 1.9-liter TDI engine with pump injection system was developed from the existing 109 bhp (81 kW) 1.9-liter TDI engine with a distributor injection pump and no intermediate shaft."
+variants = ["BEW 1.9 TDI PD, 74 kW (100 bhp), Bosch EDC 16, US market (Golf/Jetta/New Beetle), cooled EGR, oxidation catalyst, OBD II"]
+notes = "US adaptation of SSP 209. Technical data for engine code BEW, toothed-belt drive, pump/injector injection phases with pressures, EDC 16 system overview (sensors G28, G40, G62, G70, G71, G81, F96 etc., CAN drivetrain bus), signal patterns of G28 (60-2-2 wheel) and G40, effects of signal failure, EDC 16 functional diagram, self-diagnosis and pump/injector adjustment. Also mirrored at pics.tdiclub.com/data/516/VW_TDI_with_PumpeDuse.pdf."

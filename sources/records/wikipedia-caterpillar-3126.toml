@@ -1,0 +1,14 @@
+id = "wikipedia-caterpillar-3126"
+title = "Caterpillar 3126"
+publisher = "Wikipedia"
+kind = "web-page"
+engines = ["cat-c7"]
+topics = ["population"]
+url = "https://en.wikipedia.org/wiki/Caterpillar_3126"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "It is the successor to the Caterpillar 3116 engine and was updated to become the Caterpillar C7 engine in 2003."
+license = "CC BY-SA 4.0"
+variants = ["3126 (1995/96), 3126B (1998), 3126E (2002), C7 (2003)"]
+notes = "Short article; model chronology and rating range 170-420 hp. No production figure."

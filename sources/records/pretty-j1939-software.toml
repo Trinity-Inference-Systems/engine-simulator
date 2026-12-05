@@ -1,0 +1,14 @@
+id = "pretty-j1939-software"
+title = "pretty_j1939"
+publisher = "National Motor Freight Traffic Association (GitHub nmfta-repo)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/nmfta-repo/pretty_j1939/tree/8dcd95549338796ffe6f5b59bb3dc0b49a6a13fc"
+landing_url = "https://github.com/nmfta-repo/pretty_j1939"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "convert a J1939 Digital Annex (Excel) file into a JSON structure for use in the above"
+license = "Apache-2.0"
+notes = "Decoder for candump logs with TP reassembly, DM1 decoding and a curses viewer. Full SPN decoding needs a JSON built from the paid SAE J1939 Digital Annex; the bundled J1939db.json carries 13 PGNs and 11 SPNs (84, 100, 110, 168, 174, 175, 190, 245, 513, 1214, 2848), each tagged with the source URL and licence it was taken from. File not stored."

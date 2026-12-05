@@ -1,0 +1,15 @@
+id = "cummins-fis4310800-isb67-cm2350-b101"
+title = "Fault Information System, ISB6.7 CM2350 B101 (FIS4310800.chm)"
+publisher = "Cummins Inc."
+doc_number = "FIS4310800"
+kind = "troubleshooting-manual"
+engines = ["cummins-b67"]
+topics = ["dtc", "diagnostics", "sensors", "wiring"]
+url = "https://insite.cummins.com/FIS/English/FIS4310800.chm"
+landing_url = "https://www.cummins.com/en-na/support/digital-products-and-services-support/insite-fault-information-system-fis-support"
+retrieved = 2026-12-05
+access = "open"
+fetched = false
+evidence = ""
+variants = ["ISB6.7 CM2350 B101 (EPA 2013 on-highway)"]
+notes = "Listed on the Cummins FIS download page as a freely downloadable compiled-HTML fault code troubleshooting manual. Not opened in this pass (CHM not extracted); the X15 FIS file from the same server was confirmed downloadable without login."

@@ -1,0 +1,15 @@
+id = "heavy-duty-pros-navistar-exhaust-valve-1842145c2"
+title = "Navistar Exhaust Valve, 1842145C2"
+publisher = "Heavy Duty Pros"
+kind = "web-page"
+engines = ["navistar-dt466"]
+topics = ["geometry"]
+url = "https://www.heavydutypros.com/navistar-exhaust-valve-1842145c2.aspx"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Head Diameter 1.439 ... Seat Angle 45 ... Stem Diameter 0.3113"
+blob = "sha256:702f63c597a06a51fd536b86053feb745c35090f877c1b04a58b148e218a75bd"
+blob_ext = "html"
+variants = ["Replacement exhaust valve for Navistar 1842145C2, 1842145C1 and 1839970C1 (DT 466 and DT 570 of 2004-2006, MaxxForce DT, 9 and 10)"]
+notes = "Seller listing of an aftermarket valve with its specification list: head diameter 1.439, length 5.811, seat angle 45, stem diameter 0.3113, tip length 0.4681 (inches, unit not printed). Low grade, but the stem diameter equals the service manual's 0.3113 in and the seat angle its 45 degree face angle. The parts maker's catalogue interstate-mcbee-navistar-replacement-parts-catalog-2024 lists 1839970C1, new number 1842145C2, for the 2004-2006 engine."

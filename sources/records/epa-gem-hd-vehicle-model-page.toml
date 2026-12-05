@@ -1,0 +1,12 @@
+id = "epa-gem-hd-vehicle-model-page"
+title = "Greenhouse Gas Emissions Model (GEM) for Medium- and Heavy-Duty Vehicle Compliance"
+publisher = "U.S. Environmental Protection Agency"
+kind = "software"
+engines = []
+topics = ["modeling", "performance", "duty-cycle"]
+url = "https://www.epa.gov/regulations-emissions-vehicles-and-engines/greenhouse-gas-emissions-model-gem-medium-and-heavy-duty"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "GEM is a free, desktop computer application that estimates the greenhouse gas emissions and fuel efficiency performance of specific aspects of heavy-duty vehicles."
+notes = "Phase 2 GEM v4.0 (2022) executable and user guides (EPA-420-B-22-024, EPA-420-B-16-067, EPA-420-B-20-055). Whether default engine fuel maps ship with GEM was not verified: the user guides on nepis.epa.gov refused connection."

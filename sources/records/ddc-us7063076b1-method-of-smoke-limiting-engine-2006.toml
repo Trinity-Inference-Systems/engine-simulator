@@ -1,0 +1,18 @@
+id = "ddc-us7063076b1-method-of-smoke-limiting-engine-2006"
+title = "Method of smoke limiting engine"
+publisher = "United States Patent and Trademark Office (via Google Patents); assignee Detroit Diesel Corporation"
+doc_number = "US 7,063,076 B1"
+published = "2006-06-20"
+kind = "patent"
+engines = ["ddc-s60"]
+topics = ["ecu", "fuel-system", "emissions"]
+url = "https://patents.google.com/patent/US7063076B1/en"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "determining a maximum allowable fueling rate as a function of the minimum AFR and air mass flow rate to the engine"
+pages = 1
+blob = "sha256:3746941594db882f3ba47bce706e2e68d6812e995d0a6ba9428c2120615d125d"
+blob_ext = "html"
+variants = ["Detroit Diesel electronically controlled diesel engines with EGR, filed 2005; no engine model named"]
+notes = "Maker's patent on the smoke limiter. Maximum fuelling = air mass flow / minimum smoke-limiting air-fuel ratio; the minimum ratio is a function of engine load and speed, not a constant; air mass flow from engine speed, intake charge density and cylinder volumetric efficiency, the density from a speed-density model that relies on intake manifold boost and temperature sensors, corrected for EGR. States that the earlier boost-based smoke control sets the ratio from boost pressure and suits engines without EGR. No numerical air-fuel ratio is printed. A patent describes a method, not the calibration of a given engine."

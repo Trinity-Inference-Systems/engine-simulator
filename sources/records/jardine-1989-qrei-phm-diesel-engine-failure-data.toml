@@ -1,0 +1,15 @@
+id = "jardine-1989-qrei-phm-diesel-engine-failure-data"
+title = "Proportional hazards analysis of diesel engine failure data"
+publisher = "Quality and Reliability Engineering International"
+authors = ["A. K. S. Jardine", "P. Ralston", "N. Reid", "J. Stafford"]
+published = "1989"
+kind = "paper"
+engines = []
+topics = ["reliability", "maintenance", "lube"]
+url = "https://onlinelibrary.wiley.com/doi/10.1002/qre.4680050305"
+doi = "10.1002/qre.4680050305"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+notes = "Not opened (paywalled; abstract page read). Vol. 5, No. 3, pp. 207-216. Canadian Pacific Rail diesel engines, overhauled about every four years, monitored by oil physical tests and spectroanalysis; PHM compared with the oil-analyst/expert system, whose success rate is stated as over 70 percent."

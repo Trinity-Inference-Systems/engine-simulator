@@ -1,0 +1,15 @@
+id = "vecto-generic-325kw-12l7-engine-map"
+title = "VECTO Generic Vehicles, Engineering Mode, Group5_Tractor_4x2: 325kW.vmap fuel consumption map (with Engine_325kW_12.7l.veng)"
+publisher = "European Commission, DG CLIMA / JRC"
+kind = "dataset"
+engines = []
+topics = ["performance", "validation-data"]
+url = "https://raw.githubusercontent.com/mattijsing/vecto/main/Generic%20Vehicles/Engineering%20Mode/Group5_Tractor_4x2/325kW.vmap"
+landing_url = "https://github.com/mattijsing/vecto/tree/main/Generic%20Vehicles/Engineering%20Mode/Group5_Tractor_4x2"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "engine speed [rpm], torque [Nm], fuel consumption [g/h]"
+license = "EUPL-1.2"
+variants = ["Generic 325 kW, 12740 cm3 diesel engine (not a specific OEM engine); idle 600 rpm, inertia 5.1498 kg m2 per .veng"]
+notes = "Steady-state fuel map 500-1957 rpm, motoring to about 2350 Nm, fuel g/h. Full-load curve 325kW.vfld and WHR/dual-fuel variants in the same folder were not read. Generic map, so useful for plausibility checks of a 13 L class model only, not as truth for any registry engine."

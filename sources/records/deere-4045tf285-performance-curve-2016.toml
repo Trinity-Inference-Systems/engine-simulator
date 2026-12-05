@@ -1,0 +1,17 @@
+id = "deere-4045tf285-performance-curve-2016"
+title = "Engine Performance Curve 4045TF285_H (Industrial Based Auxiliary, EPA Marine Tier 3)"
+publisher = "John Deere Power Systems"
+published = "2016-02"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "cooling", "fuel-system", "lube"]
+url = "https://ramitchell.com/wp-content/uploads/2022/05/4045TF285_H-PERFORMANCE-CURVE.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Performance Curve: 4045TF285_H Engine Performance Curves 4045 - Industrial Sheet 3 - February 2016"
+blob = "sha256:4f0c6f9ba3944a7a9883e7a2141f02dfbc08786fc9a17a33dbe67984f9ff8e59"
+blob_ext = "pdf"
+pages = 3
+variants = ["4045TF285 PowerTech E, 74 kW at 2200 rpm, L16 controller, Denso HP3, turbocharged no aftercooling, EPA Marine Tier 3 labelled industrial rating"]
+notes = "Full-load table 800-2200 rpm (power, torque, BSFC), plus heat rejection, coolant flow, exhaust flow and temperature, engine air flow, intake manifold pressure, fuel flow, oil pressures, friction power, blow-by limits at rated point. Hosted by a Deere engine distributor."

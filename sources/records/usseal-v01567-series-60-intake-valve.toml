@@ -1,0 +1,16 @@
+id = "usseal-v01567-series-60-intake-valve"
+title = "Detroit Diesel Series 60 Intake Engine Valve - EN52 Stainless, US Seal Part# V01567"
+publisher = "US Seal Inc."
+doc_number = "V01567"
+kind = "parts-catalog"
+engines = ["ddc-s60"]
+topics = ["geometry"]
+url = "https://ussealparts.com/v01567.html"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Fits Detroit Diesel (various years), 8.5, 11.1, 12.7, 14.0L (50 Series, 60 Series)."
+blob = "sha256:00209a6283de6b261028a2edabc1f022fc3cef6e13a60a81d6cda73634c1ee97"
+blob_ext = "md"
+variants = ["Series 50 and Series 60 intake valve, 8.5, 11.1, 12.7 and 14.0 L"]
+notes = "Catalogue page of an aftermarket valve maker with the valve's dimensions (head 1.732 in, length 8.498 in, stem 0.3435 in, seat angle 30 degrees). Replacement-part dimensions, not a Detroit Diesel drawing."

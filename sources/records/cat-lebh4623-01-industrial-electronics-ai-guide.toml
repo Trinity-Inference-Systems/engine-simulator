@@ -1,0 +1,15 @@
+id = "cat-lebh4623-01-industrial-electronics-ai-guide"
+title = "Industrial Engine Electronics Application & Installation Guide (C7-C32 ACERT)"
+publisher = "Caterpillar Inc."
+doc_number = "LEBH4623-01"
+kind = "application-guide"
+engines = ["cat-c15", "cat-c7"]
+topics = ["sensors", "wiring", "ecu", "datalink", "dtc"]
+url = "https://dealers.doosanportablepower.com/emea/documents/Service/01_Portable%20Compressors/Engine%20Manuals/12_25-300,25-330_CAT/Electronics_A-I_LEBH4623-01.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The atmospheric pressure sensor can measure pressures from 0 kPa (0 psi) to 116 kPa (16.8 psi)."
+pages = 138
+variants = ["C7 industrial JTF, JRA, C7P, P9L (HEUI, ADEM A4)", "C15 industrial JRE (MEUI, ADEM A4)", "siblings C9, C11, C13, C18, C27, C32"]
+notes = "Hosted on a compressor OEM's dealer portal. Engine sensor list with descriptions (e.g. atmospheric pressure sensor range 0-116 kPa absolute), ADEM A4 ECU J1/J2 connectors (120-pin), customer P1/J1 pinouts, J1939 physical layer, supported J1939 PGN/SPN table with update rates, monitoring-system events mapped to SPN/FMI with warning/derate/shutdown actions, Cat Data Link versus J1939 notes. No sensor transfer curves."

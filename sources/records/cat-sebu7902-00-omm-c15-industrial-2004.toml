@@ -1,0 +1,16 @@
+id = "cat-sebu7902-00-omm-c15-industrial-2004"
+title = "Operation and Maintenance Manual C15 Industrial Engine"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU7902"
+published = "2004-05"
+kind = "operators-manual"
+engines = ["cat-c15"]
+topics = ["maintenance", "fluids", "wear-limits"]
+url = "https://dealers.doosanportablepower.com/emea/documents/Service/01_Portable%20Compressors/Engine%20Manuals/22_Caterpillar/SEBU7902-00-01-ALL.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "When an engine’s oil consumption has risen to three times the original oil consumption rate due to normal wear, an engine overhaul should be scheduled."
+pages = 97
+variants = ["C15 industrial JRE1-up (C15 ACERT, ADEM A4)"]
+notes = "Hours-based maintenance schedule (250 h, 500 h, 3000 h, 8000 h ...), overhaul considerations: overhaul when oil consumption reaches three times the original rate; overhaul cost 40-50 % of new engine. No numeric overhaul life."

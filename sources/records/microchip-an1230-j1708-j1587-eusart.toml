@@ -1,0 +1,18 @@
+id = "microchip-an1230-j1708-j1587-eusart"
+title = "AN1230 SAE J1708/J1587 Communications with the EUSART"
+publisher = "Microchip Technology Inc."
+authors = ["Joseph Julicher"]
+doc_number = "DS01230A"
+published = "2008"
+kind = "application-guide"
+engines = []
+topics = ["datalink"]
+url = "https://ww1.microchip.com/downloads/en/AppNotes/01230A.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The packet length is 2 to 21 bytes including a checksum for error detection."
+blob = "sha256:d66a011e33f91ce86ce5d6619a895039d20407104cf5a6d8ae5b1d1313c8e21c"
+blob_ext = "pdf"
+pages = 16
+notes = "J1708 arbitration steps, bit time 104.16 us, bus idle after 10 bit times, priority delay Pd = Tb*2*P, priority classes, checksum computation with worked example, MID-based collision example, PID 255 page extension. The worked checksum example contains an arithmetic slip (says \"Adding 1 yields 99, so XXX should be 98\"; the correct checksum is 98)."

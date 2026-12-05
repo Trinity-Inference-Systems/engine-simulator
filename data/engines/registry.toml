@@ -1,0 +1,151 @@
+# Engine registry. Source records list these ids in `engines`. Fact files live under
+# data/engines/<id>/facts/ and pin every fact to one variant id listed here.
+#
+# status: candidate | selected | reference | rejected
+# Variants are [[engines.<id>.variants]] tables with `id` (lowercase letters, digits, '.'
+# and '-') and `description` (model years, rating, controller, fuel system, air path,
+# aftertreatment). docs/engines/selection.md records why each engine has its status.
+
+[engines.deere-4045]
+name = "John Deere PowerTech 4.5 L (4045)"
+status = "selected"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-hf285-t3"
+description = "PowerTech E 4045HF285, Tier 3 / Stage IIIA, industrial rating 86 kW at 2200 rpm, Level 16 controller, Denso HP3 common rail, turbocharged with air-to-air charge air cooling, no aftertreatment"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-it4-below-130kw"
+description = "PowerTech PWX 4.5L (4045HFC92 and related), Interim Tier 4 / Stage IIIB below 130 kW (manual dated 2015), 4-valve head, Denso high-pressure common rail with suction control valve, single wastegate turbocharger, cooled EGR, exhaust throttle, DOC and DPF; the CTM114619 manual also covers the PVX (VGT) build, recorded as deere-4045-it4-pvx where values differ"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-it4-pvx"
+description = "PowerTech PVX 4.5L (4045HFC93 and related), Interim Tier 4 / Stage IIIB below 130 kW (manual dated 2015), 4-valve head, Denso high-pressure common rail, single variable geometry turbocharger, cooled EGR with flow venturi, air throttle (no exhaust throttle), DOC and DPF"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-tf285-t3"
+description = "PowerTech E 4045TF285, Tier 3 / Stage IIIA (EPA Marine Tier 3 labelled industrial rating), 74 kW at 2200 rpm, Level 16 controller, Denso HP3 common rail, turbocharged without charge air cooling, no EGR, no aftertreatment"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-6330-tractor-t3"
+description = "John Deere 6330 tractor engine (2007 model year OECD test), 4-cylinder 4525 mL, 106.5 x 127.0 mm, compression ratio 16.7, turbocharged and intercooled, rated 2300 rpm with electronic power management boost; controller, fuel system and EGR not printed in the test summary; no aftertreatment stated"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-level11-t2"
+description = "Sibling: PowerTech 4.5 L (and 6.8 L) Tier 2 engines with the Level 11 controller and Denso high-pressure common rail (manual CTM220, 2015), 2-valve head, no EGR, no aftertreatment; OEM, combine, loader, grader and tractor applications"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-level12-de10-t2"
+description = "Sibling: PowerTech 4.5 L (and 6.8 L) Tier 2 engines with the Level 12 controller (JDEC) and Stanadyne DE10 electronically controlled rotary pump (manual CTM331, 2015; application guideline AG11-DE10, 2002), 2-valve head, no EGR, no aftertreatment"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-hfc04-ft4"
+description = "Sibling: PowerTech PWL 4.5L 4045HFC04, Final Tier 4 / Stage IV, 104 kW, compression ratio 17:1, 4-valve head, Denso high-pressure common rail, single fixed-geometry turbocharger with passive wastegate, cooled high-pressure EGR, exhaust throttle, DOC and SCR without DPF; the engine of the University of Wisconsin and Southwest Research Institute test-bench studies"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-4v-vgt-egr-t3"
+description = "Sibling: PowerTech Plus 4.5 L 4045HF485 on the Texas A&M test bench, Tier 3, 115 kW at 2400 rpm, 4 valves per cylinder, common rail, variable geometry turbocharger and cooled high-pressure EGR, compression ratio 17:1 nominal (16.6 measured); named in the 2014 dissertation, the 2009 cycle-simulation thesis of the same laboratory prints manufacturer valve data without the model code"
+
+[[engines.deere-4045.variants]]
+id = "deere-4045-hg485-t3-unl"
+description = "Sibling: 4.5 L four-cylinder Tier 3 industrial engine printed as 4045HG485 in the University of Nebraska-Lincoln dynamometer study of 2018, 115 kW at 2400 rpm (the rating of the PowerTech Plus 4045HF485: 4 valves, common rail, variable geometry turbocharger, cooled EGR); J1939 engine reference torque 700 N m"
+
+[engines.ddc-s60]
+name = "Detroit Diesel Series 60"
+status = "selected"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-12.7-ddec4"
+description = "12.7 L DDEC IV, non-EGR, standard-power rating group of the certification data (2000 model year engine codes 1164-1195: injector 5236977 or 5237045, turbocharger 23522188 among eight certified numbers), 1999-2002 model years, electronic unit injectors, wastegated turbocharger and charge air cooler, no aftertreatment, J1587 and J1939; 430 hp at 2100 rpm rating of the M915A3, whose engine has two-piece pistons with floating pins and closed-end connecting rods (cylinder kit 23524596)"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-12.7-ddec4-premium"
+description = "Sibling: 12.7 L DDEC IV premium rating group of the certification data, 2000 model year engine codes 1152-1163 (430-500 hp): injector 5236952 and turbochargers 23522190, 23522312, 23522191, 23523478, 23523040, 23526271, none of them in the standard-power list of that family; the service manual gives premium engines (PK, BK) built from 16 March 1998 forged-steel piston domes, aluminium skirts and closed-end rods, a build the standard-power M915A3 engine also has, so pistons and rods do not separate the two variants"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-14.0-genset-6063hv35"
+description = "Sibling: 14.0 L generator-set engine model 6063HV35 (2007 data sheet), 490 bhp standby / 424 bhp prime at 1800 r/min constant speed, DDEC V, N3 electronic unit injectors, GT47 wastegated turbocharger with charge air cooling, compression ratio 16.0:1, no EGR, no aftertreatment"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-1998-430hp-fleet"
+description = "Sibling: Series 60 of 1998 emission certification year, 430 hp at 1800 rpm, 1550 lb-ft at 1200 rpm, in 1999 Sterling AT9513 tractors of a grocery distribution fleet (NREL evaluation 2000-2001); displacement, controller and piston build not printed; no EGR, no aftertreatment as built"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-14.0-egr-2005"
+description = "Sibling: 14.0 L on-highway Series 60 of the 2005 model year with cooled EGR, serial 06R0767368, peak torque 2195 N-m, as tested by SwRI for the EPA measurement-allowance programme (Engine 1) with diesel particulate filters fitted for the programme"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-12.7-industrial-6063mk33"
+description = "Sibling: 12.7 L stationary and industrial engine model 6063MK33 (2005 MTU Detroit Diesel sheet), EPA Tier 2 / EC Stage 2, 300-500 bhp at 2100-2300 rpm, electronic unit injection, air-to-air charge air cooling"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-12.7-1992-360hp"
+description = "Sibling: 1992 model year 12.7 L Series 60, 360 hp at 1810 rpm, 1450 lb-ft at 1200 rpm, compression ratio 15.0, turbocharged and intercooled, no EGR; the West Virginia University laboratory engine with in-cylinder pressure transducers on cylinders 3 and 5"
+
+[[engines.ddc-s60.variants]]
+id = "ddc-s60-12.7-1998"
+description = "Sibling: 12.7 L on-highway engines of the 1998 model year, EPA engine family WDDXH12.7EGD (electronic control, no EGR): standard-power engine codes 868-894, 916, 917, 922TL, 923TL and, by running change, 1049-1095; premium codes 863-868, 885, 886"
+
+[engines.navistar-dt466]
+name = "Navistar DT466 family (DT466E, MaxxForce DT)"
+status = "selected"
+
+[[engines.navistar-dt466.variants]]
+id = "navistar-dt466-epa04"
+description = "DT 466 EPA04, 2004-2006 model years, 7.6 L, generation 2 electro-hydraulic injection with injector drive module, VGT, charge air cooler, cooled EGR; ratings 210-225 hp (unit codes 12NPL, 12NPM, 12NPN, 12NPR) with injector 1842576C91 and turbocharger 1842216C92/1842218C92/1842219C92; certified engine family lists an oxidation catalyst, fitted dependent on application; base rating 210 bhp (2300 rpm in the 2004 rating specifications, 2600 rpm in the engine description tables)"
+
+[[engines.navistar-dt466.variants]]
+id = "navistar-dt466-epa04-245hp"
+description = "DT 466 EPA04, 2004-2006 model years, 7.6 L, same engine as navistar-dt466-epa04 but the 245-300 hp ratings (unit codes 12NPP, 12NPS, 12NPT, 12NPU, 12NPV, 12NPX) with injector 1842577C91, turbocharger 1842337C92/1842338C92/1842339C92 and keystone intermediate piston ring"
+
+[[engines.navistar-dt466.variants]]
+id = "navistar-dt466-e-2002"
+description = "Sibling: DT 466E of the 2002-2003 brochure, 7.6 L, electro-hydraulic unit injection, wastegated turbocharger, air-to-air charge air cooling, no EGR, ratings 195-250 hp"
+
+[[engines.navistar-dt466.variants]]
+id = "navistar-dt466-maxxforce-dt-epa10"
+description = "Sibling: MaxxForce DT EPA 10 / 2013 HD-OBD, 7.6 L, compression ratio 16.9:1, two turbochargers, charge air cooling, cooled EGR, DOC and DPF"
+
+[engines.scania-dc13]
+name = "Scania 12-13 L inline six (DC12, DC13)"
+status = "reference"
+
+[[engines.scania-dc13.variants]]
+id = "scania-dc13-liu-diesel2"
+description = "13 L six-cylinder Scania engine as parameterised in the LiU Diesel 2 model: wastegated turbocharger, intake throttle, no EGR"
+
+[engines.vw-tdi19]
+name = "Volkswagen 1.9 TDI"
+status = "rejected"
+
+[engines.kubota-v-series]
+name = "Kubota V-series industrial (V2403, V3307, V3800)"
+status = "rejected"
+
+[engines.cat-c15]
+name = "Caterpillar C15 family (3406E, C-15, C15 ACERT)"
+status = "rejected"
+
+[engines.cummins-b67]
+name = "Cummins B6.7 family (ISB6.7, QSB6.7, Ram 6.7 L)"
+status = "rejected"
+
+[engines.manbw-2stroke]
+name = "MAN B&W two-stroke low-speed (MC, ME-C)"
+status = "rejected"
+
+[engines.cat-c7]
+name = "Caterpillar C7 family (3126, C7)"
+status = "rejected"
+
+[engines.ford-psd67]
+name = "Ford 6.7 L Power Stroke"
+status = "rejected"
+
+[engines.cummins-x15]
+name = "Cummins X15 family (ISX15, X15)"
+status = "rejected"
+
+[engines.gm-duramax66]
+name = "GM Duramax 6.6 L"
+status = "rejected"

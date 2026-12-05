@@ -1,0 +1,15 @@
+id = "cisek-2013-kones-vw19tdi-ajm-rme"
+title = "Comparison of Indicator and Heat Release Graphs for VW 1.9 TDI Engine Supplied Diesel Fuel and Rapeseed Methyl Esters (RME)"
+publisher = "Journal of KONES Powertrain and Transport"
+authors = ["Jerzy Cisek"]
+published = "2013"
+kind = "paper"
+engines = ["vw-tdi19"]
+topics = ["combustion", "performance", "emissions", "validation-data"]
+url = "https://bibliotekanauki.pl/articles/247568.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The results of investigation of 1,9 TDI engine (285 Nm, 85 kW, type AJM without any modification) equipped with injection units supplied conventional diesel fuel (ON) or B100 fuel (RME) have been presented in article."
+variants = ["AJM 1.9 TDI PD, 85 kW, 285 Nm, unmodified"]
+notes = "Vol. 20, No. 4. Test bed at Cracow University of Technology (Schenck W150 brake, AVL fuel balance, AVL Indimeter 617D). Cylinder pressure, heat release rate, combustion temperature, fuel consumption and efficiency at 2000 rpm, 0-275 Nm, diesel vs RME. Data only as plots."

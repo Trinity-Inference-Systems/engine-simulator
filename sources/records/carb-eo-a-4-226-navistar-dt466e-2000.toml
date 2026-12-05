@@ -1,0 +1,15 @@
+id = "carb-eo-a-4-226-navistar-dt466e-2000"
+title = "Executive Order A-4-226, Relating to Certification of New Heavy-Duty Motor Vehicle Engines, Navistar International Transportation Corporation"
+publisher = "California Air Resources Board"
+doc_number = "A-4-226"
+published = "1999-06"
+kind = "regulatory-filing"
+engines = ["navistar-dt466"]
+topics = ["emissions", "performance"]
+url = "http://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/MDE-HDE/2000/0001/mde-hde_mhdd_a-4-226.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "EPA Engine Family: YNVXH0466ANA Manufacturer Family Name: DT 466E, DT 466E HT"
+variants = ["2000 model year DT 466E and DT 466E HT 7.6 L (HEUI, turbocharged, charge-air cooled, no EGR), ratings 175-250 hp"]
+notes = "Large Engine Model Summary: per engine code, advertised hp at rpm, fuel rate mm3/stroke and lb/h at peak power, peak torque at rpm and fuel rate at peak torque; certification emission values. Gives two BSFC points per rating. Other model years in the same CARB archive (e.g. A-4-171 1995, A-4-184 1996)."

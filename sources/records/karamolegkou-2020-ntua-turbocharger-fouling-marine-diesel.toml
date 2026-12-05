@@ -1,0 +1,17 @@
+id = "karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel"
+title = "The fouling effect on turbine and compressor efficiency and on the coupling of the turrbocharger with marine diesel engine for different operational conditions"
+publisher = "National Technical University of Athens, School of Naval Architecture and Marine Engineering"
+authors = ["Dimitra-Dorothea Karamolegkou"]
+published = "2020-10"
+kind = "thesis"
+engines = []
+topics = ["turbocharger", "degradation", "modeling"]
+url = "https://dspace.lib.ntua.gr/xmlui/bitstream/handle/123456789/51963/Karamolegkou_Thesis_reviewed.pdf?isAllowed=y&sequence=1"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "THE FOULING EFFECT ON TURBINE AND COMPRESSOR EFFICIENCY"
+pages = 65
+blob = "sha256:b23ff9184e3fd717bd5cb85e3d66cb4d03aa6c0d41cc23a966d4d7957801f9d1"
+blob_ext = "pdf"
+notes = "Diploma thesis (title misspelling as printed). Literature quantification of turbine and compressor fouling (efficiency restored by washing components, hours to a 10 % pressure drop), then 0.5-2.5 % efficiency-curve reductions simulated at 50/75/100 % load on a marine four-stroke engine model."

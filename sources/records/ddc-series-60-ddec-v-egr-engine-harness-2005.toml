@@ -1,0 +1,16 @@
+id = "ddc-series-60-ddec-v-egr-engine-harness-2005"
+title = "DDEC V Wiring Diagram: Series 60 DDEC V EGR Engine Harness"
+publisher = "Detroit Diesel Corporation"
+published = "2005"
+kind = "wiring-diagram"
+engines = ["ddc-s60"]
+topics = ["wiring", "sensors", "ecu"]
+url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2060/2004%20Series%2060%20Wiring%20Diagrams/DDEC%20V%20On-Hwy%20Engine%20Harness.pdf"
+landing_url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2060/2004%20Series%2060%20Wiring%20Diagrams/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "E-42 BLK GND-VNT VPOD E-5 YEL COOLANT TEMP E-7 TAN OIL TEMP"
+pages = 1
+variants = ["Series 60 DDEC V EGR on-highway (2004-2006), Rev. 6/05"]
+notes = "One-sheet engine harness: ECM engine connector pins E-1 to E-68 with wire colour and function (temperature, pressure, speed and EGR sensors, VPOD, EGR valve, injectors, Jake Brake, CAN2). Same folder holds DDEC II ESH/OEM, DDEC III-IV ESH and OEM, DDEC IV 2003 ESH/OEM, DDEC V off-highway harness and VIH diagrams (not opened individually)."

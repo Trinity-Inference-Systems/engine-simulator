@@ -1,0 +1,14 @@
+id = "vw-alh-repair-manual-cylinder-head-extract"
+title = "Cylinder head, assembly overview (Repair Group 15, 1.9 Liter 4-Cyl. 2V TDI Engine Mechanical, Engine Code(s): ALH)"
+publisher = "Volkswagen of America, Inc."
+kind = "service-manual"
+engines = ["vw-tdi19"]
+topics = ["geometry", "wear-limits", "maintenance"]
+url = "http://pics.tdiclub.com/data/500/Cylinder_head_assembly.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Volkswagen > A4 Platform > 1999 - 2005 1.9 Liter 4-Cyl. 2V TDI Engine Mechanical, Engine Code(s): ALH"
+pages = 5
+variants = ["ALH 1.9 TDI (VP37 distributor pump), VW A4 platform 1999-2005 (Golf, Jetta, New Beetle)"]
+notes = "Five-page printout of one factory repair-manual page as served by the former ebahn web repair service (2006). Torques, head distortion limit (0.1 mm), gasket identification. Sibling extracts from the same manual are on pics.tdiclub.com/data/500/ (e.g. Piston_and_Connecting_rod_replacement.pdf); the complete manual is not openly hosted."

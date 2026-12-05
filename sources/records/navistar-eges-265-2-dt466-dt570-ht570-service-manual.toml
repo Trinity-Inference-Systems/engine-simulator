@@ -1,0 +1,17 @@
+id = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+title = "Service Manual, International DT 466, DT 570, HT 570 Diesel Engine (S/N 2000001 and above)"
+publisher = "International Truck and Engine Corporation"
+doc_number = "EGES-265-2"
+kind = "service-manual"
+engines = ["navistar-dt466"]
+topics = ["geometry", "wear-limits", "lube", "cooling", "fuel-system", "air-system", "turbocharger", "maintenance"]
+url = "http://ramclaughlin.com/outside/truck/EPA%2004-06%20Engine%20Service%20Manual.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "INTERNATIONAL® DT 466, DT 570, HT 570 DIESEL ENGINE SERVICE MANUAL"
+blob = "sha256:8670edb4962fcedb1b83ee5fd623e03a5d8230d49c90542cea66c84db53613a2"
+blob_ext = "pdf"
+pages = 520
+variants = ["DT 466 7.6 L 2004 model year and above (EPA04/EPA07, VGT, EGR), DT 570 and HT 570 9.3 L siblings"]
+notes = "Complete overhaul manual: features and specifications table, VGT and exhaust manifold specifications, valve, valve spring and cylinder head specification tables, sleeve protrusion, Appendix A Specifications (p. 431) and Appendix B Torques (p. 443). A 2009 printing is on generator-info.com (Detroit Diesel Series 40 folder, international_dt_466.pdf) and pages 1-80 on skoolie.net."

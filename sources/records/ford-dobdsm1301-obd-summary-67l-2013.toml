@@ -1,0 +1,16 @@
+id = "ford-dobdsm1301-obd-summary-67l-2013"
+title = "2013 MY OBD System Operation Summary for 6.7L Diesel Engines"
+publisher = "Ford Motor Company"
+doc_number = "DOBDSM1301"
+published = "2012-06-28"
+kind = "obd-summary"
+engines = ["ford-psd67"]
+topics = ["sensors", "diagnostics", "dtc", "air-system", "fuel-system", "aftertreatment", "emissions", "cooling", "ecu"]
+url = "https://www.fordservicecontent.com/ford_content/catalog/motorcraft/DOBDSM1301.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "2013 MY OBD System Operation Summary for 6.7L Diesel Engines"
+pages = 167
+variants = ["2013 MY 6.7L chassis-certified and dynamometer-certified applications"]
+notes = "Same structure as the 2011 summary; adds thermostat monitor, coolant temperature dynamic monitors, cold-start emission reduction monitor, intrusive turbo and wastegate monitors with numeric thresholds."

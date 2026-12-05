@@ -1,0 +1,17 @@
+id = "deere-parts-catalog-pc8684-6711-engine-sensors"
+title = "PowerTech 4.5L 4045HF475 OEM Engine - PC8684, 670 Engine Sensors: 6711 Engine Sensors - ST438285"
+publisher = "Deere & Company (John Deere Parts Catalog)"
+doc_number = "PC8684"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors", "fuel-system"]
+url = "https://partscatalog.deere.com/jdrc/sidebyside/equipment/1692/referrer/navigation/pgId/1712592"
+landing_url = "https://partscatalog.deere.com/jdrc/navigation/equipment/1692"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:e45cbee23a08a330c811ed7a9b4dce589bfea8cfb37878168ca4fcd3c762b611"
+blob_ext = "txt"
+evidence = "6711 Engine Sensors - ST438285"
+variants = ["PowerTech 4.5L 4045HF475 OEM engine (Tier 2, Level 11 controller), parts catalogue PC8684"]
+notes = "Maker's online parts catalogue page of the Tier 2 common rail sibling, stored as the page text. Lists the coolant temperature sensor RE52722 and the magnetic pickups RE519144, the same part numbers as on the Tier 3 4045HF285, and a different air temperature sensor (RE61812)."

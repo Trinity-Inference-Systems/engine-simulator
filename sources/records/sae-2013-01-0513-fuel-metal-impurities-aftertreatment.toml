@@ -1,0 +1,16 @@
+id = "sae-2013-01-0513-fuel-metal-impurities-aftertreatment"
+title = "Impact of Fuel Metal Impurities on the Durability of a Light-Duty Diesel Aftertreatment System"
+publisher = "SAE International"
+doc_number = "2013-01-0513"
+published = "2013-04-08"
+kind = "paper"
+engines = ["ford-psd67"]
+topics = ["aftertreatment", "degradation"]
+url = "https://www.sae.org/papers/impact-fuel-metal-impurities-durability-a-light-duty-diesel-aftertreatment-system-2013-01-0513"
+doi = "10.4271/2013-01-0513"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["2011 F-250 6.7L production DOC/SCR/DPF exhaust system (per SAE listing)"]
+notes = "Not opened: paywalled; SAE page did not render. Listing describes accelerated aging of 2011 F-250 6.7L exhaust systems to 150,000-mile equivalent. No open author copy found."

@@ -1,0 +1,16 @@
+id = "cummins-5676572-epa21-b67-truck-qrg"
+title = "Quick Reference Guide, Truck maintenance and operation B6.7 (EPA 2021)"
+publisher = "Cummins Inc."
+doc_number = "5676572"
+published = "2024-11"
+kind = "operators-manual"
+engines = ["cummins-b67"]
+topics = ["maintenance", "fluids", "lube", "cooling", "ecu"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0070492.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "ECM 2450 (this control module incorporates DEF dosing control)"
+pages = 2
+variants = ["B6.7 EPA 2021 truck, CM2450, HPCR, VGT, EGR, single-module DPF/SCR"]
+notes = "Duty-cycle-dependent oil drain intervals (severe/normal/light by mpg) for standard and high-capacity pans; oil pressure at idle 69 kPa and at rated 207 kPa (minimum); oil capacities; coolant capacity 11.5 L; normal coolant temperature 79-95 °C; max top tank 107 °C; fuel inlet temperature and filter pressure-drop limits; CES 20086 (CK-4) oil; CES14603 coolant; refers to owner's manual 5613227 and O&M manual 5613228."

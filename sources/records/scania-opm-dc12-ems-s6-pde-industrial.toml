@@ -1,0 +1,13 @@
+id = "scania-opm-dc12-ems-s6-pde-industrial"
+title = "Operator's manual DC12, DI12 Industrial engines with EMS S6/PDE"
+publisher = "Scania CV AB"
+kind = "operators-manual"
+engines = ["scania-dc13"]
+topics = ["maintenance", "fluids", "diagnostics"]
+url = "https://til.scania.com/d/OPM?docID=S6/PDE"
+retrieved = 2026-12-05
+access = "open"
+fetched = false
+evidence = ""
+variants = ["DC12 and DI12 with EMS S6 and PDE unit injectors"]
+notes = "The URL returned a 2.1 MB PDF without login, but text extraction failed in this pass, so no content is quoted. Description (DC12/DI12, EMS S6/PDE) is from a search listing only. Also on manualslib (unofficial mirror). Re-open in a later pass."

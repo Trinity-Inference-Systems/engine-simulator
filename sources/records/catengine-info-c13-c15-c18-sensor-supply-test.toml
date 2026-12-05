@@ -1,0 +1,14 @@
+id = "catengine-info-c13-c15-c18-sensor-supply-test"
+title = "C13, C15, and C18 Engines Troubleshooting: Sensor Supply Diagnostic Codes"
+publisher = "Caterpillar Inc."
+published = "2020-10-20"
+kind = "troubleshooting-manual"
+engines = ["cat-c15"]
+topics = ["sensors", "dtc", "diagnostics"]
+url = "https://www.catengine.info/workshop/c18/c13-c15-and-c18-engines-troubleshooting-sensor-supply-test.html"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The Electronic Control Module (ECM) supplies a regulated voltage of 5.0 ± 0.2 VDC to the sensors."
+variants = ["C13/C15/C18 with EGR and DPF sensors (later-generation C15, exact prefixes not stated)"]
+notes = "Web transcription of one Cat SIS troubleshooting procedure. Table mapping Cat CDL codes to J1939 SPN-FMI (e.g. 262-3 = 3509-3) for sensor supplies. Variant not identified on the page; codes for EGR and DPF sensors place it after the 2004 MXS/BXS ACERT generation."

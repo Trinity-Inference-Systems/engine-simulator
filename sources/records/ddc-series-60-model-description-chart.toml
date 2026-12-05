@@ -1,0 +1,17 @@
+id = "ddc-series-60-model-description-chart"
+title = "Series 60 Model Description Chart and Serial Number Location"
+publisher = "Detroit Diesel Corporation"
+kind = "datasheet"
+engines = ["ddc-s60"]
+topics = ["geometry", "ecu"]
+url = "https://barringtondieselclub.co.za/detroit/s60/60s-model-identification.pdf"
+landing_url = "https://barringtondieselclub.co.za/detroit/series60-detroit-diesel-manuals.html"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Model number 6067-WK60 represents an 11.1 liter Series 60 engine that is controlled with DDEC III or IV electronics to be used in a 1991 or later truck."
+blob = "sha256:7ea5a3d5dd85a3df6b5f8e7f0c450d3ed51fe003fbdf539d5d7d874d7d8bb1c6"
+blob_ext = "pdf"
+pages = 1
+variants = ["All Series 60 model numbers (606x-xxxx)"]
+notes = "Decodes model number: application digit, displacement letter (11.1, 12.7 standard/premium, 14.0 L), control letter (T DDEC I, U DDEC II, K DDEC III or IV), customer designation."

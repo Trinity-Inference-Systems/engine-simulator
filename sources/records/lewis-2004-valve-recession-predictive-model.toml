@@ -1,0 +1,18 @@
+id = "lewis-2004-valve-recession-predictive-model"
+title = "Valve recession: From experiment to predictive model"
+publisher = "VDI Berichte (University of Sheffield White Rose eprint)"
+authors = ["Roger Lewis", "Rob Dwyer-Joyce", "Thomas Slatter", "Alan Brooks"]
+published = "2004"
+kind = "paper"
+engines = []
+topics = ["wear-limits", "degradation", "modeling"]
+url = "https://eprints.whiterose.ac.uk/id/eprint/9084/2/Slatter2.pdf"
+landing_url = "https://eprints.whiterose.ac.uk/id/eprint/9084/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A semi-empirical wear model for predicting valve recession has been developed based on data gathered during the bench testing."
+pages = 16
+blob = "sha256:9218c0d065b28a43efbd1329dcd48411a832a172ad5ba393a78bc22d9c4e49fd"
+blob_ext = "pdf"
+notes = "Author version of VDI Berichte 1813, pp. 79-93. Archard sliding wear plus impact wear W = K N e^n with contact-area term (A_i/A)^j; Table 1 gives all inputs for a Ford 1.8 L diesel inlet valve (cast and sintered seat inserts). RECESS tool."

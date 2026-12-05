@@ -1,0 +1,15 @@
+id = "tat-2011-cetane-exergy-deere-4045t"
+title = "Cetane number effect on the energetic and exergetic efficiency of a diesel engine fuelled with biodiesel"
+publisher = "Fuel Processing Technology (Elsevier)"
+authors = ["M. E. Tat"]
+published = "2011-07"
+kind = "paper"
+engines = ["deere-4045"]
+topics = ["combustion", "energy-balance", "validation-data"]
+url = "https://www.sciencedirect.com/science/article/pii/S0378382011000543"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = true
+evidence = "A 2001 (Tier 1) four-stroke, four-cylinder, turbocharged, direct-injected John Deere 4045 T 4.5 L diesel engine was coupled to a General Electric DC dynamometer (TLC 2524)."
+variants = ["2001 Tier 1 4045T, Stanadyne rotary pump, 4-hole 0.315 mm nozzles, 250 bar opening pressure"]
+notes = "Fuel Process. Technol. 92 (2011) 1311-1321. Abstract and part of the text visible on the publisher page; full text paywalled. Heat release, energy and exergy balance at 1400 rpm, full load 352 Nm, with biodiesel fuels; tests run at Iowa State University in 2004."

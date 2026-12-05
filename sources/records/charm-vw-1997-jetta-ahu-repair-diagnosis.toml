@@ -1,0 +1,13 @@
+id = "charm-vw-1997-jetta-ahu-repair-diagnosis"
+title = "1997 Volkswagen Jetta (1H2) L4-1.9L DSL Turbo (AHU) Service Manual: Repair and Diagnosis"
+publisher = "Volkswagen of America, Inc. (factory content as republished in a dealer-information database)"
+kind = "service-manual"
+engines = ["vw-tdi19"]
+topics = ["sensors", "wiring", "dtc", "maintenance", "fluids"]
+url = "https://lemon-manuals.la/Volkswagen/1997/Jetta%20%281H2%29%20L4-1.9L%20DSL%20Turbo%20%28AHU%29/Repair%20and%20Diagnosis/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = false
+evidence = ""
+variants = ["AHU 1.9 TDI, US 1996-1999 A3/B4 platform (Golf, Jetta, Passat); sibling 1Z trees exist for the same model year"]
+notes = "Only the table of contents was opened (sections: DTCs, sensor tests for MAF, coolant temperature, engine speed, MAP, fuel temperature; wiring diagrams; maintenance intervals 5,000-150,000 mi; fluids; engine mechanical). No procedure page was read, so no evidence is quoted. Mirror of a commercial database."

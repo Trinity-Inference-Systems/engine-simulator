@@ -1,0 +1,611 @@
+[[fact]]
+key = "fuel.supply_pump"
+variant = "deere-4045-hf285-t3"
+value = "Denso HP3"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Fuel Injection Pump ......................................... Denso HP3"
+confidence = "A"
+verification = "quote"
+notes = "Printed as Fuel Injection Pump; the Denso HP3 is the supply pump feeding the high-pressure common rail."
+
+[[fact]]
+key = "fuel.total_flow"
+variant = "deere-4045-hf285-t3"
+value = 48.0
+unit = "kg_per_h"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Total Fuel Flow--lb/hr (kg/hr) .............................. 106 (48.0)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Fuel supplied to the engine: consumption plus return."
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "kg_per_h"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Fuel Consumption--lb/hr (kg/hr)............................... 44 (20)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "fuel.temperature.max"
+variant = "deere-4045-hf285-t3"
+value = 80
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Max. Fuel Inlet Temperature--°F (°C) .................... 176 (80)"
+confidence = "A"
+verification = "quote"
+condition = "fuel inlet"
+
+[[fact]]
+key = "fuel.temperature_rise"
+variant = "deere-4045-hf285-t3"
+value = 40
+unit = "delta_degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Fuel Temp. Rise, Inlet to Return--°F (°C) ................ 72 (40)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load; inlet to return"
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Max. Fuel Inlet Restriction--in. H2O (kPa) ............... 80 (20)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "fuel.return_restriction.max"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Fuel System"
+quote = "Max. Fuel Return Pressure--in. H2O (kPa) .............. 80 (20)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Printed as maximum fuel return pressure."
+
+[[fact]]
+key = "fuel.specific_gravity"
+variant = "deere-4045-hf285-t3"
+value = 0.853
+unit = "1"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "0.853 fuel specific gravity @ 60 °F (15.5 °C)"
+confidence = "A"
+verification = "quote"
+condition = "test fuel at 15.5 degC"
+
+[[fact]]
+key = "fuel.injection_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 1600
+unit = "bar"
+pressure_ref = "gauge"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 2
+locator = "Generator Drive Engine Specifications, Features and Benefits, page 2, High Pressure Common Rail Fuel System"
+quote = "higher injection pressures, up to 1600 bar (23,000 PSI)"
+confidence = "A"
+verification = "quote"
+notes = "Rail/injection pressure; reference not printed, gauge assumed (difference to absolute is 1 bar, below the precision)."
+
+[[fact]]
+key = "fuel.injection_strategy"
+variant = "deere-4045-hf285-t3"
+value = "multiple fuel injections"
+unit = "text"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 2
+locator = "Generator Drive Engine Specifications, Features and Benefits, page 2, Multiple Injection Strategy"
+quote = "allow for multiple fuel injections. The number of fuel injections, based on speed and load"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "fuel.system"
+variant = "deere-4045-hf285-t3"
+value = "HPCR"
+unit = "text"
+source = "deere-ctm104-base-engine-2014"
+page = 542
+locator = "p. 06-200-4, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design)"
+quote = "Fuel System description HPCR HPCR HPCR"
+confidence = "A"
+verification = "quote"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page. High-pressure common rail."
+
+[[fact]]
+key = "fuel.supply_pump"
+variant = "deere-4045-hf285-t3"
+value = "Denso HP3"
+unit = "text"
+source = "deere-ctm104-base-engine-2014"
+page = 542
+locator = "p. 06-200-4, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design)"
+quote = "High Pressure Pump Denso HP3 Denso HP3 Denso HP3"
+confidence = "A"
+verification = "quote"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page."
+
+[[fact]]
+key = "fuel.system_option_code"
+variant = "deere-4045-hf285-t3"
+value = "16A5"
+unit = "text"
+source = "deere-ctm104-base-engine-2014"
+page = 616
+locator = "p. 06-210-48, Intake Manifold Pressure (Turbocharger Boost) Specifications, OEM"
+quote = "16A5 72ND 86 2200 122—150 kPa (1.2—1.5 bar) (18—22 psi)"
+confidence = "A"
+verification = "quote"
+condition = "4045HF285 (Tier 3, 2-valves/cyl.)"
+
+[[fact]]
+key = "fuel.suction_control_valve"
+variant = "deere-4045-hf285-t3"
+value = "When the suction control valve is de-energized, fuel is allowed into the pumping chamber"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 179
+locator = "p. 03-140-41, Suction Control Valve"
+quote = "When the suction control valve is de-energized, fuel is allowed into the pumping chamber of the high pressure fuel pump."
+confidence = "A"
+verification = "quote"
+notes = "Normally open; the ECU varies the ON-time of the signal to regulate delivery to the rail."
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 30
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 853
+locator = "p. 06-210-1, Fuel System Diagnostic Specifications"
+quote = "Minimum Low Pressure Fuel - Cranking 30 kPa (0.3 bar) (4.4 psi)"
+confidence = "A"
+verification = "quote"
+condition = "cranking"
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 40
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 853
+locator = "p. 06-210-1, Fuel System Diagnostic Specifications"
+quote = "Running (Low Idle) 40 kPa (0.4 bar) (5.8 psi)"
+confidence = "A"
+verification = "quote"
+condition = "running, low idle"
+
+[[fact]]
+key = "fuel.rail_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "MPa"
+pressure_ref = "gauge"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 853
+locator = "p. 06-210-1, Fuel System Diagnostic Specifications"
+quote = "Minimum Fuel Rail Pressure Cranking 20 MPa (200 bar) (2900 psi)"
+confidence = "A"
+verification = "quote"
+condition = "cranking"
+
+[[fact]]
+key = "fuel.rail_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 35
+unit = "MPa"
+pressure_ref = "gauge"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 853
+locator = "p. 06-210-1, Fuel System Diagnostic Specifications"
+quote = "Running (Low Idle) 35 MPa (350 bar) (5076 psi)"
+confidence = "A"
+verification = "quote"
+condition = "running, low idle"
+
+[[fact]]
+key = "fuel.pressure_limiter.opening"
+variant = "deere-4045-hf285-t3"
+value = 220
+unit = "MPa"
+pressure_ref = "gauge"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 238
+locator = "p. 04-150-48, Suction Control Valve and Pressure Limiter Check"
+quote = "sticks open, the fuel rail pressure will rapidly increase to 220 MPa (32,000 psi) or more, causing the pressure limiter to open."
+confidence = "A"
+verification = "quote"
+condition = "suction control valve stuck open"
+
+[[fact]]
+key = "fuel.pressure_limiter.limited_pressure"
+variant = "deere-4045-hf285-t3"
+value = 50
+unit = "MPa"
+pressure_ref = "gauge"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 238
+locator = "p. 04-150-48, Suction Control Valve and Pressure Limiter Check"
+quote = "limited to approximately 50 MPa (7250 psi) with the pressure limiter open."
+confidence = "A"
+verification = "quote"
+condition = "pressure limiter open"
+
+[[fact]]
+key = "fuel.specification"
+variant = "deere-4045-hf285-t3"
+value = "EN 590 or ASTM D975"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 30
+locator = "p. 10-1, Diesel Fuel"
+quote = "Diesel fuels specified to EN 590 or ASTM D975 are recommended."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "fuel.cetane.min"
+variant = "deere-4045-hf285-t3"
+value = 40
+unit = "1"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 30
+locator = "p. 10-1, Diesel Fuel"
+quote = "Cetane number of 40 minimum."
+confidence = "A"
+verification = "quote"
+notes = "Cetane number greater than 47 preferred below -20 degC or above 1675 m."
+
+[[fact]]
+key = "fuel.lubricity.wear_scar.max"
+variant = "deere-4045-hf285-t3"
+value = 0.52
+unit = "mm"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 30
+locator = "p. 10-1, Diesel Fuel"
+quote = "Fuel lubricity should pass a maximum scar diameter of 0.52 mm as measured by ASTM D6079 or ISO 12156-1."
+confidence = "A"
+verification = "quote"
+notes = "0.45 mm preferred."
+
+[[fact]]
+key = "fuel.sulfur.max"
+variant = "deere-4045-hf285-t3"
+value = 10000
+unit = "ppm"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 30
+locator = "p. 10-1, Diesel Fuel"
+quote = "DO NOT use diesel fuel with sulfur content greater than 10 000 mg/kg (10 000 ppm)."
+confidence = "A"
+verification = "quote"
+notes = "Below 1000 ppm recommended for Tier 3 / Stage IIIA engines."
+
+[[fact]]
+key = "fuel.sulfur.recommended_max"
+variant = "deere-4045-hf285-t3"
+value = 1000
+unit = "ppm"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 30
+locator = "p. 10-1, Diesel Fuel"
+quote = "• Use of diesel fuel with sulfur content less than 1000 mg/kg (1000 ppm) is RECOMMENDED."
+confidence = "A"
+verification = "quote"
+condition = "Tier 3 and Stage IIIA engines"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "deere-4045-hf285-t3"
+value = "DZ100212"
+unit = "text"
+source = "deere-4045hf285-replacement-part-guide-2023"
+page = 3
+locator = "Reman Parts Guide, page 3, Fuel Injection Nozzle"
+quote = "SE501925 (REMAN FOR DZ100212) (16A5)"
+confidence = "A"
+verification = "quote"
+condition = "fuel system option code 16A5"
+
+[[fact]]
+key = "fuel.supply_pump_part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE507959"
+unit = "text"
+source = "deere-4045hf285-replacement-part-guide-2023"
+page = 3
+locator = "Reman Parts Guide, page 3, Fuel Injection Pump"
+quote = "SE501915 (REMAN FOR RE507959) (16B3)"
+confidence = "A"
+verification = "quote"
+condition = "fuel system option code 16B3"
+notes = "Option 16B3 is listed for 4045TF285 in CTM104; the 4045HF285 boost table lists 16A5. Pump part for 16A5 not printed in this guide."
+
+[[fact]]
+key = "fuel.total_flow"
+variant = "deere-4045-tf285-t3"
+value = 45.0
+unit = "kg_per_h"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Fuel System"
+quote = "Total Fuel Flow 45.0 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-tf285-t3"
+value = 18.1
+unit = "kg_per_h"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Fuel System"
+quote = "Fuel Consumption 18.1 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "fuel.temperature_rise"
+variant = "deere-4045-tf285-t3"
+value = 47
+unit = "delta_degC"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Fuel System"
+quote = "Fuel Temperature Rise, Inlet to Return 47 ∆°C"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 20.7
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Fuel System"
+quote = "Fuel Consumption 20.7 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 20.5
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Fuel System"
+quote = "Fuel Consumption 20.5 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 19.5
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Fuel System"
+quote = "Fuel Consumption 19.5 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 18.2
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Fuel System"
+quote = "Fuel Consumption 18.2 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 18.2
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Fuel System"
+quote = "Fuel Consumption 18.2 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 17.4
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Fuel System"
+quote = "Fuel Consumption 17.4 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 17.6
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Fuel System"
+quote = "Fuel Consumption 17.6 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 16.2
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Fuel System"
+quote = "Fuel Consumption 16.2 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 16.1
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Fuel System"
+quote = "Fuel Consumption 16.1 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 15.2
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Fuel System"
+quote = "Fuel Consumption 15.2 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 15.0
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Fuel System"
+quote = "Fuel Consumption 15.0 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "deere-4045-it4-below-130kw"
+value = 23
+unit = "kg_per_h"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Fuel System"
+quote = "Fuel Consumption 23 kg/hr"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "fuel.specific_gravity"
+variant = "deere-4045-it4-below-130kw"
+value = 0.853
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 1
+locator = "Performance Curve 4045HFC92_C, Sheet 1, Standard Conditions"
+quote = "0.853 fuel specific gravity"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "fuel.density_vs_temperature"
+variant = "deere-4045-hf285-t3"
+columns = ["temperature", "density"]
+units = ["degC", "kg_per_m3"]
+value = [[30, 832.3], [40, 825.1], [50, 817.8], [60, 810.6]]
+source = "krzaczek-2018-matec-biofuels-common-rail-4045hf285"
+page = 2
+locator = "p. 2, Table 3 Property of the tested fuels, column Diesel"
+quote = "Density @ 30°C, kg/m3 870,8 862,8 875,0 832,3 815,0"
+confidence = "C"
+verification = "quote"
+condition = "commercial diesel oil used in the bench study, hydrometer to PN-EN ISO 3675"
+notes = "Columns of the table: BIO 1, BIO 2, BIO 3, Diesel, Calibrol; decimal commas in the source. A property of the test fuel, not of the engine: the four points give a thermal expansion coefficient of 8.8e-4 1/K ((832.3 - 810.6) / 30 K / 821.5)."
+
+[[fact]]
+key = "fuel.rail_pressure.measured"
+variant = "deere-4045-hf285-t3"
+value = 105
+unit = "MPa"
+pressure_ref = "gauge"
+source = "krzaczek-2018-matec-biofuels-common-rail-4045hf285"
+page = 3
+locator = "p. 3, section 4.1, text to Fig. 4"
+quote = "after which it increases linearly to 105 MPa at 2400 rpm"
+confidence = "C"
+verification = "quote"
+condition = "full load, 2400 rpm, read from the engine controller on a dynamometer bench"
+notes = "Same paragraph: at full load about 90 MPa up to 1500 rpm and a minimum of 74 MPa at 1600 rpm. The paper names the engine 4045HF285 but tabulates 74 kW at 2400 rpm without intercooler, which fits the 4045TF285; the model identity is uncertain."
+
+[[fact]]
+key = "fuel.rail_pressure.measured"
+variant = "deere-4045-hf285-t3"
+value = 40
+unit = "MPa"
+pressure_ref = "gauge"
+source = "krzaczek-2018-matec-biofuels-common-rail-4045hf285"
+page = 3
+locator = "p. 3, section 4.1"
+quote = "(800 rpm) the injection pressure was 40 MPa"
+confidence = "C"
+verification = "quote"
+condition = "low idle, 800 rpm, no load"

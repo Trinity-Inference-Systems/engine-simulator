@@ -1,0 +1,16 @@
+id = "garrett-turbo-tech-103-compressor-mapping"
+title = "Turbo Tech 103 | Expert: Compressor Mapping"
+publisher = "Garrett Motion Inc."
+published = "2019"
+kind = "training-material"
+engines = []
+topics = ["turbocharger"]
+url = "https://www.garrettmotion.com/wp-content/uploads/2019/10/GAM_Turbo-Tech-103_Expert-1.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The compressor map is a graph that describes a particular compressor’s performance characteristics, including efficiency, mass flow range, boost pressure capability, and turbo speed."
+blob = "sha256:9a8b734a43308874760ca9bf04ef99818e943c90bdbe7c5036eea42b475d812e"
+blob_ext = "pdf"
+pages = 13
+notes = "How to read a Garrett compressor map: pressure ratio, mass flow, surge line, choke line (for Garrett maps where efficiency drops below 58 %), speed lines, efficiency islands. Maps are published as images; no tabulated data."

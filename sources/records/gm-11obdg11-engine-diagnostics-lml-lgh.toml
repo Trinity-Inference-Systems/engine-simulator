@@ -1,0 +1,16 @@
+id = "gm-11obdg11-engine-diagnostics-lml-lgh"
+title = "11 OBDG11 Engine Diagnostics"
+publisher = "General Motors"
+doc_number = "11OBDG11"
+published = "2011"
+kind = "obd-summary"
+engines = ["gm-duramax66"]
+topics = ["diagnostics", "dtc", "sensors", "air-system", "fuel-system", "aftertreatment", "ecu"]
+url = "https://gsi.ext.gm.com/gmspo/mode6/pdf/2011/11OBDG11%20Engine%20Diagnostics.pdf"
+landing_url = "https://gsi.ext.gm.com/gmspo/mode6/index.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Contains information that is specific to the LGH applications within 11OBDG11 GMT911 - Chevrolet Silverado HD GMT912 - GMC Sierra HD"
+variants = ["2011 MY 6.6L LML (Silverado/Sierra HD, VIN 8)", "2011 MY 6.6L LGH (Express/Savana, Silverado/Sierra HD chassis cab, VIN L)"]
+notes = "Sections common to both engines, glow plug module section, and LGH-specific section; DTC tables with thresholds and enable criteria plus DTC dependency (inhibit) matrix. File-to-engine mapping from the 2011 OBD Group Summary on the same site."

@@ -1,0 +1,17 @@
+id = "deere-4045hf285-performance-curve-86kw-2006"
+title = "Engine Performance Curve 4045HF285 115 hp @ 2200 rpm (Curve 4045HF285115_2200_5_29)"
+publisher = "John Deere Power Systems"
+published = "2006-10"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "cooling", "fuel-system", "lube", "turbocharger"]
+url = "https://silniki.info.pl/upload/pdf/4045HF285_86%20kW_2200_Stage%20IIIA.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Engine Heat Rejection--BTU/min (kW) ............. 2642 (46.4)"
+blob = "sha256:f3e0473de3d9ef5f09805c6a7e8ba94587d7b0a76800b0a9985e9eeed9ff4122"
+blob_ext = "pdf"
+pages = 2
+variants = ["4045HF285 PowerTech E Tier 3/Stage IIIA, 86 kW at 2200 rpm, Industrial Heavy Duty, L16 controller, Denso HP3, turbocharged air-to-air aftercooled"]
+notes = "Two sheets: full-load power/torque/BSFC table 1400-2200 rpm, installation criteria (heat rejection 46.4 kW, CAC heat rejection 14.3 kW, compressor discharge temperature, intake manifold pressure 135.8 kPa, air flow 8.3 m3/min, exhaust flow 20 m3/min, exhaust temperature 463 C, fuel flow, oil pressure, friction power 22 kW, air:fuel 28:1). Hosted by a Polish engine dealer. A 104 kW/2400 rpm curve for the same model is on the same site (not opened)."

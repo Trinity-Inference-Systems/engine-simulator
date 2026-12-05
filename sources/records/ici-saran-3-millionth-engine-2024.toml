@@ -1,0 +1,15 @@
+id = "ici-saran-3-millionth-engine-2024"
+title = "L'usine John Deere à Saran a sorti son 3 millionième moteur !"
+publisher = "ICI (Radio France)"
+authors = ["François Guéroult"]
+published = "2024-09-24"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["population"]
+url = "https://www.ici.fr/infos/economie-social/l-usine-john-deere-a-saran-a-sorti-son-3-millionieme-moteur-9322388"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "La barre des 3 millions de moteurs produits à l'usine John Deere de Saran a été franchie officiellement ce mardi"
+variants = ["All engines built at the Saran plant since 1965 (not 4045-specific)"]
+notes = "Plant-level cumulative production (3 million since 1965) across all models built there; no 4045-specific figure."

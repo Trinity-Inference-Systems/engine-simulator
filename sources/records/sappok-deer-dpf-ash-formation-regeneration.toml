@@ -1,0 +1,16 @@
+id = "sappok-deer-dpf-ash-formation-regeneration"
+title = "A Revealing Look Inside Passive and Active DPF Regeneration: In-Situ Optical Analysis of Ash Formation and Transport"
+publisher = "US Department of Energy, DEER Conference (MIT Sloan Automotive Laboratory)"
+authors = ["Alexander Sappok", "Ifran Govani", "Carl Kamp", "Victor W. Wong"]
+kind = "paper"
+engines = []
+topics = ["aftertreatment", "degradation", "lube"]
+url = "https://www.energy.gov/sites/prod/files/2014/03/f8/deer12_sappok.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A Revealing Look Inside Passive and Active DPF Regeneration"
+pages = 17
+blob = "sha256:33ed0cc2c9fc794c75a03a9c99159a84ee338ec64d098ed962b4fb8e067b1f88"
+blob_ext = "pdf"
+notes = "Conference slides; title slide dated October 17, 2011, file name refers to DEER 2012. Ash from lubricant additives: precursors under 100 nm agglomerate to 1-10 um in the DPF; ash distribution changes with regeneration mode (passive NO2 vs active O2); accelerated ash loading simulating over 180K miles, ash levels 0 and 30+ g/L. The MIT PhD thesis (Sappok 2009, 94 MB scan) was not downloaded."

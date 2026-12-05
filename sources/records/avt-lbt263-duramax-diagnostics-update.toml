@@ -1,0 +1,14 @@
+id = "avt-lbt263-duramax-diagnostics-update"
+title = "Duramax Diesel Diagnostics Update (LBT-263)"
+publisher = "Automotive Video"
+doc_number = "LBT-263"
+kind = "training-material"
+engines = ["gm-duramax66"]
+topics = ["fuel-system", "sensors", "aftertreatment", "datalink", "diagnostics", "population"]
+url = "https://thegrouptrainingacademy.com/wp-content/uploads/sites/2/2018/10/9ffe72b548dc4836136540bdb487efe142bd73f1_LBT-263-DURAMAX_UPDATE_WEB.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The RPO LML engine is rated at 397 horsepower (296 kW) at 3000 rpm and 765 lb·ft (1,037 N·m) of torque at 1600 rpm."
+variants = ["LB7", "LLY", "LBZ", "LMM", "LML", "LGH"]
+notes = "Third-party training book: LML/LGH piezo injector drive (up to 250 V), EGR and cooler bypass actuators, DEF system, GMLAN high/low speed bus description. Secondary source; repeats the 2007 1,000,000th-engine figure."

@@ -1,0 +1,15 @@
+id = "dieselnet-iso-8178-4-test-cycles"
+title = "Emission Test Cycles: ISO 8178-4"
+publisher = "DieselNet"
+kind = "web-page"
+engines = []
+topics = ["duty-cycle"]
+url = "https://dieselnet.com/standards/cycles/iso8178.php"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "The ISO 8178 test cycle—or its 8-mode schedule C1 in particular—is also referred to as the *Non-Road Steady Cycle* or *Non-Road Steady-state Cycle* (NRSC)."
+blob = "sha256:42af65d8257a5b14a7f5fdb8445d93b50ebf9261339d4797fd9db4a5a52236ef"
+blob_ext = "md"
+pages = 1
+notes = "Reader-mode text of the page (tables flattened). Table 1 gives the weighting factors of the discrete-mode ISO 8178-4 cycles: C1 (nonroad vehicles, 8 modes: rated speed at 100/75/50/10 % torque weighted 0.15/0.15/0.15/0.10, intermediate speed at 100/75/50 % weighted 0.10 each, low idle 0.15) and D2 (constant speed, 100/75/50/25/10 % torque weighted 0.05/0.25/0.30/0.30/0.10); torque is a percentage of the maximum available at the mode's speed; intermediate speed is the peak-torque speed when it lies within 60-75 % of rated speed."

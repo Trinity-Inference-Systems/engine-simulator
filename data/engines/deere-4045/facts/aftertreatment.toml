@@ -1,0 +1,572 @@
+[[fact]]
+key = "aftertreatment.layout"
+variant = "deere-4045-it4-below-130kw"
+value = "The exhaust filter contains the diesel oxidation catalyst (DOC) and the diesel particulate filter (DPF)."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 506
+locator = "p. 03-137-2, Exhaust Filter Operation"
+quote = "The exhaust filter contains the diesel oxidation catalyst (DOC) and the diesel particulate filter (DPF)."
+confidence = "A"
+verification = "quote"
+notes = "CTM114619 covers PWX (wastegate) and PVX (VGT) builds without separating this value; recorded under the PWX variant only."
+
+[[fact]]
+key = "aftertreatment.dpf.substrate"
+variant = "deere-4045-it4-below-130kw"
+value = "Every other channel is obstructed at the outlet."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 506
+locator = "p. 03-137-2, Exhaust Filter Operation"
+quote = "Every other channel is obstructed at the outlet."
+confidence = "A"
+verification = "quote"
+notes = "Wall-flow ceramic filter, channel walls coated with precious metals."
+
+[[fact]]
+key = "aftertreatment.regeneration.doc_temp.min"
+variant = "deere-4045-it4-below-130kw"
+value = 300
+unit = "degC"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "When DOC (H) temperatures exceed 300° C (572° F), regeneration will take place."
+confidence = "A"
+verification = "quote"
+condition = "active regeneration with in-cylinder dosing"
+notes = "CTM114619 covers PWX (wastegate) and PVX (VGT) builds without separating this value; recorded under the PWX variant only. The paragraph describes the air throttle closing (PVX build)."
+
+[[fact]]
+key = "aftertreatment.regeneration.strategy"
+variant = "deere-4045-it4-below-130kw"
+value = "in-cylinder dosing"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "The ECU initiates fuel injection into the exhaust gas (G) via in-cylinder dosing."
+confidence = "A"
+verification = "quote"
+notes = "Fuel dosed into one or more cylinders during the exhaust stroke; reacts at the DOC."
+
+[[fact]]
+key = "aftertreatment.dpf.regen_temp.min"
+variant = "deere-4045-it4-below-130kw"
+value = 500
+unit = "degC"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "exhaust gas temperature in the DPF is in the 500° C 650° C (932° F - 1202° F) range."
+confidence = "A"
+verification = "quote"
+condition = "exhaust filter cleaning indicator on"
+
+[[fact]]
+key = "aftertreatment.dpf.regen_temp.max"
+variant = "deere-4045-it4-below-130kw"
+value = 650
+unit = "degC"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "exhaust gas temperature in the DPF is in the 500° C 650° C (932° F - 1202° F) range."
+confidence = "A"
+verification = "quote"
+condition = "exhaust filter cleaning indicator on"
+
+[[fact]]
+key = "aftertreatment.dpf.regeneration_trigger"
+variant = "deere-4045-it4-below-130kw"
+value = "Regeneration occurs when the ECU calculates a high amount of particulate matter in the DPF."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "Regeneration occurs when the ECU calculates a high amount of particulate matter in the DPF."
+confidence = "A"
+verification = "quote"
+notes = "DPF differential pressure is the soot indicator (p. 03-140-9)."
+
+[[fact]]
+key = "aftertreatment.regeneration.manual_idle"
+variant = "deere-4045-it4-below-130kw"
+value = 1800
+unit = "rpm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "Engine idle speed is increased to 1800 rpm"
+confidence = "A"
+verification = "quote"
+condition = "manual (stationary) regeneration"
+
+[[fact]]
+key = "aftertreatment.regeneration.egr"
+variant = "deere-4045-it4-below-130kw"
+value = "During active or manual regeneration, exhaust gas recirculation (EGR) is never flowed."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 508
+locator = "p. 03-137-4, Active Regeneration"
+quote = "During active or manual regeneration, exhaust gas recirculation (EGR) is never flowed."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 6.0
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 6.0 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 2
+unit = "count"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 2"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 6.2
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 6.2 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "count"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 3"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.8
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.8 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 2
+unit = "count"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 2"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.6
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.6 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "count"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 3"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.6
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.6 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "count"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 3"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.2
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.2 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 2
+unit = "count"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 2"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.2
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.2 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 2
+unit = "count"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 2"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.0
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.0 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "count"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 3"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 5.0
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 5.0 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "count"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 3"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 4.6
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 4.6 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 2
+unit = "count"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 2"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 4.5
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 4.5 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 2
+unit = "count"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 2"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.pressure_drop_clean"
+variant = "deere-4045-it4-below-130kw"
+value = 4.3
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Pressure Drop (Clean) 4.3 kPa"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.size"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "count"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Exhaust System"
+quote = "Exhaust Filter Size 3"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Deere exhaust filter size code; the spec sheet gives the dimensions of size 2 only."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.inlet_temp_drop.max"
+variant = "deere-4045-it4-below-130kw"
+value = 30
+unit = "delta_degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Exhaust System"
+quote = "Max. Temperature Drop, Engine to Exhaust Filter 30 ∆°C"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.diameter"
+variant = "deere-4045-it4-below-130kw"
+value = 260.71
+unit = "mm"
+source = "deere-4045hfc92-spec-sheet-2016"
+page = 2
+locator = "Spec sheet 4045HFC92, DOC/DPF Dimensions"
+quote = "Diameter - mm (in) 260.71 (10.3)"
+confidence = "A"
+verification = "quote"
+condition = "exhaust filter size 2"
+notes = "Outer dimensions of the DOC/DPF canister."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.length"
+variant = "deere-4045-it4-below-130kw"
+value = 572.59
+unit = "mm"
+source = "deere-4045hfc92-spec-sheet-2016"
+page = 2
+locator = "Spec sheet 4045HFC92, DOC/DPF Dimensions"
+quote = "Length - mm (in) 572.59 (22.5)"
+confidence = "A"
+verification = "quote"
+condition = "exhaust filter size 2"
+notes = "Outer dimensions of the DOC/DPF canister."
+
+[[fact]]
+key = "aftertreatment.regeneration.deep_clean_every"
+variant = "deere-4045-it4-below-130kw"
+value = 10
+unit = "count"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 705
+locator = "Service ADVISOR data points, DPF Regeneration State"
+quote = "Deep Clean regenerations occur once out of every 10 regenerations."
+confidence = "A"
+verification = "quote"
+notes = "Number of active regenerations per deep clean."
+
+[[fact]]
+key = "aftertreatment.exhaust_filter.sensor_boss_position"
+variant = "deere-4045-it4-below-130kw"
+value = [["T1", 0.0], ["T2", 202.4], ["P1", 202.4], ["P2", 455.9], ["T3", 455.9]]
+columns = ["sensor", "axial_position"]
+units = ["text", "mm"]
+source = "deere-option-drawings-6100-exhaust-filter"
+page = 29
+locator = "drawing R534477 rev A, EXHAUST FILTER, SIZE 2 (RI-RO) OEM, option 6145, coordinate table for sensor bosses"
+quote = "PowerTech ENGINES Exhaust Filter - 6100"
+confidence = "A"
+verification = "visual"
+condition = "size 2 exhaust filter, option 6145 (kit RE548114), radial inlet and outlet"
+notes = "X coordinates of the tops of the sensor bosses from the drawing table, measured from the \"coordinate zero\" at the inlet-end boss: temperature bosses T1 (M12) at 0.0, T2 (M16) at 202.4, T3 (M14) at 455.9; pressure bosses P1 (9/16-18) at 202.4 and P2 (3/8-18 NPTF) at 455.9. The DOC therefore sits between X = 0 and 202.4 mm and the DPF between 202.4 and 455.9 mm, a 253.5 mm span that also holds the gaps to the faces. Printed overall length 572.6 mm and body diameter 260.71 mm, as on the spec sheet. Table read from the rendered page at 100 dpi and checked at higher zoom; digits clear."
+
+[[fact]]
+key = "aftertreatment.regeneration.duration_typical"
+variant = "deere-4045-it4-below-130kw"
+value = 30
+unit = "min"
+source = "deere-ag17-exhaust-system-2016"
+page = 15
+locator = "p. AG-17 - 15, Exhaust Filter Cleaning / Regeneration, Automatic"
+quote = "Usually takes about 30 minutes."
+confidence = "A"
+verification = "quote"
+condition = "automatic cleaning with hydrocarbon dosing, engine operated normally"
+notes = "Same page: manual (stationary) cleaning \"usually takes about 45 minutes\", service cleaning \"usually takes 3 to 4 hours\"."
+
+[[fact]]
+key = "aftertreatment.regeneration.max_interval"
+variant = "deere-4045-it4-below-130kw"
+value = 103
+unit = "h"
+source = "deere-ag17-exhaust-system-2016"
+page = 16
+locator = "p. AG-17 - 16, time base cleaning backstop table, model 4045HFC92"
+quote = "4045HFC92 103 hours"
+confidence = "A"
+verification = "quote"
+notes = "\"If the delta pressure or soot model do not indicate a soot level above not needed a time based backstop will trigger a regen according to the following schedule\"."
+
+[[fact]]
+key = "aftertreatment.regeneration.doc_inlet_temp_target"
+variant = "deere-4045-it4-below-130kw"
+value = 310
+unit = "degC"
+source = "deere-ag17-exhaust-system-2016"
+page = 22
+locator = "p. AG-17 - 22, Exhaust Temperature Management"
+quote = "Exhaust temperature management will attempt to bring the Oxidation Catalyst inlet temperature to 310oC under any ambient and operating condition, so that dosing and cleaning can begin."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "aftertreatment.exhaust_filter_pressure_drop.definition"
+variant = "deere-4045-it4-below-130kw"
+value = "exhaust filter pressure drop when clean and the engine is operating at standard conditions"
+unit = "text"
+source = "deere-engine-performance-curves-intro-2015"
+page = 15
+locator = "p. Intro - 15, Exhaust System, field 13 Exhaust Filter Pressure Drop (Clean)"
+quote = "The exhaust filter pressure drop when clean and the engine is operating at standard conditions."
+confidence = "A"
+verification = "quote"
+notes = "The field description ends: This is used when standardizing exhaust system restriction. It does not say whether the back pressure of the standard conditions on sheet 1 already contains this drop."

@@ -1,0 +1,16 @@
+id = "cat-lehm8925-00-c7-marine-339bkw-2007"
+title = "C7 Marine Propulsion Engine 460 mhp (454 bhp) 339 bkW"
+publisher = "Caterpillar Inc."
+doc_number = "LEHM8925-00"
+published = "2007"
+kind = "performance-data"
+engines = ["cat-c7"]
+topics = ["performance", "geometry"]
+url = "http://s7d2.scene7.com/is/content/Caterpillar/LEHM8925-00"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Cubic prop demand curve with 3.0 exponent for displacement hulls only."
+pages = 2
+variants = ["C7 TA ACERT marine, HEUI, E rating 339 bkW @ 2800 rpm, DM8122-00, EPA Tier 2 commercial/recreational"]
+notes = "Tabulated full-load power, torque, BSFC (g/kW-h, lb/hp-h) and fuel rate at 11 speeds 1200-2800 rpm plus propeller-demand curve. Marine high-performance rating with seawater aftercooling; not representative of truck air path."

@@ -1,0 +1,15 @@
+id = "cummins-2883623-qsb67-cm2250-ec-owners-manual"
+title = "Owners Manual QSB6.7 CM2250 EC (173 HP or Below)"
+publisher = "Cummins Inc."
+doc_number = "2883623"
+published = "2016-03"
+kind = "operators-manual"
+engines = ["cummins-b67"]
+topics = ["maintenance", "fluids", "lube", "cooling"]
+url = "https://dealers.doosanportablepower.com/emea/documents/Service/01_Portable%20Compressors/Engine%20Manuals/25_Cummins/2883623%20-%20QSB6.7%20CM2250%20EC%20(173%20HP%20or%20Below)-Rev3.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Copyright© 2016 Bulletin 2883623 Cummins Inc. Printed 17-MARCH-2016 All rights reserved"
+variants = ["QSB6.7 CM2250 EC industrial, 173 hp or below"]
+notes = "Cummins owners manual hosted on an equipment manufacturer's (Doosan Portable Power) public dealer document site. Same section structure as bulletin 4022264 (maintenance guidelines, maintenance specifications, warranty). Only the front sections were read in this pass."

@@ -1,0 +1,15 @@
+id = "scania-im-electrical-systems-issue10"
+title = "Installation manual: Electrical systems, Industrial engines DC09, DC13, DC16, OC16, Marine engines DI09, DI13, DI16"
+publisher = "Scania CV AB"
+doc_number = "Issue 10"
+published = "2019"
+kind = "application-guide"
+engines = ["scania-dc13"]
+topics = ["wiring", "ecu", "sensors", "datalink"]
+url = "https://www.scania.com/content/dam/scanianoe/market/au/products-and-services/engines/electrical-system/september-2019/Electrical-Systems-issue-10.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "C4001 is either connected with a 6.2 m pre-assembled electrical cable, or with contact housing kit 2 110 918."
+variants = ["DC09/DC13/DC16 industrial and DI09/DI13/DI16 marine engines with EMS S6/S8 (XPI and PDE)"]
+notes = "Customer-interface wiring: grounding, cable sizing, pin assignments of the harness-to-harness connectors C4001, C4002, C4071, C4089 etc. (power, CAN high/low, start/stop, inputs), oil level sensor connection. Engine-side sensor harness and ECU pinout to sensors are not included."

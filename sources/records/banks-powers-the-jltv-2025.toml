@@ -1,0 +1,14 @@
+id = "banks-powers-the-jltv-2025"
+title = "Banks Powers the JLTV"
+publisher = "Banks Power (Gale Banks Engineering)"
+published = "2025-10-20"
+kind = "web-page"
+engines = ["gm-duramax66"]
+topics = ["ecu", "population", "reliability"]
+url = "https://official.bankspower.com/banks-powers-the-jltv/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The factory GM ECM was binned in favor of Banks’ AutoMind engine management, developed in concert with Bosch, allowing for 100 percent custom engine calibration."
+variants = ["Banks D866T (JLTV): Duramax-based 6.6L with over 300 GM parts replaced and Banks/Bosch controller"]
+notes = "Over 25,000 D866T engines delivered; describes 400-hour NATO endurance test. Shows JLTV engine is a separate controller and calibration, so JLTV manuals would not document a GM production variant."

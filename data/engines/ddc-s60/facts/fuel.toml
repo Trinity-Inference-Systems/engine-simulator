@@ -1,0 +1,488 @@
+[[fact]]
+key = "fuel.supply_pump"
+variant = "ddc-s60-12.7-ddec4"
+value = "gear-type fuel pump"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "Fuel is drawn from the supply tank through the primary fuel filter by a gear-type fuel pump."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "fuel.system"
+variant = "ddc-s60-12.7-ddec4"
+value = "EUI"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 27
+locator = "p. 11, DDEC III/IV"
+quote = "Fuel is delivered to the cylinders by the EUIs, which are cam-driven to provide the mechanical input for pressurization of the fuel. The ECM controls solenoid operated valves in the EUIs to provide precise fuel delivery."
+confidence = "A"
+verification = "quote"
+notes = "Electronic unit injectors, cam-driven, with ECM-controlled solenoid valves."
+
+[[fact]]
+key = "fuel.supply_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 577
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Normal with.03 mm (0.080 in.) restriction 577 (75) 577 (75)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, at secondary filter outlet, normal, with 2.03 mm (0.080 in.) return restriction"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min. 577 kPa does not equal the 75 lb/in.2 printed beside it; Table 2-2 (p. 2-94) prints 517 (75), taken as canonical."
+canonical = false
+
+[[fact]]
+key = "fuel.supply_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 577
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Normal with.03 mm (0.080 in.) restriction 577 (75) 577 (75)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, at secondary filter outlet, normal, with 2.03 mm (0.080 in.) return restriction"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min. 577 kPa does not equal the 75 lb/in.2 printed beside it; Table 2-2 (p. 2-94) prints 517 (75), taken as canonical."
+canonical = false
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 345
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Minimum 345 (50) 345 (50)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, at secondary filter outlet"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 345
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Minimum 345 (50) 345 (50)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, at secondary filter outlet"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.spill_flow.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.9
+unit = "L_per_min"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Normal with 2.03 mm (0.080 in.) restriction 4.9 (1.3) 4.1 (1.0)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, no load, with 2.03 mm (0.080 in.) restriction"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.spill_flow.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.1
+unit = "L_per_min"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Normal with 2.03 mm (0.080 in.) restriction 4.9 (1.3) 4.1 (1.0)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, no load, with 2.03 mm (0.080 in.) restriction"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 20
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Clean system 20 (6) 20 (6)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, fuel pump suction at pump inlet, clean system"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 20
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Clean system 20 (6) 20 (6)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, fuel pump suction at pump inlet, clean system"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 41
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Dirty system 41 (12) 41 (12)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, fuel pump suction at pump inlet, dirty system"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 41
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Dirty system 41 (12) 41 (12)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, fuel pump suction at pump inlet, dirty system"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "fuel.injector_height"
+variant = "ddc-s60-12.7-ddec4"
+value = 81.0
+unit = "mm"
+source = "ddc-04ts43rev4-series-60-50-camshaft-timing-specs-2021"
+page = 2
+locator = "p. 2, camshaft timing chart"
+quote = "MK, BK 12.7 1999 IV 81.0 (3.189) 0.203 (0.008) 0.660 (0.026) a 770"
+confidence = "A"
+verification = "quote"
+condition = "12.7 L DDEC IV MK/BK 1999 and 2000 (camshaft 23524291/292 or 23524911/912)"
+
+[[fact]]
+key = "fuel.injector_height"
+variant = "ddc-s60-12.7-ddec4"
+value = 82.1
+unit = "mm"
+source = "ddc-04ts43rev4-series-60-50-camshaft-timing-specs-2021"
+page = 2
+locator = "p. 2, camshaft timing chart"
+quote = "MK, BK 12.7 2000-02 IV 23528308 / 309 82.1 (3.230)"
+confidence = "A"
+verification = "quote"
+condition = "12.7 L DDEC IV MK/BK 2000-2002 with camshaft 23528308/309 or 23528605/606"
+
+[[fact]]
+key = "fuel.supply_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 517
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 870
+locator = "p. 2-94, Table 2-2 Series 60 Engine Fuel System Parameters"
+quote = "Normal with 2.03 mm (0.080 in.) restriction 517 (75) 517 (75)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, at secondary filter outlet, normal, with 2.03 mm (0.080 in.) return restriction"
+canonical = true
+notes = "Same value for 2100 and 1800 r/min columns; agrees with the 75 lb/in.2 printed in Table 11-2."
+
+[[fact]]
+key = "fuel.supply_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 517
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 870
+locator = "p. 2-94, Table 2-2 Series 60 Engine Fuel System Parameters"
+quote = "Normal with 2.03 mm (0.080 in.) restriction 517 (75) 517 (75)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, at secondary filter outlet, normal, with 2.03 mm (0.080 in.) return restriction"
+canonical = true
+notes = "Same value for 2100 and 1800 r/min columns; agrees with the 75 lb/in.2 printed in Table 11-2."
+
+[[fact]]
+key = "fuel.pump_relief.opening_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 448
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 846
+locator = "p. 2-70, section 2.7 Fuel Pump"
+quote = "when the discharge pressure reaches approximately 448 to 517 kPa (65 to 75 lb/in.2)"
+confidence = "A"
+verification = "quote"
+condition = "gear fuel pump internal relief valve, start of bypass"
+
+[[fact]]
+key = "fuel.pump_relief.opening_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 517
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 846
+locator = "p. 2-70, section 2.7 Fuel Pump"
+quote = "when the discharge pressure reaches approximately 448 to 517 kPa (65 to 75 lb/in.2)"
+confidence = "A"
+verification = "quote"
+condition = "gear fuel pump internal relief valve, upper end of bypass range"
+
+[[fact]]
+key = "fuel.return_restriction_orifice"
+variant = "ddc-s60-12.7-ddec4"
+value = 2.0
+unit = "mm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 782
+locator = "p. 2-6, section 2.1 Diesel Fuel System Overview"
+quote = "An 0.080 in. (2.0 mm) restrictive orifice is located in the fuel return fitting at the rear of the cylinder head to maintain the pressure in the fuel system."
+confidence = "A"
+verification = "quote"
+condition = "return fitting orifice diameter"
+
+[[fact]]
+key = "fuel.specification"
+variant = "ddc-s60-12.7-ddec4"
+value = "No. 2-D"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "General Fuel Classification ASTM Test No. 1-D No. 2-D#"
+confidence = "A"
+verification = "quote"
+condition = "on-road diesel fuel; No. 1-D also listed"
+
+[[fact]]
+key = "fuel.cetane_number.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 45
+unit = "1"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "Cetane No., Minimum † D 613 45 45"
+confidence = "A"
+verification = "quote"
+condition = "No. 2-D"
+
+[[fact]]
+key = "fuel.viscosity.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.9
+unit = "cSt"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "Viscosity, Kinematic - cSt @ 40 C D 445 1.3 - 2.4 1.9 - 4.1"
+confidence = "A"
+verification = "quote"
+condition = "No. 2-D, kinematic at 40 C"
+
+[[fact]]
+key = "fuel.viscosity.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.1
+unit = "cSt"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "Viscosity, Kinematic - cSt @ 40 C D 445 1.3 - 2.4 1.9 - 4.1"
+confidence = "A"
+verification = "quote"
+condition = "No. 2-D, kinematic at 40 C"
+
+[[fact]]
+key = "fuel.specific_gravity.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.835
+unit = "1"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "Specific Gravity, @ 60 F D 1298 0.806 - 0.825 0.835 - 0.855"
+confidence = "A"
+verification = "quote"
+condition = "No. 2-D at 60 F"
+
+[[fact]]
+key = "fuel.specific_gravity.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.855
+unit = "1"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "Specific Gravity, @ 60 F D 1298 0.806 - 0.825 0.835 - 0.855"
+confidence = "A"
+verification = "quote"
+condition = "No. 2-D at 60 F"
+
+[[fact]]
+key = "fuel.sulfur.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.05
+unit = "percent_mass"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1322
+locator = "6SE483 p. 5-4, Table 5-1 Diesel Fuel Specifications, No. 2-D column (second value)"
+quote = "Sulfur wt% Maximum for On-Road D 2622 0.05 0.05"
+confidence = "A"
+verification = "quote"
+condition = "on-road use"
+
+[[fact]]
+key = "fuel.consumption"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 177.5
+unit = "lb_per_h"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Fuel Consumption (mass) 177.5"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "fuel.consumption"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 158.6
+unit = "lb_per_h"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Fuel Consumption (mass) 158.6"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "fuel.cetane_number.typical"
+variant = "ddc-s60-12.7-ddec4"
+value = 47
+unit = "1"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1324
+locator = "p. 5-6, Table 5-2 Selected Typical Fuel Properties, CONUS DF-2 column"
+quote = "Cetane Number - 42 45 44 47 49"
+confidence = "A"
+verification = "quote"
+condition = "typical CONUS DF-2 diesel fuel; the columns are Jet A/A-1, JP-5, JP-8, CONUS DF-1, CONUS DF-2, OCONUS DF-2"
+notes = "Fifth value of the row, column checked on the page layout. The same table gives API gravity 34.2 and a net heat content of 131,207 Btu/gal for CONUS DF-2; Btu per gallon is not a unit of this database, so the heat content is not recorded (with 34.2 API, 0.854 kg/L, it is 42.8 MJ/kg)."
+
+[[fact]]
+key = "fuel.api_gravity.typical"
+variant = "ddc-s60-12.7-ddec4"
+value = 34.2
+unit = "1"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1324
+locator = "p. 5-6, Table 5-2 Selected Typical Fuel Properties, CONUS DF-2 column"
+quote = "44.3 41.1 45.6 42.3 34.2 38.5"
+confidence = "A"
+verification = "quote"
+condition = "typical CONUS DF-2 diesel fuel, API gravity at 60 degF"
+notes = "Fifth value of the row, column checked on the page layout."
+
+[[fact]]
+key = "fuel.injector.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "5237045"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 128971-128986, Injector"
+quote = "Parts Info;128971;2000;Yddxh12.7egl;1167;;;5237045"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, standard-power engine codes rated at 2100 rpm (1167-1169, 1175-1178, 1181, 1187, 1188, 1190-1195), which include the reference rating code 1167"
+notes = "The column lists one injector per group of engine codes, continued by '|' marks down to the last code. The 1999 family (XDDXH12.7EGL) lists the same two injectors; the 1998 family lists 5236977 (and 5235550 in its first filings) for all standard-power codes. The M915A3 parts manual lists injector R5236977 [army-tm-9-2320-302-24p-m915a3-repair-parts p.77], the number certified here for the 1800 rpm ratings: the two sources disagree for a 430 hp at 2100 rpm engine of 1999 or later."
+
+[[fact]]
+key = "fuel.injector.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "5236977"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 128955-128970, Injector"
+quote = "Parts Info;128955;2000;Yddxh12.7egl;1164;(std. power);;5236977;23522188;23519307"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, standard-power engine codes rated at 1800 rpm (1164-1166, 1170-1174, 1179, 1180, 1182-1186, 1189)"
+
+[[fact]]
+key = "fuel.injector.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "5237099"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 128946-128954, Injector"
+quote = "Parts Info;128946;2000;YDDXH12.7EGL;1132;(low power);;5237099;23526679;23519307"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, low-power engine codes 1132-1137 (330 and 350 hp at 2100 rpm)"
+notes = "Codes 1144-1146 (330 and 350 hp at 1800 rpm) list injector 5237334."
+
+[[fact]]
+key = "fuel.injector.part_number"
+variant = "ddc-s60-12.7-ddec4-premium"
+value = "5236952"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 128987-128998, Injector"
+quote = "Parts Info;128987;2000;Yddxh12.7egl;1157;premium;;5236952;23522190;23519307"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, premium engine codes 1152-1163"
+
+[[fact]]
+key = "fuel.injector.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "R5236977"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 77
+locator = "p. 28-1, Figure 28 Injector Assembly, item 1"
+quote = "1 PAFDD 72582 R5236977 INJECTOR ASSEMBLY,F"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine, six per engine (CAGE 72582 = Detroit Diesel)"
+notes = "The R prefix marks the remanufactured exchange part of injector 5236977."

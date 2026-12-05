@@ -1,0 +1,16 @@
+id = "ddc-6se567-epa07-series-60-ddec-vi-troubleshooting-guide-2007"
+title = "EPA07 Series 60 DDEC VI Troubleshooting Guide"
+publisher = "Detroit Diesel Corporation"
+doc_number = "6SE567"
+published = "2007"
+kind = "troubleshooting-manual"
+engines = ["ddc-s60"]
+topics = ["dtc", "diagnostics", "ecu", "sensors", "wiring", "datalink", "aftertreatment"]
+url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2060/s60-troubleshooting-guide.pdf"
+landing_url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2060/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This manual provides instruction for troubleshooting DDEC® VI Series 60® engines. Specifically covered in this manual are troubleshooting and repair steps that apply to the DDEC VI."
+variants = ["EPA07 Series 60 14.0 L with DDEC VI (MCM + CPC), cooled EGR, VGT, DOC/DPF, model years 2007-2010"]
+notes = "Mechanical troubleshooting chapters, then SPN/FMI procedures with MCM 120-pin and CPC connector pin numbers. Section 17 gives the Series 60 MCM connector pinout (Tables 17-1 to 17-4). Section 18 lists Engine Manufacturer Diagnostics parameters with thresholds, enabling conditions and durations (for example SPN 110 FMI 3 set when sensor voltage > 2.9 V for 2 s). Identical copy at epa07_series_60_ddec_vi.pdf on the same host."

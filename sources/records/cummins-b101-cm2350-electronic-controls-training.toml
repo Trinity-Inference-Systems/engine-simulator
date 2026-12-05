@@ -1,0 +1,13 @@
+id = "cummins-b101-cm2350-electronic-controls-training"
+title = "CM2350 Electronic Controls, ISB6.7 CM2350 B101, ISL9 CM2350 L101, Version 1.1"
+publisher = "Cummins Inc."
+kind = "training-material"
+engines = ["cummins-b67"]
+topics = ["ecu", "sensors", "dtc", "diagnostics", "aftertreatment"]
+url = "https://www.scannerdanner.com/media/kunena/attachments/13193/6-CM2350ElectronicControls.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Battery supply & return integrated into the OEM 96 pin connector"
+variants = ["ISB6.7 CM2350 B101 (EPA 2013 on-highway)", "ISL9 CM2350 L101 (sibling, not B6.7)"]
+notes = "Technician training module (INSITE-era Cummins course material; publisher inferred from content) posted as a forum attachment. Covers ECM identification and cooling (air-cooled on ISB6.7, fuel-cooled on ISX15), fault code categories, 0.25/4.75 V out-of-range thresholds with 5 s set times, fault code state change technique, full ECM input sensor list (engine and aftertreatment), aftertreatment sensor fault code table. No transfer functions or pinout table."

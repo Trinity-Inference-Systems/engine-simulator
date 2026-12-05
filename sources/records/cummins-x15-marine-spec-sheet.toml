@@ -1,0 +1,14 @@
+id = "cummins-x15-marine-spec-sheet"
+title = "X15 Marine Propulsion and Auxiliary Engines for Commercial and Recreational Applications"
+publisher = "Cummins Inc."
+kind = "spec-sheet"
+engines = ["cummins-x15"]
+topics = ["performance", "fuel-system", "ecu", "geometry"]
+url = "https://marine-diesel-engine-manuals.com/minxyzpdf/cu/cupdf92.pdf"
+landing_url = "https://marine-diesel-engine-manuals.com/preview/preview_1.php?url=cupdf92"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Cummins Engine Control Module CM2350 provides engine protection through de-rates and automated engine shutdown to prevent catastrophic failures."
+variants = ["X15 marine, XPI high-pressure common rail, CM2350, HX60 turbocharger, EPA Tier 3 / IMO II / EU Stage 3a, 450-600 bhp at 1800 rpm"]
+notes = "Free preview of the marine data sheet: general specifications (14.9 L, 137 x 169 mm), dimensions and weight, ratings with fuel consumption at rated speed and on ISO 8178 E3/D2 cycles, features. Marine performance curves page present. The marine variant lists a Cummins Turbo Technologies HX60 turbocharger, not the on-highway VGT."

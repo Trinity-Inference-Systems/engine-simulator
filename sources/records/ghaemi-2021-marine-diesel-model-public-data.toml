@@ -1,0 +1,16 @@
+id = "ghaemi-2021-marine-diesel-model-public-data"
+title = "Performance and Emission Modelling and Simulation of Marine Diesel Engines Using Publicly Available Engine Data"
+publisher = "Polish Maritime Research"
+authors = ["Mohammad Hossein Ghaemi"]
+published = "2021"
+kind = "paper"
+engines = ["manbw-2stroke"]
+topics = ["modeling", "performance", "emissions"]
+url = "https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-3477d4d8-35fc-498e-9040-a3e2cec416ef/c/Ghaemi_PMRes_2021_4.pdf"
+doi = "10.2478/pomr-2021-0050"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The necessary descriptions are given through a case study, which is the MAN-B&W 8S65ME-C8 marine diesel engine."
+variants = ["MAN B&W 8S65ME-C8 with constant pitch propeller"]
+notes = "Polish Maritime Research 4(112) 2021, 63-87. Seven-state mean-value zero-dimensional model parameterised only from project-guide steady-state data; procedure for tuning parameters described. Hosted on the BazTech national repository."

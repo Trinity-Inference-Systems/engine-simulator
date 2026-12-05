@@ -1,0 +1,899 @@
+[[fact]]
+key = "geometry.bore"
+variant = "deere-4045-hf285-t3"
+value = 106
+unit = "mm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Bore and Stroke--in. (mm).............. 4.19 (106) x 5.00 (127)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.stroke"
+variant = "deere-4045-hf285-t3"
+value = 127
+unit = "mm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Bore and Stroke--in. (mm).............. 4.19 (106) x 5.00 (127)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.displacement"
+variant = "deere-4045-hf285-t3"
+value = 4.5
+unit = "L"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Displacement--in.3 (L) ...........................................275 (4.5)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "deere-4045-hf285-t3"
+value = 19.0
+unit = "ratio"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Compression Ratio ................................................. 19.0 : 1"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valves_per_cylinder"
+variant = "deere-4045-hf285-t3"
+value = "1 / 1"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Valves per Cylinder--Intake/Exhaust ............................ 1 / 1"
+confidence = "A"
+verification = "quote"
+notes = "One intake and one exhaust valve per cylinder."
+
+[[fact]]
+key = "geometry.head_type"
+variant = "deere-4045-hf285-t3"
+value = "2-Valve Cylinder Head"
+unit = "text"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 2
+locator = "Generator Drive Engine Specifications, Features and Benefits, page 2"
+quote = "2-Valve Cylinder Head"
+confidence = "A"
+verification = "quote"
+notes = "Cross-flow head design per the same paragraph."
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "deere-4045-hf285-t3"
+value = 19.0
+unit = "ratio"
+source = "deere-ctm104-base-engine-2014"
+page = 542
+locator = "p. 06-200-4, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design)"
+quote = "Compression Ratio 19.0:1 19.0:1 19.0:1"
+confidence = "A"
+verification = "quote"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page."
+
+[[fact]]
+key = "geometry.displacement"
+variant = "deere-4045-hf285-t3"
+value = 4.5
+unit = "L"
+source = "deere-ctm104-base-engine-2014"
+page = 542
+locator = "p. 06-200-4, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design)"
+quote = "Displacement 4.5 L 4.5 L 6.8 L"
+confidence = "A"
+verification = "quote"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page. The same table gives 276 cu in. where the performance curve gives 275."
+
+[[fact]]
+key = "geometry.valve_lash.intake.min"
+variant = "deere-4045-hf285-t3"
+value = 0.31
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Intake Valve Clearance Checking Clearance 0.31—0.38 mm"
+confidence = "A"
+verification = "quote"
+condition = "rocker arm to valve tip, engine cold"
+
+[[fact]]
+key = "geometry.valve_lash.intake.max"
+variant = "deere-4045-hf285-t3"
+value = 0.38
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Intake Valve Clearance Checking Clearance 0.31—0.38 mm"
+confidence = "A"
+verification = "quote"
+condition = "rocker arm to valve tip, engine cold"
+
+[[fact]]
+key = "geometry.valve_lash.exhaust.min"
+variant = "deere-4045-hf285-t3"
+value = 0.41
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Exhaust Valve Clearance Checking Clearance 0.41—0.48 mm"
+confidence = "A"
+verification = "quote"
+condition = "rocker arm to valve tip, engine cold"
+
+[[fact]]
+key = "geometry.valve_lash.exhaust.max"
+variant = "deere-4045-hf285-t3"
+value = 0.48
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "Exhaust Valve Clearance Checking Clearance 0.41—0.48 mm"
+confidence = "A"
+verification = "quote"
+condition = "rocker arm to valve tip, engine cold"
+
+[[fact]]
+key = "geometry.valve_lift.intake.min"
+variant = "deere-4045-hf285-t3"
+value = 8.2
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "HPCR/2-Valve Head ”H” Engines Lift 8.20—8.64 mm (0.320—0.340 in.) Wear Limit 7.76 mm (0.305 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+notes = "HPCR/2-valve head \"H\" engines (4045HF285 is an H engine with HPCR and 2-valve head); intake lift differs from T engines and from the generic two-valve value on p. 06-200-19."
+
+[[fact]]
+key = "geometry.valve_lift.intake.max"
+variant = "deere-4045-hf285-t3"
+value = 8.64
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "HPCR/2-Valve Head ”H” Engines Lift 8.20—8.64 mm (0.320—0.340 in.) Wear Limit 7.76 mm (0.305 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+notes = "HPCR/2-valve head \"H\" engines (4045HF285 is an H engine with HPCR and 2-valve head); intake lift differs from T engines and from the generic two-valve value on p. 06-200-19."
+
+[[fact]]
+key = "geometry.valve_lift.exhaust.min"
+variant = "deere-4045-hf285-t3"
+value = 11.44
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "HPCR/2-Valve Head ”H” Engines Lift 11.44—11.88 mm (0.450—0.468 in.) Wear Limit 11.0 mm (0.433 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+notes = "HPCR/2-valve head \"H\" engines (4045HF285 is an H engine with HPCR and 2-valve head); intake lift differs from T engines and from the generic two-valve value on p. 06-200-19."
+
+[[fact]]
+key = "geometry.valve_lift.exhaust.max"
+variant = "deere-4045-hf285-t3"
+value = 11.88
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 544
+locator = "p. 06-200-6, Cylinder Head and Valves Specifications (Two-Valve Head)"
+quote = "HPCR/2-Valve Head ”H” Engines Lift 11.44—11.88 mm (0.450—0.468 in.) Wear Limit 11.0 mm (0.433 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+notes = "HPCR/2-valve head \"H\" engines (4045HF285 is an H engine with HPCR and 2-valve head); intake lift differs from T engines and from the generic two-valve value on p. 06-200-19."
+
+[[fact]]
+key = "geometry.valve_head_diameter.intake.min"
+variant = "deere-4045-hf285-t3"
+value = 46.47
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valve Head OD 46.47—46.73 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_head_diameter.intake.max"
+variant = "deere-4045-hf285-t3"
+value = 46.73
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Intake Valve Head OD 46.47—46.73 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_head_diameter.exhaust.min"
+variant = "deere-4045-hf285-t3"
+value = 42.37
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valve Head OD 42.37—42.63 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_head_diameter.exhaust.max"
+variant = "deere-4045-hf285-t3"
+value = 42.63
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Exhaust Valve Head OD 42.37—42.63 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_face_angle"
+variant = "deere-4045-hf285-t3"
+value = 29.25
+unit = "deg"
+source = "deere-ctm104-base-engine-2014"
+page = 545
+locator = "p. 06-200-7, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valves Face Angle 29.25° ± 0.25°"
+confidence = "A"
+verification = "quote"
+notes = "Tolerance +/-0.25 deg."
+
+[[fact]]
+key = "geometry.valve_seat_angle"
+variant = "deere-4045-hf285-t3"
+value = 30
+unit = "deg"
+source = "deere-ctm104-base-engine-2014"
+page = 546
+locator = "p. 06-200-8, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Valve Seat Grinding Seat Angle 30°"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.liner_protrusion.min"
+variant = "deere-4045-hf285-t3"
+value = 0.03
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 546
+locator = "p. 06-200-8, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Cylinder Liner Height above Block 0.030—0.100 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.liner_protrusion.max"
+variant = "deere-4045-hf285-t3"
+value = 0.1
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 546
+locator = "p. 06-200-8, Cylinder Head and Valves Specifications (Two-Valve Head), continued"
+quote = "Cylinder Liner Height above Block 0.030—0.100 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.piston_compression_height.min"
+variant = "deere-4045-hf285-t3"
+value = 71.64
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 550
+locator = "p. 06-200-12, Cylinder Block, Liners, Pistons, and Rods Specifications"
+quote = "Piston Height (Measured from Center of Pin 71.64—71.70 mm"
+confidence = "A"
+verification = "quote"
+condition = "two-valve head engines, pin bore centre to piston top"
+
+[[fact]]
+key = "geometry.piston_compression_height.max"
+variant = "deere-4045-hf285-t3"
+value = 71.7
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 550
+locator = "p. 06-200-12, Cylinder Block, Liners, Pistons, and Rods Specifications"
+quote = "Piston Height (Measured from Center of Pin 71.64—71.70 mm"
+confidence = "A"
+verification = "quote"
+condition = "two-valve head engines, pin bore centre to piston top"
+
+[[fact]]
+key = "geometry.connecting_rod_length.min"
+variant = "deere-4045-hf285-t3"
+value = 202.95
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 552
+locator = "p. 06-200-14, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Rod Bearing Bore-to-Piston Pin Measurement 202.95—203.05 mm"
+confidence = "A"
+verification = "quote"
+condition = "rod bearing bore to piston pin bushing bore, centre to centre"
+
+[[fact]]
+key = "geometry.connecting_rod_length.max"
+variant = "deere-4045-hf285-t3"
+value = 203.05
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 552
+locator = "p. 06-200-14, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Rod Bearing Bore-to-Piston Pin Measurement 202.95—203.05 mm"
+confidence = "A"
+verification = "quote"
+condition = "rod bearing bore to piston pin bushing bore, centre to centre"
+
+[[fact]]
+key = "geometry.piston_cooling_jet_diameter"
+variant = "deere-4045-hf285-t3"
+value = 1.4
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 553
+locator = "p. 06-200-15, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "Piston Cooling Orifice Jet Diameter 1.4 mm (0.055 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.piston_protrusion.min"
+variant = "deere-4045-hf285-t3"
+value = 0.07
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 554
+locator = "p. 06-200-16, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "4-Cyl. Standard Duty Piston Protrusion 0.07—0.25 mm"
+confidence = "A"
+verification = "quote"
+notes = "Same range for 4-cylinder standard duty (codes 4801, 4803, 4809) and heavy duty (code 4804)."
+
+[[fact]]
+key = "geometry.piston_protrusion.max"
+variant = "deere-4045-hf285-t3"
+value = 0.25
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 554
+locator = "p. 06-200-16, Cylinder Block, Liners, Pistons, and Rods Specifications, continued"
+quote = "4-Cyl. Standard Duty Piston Protrusion 0.07—0.25 mm"
+confidence = "A"
+verification = "quote"
+notes = "Same range for 4-cylinder standard duty and heavy duty piston codes."
+
+[[fact]]
+key = "geometry.valve_lash.intake"
+variant = "deere-4045-hf285-t3"
+value = 0.36
+unit = "mm"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 117
+locator = "p. 40-8, Check and Adjust Valve Clearance"
+quote = "Cold)—Clearance...................................................... 0.36 mm (0.014 in.)"
+confidence = "A"
+verification = "quote"
+condition = "adjusting setting, rocker arm to valve tip, engine cold"
+notes = "Checking range 0.31-0.38 mm (p. 40-7)."
+
+[[fact]]
+key = "geometry.valve_lash.exhaust"
+variant = "deere-4045-hf285-t3"
+value = 0.46
+unit = "mm"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 117
+locator = "p. 40-8, Check and Adjust Valve Clearance"
+quote = "Cold)—Clearance...................................................... 0.46 mm (0.018 in.)"
+confidence = "A"
+verification = "quote"
+condition = "adjusting setting, rocker arm to valve tip, engine cold"
+notes = "Checking range 0.41-0.48 mm (p. 40-7)."
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "deere-4045-tf285-t3"
+value = 19.0
+unit = "ratio"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, General Data"
+quote = "Compression Ratio 19.0:1"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.bore"
+variant = "deere-4045-6330-tractor-t3"
+value = 106.5
+unit = "mm"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "(106.5 mm x 127.0 mm) Compression ratio 16.7"
+confidence = "B"
+verification = "quote"
+
+[[fact]]
+key = "geometry.stroke"
+variant = "deere-4045-6330-tractor-t3"
+value = 127.0
+unit = "mm"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "(106.5 mm x 127.0 mm) Compression ratio 16.7"
+confidence = "B"
+verification = "quote"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "deere-4045-6330-tractor-t3"
+value = 16.7
+unit = "ratio"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "(106.5 mm x 127.0 mm) Compression ratio 16.7"
+confidence = "B"
+verification = "quote"
+notes = "4045HF285 prints 19.0:1; this tractor engine is a different build."
+
+[[fact]]
+key = "geometry.displacement"
+variant = "deere-4045-6330-tractor-t3"
+value = 4525
+unit = "mL"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "Displacement 276 cu in (4525 ml)"
+confidence = "B"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valves_per_cylinder"
+variant = "deere-4045-it4-below-130kw"
+value = "PLUS package (4-valve, EGR, HPCR)"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 30
+locator = "p. 01-001-4, Commercial Engine Designation"
+quote = "PLUS package (4-valve, EGR, HPCR)"
+confidence = "A"
+verification = "quote"
+notes = "Commercial designation P = PLUS package (4-valve, EGR, HPCR); applies to PWX and PVX."
+
+[[fact]]
+key = "geometry.bore"
+variant = "deere-4045-it4-below-130kw"
+value = 106
+unit = "mm"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 2
+locator = "Performance Curve 4045HFC92_C, Sheet 2, General Data"
+quote = "Bore 106 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.stroke"
+variant = "deere-4045-it4-below-130kw"
+value = 127
+unit = "mm"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 2
+locator = "Performance Curve 4045HFC92_C, Sheet 2, General Data"
+quote = "Stroke 127 mm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "deere-4045-it4-below-130kw"
+value = 16.1
+unit = "ratio"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 2
+locator = "Performance Curve 4045HFC92_C, Sheet 2, General Data"
+quote = "Compression Ratio 16.1 : 1"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_head_diameter.intake.min"
+variant = "deere-4045-it4-below-130kw"
+value = 36.37
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Intake Valve Head Diameter"
+quote = "Intake Valve Head Diameter 36.37—36.63 mm"
+confidence = "A"
+verification = "quote"
+notes = "4-valve cylinder head (two intake valves per cylinder); also printed on p. 100 (02-020-42)."
+
+[[fact]]
+key = "geometry.valve_head_diameter.intake.max"
+variant = "deere-4045-it4-below-130kw"
+value = 36.63
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Intake Valve Head Diameter"
+quote = "Intake Valve Head Diameter 36.37—36.63 mm"
+confidence = "A"
+verification = "quote"
+notes = "4-valve cylinder head (two intake valves per cylinder); also printed on p. 100 (02-020-42)."
+
+[[fact]]
+key = "geometry.valve_head_diameter.exhaust.min"
+variant = "deere-4045-it4-below-130kw"
+value = 35.37
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Exhaust Valve Head Diameter"
+quote = "Exhaust Valve Head Diameter 35.37—35.63 mm"
+confidence = "A"
+verification = "quote"
+notes = "4-valve cylinder head (two exhaust valves per cylinder); also printed on p. 100 (02-020-42)."
+
+[[fact]]
+key = "geometry.valve_head_diameter.exhaust.max"
+variant = "deere-4045-it4-below-130kw"
+value = 35.63
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Exhaust Valve Head Diameter"
+quote = "Exhaust Valve Head Diameter 35.37—35.63 mm"
+confidence = "A"
+verification = "quote"
+notes = "4-valve cylinder head (two exhaust valves per cylinder); also printed on p. 100 (02-020-42)."
+
+[[fact]]
+key = "geometry.valve_lift.intake.min"
+variant = "deere-4045-it4-below-130kw"
+value = 9.37
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Intake Valves Lift"
+quote = "Intake Valves Lift 9.37—9.77 mm (0.369—0.385 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "geometry.valve_lift.intake.max"
+variant = "deere-4045-it4-below-130kw"
+value = 9.77
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Intake Valves Lift"
+quote = "Intake Valves Lift 9.37—9.77 mm (0.369—0.385 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "geometry.valve_lift.exhaust.min"
+variant = "deere-4045-it4-below-130kw"
+value = 9.78
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Exhaust Valves Lift"
+quote = "Exhaust Valves Lift 9.78—10.18 mm (0.385—0.401 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "geometry.valve_lift.exhaust.max"
+variant = "deere-4045-it4-below-130kw"
+value = 10.18
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Exhaust Valves Lift"
+quote = "Exhaust Valves Lift 9.78—10.18 mm (0.385—0.401 in.)"
+confidence = "A"
+verification = "quote"
+condition = "new parts (specification)"
+
+[[fact]]
+key = "geometry.valve_seat_insert_id.intake.min"
+variant = "deere-4045-it4-below-130kw"
+value = 30.37
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Intake Valve Seat Insert ID"
+quote = "Intake Valve Seat Insert ID 30.37—30.63 mm. (1.195—1.204 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_seat_insert_id.intake.max"
+variant = "deere-4045-it4-below-130kw"
+value = 30.63
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Intake Valve Seat Insert ID"
+quote = "Intake Valve Seat Insert ID 30.37—30.63 mm. (1.195—1.204 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_seat_insert_id.exhaust.min"
+variant = "deere-4045-it4-below-130kw"
+value = 28.37
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Exhaust Valve Seat Insert ID"
+quote = "Exhaust Valve Seat Insert ID 28.37—28.63 mm. (1.116—1.127 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_seat_insert_id.exhaust.max"
+variant = "deere-4045-it4-below-130kw"
+value = 28.63
+unit = "mm"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1930
+locator = "p. 06-200-4, Repair and General OEM Specifications, Exhaust Valve Seat Insert ID"
+quote = "Exhaust Valve Seat Insert ID 28.37—28.63 mm. (1.116—1.127 in.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "geometry.reciprocating_mass"
+variant = "deere-4045-hf285-t3"
+value = 2.687
+unit = "kg"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 53 (Tier 3 block); column headings in row 43"
+quote = "4045HF285|0.00214|0.04289|0.04214|0.04213|0.04313|0.00534|||1.771|2.687"
+confidence = "A"
+verification = "quote"
+condition = "per cylinder"
+notes = "Column Recip.(2) Mass (kg); footnote 2: \"Includes small end of connecting rod, piston pin, piston, rings and retainers\"."
+
+[[fact]]
+key = "geometry.rotating_mass"
+variant = "deere-4045-hf285-t3"
+value = 1.771
+unit = "kg"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 53 (Tier 3 block); column headings in row 43"
+quote = "4045HF285|0.00214|0.04289|0.04214|0.04213|0.04313|0.00534|||1.771|2.687"
+confidence = "A"
+verification = "quote"
+condition = "per crank throw"
+notes = "Column Rotating(1) Mass (kg); footnote 1: \"Includes large end of connecting rod and bearing insert.\""
+
+[[fact]]
+key = "geometry.crankshaft_inertia"
+variant = "deere-4045-hf285-t3"
+value = [0.00214, 0.04289, 0.04214, 0.04213, 0.04313, 0.00534]
+unit = "kg_m2"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 53 (Tier 3 block); column headings in row 43"
+quote = "4045HF285|0.00214|0.04289|0.04214|0.04213|0.04313|0.00534|||1.771|2.687"
+confidence = "A"
+verification = "quote"
+notes = "Order: I-Hub, I1, I2, I3, I4 (one per crank throw, front to rear), I5 (flywheel end of the crankshaft). Column heading \"Inertias (kg●m2)(3)\", footnote 3: \"includes effective inertia of rotating and reciprocating masses\". The lumped model of AG-26 adds the pulley (and damper) inertia at the hub and the flywheel inertia at I5; those are options. Sum of the six values: 0.17777 kg m2."
+
+[[fact]]
+key = "geometry.crankshaft_torsional_stiffness"
+variant = "deere-4045-hf285-t3"
+value = [0.676, 1.256, 1.239, 1.249, 1.919]
+unit = "1"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 90, stiffness block"
+quote = "4045HF285|0.676|1.256|1.239|1.249|1.919"
+confidence = "A"
+verification = "quote"
+notes = "Unit is 1e6 N m/rad (heading \"Stiffness - in N●m/radx106\"). Order K1 (hub to throw 1) to K5 (throw 4 to flywheel)."
+
+[[fact]]
+key = "geometry.reciprocating_mass"
+variant = "deere-4045-it4-below-130kw"
+value = 2.687
+unit = "kg"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 9 (Tier 4 (IT4 and FT4) block); column headings in row 5"
+quote = "4045HFC92/04|0.00214|0.04289|0.04214|0.04213|0.04313|0.00534|||1.771|2.687"
+confidence = "A"
+verification = "quote"
+condition = "per cylinder"
+notes = "Column Recip.(2) Mass (kg); footnote 2: \"Includes small end of connecting rod, piston pin, piston, rings and retainers\"."
+
+[[fact]]
+key = "geometry.rotating_mass"
+variant = "deere-4045-it4-below-130kw"
+value = 1.771
+unit = "kg"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 9 (Tier 4 (IT4 and FT4) block); column headings in row 5"
+quote = "4045HFC92/04|0.00214|0.04289|0.04214|0.04213|0.04313|0.00534|||1.771|2.687"
+confidence = "A"
+verification = "quote"
+condition = "per crank throw"
+notes = "Column Rotating(1) Mass (kg); footnote 1: \"Includes large end of connecting rod and bearing insert.\""
+
+[[fact]]
+key = "geometry.crankshaft_inertia"
+variant = "deere-4045-it4-below-130kw"
+value = [0.00214, 0.04289, 0.04214, 0.04213, 0.04313, 0.00534]
+unit = "kg_m2"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 9 (Tier 4 (IT4 and FT4) block); column headings in row 5"
+quote = "4045HFC92/04|0.00214|0.04289|0.04214|0.04213|0.04313|0.00534|||1.771|2.687"
+confidence = "A"
+verification = "quote"
+notes = "Order: I-Hub, I1, I2, I3, I4 (one per crank throw, front to rear), I5 (flywheel end of the crankshaft). Column heading \"Inertias (kg●m2)(3)\", footnote 3: \"includes effective inertia of rotating and reciprocating masses\". The lumped model of AG-26 adds the pulley (and damper) inertia at the hub and the flywheel inertia at I5; those are options. Sum of the six values: 0.17777 kg m2."
+
+[[fact]]
+key = "geometry.crankshaft_torsional_stiffness"
+variant = "deere-4045-it4-below-130kw"
+value = [0.676, 1.256, 1.239, 1.249, 1.919]
+unit = "1"
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Crank & Piston, row 25, stiffness block"
+quote = "4045HFC92/04|0.676|1.256|1.239|1.249|1.919"
+confidence = "A"
+verification = "quote"
+notes = "Unit is 1e6 N m/rad (heading \"Stiffness - in N●m/radx106\"). Order K1 (hub to throw 1) to K5 (throw 4 to flywheel)."
+
+[[fact]]
+key = "geometry.flywheel_inertia.options"
+variant = "deere-4045-hf285-t3"
+value = [["1502", "RE500137", 0.6160221], ["1503", "RE500398", 0.8530596], ["1504", "RE524815", 0.5480564], ["1505", "RE500514", 0.5709901], ["1507", "RE58574", 0.4516147], ["1508", "RE504534", 0.577762], ["1513", "RE500518", 0.8129442], ["1515", "RE507233", 0.4656211], ["1553", "RE502470", 1.23436], ["1554", "RE502089", 0.9041969], ["1597", "RE529610", 0.826]]
+columns = ["option_code", "part_number", "inertia"]
+units = ["text", "text", "kg_m2"]
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Flywheel, rows 14-31, block \"Tier 3 and T4 Flywheel Inertia\", engine model 4045 or 4045 / 6068"
+quote = "4045 / 6068|1503|RE500398|0.8530596|13.125"
+confidence = "A"
+verification = "quote"
+condition = "flywheel option of Tier 3 and Tier 4 4.5 L engines; the option fitted to a given 4045HF285 is not stated"
+notes = "Column \"I FLyWH kg-m2\". Range over the eleven 4045 options: 0.45 to 1.23 kg m2."
+
+[[fact]]
+key = "geometry.crank_pulley_inertia.options"
+variant = "deere-4045-hf285-t3"
+value = [["1328", "R505567+ R515040", 0.0063], ["1333", "R545126+ R517237", 0.0125], ["1334", "R545125+ R517237", 0.0238]]
+columns = ["option_code", "part_number", "inertia"]
+units = ["text", "text", "kg_m2"]
+source = "deere-ag26-mass-elastic-spreadsheet-2019"
+page = 1
+locator = "worksheet Dampers, rows 57-59, block \"Tier 3 Pulley and Damper Inertia and Stiffness\", engine model 4045"
+quote = "4045|1333|R545126+ R517237|0.0125"
+confidence = "A"
+verification = "quote"
+condition = "crankshaft pulley option of Tier 3 4.5 L engines (no torsional damper listed for the 4045); the option fitted is not stated"
+notes = "Inertia in kg m2 (column \"I-Pulley kg-m2\"). Auxiliary pulleys of option group 4100 add 0.010 to 0.013 kg m2 (rows 73-74)."
+
+[[fact]]
+key = "geometry.connecting_rod_length"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = 200
+unit = "mm"
+source = "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045"
+page = 48
+locator = "p. 35, Table 4 Engine specification"
+quote = "Connecting Rod Length mm 200"
+confidence = "C"
+verification = "quote"
+notes = "Model input of the thesis; the Deere manual prints 202.95-203.05 mm centre to centre for the 4045HF285 rod."
+
+[[fact]]
+key = "geometry.tdc_clearance_height"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = 1.3
+unit = "mm"
+source = "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045"
+page = 48
+locator = "p. 35, Table 4 Engine specification"
+quote = "TDC Clearance Height mm 1.3"
+confidence = "C"
+verification = "quote"
+
+[[fact]]
+key = "geometry.compression_ratio"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = 16.6
+unit = "ratio"
+source = "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045"
+page = 48
+locator = "p. 35, Table 4 Engine specification"
+quote = "Compression Ratio 16.6"
+confidence = "C"
+verification = "quote"
+
+[[fact]]
+key = "geometry.valve_events"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = [["exhaust", 0.0, 114.0, 392.0, 9.95, 250.0], ["exhaust", 0.5, 144.0, 354.0, 9.95, 250.0], ["exhaust", 1.0, 152.0, 346.0, 9.95, 250.0], ["intake", 0.0, 324.7, 584.7, 9.48, 454.7], ["intake", 0.5, 358.7, 550.7, 9.48, 454.7], ["intake", 1.0, 366.7, 542.7, 9.48, 454.7]]
+columns = ["valve", "lift_threshold", "opens", "closes", "peak_lift", "peak_angle"]
+units = ["text", "mm", "deg_crank", "deg_crank", "mm", "deg_crank"]
+source = "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045"
+page = 28
+locator = "p. 15, Fig. 3 Intake and exhaust valve lift profile"
+quote = "Fig.3 Intake and exhaust valve lift profile"
+confidence = "C"
+verification = "visual"
+notes = "Crank angle after firing top dead centre (axis 0 to 720 deg, labelled TDC at 0). Read from the vector curves of the figure, not printed as numbers: threshold 0.0 is the first and last point of the drawn curve (ramps included, lash not stated), the other rows are where the curve crosses 0.5 and 1.0 mm, to the 2 deg sampling of the drawing. All points with method and uncertainty: data/reference/zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045/valve_lift.toml. 4-valve head; the 2-valve 4045HF285 has other camshafts and lifts."
+
+[[fact]]
+key = "geometry.valve_timing.intake"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = [-27.4, 218.6]
+unit = "deg_crank"
+source = "sun-2014-tamu-phd-dual-fuel-jd4045hf485"
+page = 35
+locator = "p. 21, Table 1 Main specifications of the John Deere model 4045HF485 diesel engine"
+quote = "intake valve timing °ATDC (exhaust) -27.4 - 218.6"
+confidence = "C"
+verification = "quote"
+notes = "Opening and closing, degrees after gas-exchange (exhaust) top dead centre: opens 27.4 deg before TDC, closes 38.6 deg after bottom dead centre. The lift at which the events are defined is not printed. Model 4045HF485 printed; 4-valve head."
+
+[[fact]]
+key = "geometry.valve_timing.exhaust"
+variant = "deere-4045-4v-vgt-egr-t3"
+value = [-245, 28]
+unit = "deg_crank"
+source = "sun-2014-tamu-phd-dual-fuel-jd4045hf485"
+page = 35
+locator = "p. 21, Table 1 Main specifications of the John Deere model 4045HF485 diesel engine"
+quote = "exhaust valve opening °ATDC (exhaust) -245 - 28"
+confidence = "C"
+verification = "quote"
+notes = "Opening and closing, degrees after gas-exchange top dead centre: opens 65 deg before bottom dead centre, closes 28 deg after TDC. Agrees with the ends of the lift curve of geometry.valve_events (114 and 392 deg after firing TDC, i.e. 66 deg before BDC and 32 deg after TDC)."

@@ -1,0 +1,15 @@
+id = "bigbear-cat-3126-production-history-2026"
+title = "CAT 3126 Production History and Specs"
+publisher = "Big Bear Engine Company"
+authors = ["Mike McGlothlin"]
+published = "2026-02-24"
+kind = "web-page"
+engines = ["cat-c7"]
+topics = ["population", "reliability"]
+url = "https://4btengines.com/cat-3126-production-history-and-specs/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "its B50 life for on-highway applications is 450,000 to 500,000 miles."
+variants = ["3126 / 3126B on-highway and marine"]
+notes = "Engine-seller blog. Unsourced B50 statement and 'six-digit production figures'; also claims early 3126 engines used mechanical unit injection, which no Caterpillar document found here confirms. Treat as unverified (D)."

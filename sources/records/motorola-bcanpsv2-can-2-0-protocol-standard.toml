@@ -1,0 +1,16 @@
+id = "motorola-bcanpsv2-can-2-0-protocol-standard"
+title = "BCANPSV2.0 CAN: Bosch Controller Area Network (CAN) Version 2.0 Protocol Standard"
+publisher = "Motorola"
+doc_number = "BCANPSV2.0/D Rev. 3"
+kind = "standard"
+engines = []
+topics = ["datalink"]
+url = "https://www.nxp.com/docs/en/reference-manual/BCANPSV2.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Whenever a transmitter detects five consecutive bits of identical value in the bit-stream to be transmitted, it automatically inserts a complementary bit in the actual transmitted bit-stream."
+blob = "sha256:4cdadf8a70719f30b9c4bb34866424593d5b123e3c1cb27ad4015f0a5031975f"
+blob_ext = "pdf"
+pages = 276
+notes = "Motorola reprint of the Bosch CAN 2.0 specification (parts A and B) with appendices on Motorola CAN modules, hosted by NXP. Part B: extended frame fields (p. 85-89), CRC-15 generator and register algorithm (p. 88), end of frame and intermission (p. 89, 94), frame bit counts 64 + 8N for extended data frames (p. 98), bit stuffing (p. 99). Identifier priority highest for the smallest binary number (MSCAN appendix, p. 242)."

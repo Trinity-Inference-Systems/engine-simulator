@@ -1,0 +1,17 @@
+id = "chundru-2019-mtu-scrf-2d-model"
+title = "Development of a 2D SCR Catalyst on a Diesel Particulate Filter Model for Design and Control Applications to a Ultra Low NOx Aftertreatment System"
+publisher = "Michigan Technological University"
+authors = ["Venkata Rajesh Chundru"]
+published = "2019"
+kind = "thesis"
+engines = ["cummins-b67"]
+topics = ["modeling", "aftertreatment", "emissions", "validation-data"]
+url = "https://digitalcommons.mtu.edu/cgi/viewcontent.cgi?article=1985&context=etdr"
+landing_url = "https://digitalcommons.mtu.edu/etdr/869/"
+doi = "10.37099/mtu.dc.etdr/869"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A DISSERTATION Submitted in partial fulfillment of the requirements for the degree of DOCTOR OF PHILOSOPHY In Mechanical Engineering-Engineering Mechanics"
+variants = ["2013 Cummins ISB test-cell engine with DOC + Johnson Matthey SCRF + SCR (per abstract); displacement/rating not checked"]
+notes = "PhD dissertation. 2D SCR-F model (temperature, PM and NH3 storage distribution, filtration efficiency, pressure drop, NO/NO2/NH3 outlet) plus 1D DOC and SCR models; Extended Kalman filter state estimator using pressure drop, thermocouple and NOx sensor. The landing-page abstract states calibration with Cummins 2013 ISB data. Only the front matter and nomenclature of the PDF were read; a later full-text search was blocked by bot protection."

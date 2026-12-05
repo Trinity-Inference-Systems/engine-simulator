@@ -1,0 +1,15 @@
+id = "turbochargersdirect-garrett-471049-5004s"
+title = "New Genuine OEM Garrett T300 Turbocharger For John Deere 4045T 471049-5004S 318614 318659 TUR-100096-GTN"
+publisher = "Turbochargers Direct"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://turbochargersdirect.com/new-genuine-oem-garrett-t300-turbocharger-for-john-deere-4045t-471049-5004s-318614-318659-tur-100096-gtn"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Genuine OEM Garrett T300-08 turbo, part number 471049-5004S"
+blob = "sha256:52bc81e341c49a525c4671805e23651023a6b8febbbc9c5b12e9629f98d4597d"
+blob_ext = "html"
+variants = ["Garrett 471049-5004S, interchange list including RE548726"]
+notes = "Aftermarket reseller page. Interchange list includes RE548726 (the 4045HF285 turbocharger in the Deere replacement part guide) and BorgWarner numbers 318614/418614. Reseller claim, not a Deere or Garrett statement."

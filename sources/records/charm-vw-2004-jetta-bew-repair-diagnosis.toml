@@ -1,0 +1,13 @@
+id = "charm-vw-2004-jetta-bew-repair-diagnosis"
+title = "2004 Volkswagen Jetta Sedan (9M2) L4-1.9L DSL Turbo (BEW) Service Manual: Repair and Diagnosis"
+publisher = "Volkswagen of America, Inc. (factory content as republished in a dealer-information database)"
+kind = "service-manual"
+engines = ["vw-tdi19"]
+topics = ["sensors", "wiring", "ecu", "dtc", "diagnostics", "datalink", "maintenance"]
+url = "https://lemon-manuals.la/Volkswagen/2004/Jetta%20Sedan%20%289M2%29%20L4-1.9L%20DSL%20Turbo%20%28BEW%29/Repair%20and%20Diagnosis/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Range A displays resistance values for the temperature range of 0...50 degree C, range B displays resistance values for the temperature range of 50...100 degree C."
+variants = ["BEW 1.9 TDI PD, EDC 16, US 2004-2006 A4 platform (Golf, Jetta, Jetta Wagon, New Beetle); the shared Generic Scan Tool procedures also give J248 socket numbers for 80-, 121- and 154-pin control modules"]
+notes = "Evidence is from Coolant Temperature Sensor (For Computer) > Testing and Inspection: OBD PID 05 check, J248 socket numbers per ECM connector type, G62 resistance chart (30 degC 1500-2000 ohm, 80 degC 275-375 ohm). Only this page was opened; the tree structure matches the ALH manual on the same site. Mirror of a commercial database; copyright Volkswagen Group of America."

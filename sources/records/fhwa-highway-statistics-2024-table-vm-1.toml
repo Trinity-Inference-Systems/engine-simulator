@@ -1,0 +1,17 @@
+id = "fhwa-highway-statistics-2024-table-vm-1"
+title = "Annual Vehicle Distance Traveled in Miles and Related Data - 2024, by Highway Category and Vehicle Type, Table VM-1"
+publisher = "Federal Highway Administration"
+published = "2026-02"
+kind = "dataset"
+engines = []
+topics = ["duty-cycle", "population"]
+url = "https://www.fhwa.dot.gov/policyinformation/statistics/2024/pdf/vm1.pdf"
+landing_url = "https://www.fhwa.dot.gov/policyinformation/statistics/2024/vm1.cfm"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "ANNUAL VEHICLE DISTANCE TRAVELED IN MILES AND RELATED DATA - 2024"
+pages = 1
+blob = "sha256:421293e87467942cc362f05cc7be2b7769daa1ac21b4897241813a17df49d1f6"
+blob_ext = "pdf"
+notes = "National statistics, one table. Average miles traveled per vehicle in 2024: single-unit trucks 10,880, combination trucks 55,276 (2023: 11,593 and 58,890); average fuel economy 8.1 and 7.1 miles per gallon. Fleet averages over all registered trucks of every age, not a duty of one engine; no operating hours."

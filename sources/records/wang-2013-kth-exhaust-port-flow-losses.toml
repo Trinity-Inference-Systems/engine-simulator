@@ -1,0 +1,19 @@
+id = "wang-2013-kth-exhaust-port-flow-losses"
+title = "Numerical Studies of Flow and Associated Losses in the Exhaust Port of a Diesel Engine"
+publisher = "KTH Royal Institute of Technology"
+published = "2013-11"
+authors = ["Yue Wang"]
+kind = "thesis"
+engines = []
+topics = ["air-system", "modeling"]
+url = "https://www.diva-portal.org/smash/get/diva2:668344/FULLTEXT01.pdf"
+landing_url = "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-134844"
+archive_url = "https://web.archive.org/web/20240516064852id_/https://www.diva-portal.org/smash/get/diva2:668344/FULLTEXT01.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "it was found that the discharge coefficient of case L6 is 0.714"
+pages = 95
+blob = "sha256:0d2f193b7518e048a8a26862a1a69d5a053aba4f392d1b9f3837f251fcb6321f"
+blob_ext = "pdf"
+notes = "Stored from the archived copy; the repository refuses automated access. Licentiate thesis: large eddy simulation of the exhaust port of a Scania heavy-duty diesel. Exhaust valve discharge coefficient at a fixed 5 mm lift: 0.58 to 0.69 over the exhaust stroke with piston motion, 0.617-0.623 with pulsating outlet pressure, 0.714 under flow-bench conditions, up to 20 % apart (file pages 73-74). Discharge coefficient as defined in the thesis (section 2.2.7), at one lift only."

@@ -1,0 +1,13 @@
+id = "man-es-service-experience-dual-fuel"
+title = "Service experience: MAN B&W two-stroke engines"
+publisher = "MAN Energy Solutions"
+kind = "report"
+engines = ["manbw-2stroke"]
+topics = ["reliability", "degradation", "fuel-system"]
+url = "https://www.man-es.com/docs/default-source/marine/tools/service-experience.pdf?sfvrsn=db3aefdc_18"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "MAN Energy Solutions has introduced MAN B&W dual-fuel engines (ME-GI/E and ME-LGIM/P) for liquefied natural gas (LNG), methanol (MeOH), ethane (LEG), and liquefied petroleum gas (LPG)."
+variants = ["ME-GI Mk. 1 and Mk. 2, ME-LGIM, ME-LGIP and ME-C fuel-oil engines (recent generation)"]
+notes = "Recent MAN service-experience paper focused on dual-fuel engines (gas injection valves, window valves, pilot oil, nozzle cracking under long injection periods). Publication year not printed in the opened text. Relevant to ME-C degradation modes; not specific to one bore."

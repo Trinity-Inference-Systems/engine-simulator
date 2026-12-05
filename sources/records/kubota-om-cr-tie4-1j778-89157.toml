@@ -1,0 +1,14 @@
+id = "kubota-om-cr-tie4-1j778-89157"
+title = "Operator's Manual Kubota Diesel Engine D1803-CR-TIE4, V2403-CR-TIE4, V2607-CR-TIE4, V3307-CR-TIE4, V3800-CR-TIE4"
+publisher = "Kubota Corporation"
+doc_number = "1J778-89157"
+kind = "operators-manual"
+engines = ["kubota-v-series"]
+topics = ["maintenance", "fluids", "lube", "cooling", "aftertreatment"]
+url = "https://thermalintelligence.com/wp-content/uploads/2021/09/Kubota-V2403-CR-TIE4-Operators-Manual-1J778-89157ENG.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Change engine oil and oil filter cartridge after the first 50 hours of operation."
+variants = ["V2403-CR-TIE4, V3307-CR-TIE4, V3800-CR-TIE4 / V3800-TIE4 (Tier 4 Final)", "sibling D1803-CR-TIE4, V2607-CR-TIE4"]
+notes = "Maintenance schedule (every 50/100/200/250/400/500/800/1000/1500/3000 h and every 2 years), oil change interval 400 h for D1803/V2403-CR-TIE4 and 500 h for V2607/V3307-CR-TIE4/V3800-TIE4, API CJ-4 oil, 50/50 ethylene glycol LLC. Hosted by an equipment maker."

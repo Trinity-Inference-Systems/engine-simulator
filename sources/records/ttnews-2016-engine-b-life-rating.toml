@@ -1,0 +1,14 @@
+id = "ttnews-2016-engine-b-life-rating"
+title = "Gauging an Engine’s Life Expectancy Starts with B-Life Rating"
+publisher = "Transport Topics"
+authors = ["Evan Lockridge"]
+published = "2016-06-17"
+kind = "web-page"
+engines = ["cummins-b67", "cummins-x15"]
+topics = ["reliability"]
+url = "https://www.ttnews.com/articles/gauging-engines-life-expectancy-starts-b-life-rating"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "B10 is the expected engine life in miles of operation, many times 1 million, before 10% of all of a specific model of engines in operation will require a major repair, overhaul or replacement, according to Navistar."
+notes = "Trade-press article. A Cummins spokesman refers to 'a B-10 life of 1 million' only in general terms and says Cummins is careful with B-life statements; no B10 or B50 figure is given for the B6.7, ISX15 or X15."

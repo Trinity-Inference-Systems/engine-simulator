@@ -1,0 +1,16 @@
+id = "cummins-osti-2007629-supertruck2-final-report"
+title = "Final Technical Report, DE-EE0007761: Advanced Systems Level Technology Development, Integration, and Demonstration for Efficient Class 8 Trucks (SuperTruck II)"
+publisher = "Cummins Inc."
+authors = ["Jonathan A. Dickson"]
+doc_number = "DE-EE0007761; OSTI 2007629"
+published = "2023-01-28"
+kind = "report"
+engines = ["cummins-x15"]
+topics = ["energy-balance", "performance", "duty-cycle"]
+url = "https://www.osti.gov/servlets/purl/2007629"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Cummins 450 hp ISX15 engine, Eaton automated mechanical 13 speed Ultrashift transmission"
+variants = ["Baseline vehicle: 2009 Peterbilt 386 with Cummins 450 hp ISX15 (from SuperTruck I)"]
+notes = "DOE final report. The 55% BTE engine work used a new compact-height platform engine, not the X15; only the baseline truck used an ISX15. Contains an energy-balance target breakdown and vehicle freight-efficiency results; little X15-specific engine data."

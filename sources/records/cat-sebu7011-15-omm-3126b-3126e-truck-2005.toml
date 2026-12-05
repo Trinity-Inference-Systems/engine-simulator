@@ -1,0 +1,16 @@
+id = "cat-sebu7011-15-omm-3126b-3126e-truck-2005"
+title = "Operation and Maintenance Manual 3126B and 3126E Truck Engines"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU7011-15"
+published = "2005-04"
+kind = "operators-manual"
+engines = ["cat-c7"]
+topics = ["maintenance", "fluids", "sensors", "geometry"]
+url = "https://www.skoolie.net/attachments/sebu7011-15-01-all-maintenance-manual-pdf.789909/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "PM Level 1 - Every 24 000 km (15 000 miles) or 5700 L"
+pages = 235
+variants = ["3126B and 3126E truck (HEUI), prefixes BKD, G3E, DPF, 1AJ, 8YL, CKM, CRP, 7AS, 8SZ, 9SZ"]
+notes = "Forum attachment of the complete OMM. Maintenance schedules for deep and shallow sumps (PM1 24 000 km / 5700 L / 400 h, PM2 161 000 km ...), overhaul consideration every 114 000 L (30 000 US gal) of fuel, sensor descriptions and locations, ECF-1 oil and EC-1/ELC coolant recommendations, refill capacities."

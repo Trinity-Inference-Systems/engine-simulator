@@ -1,0 +1,13 @@
+id = "anl-d3-2010-vw-golf-tdi-bluemotion"
+title = "D3 2010 VW Golf TDI Bluemotion"
+publisher = "Argonne National Laboratory"
+kind = "web-page"
+engines = []
+topics = ["performance", "validation-data", "duty-cycle"]
+url = "https://www.anl.gov/taps/d3-2010-vw-golf-tdi-bluemotion"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "2.0L 4 cylinder direct injection turbo diesel"
+variants = ["2010 VW Golf TDI Bluemotion, 2.0 L TDI (sibling of, not, the 1.9 TDI)"]
+notes = "Downloadable Dynamometer Database entry for start-stop evaluation; data files not listed in the rendered page. Other D3 diesel entries exist (2009 and 2013 Jetta TDI, 2014 Cruze Diesel) but were only seen in search listings."

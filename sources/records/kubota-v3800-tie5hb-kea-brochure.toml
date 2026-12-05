@@ -1,0 +1,13 @@
+id = "kubota-v3800-tie5hb-kea-brochure"
+title = "Kubota V3 Series Standard Engines V3800-TIE5HB-KEA-1"
+publisher = "Kubota Engine America"
+kind = "spec-sheet"
+engines = ["kubota-v-series"]
+topics = ["geometry", "performance", "aftertreatment", "maintenance"]
+url = "https://www.kubotaengine.com/wp-content/uploads/2026/02/Kubota_V3800HP-Standard-Engine.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The long maintenance DPF with 6,000-hour ash cleaning is a clear winner for cost of ownership."
+variants = ["V3800-TIE5HB-KEA-1 Tier 4/Stage V, common rail, external cooled EGR, DOC+DPF+SCR, 96.4 kW at 2400 rpm"]
+notes = "Rated values; DPF ash-cleaning interval 6000 h."

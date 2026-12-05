@@ -1,0 +1,17 @@
+id = "cattron-9m02-9252-dynagen-j1939-reference"
+title = "TOUGH Series J1939 Reference Manual"
+publisher = "Cattron Holdings, Inc."
+doc_number = "9M02-9252-A201-EN Rev. B"
+published = "2025-03"
+kind = "application-guide"
+engines = []
+topics = ["datalink", "dtc"]
+url = "https://www.cattron.com/wp-content/uploads/dynagen-tough-series-J1939-reference-manual-en.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "It will be set to 0 for Version 4 and set to 1 for Versions 1, 2, and 3."
+blob = "sha256:2039a2921355f8e167532649a0b3c30ba35d9f1dead95ae8c0a5f3f1d322d6af"
+blob_ext = "pdf"
+pages = 43
+notes = "Genset controller manual (DynaGen). Byte layouts of the three legacy DTC conversion methods versus version 4, DM1/DM2 handling, 60 ohm bus check, and a table of engine SPNs with range, gain, offset, PGN and byte position (SPN 92, 100, 110, 168, 190, 247, 513) plus PGN rates and priorities."

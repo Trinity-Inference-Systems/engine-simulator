@@ -1,0 +1,14 @@
+id = "python-docs-socket-module"
+title = "socket — Low-level networking interface"
+publisher = "Python Software Foundation"
+kind = "web-page"
+engines = []
+topics = ["datalink"]
+url = "https://docs.python.org/3/library/socket.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Changed in version 3.9: The CAN_J1939 protocol was added."
+blob = "sha256:5e60a2f727e6acea7e24f3d97c479cb9949ba56473a05c303184dd0971fc5625"
+blob_ext = "html"
+notes = "Standard-library sockets: AF_CAN address family with CAN_RAW, CAN_ISOTP and CAN_J1939 (address tuple interface, name, pgn, addr) on Linux."

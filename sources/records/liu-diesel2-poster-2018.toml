@@ -1,0 +1,15 @@
+id = "liu-diesel2-poster-2018"
+title = "LiU Diesel 2"
+publisher = "Linköping University, Department of Electrical Engineering"
+authors = ["Kristoffer Ekberg", "Viktor Leek", "Lars Eriksson"]
+published = "2018"
+kind = "report"
+engines = ["scania-dc13"]
+topics = ["modeling", "air-system"]
+url = "https://liu.se/dfsmedia/dd35e243dfb7406993c1815aaf88a675/25012-source/options/download/liu-diesel-2"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A mean value engine model of a 12.7 liters CI inline 6 cylinder heavy-duty engine is validated and released as open-source."
+variants = ["Scania 12.7 L inline-6, wastegate + throttle"]
+notes = "One-page poster summarising the SIMS 2018 / SNE 2018 model; states the engine is a Scania 12.7 L and data came from Scania."

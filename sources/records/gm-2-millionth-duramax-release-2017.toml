@@ -1,0 +1,14 @@
+id = "gm-2-millionth-duramax-release-2017"
+title = "2 millionth Duramax diesel engine rolls off the line"
+publisher = "General Motors (news release republished by Automotive World)"
+published = "2017-03-24"
+kind = "web-page"
+engines = ["gm-duramax66"]
+topics = ["population"]
+url = "https://www.automotiveworld.com/news/2-millionth-duramax-diesel-engine-rolls-line/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "General Motors, DMAX, Ltd. and I.U.E.-CWA Local 755 employees today celebrated the build of the 2 millionth Duramax 6.6L V-8 turbo-diesel engine."
+variants = ["all 6.6L variants LB7 through L5P built at DMAX Moraine, 2000-2017"]
+notes = "Also states first engine off the line July 17, 2000 and L5P rating 445 hp / 910 lb-ft. The GM newsroom original was not opened."

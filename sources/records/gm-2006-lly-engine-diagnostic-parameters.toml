@@ -1,0 +1,15 @@
+id = "gm-2006-lly-engine-diagnostic-parameters"
+title = "2006 6.6L (LLY) Engine Diagnostic Parameters"
+publisher = "General Motors"
+published = "2006"
+kind = "obd-summary"
+engines = ["gm-duramax66"]
+topics = ["diagnostics", "dtc", "sensors", "fuel-system", "air-system"]
+url = "https://gsi.ext.gm.com/gmspo/mode6/pdf/2006/2006file16.pdf"
+landing_url = "https://gsi.ext.gm.com/gmspo/mode6/2006eparms.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "2006 6.6L (LLY) when used in: Silverado, Sierra, Express, Savana, G30 Cutaway, P30 Chassis"
+variants = ["2006 MY 6.6L LLY"]
+notes = "Sensed parameter, DTC, acceptable operating range and rationality, enable conditions (e.g. rail pressure band 22.5 to 198 MPa for P0087/P0088). A separate file (2006file9) covers the LLY in the Hummer H1."

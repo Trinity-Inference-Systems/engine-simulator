@@ -1,0 +1,17 @@
+id = "perini-2012-sae-2012-01-1974-cat-3401-scote"
+title = "Validation of a sparse analytical Jacobian chemistry solver for heavy-duty diesel engine simulations with comprehensive reaction mechanisms"
+publisher = "SAE International"
+authors = ["Federico Perini", "G. Cantore", "E. Galligani", "R. D. Reitz"]
+doc_number = "2012-01-1974"
+published = "2012"
+kind = "paper"
+engines = ["cat-c15"]
+topics = ["combustion", "modeling", "validation-data"]
+url = "https://www.federicoperini.info/wp-content/uploads/2012-01-1974_Academia.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The current work presents a full validation of the new chemistry solver when coupled to the KIVA-4 code, through modeling of a single cylinder Caterpillar 3401 heavy-duty engine, running in two-stage combustion mode."
+pages = 17
+variants = ["Caterpillar SCOTE 3401E single-cylinder research engine (one cylinder of the 3406 family, 137.2 mm bore)"]
+notes = "Author-hosted copy of an SAE paper. KIVA-4 CFD model of the 3401 SCOTE with measured cylinder pressure comparisons from UW-Madison; geometry and operating conditions tabulated. Applies to the 3406 combustion system, not to a production multi-cylinder engine."

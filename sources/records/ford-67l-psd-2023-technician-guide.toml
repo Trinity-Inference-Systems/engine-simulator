@@ -1,0 +1,14 @@
+id = "ford-67l-psd-2023-technician-guide"
+title = "2023 6.7L Power Stroke V8 Turbo Diesel Engine"
+publisher = "Ford Motor Company"
+published = "2023"
+kind = "training-material"
+engines = ["ford-psd67"]
+topics = ["geometry", "performance", "sensors", "air-system", "turbocharger", "fuel-system", "lube", "cooling", "aftertreatment", "fluids", "maintenance"]
+url = "https://www.fordservicecontent.com/Ford_Content/Catalog/service_tip_files/Replaced_67CTB03_MCS6720.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "It features a 2500 BAR (36,000 psi) fuel injection system utilizing injectors that can deliver fuel up to eight times per stroke for optimal combustion."
+variants = ["2023 6.7L 475 hp / 1,050 lb-ft (standard)", "2023 6.7L High Output 500 hp / 1,200 lb-ft", "F-650/F-750 deep oil pan"]
+notes = "Specification table (bore 99 mm, stroke 108 mm, CR 15.2:1, capacities), oil specification WSS-M2C171-F1 / API CK-4 and viscosity chart, oil change intervals incl. severe duty list, VGT operation, fuel system pressures, sensor descriptions with transfer plots (images), SENT-protocol EGT/DPF sensors, derate levels with example DTC thresholds. No clearances or torque specs."

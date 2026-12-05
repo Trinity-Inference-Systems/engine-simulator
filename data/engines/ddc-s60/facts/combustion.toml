@@ -1,0 +1,13 @@
+[[fact]]
+key = "combustion.premixed_fraction"
+variant = "ddc-s60-12.7-1992-360hp"
+value = [6, 15]
+unit = "percent"
+source = "nuszkowski-2008-wvu-fuel-additives-diesel-emissions"
+page = 113
+locator = "p. 100, section 4 (NOx formation at high load)"
+quote = "The low premix fraction (6-15%) at 75-100% load increased the significance of the NOx formed during the diffusion portion of the heat release more than during the premix portion."
+confidence = "B"
+verification = "quote"
+condition = "premixed share of the heat released, from measured cylinder pressure, steady-state modes at 75 to 100 % load, 1992 12.7 L engine, low-cetane and certification fuels with and without cetane improver"
+notes = "A range over modes and fuels as stated in the text; the per-mode values are only in figures. The premixed fraction rises at lower load."

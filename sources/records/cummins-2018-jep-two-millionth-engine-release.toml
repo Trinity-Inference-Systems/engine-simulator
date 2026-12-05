@@ -1,0 +1,13 @@
+id = "cummins-2018-jep-two-millionth-engine-release"
+title = "Cummins Inc. Celebrates Production of Two Millionth Engine at Jamestown Engine Plant"
+publisher = "Cummins Inc."
+published = "2018-07-26"
+kind = "web-page"
+engines = ["cummins-x15"]
+topics = ["population"]
+url = "https://www.cummins.com/news/releases/2018/07/26/cummins-inc-celebrates-production-two-millionth-engine-jamestown-engine"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Since building their first engine in 1981, production in recent years typically exceeds 100,000 engines annually."
+notes = "Plant-level figures only (two million engines since 1981 across all models; X15, ISX12, X12, ISM11, ISX12N and historically ISX15 built there). No ISX15/X15-specific count."

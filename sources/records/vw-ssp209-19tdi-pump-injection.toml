@@ -1,0 +1,17 @@
+id = "vw-ssp209-19tdi-pump-injection"
+title = "Self-Study Programme 209: 1.9-ltr. TDI Engine with Pump Injection System, Design and Function"
+publisher = "Volkswagen AG"
+doc_number = "SSP 209"
+kind = "training-material"
+engines = ["vw-tdi19"]
+topics = ["fuel-system", "sensors", "ecu", "wiring", "diagnostics", "performance", "geometry"]
+url = "https://www.vag-technique.fr/ext_files/ssp/vw/SSP_209_1.9-ltr._TDI_Engine_with_Pump_Injection_System_Design_and_Function.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "It was developed on the basis of the 1.9-ltr./ 81kW TDI engine with no intermediate shaft."
+blob = "sha256:22d60ba32905d8b2b0a3ccfa1d3d33df19a5d44809c40bb30d380615be8627df"
+blob_ext = "pdf"
+pages = 60
+variants = ["AJM 1.9 TDI PD, 85 kW at 4000 rpm, 285 Nm at 1900 rpm, Bosch EDC 15 P, EGR and oxidation catalyst, D3 emission level"]
+notes = "European VW training booklet (English). Specifications table and full-load torque/power curve for AJM, pump-injector design and injection cycle, fuel supply, engine management system overview, sensor and actuator descriptions with failure substitutes, functional diagram, self-diagnosis, trapezoidal piston/conrod. No sensor transfer tables or ECM pin list. Hosted by a French enthusiast site."

@@ -1,0 +1,19 @@
+id = "leufven-eriksson-2011-ifac-surge-choke-compressor"
+title = "Surge and Choke Capable Compressor Model"
+publisher = "IFAC (Proceedings of the 18th IFAC World Congress)"
+authors = ["Oskar Leufvén", "Lars Eriksson"]
+published = "2011"
+kind = "paper"
+engines = []
+topics = ["modeling", "turbocharger", "air-system"]
+url = "https://www.diva-portal.org/smash/get/diva2:438916/FULLTEXT02.pdf"
+landing_url = "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-70390"
+doi = "10.3182/20110828-6-IT-1002.00694"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "It is capable of representing mass flow and pressure characteristic for three different regions: surge, normal operation as well as for when the compressor acts as a restriction"
+blob = "sha256:e52ef5e5c648f572fea36a5d8c0202b361f4d65af1a37459476d8575a5dc0f33"
+blob_ext = "pdf"
+pages = 7
+notes = "Linköping University post-print; page 1 is the DiVA cover, the paper is pages 2-7. Corrected flow and speed (eq. 1-2), Moore-Greitzer compressor mass-flow state (eq. 3), outlet temperature and torque (eq. 4), shaft torque balance with friction (eq. 5), Ellipse model with surge-line cubic and zero-flow pressure ratio from the surge property Gamma_PIcs (eq. 6-10). The equation layout extracts poorly; read eq. 6 from the rendered page."

@@ -1,0 +1,799 @@
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-hf285-t3"
+value = 14.3
+unit = "kW"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Charge Air Cooling System"
+quote = "Air/Air Exch’r. Heat Rej.–Btu/min(kW) ............... 814 (14.3)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-hf285-t3"
+value = 46.4
+unit = "kW"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Engine Heat Rejection--BTU/min (kW) ............. 2642 (46.4)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Heat to engine coolant; charge-air heat is listed separately (cooling.cac_heat_rejection)."
+
+[[fact]]
+key = "cooling.coolant_flow"
+variant = "deere-4045-hf285-t3"
+value = 207
+unit = "L_per_min"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Coolant Flow--gal/min (L/min)................................ 55 (207)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "cooling.thermostat.start_open"
+variant = "deere-4045-hf285-t3"
+value = 82
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Thermostat Start to Open--°F (°C)......................... 180 (82)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "deere-4045-hf285-t3"
+value = 95
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Thermostat Fully Open--°F (°C)............................. 203 (95)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "deere-4045-hf285-t3"
+value = 8.5
+unit = "L"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Engine Coolant Capacity--qt (L) ............................ 9.0 (8.5)"
+confidence = "A"
+verification = "quote"
+condition = "engine only"
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "deere-4045-hf285-t3"
+value = 100
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Minimum Pressure Cap--psi (kPa)...................... 14.5 (100)"
+confidence = "A"
+verification = "quote"
+condition = "minimum rating"
+
+[[fact]]
+key = "cooling.coolant_temp.max"
+variant = "deere-4045-hf285-t3"
+value = 110
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Maximum Top Tank Temp--°F (°C) ...................... 230 (110)"
+confidence = "A"
+verification = "quote"
+condition = "top tank"
+
+[[fact]]
+key = "cooling.fill_rate.min"
+variant = "deere-4045-hf285-t3"
+value = 11
+unit = "L_per_min"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Minimum Coolant Fill Rate--gal/min (L/min) .............. 3 (11)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.air_to_boil.min"
+variant = "deere-4045-hf285-t3"
+value = 47
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Minimum Air-to-Boil Temperature--°F (°C)............. 117 (47)"
+confidence = "A"
+verification = "quote"
+condition = "installation cooling capability"
+
+[[fact]]
+key = "cooling.pump_inlet_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 30
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Minimum Pump Inlet Pressure--psi (kPa) ............... 4.4 (30)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Reference not printed; coolant system pressures are relative to atmosphere."
+
+[[fact]]
+key = "cooling.radiator_restriction.max"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Cooling System"
+quote = "Max. Radiator System Restriction--in. H2O (kPa).... 80 (20)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "deere-4045-hf285-t3"
+value = 100
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 569
+locator = "p. 06-210-1, Engine Diagnostic Specifications"
+quote = "Radiator Cap (Tier 3/Stage IIIA) Holding Pressure (10 Second Minimum100 kPa (1.0 bar) (15 psi) Minimum"
+confidence = "A"
+verification = "quote"
+condition = "minimum rating"
+notes = "Tier 3/Stage IIIA engines; 10 s minimum hold. Agrees with the performance curve."
+
+[[fact]]
+key = "cooling.thermostat.start_open.min"
+variant = "deere-4045-hf285-t3"
+value = 80
+unit = "degC"
+source = "deere-ctm104-base-engine-2014"
+page = 466
+locator = "p. 04-150-28, Thermostat Test Specifications"
+quote = "82°C (180°F) 80—84°C (175—182°F) 94°C (202°F)"
+confidence = "A"
+verification = "quote"
+condition = "thermostat test, 82 degC rated thermostat, initial opening range"
+notes = "The 82 degC rating matches the 4045HF285 performance curve (start to open 82 degC)."
+
+[[fact]]
+key = "cooling.thermostat.start_open.max"
+variant = "deere-4045-hf285-t3"
+value = 84
+unit = "degC"
+source = "deere-ctm104-base-engine-2014"
+page = 466
+locator = "p. 04-150-28, Thermostat Test Specifications"
+quote = "82°C (180°F) 80—84°C (175—182°F) 94°C (202°F)"
+confidence = "A"
+verification = "quote"
+condition = "thermostat test, 82 degC rated thermostat, initial opening range"
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "deere-4045-hf285-t3"
+value = 94
+unit = "degC"
+source = "deere-ctm104-base-engine-2014"
+page = 466
+locator = "p. 04-150-28, Thermostat Test Specifications"
+quote = "82°C (180°F) 80—84°C (175—182°F) 94°C (202°F)"
+confidence = "A"
+verification = "quote"
+condition = "thermostat test, 82 degC rated thermostat, nominal full open"
+notes = "The performance curve gives 95 degC fully open (different condition: installation criterion)."
+
+[[fact]]
+key = "cooling.coolant_specification"
+variant = "deere-4045-hf285-t3"
+value = "Pre-mix coolant meeting ASTM D6210 requirements"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "• Pre-mix coolant meeting ASTM D6210 requirements"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.coolant_concentration.min"
+variant = "deere-4045-hf285-t3"
+value = 40
+unit = "percent"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "water, do not use less than 40% or greater than 60% concentration of coolant."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.coolant_concentration.max"
+variant = "deere-4045-hf285-t3"
+value = 60
+unit = "percent"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 41
+locator = "p. 10-12, Diesel Engine Coolant, Coolant Drain Intervals"
+quote = "water, do not use less than 40% or greater than 60% concentration of coolant."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "deere-4045-hf285-t3"
+value = 8.5
+unit = "L"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 112
+locator = "p. 40-3, Flush and Service Cooling System"
+quote = "8.5 L (9 qt) 6.8 L Engine—Coolant"
+confidence = "A"
+verification = "quote"
+condition = "engine only"
+notes = "Specification \"4.5 L Engine— Coolant Capacity ... 8.5 L (9 qt)\"; the quote starts at the value because the dot leader before it breaks number matching. Matches the performance curve value."
+
+[[fact]]
+key = "cooling.coolant_temp"
+variant = "deere-4045-hf285-t3"
+value = [82, 95]
+unit = "degC"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 112
+locator = "p. 40-3, Flush and Service Cooling System"
+quote = "The normal engine coolant temperature range is 82°—95°C (180° — 204°F)."
+confidence = "A"
+verification = "quote"
+condition = "normal operating range"
+notes = "Range printed as 82-95 degC."
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-tf285-t3"
+value = 54
+unit = "kW"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, Cooling System"
+quote = "Engine Heat Rejection 54 kW 3074 BTU/min"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "cooling.coolant_flow"
+variant = "deere-4045-tf285-t3"
+value = 222
+unit = "L_per_min"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, Cooling System"
+quote = "Coolant Flow 222 L/min"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 66
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 66 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 13
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_A, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 13 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 68
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 68 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 16
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_B, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 16 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 63
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 63 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 12
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 12 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 62
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 62 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 15
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_D, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 15 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 62
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 62 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 15
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_E, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 15 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 64
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 64 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 9
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_F, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 9 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 64
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 64 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 10
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_G, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 10 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 57
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 57 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 12
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_H, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 12 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 56
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 56 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 12
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_I, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 12 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 50
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 50 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 7
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_J, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 7 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 51
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 51 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 8
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_K, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 8 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 73
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Cooling System"
+quote = "Engine Heat Rejection 73 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "deere-4045-it4-below-130kw"
+value = 16
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_L, Sheet 3, Charge Air Cooling System"
+quote = "Air-to-Air Heat Rejection 16 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "cooling.coolant_flow"
+variant = "deere-4045-it4-below-130kw"
+value = 302
+unit = "L_per_min"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Cooling System"
+quote = "Coolant Flow @10 kPa External Restriction 302 L/min"
+confidence = "A"
+verification = "quote"
+notes = "At 10 kPa external restriction."
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "deere-4045-it4-below-130kw"
+value = 8.5
+unit = "L"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Cooling System"
+quote = "Engine Coolant Capacity 8.5 Liter"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.thermostat.start_open"
+variant = "deere-4045-it4-below-130kw"
+value = 85
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Cooling System"
+quote = "Thermostat Start to Open 85 °C"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "deere-4045-it4-below-130kw"
+value = 97
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Cooling System"
+quote = "Thermostat Fully Open 97 °C"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.coolant_temp.max"
+variant = "deere-4045-it4-below-130kw"
+value = 113
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Cooling System"
+quote = "Max. Top Tank Temperature 113 °C"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.radiated_heat_per_power"
+variant = "deere-4045-hf285-t3"
+value = 0.32
+unit = "ratio"
+source = "deere-ag09-cooling-system-2015"
+page = 2
+locator = "p. AG-09 - 2, Radiated Heat, rules of thumb"
+quote = "Bare exhaust, turbocharged 0.32 kW/kW (13.5 BTUs/min/hp)"
+confidence = "C"
+verification = "quote"
+condition = "rule of thumb for any turbocharged engine with a bare exhaust; kW of heat radiated from the engine surfaces per kW of engine power"
+notes = "Not a measurement of the 4045HF285. The same table gives 0.15 kW/kW for a water cooled or wrapped exhaust and 0.20 for a bare exhaust without turbocharger."
+
+[[fact]]
+key = "cooling.package.air_to_boil.max"
+variant = "deere-4045-hf285-t3"
+value = 53.19
+unit = "degC"
+source = "deere-t3-cooling-system-performance-spreadsheet-2008"
+page = 1
+locator = "worksheet 4045HF285, rows 55-67: Industrial, cooling package 97AG_RE533619, fan kit 97EE_RE532346 22 in suction, 115 hp at 2200 rpm, row ATB / LAT"
+quote = "4045HF285|63||||ATB / LAT|°C|53.19|51.1133333333333|47.9166666666667|51.3866666666667|50.4633333333333|46.0333333333333"
+confidence = "A"
+verification = "quote"
+condition = "86 kW (115 hp) at 2200 rpm, Deere cooling package 97AG with 22 in suction fan, fan ratio 0.83:1, lowest enclosure restriction"
+notes = "Air-to-boil / limiting ambient temperature of Deere own cooling package for this rating. Columns: fan ratio 0.83:1 at three enclosure restrictions (53.19, 51.11, 47.92 degC), then 0.91:1 (51.39, 50.46, 46.03 degC); no entry at 1.0:1. The minimum limiting ambient temperature required by the performance curve is 47 degC."
+
+[[fact]]
+key = "cooling.package.air_to_boil.min"
+variant = "deere-4045-hf285-t3"
+value = 46.0333333333333
+unit = "degC"
+source = "deere-t3-cooling-system-performance-spreadsheet-2008"
+page = 1
+locator = "worksheet 4045HF285, rows 55-67, row ATB / LAT"
+quote = "4045HF285|63||||ATB / LAT|°C|53.19|51.1133333333333|47.9166666666667|51.3866666666667|50.4633333333333|46.0333333333333"
+confidence = "A"
+verification = "quote"
+condition = "86 kW (115 hp) at 2200 rpm, Deere cooling package 97AG with 22 in suction fan, fan ratio 0.91:1, highest enclosure restriction"
+
+[[fact]]
+key = "cooling.package.cac_outlet_temp"
+variant = "deere-4045-hf285-t3"
+value = [46.4933333333333, 48.0733333333333, 48.9033333333333, 49.31, 49.95, 51.5166666666667]
+unit = "degC"
+source = "deere-t3-cooling-system-performance-spreadsheet-2008"
+page = 1
+locator = "worksheet 4045HF285, rows 55-67, row CAC Out"
+quote = "4045HF285|64||115|Hp|CAC Out|°C|46.4933333333333|48.0733333333333|48.9033333333333|49.31|49.95|51.5166666666667"
+confidence = "A"
+verification = "quote"
+condition = "86 kW (115 hp) at 2200 rpm, Deere cooling package 97AG with 22 in suction fan; fan ratio 0.83:1 then 0.91:1, each at three enclosure restrictions"
+notes = "Charge air cooler outlet temperature with Deere own package; the reference ambient is not printed on the sheet (the performance curve limits are 48 to 60 degC at 25 degC ambient)."
+
+[[fact]]
+key = "cooling.fan.power"
+variant = "deere-4045-hf285-t3"
+value = 1.5
+unit = "kW"
+source = "deere-acc04-engine-fan-performance-2017"
+page = 4
+locator = "p. 04 - 3, 22 in Suction Fan, 22 Inch Fan Curve (RE532346), table of fan speed and power, engine speed 2200 rpm, fan ratio 0.83"
+quote = "kW 1.0 1.5 2.0 2.5 3.2"
+confidence = "A"
+verification = "quote"
+condition = "Deere 22 in suction fan RE532346 (fan kit 97EE) at engine speed 2200 rpm, fan drive ratio 0.83 (fan 1826 rpm)"
+notes = "Row of the 2200 rpm block; columns are fan ratios 0.73, 0.83, 0.92, 1.00, 1.09 (fan 1606, 1826, 2024, 2200, 2400 rpm). This is the fan Deere pairs with the 4045HF285 industrial ratings in its own cooling package (97AG with 97EE), where the performance sheet lists ratios 0.83 and 0.91. Fan curves are tunnel data; installed air flow is lower, power at a given speed about the same."
+
+[[fact]]
+key = "cooling.fan.power"
+variant = "deere-4045-hf285-t3"
+value = 2.5
+unit = "kW"
+source = "deere-acc04-engine-fan-performance-2017"
+page = 4
+locator = "p. 04 - 3, 22 in Suction Fan, 22 Inch Fan Curve (RE532346), table of fan speed and power, engine speed 2200 rpm, fan ratio 1.00"
+quote = "kW 1.0 1.5 2.0 2.5 3.2"
+confidence = "A"
+verification = "quote"
+condition = "Deere 22 in suction fan RE532346 (fan kit 97EE) at engine speed 2200 rpm, fan drive ratio 1.00 (fan 2200 rpm)"
+
+[[fact]]
+key = "cooling.fan.power"
+variant = "deere-4045-hf285-t3"
+value = 2.0
+unit = "kW"
+source = "deere-acc04-engine-fan-performance-2017"
+page = 4
+locator = "p. 04 - 3, 22 in Suction Fan, 22 Inch Fan Curve (RE532346), table of fan speed and power, engine speed 2200 rpm, fan ratio 0.92"
+quote = "kW 1.0 1.5 2.0 2.5 3.2"
+confidence = "A"
+verification = "quote"
+condition = "Deere 22 in suction fan RE532346 (fan kit 97EE) at engine speed 2200 rpm, fan drive ratio 0.92 (fan 2024 rpm)"
+notes = "Third column of the same row as the 0.83 and 1.00 facts. The value the parameter build takes for the 86 kW rating; the two neighbours are the ends of its range."
+
+[[fact]]
+key = "cooling.fan.airflow"
+variant = "deere-4045-hf285-t3"
+value = 180
+unit = "m3_per_min"
+source = "deere-acc04-engine-fan-performance-2017"
+page = 4
+locator = "p. 04 - 4, 22 in Suction Fan (Metric), 22 Inch Fan Curve (RE532346), 2024 rpm curve at 20 mm H2O static pressure"
+quote = "22 Inch Fan Curve (RE532346), 2024 rpm fan curve: ~180 m3/min at 20 mm H2O static pressure"
+confidence = "A"
+verification = "visual"
+condition = "Deere 22 in suction fan RE532346 (fan kit 97EE) at engine speed 2200 rpm, fan drive ratio 0.92 (fan 2024 rpm), 20 mm H2O static pressure"
+notes = "Read visually from the rendered metric chart (170 m3/min at 25 mm H2O, 181 m3/min at 20 mm H2O, 192 m3/min at 15 mm H2O); Deere cooling package 97AG for the 4045HF285 runs at 14-22 mm H2O fan static pressure (deere-t3-cooling-system-performance-spreadsheet-2008)."
+
+[[fact]]
+key = "cooling.coolant_flow.restriction_basis"
+variant = "deere-4045-hf285-t3"
+value = "15-20"
+unit = "text"
+source = "deere-engine-performance-curves-intro-2015"
+page = 12
+locator = "p. Intro - 12, Cooling System, field 3 Coolant Flow"
+quote = "flow is provided, it is at a 15-20 kpa restriction."
+confidence = "A"
+verification = "quote"
+notes = "kPa of external restriction: when a performance curve gives only one coolant flow, it is the flow at 15 to 20 kPa external restriction. Field 1 of the same page: engine heat rejection is calculated from the temperature difference between coolant leaving the engine and returning at the water pump inlet and the external coolant flow."

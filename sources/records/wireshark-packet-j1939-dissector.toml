@@ -1,0 +1,14 @@
+id = "wireshark-packet-j1939-dissector"
+title = "packet-j1939.c: Routines for dissection of SAE J1939"
+publisher = "The Wireshark developers"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c"
+landing_url = "https://gitlab.com/wireshark/wireshark"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Routines for dissection of SAE J1939"
+license = "GPL-2.0-or-later"
+notes = "Wireshark dissector on SocketCAN captures: splits the 29-bit identifier into priority, PGN, PDU format and specific, source and destination address, names source addresses and some PGNs (TP 60160/60416). Does not decode SPN content. Read from the read-only GitHub mirror (master branch) of the GitLab repository. File not stored."

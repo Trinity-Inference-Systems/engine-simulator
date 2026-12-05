@@ -1,0 +1,615 @@
+[[fact]]
+key = "ecu.controller"
+variant = "ddc-s60-12.7-ddec4"
+value = "DDEC IV"
+unit = "text"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 40
+locator = "p. 0002 00-10, Equipment Data, Engine"
+quote = "Model DDEC IV DDEC IV DDEC IV DDEC IV DDEC IV"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+
+[[fact]]
+key = "ecu.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23519307"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 48
+locator = "7SA742 p. 3-6, Table 3-3 ECM Part Numbers for DDEC III and DDEC IV"
+quote = "23519307 DDEC IV - Standard On-highway ECM 12 V 6"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV standard on-highway ECM, 6 cylinders"
+notes = "Whether every 1999-2002 Series 60 used this ECM number is not stated; the M915A3 parts list should be checked."
+
+[[fact]]
+key = "ecu.supply_voltage.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 11
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 85
+locator = "7SA742 p. 3-43, Table 3-13 Operating Voltage"
+quote = "23519307 11-14 Volts DC 14 Volts On-highway ECM"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV standard on-highway ECM 23519307, normal operating voltage"
+
+[[fact]]
+key = "ecu.supply_voltage.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 14
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 85
+locator = "7SA742 p. 3-43, Table 3-13 Operating Voltage"
+quote = "23519307 11-14 Volts DC 14 Volts On-highway ECM"
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV standard on-highway ECM 23519307, normal operating voltage and voltage limit"
+notes = "Text says operating between 8 and 11 V may degrade engine operation; transient operation there during cranking is normal for 12 V systems."
+
+[[fact]]
+key = "ecu.supply_voltage.degraded_min"
+variant = "ddc-s60-12.7-ddec4"
+value = 8
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 85
+locator = "7SA742 p. 3-43, section 3.8"
+quote = "Operating the ECM between 8 and 11 volts may result in degraded engine operation."
+confidence = "A"
+verification = "quote"
+condition = "DDEC IV standard on-highway ECM (2002 manual)"
+
+[[fact]]
+key = "ecu.battery_drain"
+variant = "ddc-s60-12.7-ddec4"
+value = 20
+unit = "mA"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 86
+locator = "7SA742 p. 3-44, Table 3-14 Average Battery Drain Current"
+quote = "Single ECM Ignition Off 20 mA 25 mA"
+confidence = "A"
+verification = "quote"
+condition = "single ECM, ignition off, 12 V system"
+
+[[fact]]
+key = "ecu.battery_drain"
+variant = "ddc-s60-12.7-ddec4"
+value = 500
+unit = "mA"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 86
+locator = "7SA742 p. 3-44, Table 3-14 Average Battery Drain Current"
+quote = "Single ECM Ignition On & Engine Stopped 500 mA 400 mA"
+confidence = "A"
+verification = "quote"
+condition = "single ECM, ignition on, engine stopped, 12 V system"
+
+[[fact]]
+key = "ecu.injector_enable_speed.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 120
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 88
+locator = "7SA742 p. 3-46, section 3.8.2"
+quote = "The ECM will not activate injectors at speeds below 120 RPM."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.ambient_temp.min"
+variant = "ddc-s60-12.7-ddec4"
+value = -40
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 49
+locator = "7SA742 p. 3-7, section 3.2.3 Environmental Conditions"
+quote = "The ambient operating temperature is – 40 F (-40 C) minimum and 221 F (105 C) maximum."
+confidence = "A"
+verification = "quote"
+condition = "ECM ambient operating temperature"
+
+[[fact]]
+key = "ecu.ambient_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 105
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 49
+locator = "7SA742 p. 3-7, section 3.2.3 Environmental Conditions"
+quote = "The ambient operating temperature is – 40 F (-40 C) minimum and 221 F (105 C) maximum."
+confidence = "A"
+verification = "quote"
+condition = "ECM ambient operating temperature"
+
+[[fact]]
+key = "ecu.protection.monitored"
+variant = "ddc-s60-12.7-ddec4"
+value = ["Low coolant level", "High coolant temperature", "Low oil pressure", "High oil temperature"]
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 309
+locator = "7SA742 p. 5-45, section 5.10 Engine Protection"
+quote = "The standard parameters which are monitored for engine protection are: Low coolant level High coolant temperature Low oil pressure High oil temperature"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.protection.rampdown_time"
+variant = "ddc-s60-12.7-ddec4"
+value = 30
+unit = "s"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 309
+locator = "7SA742 p. 5-45, section 5.10.1"
+quote = "Once a critical fault is reached, the CEL and SEL are illuminated and a 30 second timer starts a countdown to the desired level of protection."
+confidence = "A"
+verification = "quote"
+condition = "after SEL; protection level Warning Only, Rampdown or Shutdown selected by customer"
+notes = "Rampdown reduces torque and/or speed over 30 s to a factory-set percentage; Shutdown stops the engine 30 s after the SEL. Thresholds are in the engine calibration and not published here."
+
+[[fact]]
+key = "ecu.protection.levels"
+variant = "ddc-s60-12.7-ddec4"
+value = ["Warning Only", "Rampdown", "Shutdown"]
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 309
+locator = "7SA742 p. 5-45, section 5.10.1"
+quote = "Engine protection consists of different protection levels: Warning Only Rampdown Shutdown"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.derate.overtemperature"
+variant = "ddc-s60-12.7-ddec4"
+value = "Release 26.0"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 314
+locator = "7SA742 p. 5-50, section 5.10.2 Engine Overtemperature Protection, Figures 5-19/5-20"
+quote = "Some 1999 Model Year Series 60 engines and later (DDEC Release 26.0 or later) have additional logic to start the overtemperature torque reduction logic earlier without alerting the driver."
+confidence = "A"
+verification = "quote"
+condition = "1999 MY and later Series 60 with DDEC release 26.0 or later"
+notes = "Engine torque and/or speed is reduced as a function of temperature; a code is logged when the first EOP calibrated temperature is reached, the CEL at a second higher limit and the SEL at a still higher temperature. Temperatures are calibration values not published."
+
+[[fact]]
+key = "ecu.governor"
+variant = "ddc-s60-12.7-ddec4"
+value = "Limiting Speed Governor (LSG)"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 479
+locator = "7SA742 p. 5-215, section 5.33.1"
+quote = "The Limiting Speed Governor (LSG) for torque control, typical governor for on-highway"
+confidence = "A"
+verification = "quote"
+condition = "on-highway; throttle sets percent load"
+
+[[fact]]
+key = "ecu.governor.droop.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 300
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 479
+locator = "7SA742 p. 5-215, section 5.33.1"
+quote = "The droop/overrun can be adjusted in the range from 0 to 300 RPM, depending on engine rating."
+confidence = "A"
+verification = "quote"
+condition = "LSG governor droop/overrun beyond rated speed"
+
+[[fact]]
+key = "ecu.hot_idle.oil_temp.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 140
+unit = "degF"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 479
+locator = "7SA742 p. 5-215, section 5.33.1"
+quote = "Hot idle is the engine idle RPM when the oil temperature is greater than 140 F"
+confidence = "A"
+verification = "quote"
+condition = "oil temperature above which the hot idle speed applies"
+notes = "The hot idle speed itself is selected at engine order and not published here; idle adjustable from 25 rpm below to 100 rpm above hot idle."
+
+[[fact]]
+key = "ecu.idle_shutdown.range.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 100
+unit = "min"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 356
+locator = "7SA742 p. 5-92, section 5.18.1"
+quote = "The time can range from 1 to 100 minutes in one minute intervals."
+confidence = "A"
+verification = "quote"
+condition = "idle shutdown timer, programmable"
+
+[[fact]]
+key = "ecu.idle_shutdown.engine_temp.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 40
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 355
+locator = "7SA742 p. 5-91, section 5.18.1"
+quote = "Engine temperature above 104 F (40 C)"
+confidence = "A"
+verification = "quote"
+condition = "idle shutdown timer enable condition"
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "1", "text"]
+value = [["p051 0", 65, "Throttle valve position above normal range"], ["p051 1", 65, "Throttle valve position below normal range"], ["p051 3", 17, "Throttle valve input voltage high"], ["p051 4", 18, "Throttle valve input voltage low"], ["p051 7", 65, "Throttle valve not responding"], ["p052 0", 44, "Intercooler temperature high"], ["p052 3", 14, "Intercooler sensor input voltage high"], ["p052 4", 15, "Intercooler sensor input voltage low"], ["p070 4", 74, "Optimized idle safety loop short to ground"], ["p072 3", 17, "Bypass position sensor input voltage high"], ["p072 4", 18, "Bypass position sensor input voltage low"], ["p073 0", 83, "External pump pressure high"], ["p073 3", 86, "Pump pressure sensor input voltage high"], ["p073 4", 87, "Pump pressure sensor input voltage low"], ["p084 0", 72, "Vehicle overspeed (fueled)"], ["p084 11", 72, "Vehicle overspeed (absolute)"], ["p084 12", 54, "Vehicle speed sensor failure"], ["p091 3", 21, "Throttle position sensor input voltage high"], ["p091 4", 22, "Throttle position sensor input voltage low"], ["p092 0", 58, "Torque overload"], ["p094 0", 47, "Fuel pressure high"], ["p094 1", 48, "Fuel pressure low"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 122
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-8, Table 5-2 SAE Faults and Flash Codes"
+quote = "p051 0 65 Throttle valve position above normal range"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes p051 0-p094 1 (file page 122)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "text", "text"]
+value = [["p094 3", "37", "Fuel pressure sensor input voltage high"], ["p094 4", "38", "Fuel pressure sensor input voltage low"], ["p098 0", "83", "Oil level high"], ["p098 1", "84", "Oil level low"], ["p098 3", "81", "Oil level sensor input voltage high"], ["p098 4", "82", "Oil level sensor input voltage low"], ["p100 1", "45", "Oil pressure low"], ["p100 3", "35", "Oil pressure sensor input voltage high"], ["p100 4", "36", "Oil pressure sensor input voltage low"], ["p101 0", "83", "Crankcase pressure high"], ["p101 1", "84", "Crankcase pressure low"], ["p101 3", "81", "Crankcase pressure sensor input voltage high"], ["p101 4", "82", "Crankcase pressure sensor input voltage low"], ["p102 0", "47", "Turbo boost pressure high"], ["p102 3", "33", "Turbo boost pressure sensor input voltage high"], ["p102 4", "34", "Turbo boost pressure sensor input voltage low"], ["p103 8", "64", "Turbo speed sensor input failure"], ["p105 0", "44", "Intake air temperature high"], ["p105 3", "27", "Intake air temperature sensor input voltage high"], ["p105 4", "28", "Intake air temperature sensor input voltage low"], ["p106 0", "47", "Air inlet pressure high"], ["p106 1", "48", "Air inlet pressure low"], ["p106 3", "67", "Air inlet pressure sensor input voltage high"], ["p106 4", "67", "Air inlet pressure sensor input voltage low"], ["p108 3", "86", "Barometer pressure sensor input voltage high"], ["p108 4", "87", "Barometer pressure sensor input voltage low"], ["p109 1", "88", "Coolant pressure low"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 123
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-9, Table 5-2 SAE Faults and Flash Codes"
+quote = "p094 3 37 Fuel pressure sensor input voltage high"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes p094 3-p109 1 (file page 123)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "text", "text"]
+value = [["p109 3", "67", "Coolant pressure sensor input voltage high"], ["p109 4", "67", "Coolant pressure sensor input voltage low"], ["p110 0", "44", "Coolant temperature high"], ["p110 3", "14", "Coolant temperature sensor input voltage high"], ["p110 4", "15", "Coolant temperature sensor input voltage low"], ["p111 1", "43", "Coolant level low"], ["p111 3", "16", "Coolant level sensor input voltage high"], ["p111 4", "13", "Coolant level sensor input voltage low"], ["p121 0", "76", "Engine overspeed with engine brake"], ["p168 0", "75", "ECM battery voltage high"], ["p168 1", "46", "ECM battery voltage low"], ["p172 3", "27", "Air temperature sensor input voltage high"], ["p172 4", "28", "Air temperature sensor input voltage low"], ["p173 0", "83", "Exhaust temperature high"], ["p173 3", "83", "Exhaust temperature sensor input voltage high"], ["p173 4", "83", "Exhaust temperature sensor input voltage low"], ["p174 0", "77", "Fuel temperature high"], ["p174 3", "23", "Fuel temperature sensor input voltage high"], ["p174 4", "24", "Fuel temperature sensor input voltage low"], ["p175 0", "44", "Oil temperature high"], ["p175 3", "14", "Oil temperature sensor input voltage high"], ["p175 4", "15", "Oil temperature sensor input voltage low"], ["p187 3", "12", "VSG sensor input voltage high"], ["p187 4", "11", "VSG sensor input voltage low"], ["p187 7", "11", "VSG switch system not responding"], ["p190 0", "85", "Engine overspeed"], ["p251 10", "-", "Clock module abnormal rate"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 124
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-10, Table 5-2 SAE Faults and Flash Codes"
+quote = "p109 3 67 Coolant pressure sensor input voltage high"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes p109 3-p251 10 (file page 124)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "text", "text"]
+value = [["p251 13", "-", "Clock module fault"], ["s001 0", "61", "Injector #1 response time long"], ["s001 1", "71", "Injector #1 response time short"], ["s002 0", "61", "Injector #2 response time long"], ["s002 1", "71", "Injector #2 response time short"], ["s003 0", "61", "Injector #3 response time long"], ["s003 1", "71", "Injector #3 response time short"], ["d004 0", "61", "Injector #4 response time long"], ["s004 1", "71", "Injector #4 response time short"], ["s005 0", "61", "Injector #5 response time long"], ["s005 1", "71", "Injector #5 response time short"], ["s006 0", "61", "Injector #6 response time long"], ["s006 1", "71", "Injector #6 response time short"], ["s020 3", "81", "Dual fuel BOI input voltage high"], ["s020 4", "82", "Dual fuel BOI input voltage low"], ["s021 0", "41", "Too many SRS (missing TRS)"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 125
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-11, Table 5-2 SAE Faults and Flash Codes"
+quote = "p251 13 - Clock module fault"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes p251 13-s021 0 (file page 125)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "text", "text"]
+value = [["s021 1", "42", "Too few SRS (missing SRS)"], ["s025 11", "26", "Auxiliary engine shutdown #1 input active"], ["s026 3", "62", "Auxiliary output #1 short to battery (+)"], ["s026 4", "62", "Auxiliary output #1 open circuit"], ["s026 7", "62", "Auxiliary output #1 mechanical system not responding properly"], ["s040 3", "62", "Auxiliary output #2 short to battery (+)"], ["s040 4", "62", "Auxiliary output #2 open circuit"], ["s 040 7", "62", "Auxiliary output #2 mechanical system not responding properly"], ["s051 3", "31", "Auxiliary output #3 open circuit"], ["s051 4", "31", "Auxiliary output #3 short to ground"], ["s052 3", "31", "Auxiliary output #4 open circuit"], ["s052 4", "31", "Auxiliary output #4 short to ground"], ["s053 3", "62", "Auxiliary output #5 short to battery (+)"], ["s053 4", "62", "Auxiliary output #5 open circuit"], ["s053 7", "62", "Auxiliary output #5 mechanical system not responding properly"], ["s054 3", "62", "Auxiliary output #6 short to battery (+)"], ["s054 4", "62", "Auxiliary output #6 open circuit"], ["s054 7", "62", "Auxiliary output #6 mechanical system not responding properly"], ["s055 3", "62", "Auxiliary output #7 short to battery (+)"], ["s055 4", "62", "Auxiliary output #7 open circuit"], ["s055 7", "62", "Auxiliary output #7 mechanical system not responding properly"], ["s056 3", "62", "Auxiliary output #8 short to battery (+)"], ["s056 4", "62", "Auxiliary output #8 open circuit"], ["s056 7", "62", "Auxiliary output #8 mechanical system not responding properly"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 126
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-12, Table 5-2 SAE Faults and Flash Codes"
+quote = "s021 1 42 Too few SRS (missing SRS)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes s021 1-s056 7 (file page 126)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "text", "text"]
+value = [["s057 3", "63", "PWM driver #1 short to battery (+)"], ["s057 4", "63", "PWM driver #1 open circuit"], ["s058 3", "63", "PWM driver #2 short to battery (+)"], ["s058 4", "63", "PWM driver #2 open circuit"], ["s059 3", "63", "PWM driver #3 short to battery (+)"], ["s059 4", "63", "PWM driver #3 open circuit"], ["s060 3", "63", "PWM driver #4 short to battery (+)"], ["s060 4", "63", "PWM driver #4 open circuit"], ["s061 11", "26", "Auxiliary engine shutdown #2 input active"], ["s076 0", "66", "Engine knock level above normal range"], ["s076 3", "66", "Engine knock sensor input voltage high"], ["s076 4", "66", "Engine knock sensor input voltage low"], ["s076 7", "66", "Engine knock sensor torque reduction"], ["s077 0", "73", "Gas valve position above normal range"], ["s077 1", "73", "Gas valve position below normal range"], ["s077 3", "73", "Gas valve position input voltage high"], ["s077 4", "73", "Gas valve position input voltage low"], ["s151 14", "73", "System Diagnostic Code #1 (ESS)"], ["s226 11", "73", "Transmission Neutral Switch (ESS)"], ["s227 4", "73", "Auxiliary analog input #1 voltage low (ESS)"], ["s227 3", "73", "Auxiliary analog input #1 voltage high (ESS)"], ["s227 2", "73", "Auxiliary analog input #1 data erratic, intermittent or incorrect (ESS)"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 127
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-13, Table 5-2 SAE Faults and Flash Codes"
+quote = "s057 3 63 PWM driver #1 short to battery (+)"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes s057 3-s227 2 (file page 127)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc_list"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["sae_fault", "flash_code", "description"]
+units = ["text", "text", "text"]
+value = [["s230 5", "68", "TPS idle validation switch open circuit"], ["s230 6", "68", "TPS idle validation switch short to ground"], ["s231 12", "55", "J1939 data link fault"], ["s238 3", "32", "SEL short to battery (+)"], ["s238 4", "32", "SEL open circuit"], ["s239 3", "32", "CEL short to battery (+)"], ["s239 4", "32", "CEL open circuit"], ["s240 2", "-", "Fram checksum incorrect"], ["s248 8", "55", "Proprietary data link fault (master)"], ["s248 9", "55", "Proprietary data link fault (slave)"], ["s249 12", "57", "J1922 data link fault"], ["s250 12", "56", "J1587 data link fault"], ["s253 2", "53", "Non volatile memory data incorrect"], ["s253 12", "53", "Non volatile memory fault"], ["s253 13", "-", "Incompatible calibration version"], ["s254 0", "-", "External failed RAM"], ["s254 1", "-", "Internal failed RAM"], ["s254 6", "-", "Entered boot via switches"], ["s254 12", "52", "ECM A/D conversion fail"]]
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 128
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 p. 5-14, Table 5-2 SAE Faults and Flash Codes"
+quote = "s230 5 68 TPS idle validation switch open circuit"
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV single ECM; SAE fault written as p (J1587 PID) or s (SID) number followed by FMI; codes s230 5-s254 12 (file page 128)"
+notes = "DDC DDEC III/IV Single ECM Troubleshooting Guide 6SE497 (9709 edition) reproduced verbatim in the Army TM. Injector SIDs for cylinders 7-24 omitted (6-cylinder engine). \"d004\"/\"d007\" are printed that way for s004/s007. Flash code \"-\" means no flash code."
+
+[[fact]]
+key = "ecu.dtc.45.trigger"
+variant = "ddc-s60-12.7-ddec4"
+value = "minimum pressure vs. speed"
+unit = "text"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 553
+locator = "TM 9-2320-302-20 WP 0007 00, 6SE497 9709 section 45.1"
+quote = "Conditions: ECM looks for a minimum pressure vs. speed. This can vary for each engine type."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 45 oil pressure low (PID 100 FMI 1)"
+notes = "Threshold curve is a calibration value; not published."
+
+[[fact]]
+key = "ecu.dtc.61.enable_oil_temp.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 30
+unit = "degC"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 649
+locator = "TM 9-2320-302-20 WP 0007 00, 6SE497 9709 section 61.1"
+quote = "Engine oil temperature must be greater than 87\u000eF (30\u000eC)."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 61 injector response time long (SID 1-6 FMI 0) enable condition"
+notes = "The degree sign is a control character in the text layer."
+
+[[fact]]
+key = "ecu.dtc.54.trigger"
+variant = "ddc-s60-12.7-ddec4"
+value = "vehicle speed < 3 mph"
+unit = "text"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 605
+locator = "TM 9-2320-302-20 WP 0007 00, 6SE497 9709 section 54.1"
+quote = "Code is logged (without anti-tamper) when the mph >1500 and PW >15\u000e and vehicle speed < 3 mph."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 54 vehicle speed sensor fault (PID 84 FMI 12); also vehicle speed < 3 mph"
+notes = "\"mph >1500\" is printed; engine speed in rpm is evidently meant. PW (injector pulse width) >15 followed by a degree sign (crank degrees). Value string omits the degree control character."
+
+[[fact]]
+key = "ecu.supply_voltage.degraded_min"
+variant = "ddc-s60-12.7-ddec4"
+value = 6
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 559
+locator = "TM 9-2320-302-20 WP 0007 00, 6SE497 9709 section 46.1"
+quote = "Operating the ECM between 6 and 11 volts may result in degraded engine operation."
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV generic (1997 guide)"
+notes = "7SA742 (2002) gives 8 V for the DDEC IV standard ECM."
+
+[[fact]]
+key = "ecu.dtc.37.enable_fuel_pressure.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 60
+unit = "psi"
+pressure_ref = "gauge"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 487
+locator = "TM 9-2320-302-20 WP 0007 00, 6SE497 9709 section 37.1"
+quote = "NOTE: Require fuel pressure >60 psi."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 37 fuel pressure sensor high (PID 94 FMI 3)"
+
+[[fact]]
+key = "ecu.pinout"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["cavity", "wire", "label"]
+units = ["text", "1", "text"]
+value = [["T-1", 109, "TRS (-)"], ["T-2", 110, "TRS (+)"], ["S-2", 111, "SRS (+)"], ["S-1", 112, "SRS (-)"], ["R-2", 120, "OIL TEMPERATURE"], ["N-2", 132, "AIR TEMPERATURE"], ["P-3", 133, "COOLANT TEMP"], ["W-1", 416, "SENSOR SUPPLY (5VDC)"], ["P-1", 432, "TURBO BOOST"], ["Y-2", 452, "SENSOR RETURN (ENGINE)"], ["R-3", 472, "FUEL TEMP"], ["P-2", 530, "OIL PRESSURE"], ["S-3", 561, "ENGINE BRAKE MED"], ["T-3", 562, "ENGINE BRAKE LO"], ["W-3", 563, "DIGITAL OUTPUT W-3"], ["X-3", 564, "DIGITAL OUTPUT X-3"], ["Y-3", 565, "DIGITAL OUTPUT Y-3"], ["X-1", 573, "TIMED INPUT"], ["L-1", 904, "AIR FILTER RESTRICTION*"], ["M-1", 905, "FUEL RESTRICTION*"], ["N-1", 906, "ADD COOLANT LEVEL*"], ["R-1", 907, "AMBIENT AIR TEMPERATURE*"], ["Y-1", 909, "OI ALARM*"], ["W-2", 910, "OI STARTER*"], ["L-3", 925, "J1939 (+)"], ["M-3", 926, "J1939 (-)"], ["N-3", 927, "J1939 SHIELD"], ["M-2", 958, "OI THERMOSTAT*"], ["L-2", 976, "OIL LEVEL*"]]
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 107
+locator = "7SA742 p. 3-65, Table 3-30 Typical On-highway ESH-to-ECM Connector Pin Definitions (30-pin Metri-Pack 150)"
+quote = "P-3 133 COOLANT TEMP"
+confidence = "A"
+verification = "quote"
+notes = "Rows marked * in the source are used in some applications only. Fan control variable speed (X-2, wire 911) label wraps onto two lines in the source."
+
+[[fact]]
+key = "ecu.supply_voltage.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 32
+unit = "V"
+source = "ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000"
+page = 520
+locator = "6SE497 (2000 revision) p. 46-3, section 46.1"
+quote = "Operating the ECM over 32 volts will cause damage."
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV generic, damage limit"
+notes = "7SA742 (2002) lists 14 V as the voltage limit for the DDEC IV standard on-highway ECM 23519307 (12 V only); this guide text covers 12/24 V DDEC III/IV ECMs."
+
+[[fact]]
+key = "ecu.flash_code.short_pause"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.5
+unit = "s"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 289
+locator = "7SA742 p. 5-25, Figure 5-6 Flash Codes"
+quote = "SHORT PAUSE 1/2 SEC"
+confidence = "A"
+verification = "visual"
+condition = "pause between the two digits of a flash code"
+notes = "Figure text read from the rendered page; the figure shows code 13 active on the SEL and code 21 inactive on the CEL."
+
+[[fact]]
+key = "ecu.flash_code.long_pause"
+variant = "ddc-s60-12.7-ddec4"
+value = 3
+unit = "s"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 289
+locator = "7SA742 p. 5-25, Figure 5-6 Flash Codes"
+quote = "LONG PAUSE 3 SEC"
+confidence = "A"
+verification = "visual"
+condition = "pause between two flash codes"
+notes = "Figure text read from the rendered page."
+
+[[fact]]
+key = "ecu.flash_code.lamps"
+variant = "ddc-s60-12.7-ddec4"
+value = "Active codes are flashed on the SEL and inactive codes are flashed on the CEL"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 289
+locator = "7SA742 p. 5-25, Diagnostic Request Switch"
+quote = "Active codes are flashed on the SEL and inactive codes are flashed on the CEL (see Figure 5-6). Inactive codes are flashed in numerical order, active codes are flashed in the order received, most recent to least recent."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.flash_code.enable"
+variant = "ddc-s60-12.7-ddec4"
+value = "activating and holding the Diagnostic Request Switch will flash out the diagnostic codes"
+condition = "engine not running with ignition on, or engine idling"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 289
+locator = "7SA742 p. 5-25, Diagnostic Request Switch"
+quote = "In both circumstances, activating and holding the Diagnostic Request Switch will flash out the diagnostic codes."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.lamps.bulb_check"
+variant = "ddc-s60-12.7-ddec4"
+value = 5
+unit = "s"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 201
+locator = "7SA742 p. 3-159, section 3.16.1 Check Engine Light"
+quote = "For approximately five (5) seconds at the start of every ignition cycle (a bulb check)"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "\"five (5) seconds\" written out in the quote"
+condition = "CEL and SEL on at the start of every ignition cycle"
+
+[[fact]]
+key = "ecu.lamps.cel"
+variant = "ddc-s60-12.7-ddec4"
+value = "When an electronic system fault occurs"
+condition = "CEL remains on"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 201
+locator = "7SA742 p. 3-159, section 3.16.1 Check Engine Light"
+quote = "When an electronic system fault occurs (This indicates the problem should be diagnosed as soon as possible.)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.lamps.sel"
+variant = "ddc-s60-12.7-ddec4"
+value = "When a potentially engine damaging fault is detected"
+condition = "SEL remains on"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 204
+locator = "7SA742 p. 3-162, section 3.16.2 Stop Engine Light"
+quote = "When a potentially engine damaging fault is detected"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "ecu.governor.droop.lsg"
+variant = "ddc-s60-12.7-ddec4"
+value = 125
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 652
+locator = "p. 8-12, section 8.2 Typical on-highway application, verification report"
+quote = "LSG Droop 125"
+confidence = "A"
+verification = "quote"
+condition = "typical on-highway truck settings: application group 06N04C0126, base group 06N04D6437 '370-430 HP STD RAT 1999 DDEC IV LINE HAUL 12L S60', rating 400 hp at 1800 rpm code 1056"
+notes = "A typical parameter setting of the standard-power 1999 line-haul group, not the M915A3 order. Droop is the overrun beyond rated speed (ecu.governor.droop.max)."
+
+[[fact]]
+key = "ecu.governor.droop.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 150
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 652
+locator = "p. 8-12, section 8.2 Typical on-highway application, verification report"
+quote = "Max Droop 150"
+confidence = "A"
+verification = "quote"
+condition = "typical on-highway truck settings: base group 06N04D6437 '370-430 HP STD RAT 1999 DDEC IV LINE HAUL 12L S60'"
+notes = "The largest droop this base group accepts; the 300 rpm of section 5.33.1 is the limit over all ratings."
+
+[[fact]]
+key = "ecu.protection.typical_option"
+variant = "ddc-s60-12.7-ddec4"
+value = "SHUTDOWN"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 652
+locator = "p. 8-12, section 8.2 Typical on-highway application, verification report, Engine Protection"
+quote = "Coolant Temp SHUTDOWN"
+confidence = "A"
+verification = "quote"
+condition = "typical on-highway truck settings, base group 06N04D6437; the report sets coolant temperature, coolant level, oil pressure and oil temperature to SHUTDOWN"
+notes = "The option is chosen per order (warning, rampdown or shutdown); the on-highway crane example of section 8.5 uses WARNING."
+
+[[fact]]
+key = "ecu.overspeed.enable_speed"
+variant = "ddc-s60-12.7-ddec4-premium"
+value = 2310
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 688
+locator = "p. 8-48, section 8.9.1"
+quote = "The enable speed is set to 2310 rpm and the disable speed is set to 600 rpm."
+confidence = "C"
+verification = "quote"
+condition = "Series 60 industrial group 06N04C0784 (hazardous-environment petroleum), 500 hp at 2100 rpm premium rating of 2000: engine overspeed digital output, a code is logged"
+notes = "110 % of the 2100 rpm rated speed. A setting of one industrial application group, not the truck calibration."
+
+[[fact]]
+key = "ecu.protection.coolant_temp.check_engine"
+variant = "ddc-s60-12.7-ddec4-premium"
+value = 212
+unit = "degF"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 688
+locator = "p. 8-48, section 8.9.1"
+quote = "switched to battery ground with the CEL when the coolant temperature is above the Check Engine Code value (212 F)"
+confidence = "C"
+verification = "quote"
+condition = "Series 60 industrial group 06N04C0784 with Engine Overtemperature Protection, 500 hp premium rating of 2000: coolant temperature at which the CEL comes on"
+notes = "The Check Engine threshold of this group; the Stop Engine value is not printed."

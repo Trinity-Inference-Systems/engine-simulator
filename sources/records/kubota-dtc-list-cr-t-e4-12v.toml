@@ -1,0 +1,13 @@
+id = "kubota-dtc-list-cr-t-e4-12v"
+title = "V3800-CR-T-E4, V3307-CR-T-E4, V2607-CR-T-E4 12V-System DTC Code List"
+publisher = "Kubota Corporation"
+kind = "troubleshooting-manual"
+engines = ["kubota-v-series"]
+topics = ["dtc", "diagnostics", "datalink", "ecu"]
+url = "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/france/documents/power-technique-france/ape/page-web-liens-utiles-compresseurs/petits-compresseurs-2-%C3%A0-5m%C2%B3/codes-d%C3%A9fauts-et-alarmes/Codes%20D%C3%A9faut%20KUBOTA.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "V3800-CR-T-E4, V3307-CR-T-E4, V2607-CR-T-E4 12V-SYSTEM"
+variants = ["V3800-CR-T-E4, V3307-CR-T-E4, V2607-CR-T-E4 12 V systems"]
+notes = "Table of DTCs with ISO 14229 P-code, J1939 SPN/FMI and SPN name, detection item, set preconditions, thresholds (voltages, pressures, temperatures, times), limp-home action, recovery. Hosted by an equipment manufacturer (Atlas Copco France) as a service aid; page footer names an Italian machine builder. Publisher inferred from content; issuing organisation not printed."

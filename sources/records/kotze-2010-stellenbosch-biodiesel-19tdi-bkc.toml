@@ -1,0 +1,15 @@
+id = "kotze-2010-stellenbosch-biodiesel-19tdi-bkc"
+title = "A Comparative Study on the Performance of Biodiesel in a Modern 1.9 Litre Turbo Diesel Engine"
+publisher = "University of Stellenbosch"
+authors = ["Johan Kotzé"]
+published = "2010-03"
+kind = "thesis"
+engines = ["vw-tdi19"]
+topics = ["performance", "combustion", "validation-data", "sensors"]
+url = "http://crses.sun.ac.za/old/files/research/completed-research/bio_energy/johan_kotze.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The engines that they sponsored were of the BKC variant, which is a European variant of the 1.9L TDI engine found in the Golf."
+variants = ["BKC 1.9 TDI PD (European Golf V engine), the engines tested", "ATD 1.9 TDI PD, 74 kW at 4000 rpm, 240 Nm at 1900 rpm, Bosch EDC 15 P, CR 19:1, conrod 144 mm (described in section 2.1.1)"]
+notes = "MSc (Mechatronic Engineering) thesis. Section 2.1.1 lists ATD data (bore, stroke, conrod length, compression ratio, ratings, EDC 15 P); the sponsored test engines were BKC. Test-cell build, full-load power and torque curves on ULSD and biodiesel (max 78.75 kW at 3250 rpm, 253.8 Nm at 2000 rpm measured on ULSD), fuel consumption, heat-release analysis from an optical pressure transducer. Results as plots and tables; no data files."

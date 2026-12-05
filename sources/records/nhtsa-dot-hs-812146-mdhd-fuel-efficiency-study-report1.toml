@@ -1,0 +1,16 @@
+id = "nhtsa-dot-hs-812146-mdhd-fuel-efficiency-study-report1"
+title = "Commercial Medium- and Heavy-Duty Truck Fuel Efficiency Technology Study – Report #1"
+publisher = "National Highway Traffic Safety Administration"
+authors = ["Thomas E. Reinhart"]
+doc_number = "DOT HS 812 146"
+published = "2015-06"
+kind = "report"
+engines = ["cummins-b67"]
+topics = ["modeling", "performance", "air-system"]
+url = "https://www.nhtsa.gov/sites/nhtsa.gov/files/812146-commercialmdhd-truckfuelefficiencytechstudy-v2.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Vehicle technologies were all evaluated using the baseline 6.7-liter diesel engine."
+variants = ["ISB6.7 medium-duty truck baseline, 300 hp at 2500 rpm", "6.7 L pickup version, 385 hp at 3000 rpm (Ram)"]
+notes = "SwRI study for NHTSA (revised October 2015). GT-Power engine models of the ISB 6.7 (medium-duty and pickup ratings) and the 2011 DD15, coupled to vehicle models; engine technology results (exhaust restriction, friction, EGR removal, turbo efficiency, 4-cylinder downsizing). Companion Report #2 is DOT HS 812 194."

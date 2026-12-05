@@ -1,0 +1,16 @@
+id = "ekberg-2018-sims-open-mvem-validation"
+title = "Validation of an Open-Source Mean-Value Heavy-Duty Diesel Engine Model"
+publisher = "Linköping University Electronic Press (Proceedings of SIMS 59)"
+authors = ["Kristoffer Ekberg", "Viktor Leek", "Lars Eriksson"]
+published = "2018-09"
+doi = "10.3384/ecp18153290"
+kind = "paper"
+engines = ["scania-dc13"]
+topics = ["modeling", "validation-data", "air-system", "turbocharger", "performance"]
+url = "https://ep.liu.se/ecp/153/041/ecp18153041.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The main contribution of this paper is a validated open-source MVEM of a Scania 12.7 liters 6 cylinder engine, downloadable from www.fs.isy.liu.se/Software/."
+variants = ["Scania 12.7 L inline-6, wastegate turbo and intake throttle; EGR not modelled; DC13 generation and rating not named"]
+notes = "Conference version of the LiU Diesel 2 model (journal version: liu-ekberg-2018-sne-open-mvem-hd-diesel). Six datasets: stationary dynamometer (A, 235 samples), GT-Power simulation (B), compressor map (C), turbine map (D), dynamic measurement (E, 69598 samples), throttle area (F). Measurement data not released; model and parameters released as software."

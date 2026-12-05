@@ -1,0 +1,14 @@
+id = "avt-lbt287-67l-power-stroke-training"
+title = "6.7L Power Stroke Training (LBT-287)"
+publisher = "Automotive Video"
+doc_number = "LBT-287"
+kind = "training-material"
+engines = ["ford-psd67"]
+topics = ["air-system", "turbocharger", "fuel-system", "cooling", "sensors", "diagnostics"]
+url = "https://thegrouptrainingacademy.com/wp-content/uploads/sites/2/2019/06/2b6c3c28c46fb3c6befd3e1514825c7c4043b9b1_LBT-287%206.7L_V1_web.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Codenamed the Scorpion during its developmental stage, the 6.7L Power Stroke is Ford's in-house built diesel engine for the Ford Super Duty."
+variants = ["2011-2014 6.7L (twin-compressor VGT) with notes on later years"]
+notes = "Third-party aftermarket training book: system descriptions, inputs/outputs, scan-tool tests (IDS), TSB summaries. Secondary source."

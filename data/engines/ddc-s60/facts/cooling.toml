@@ -1,0 +1,570 @@
+[[fact]]
+key = "cooling.water_pump"
+variant = "ddc-s60-12.7-ddec4"
+value = "centrifugal-type water pump"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "Coolant is circulated through the engine by a centrifugal-type water pump."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "cooling.coolant_temp.normal"
+variant = "ddc-s60-12.7-ddec4"
+value = 88
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Coolant temperature normal - C ( F) 88 (190) 88 (190)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_temp.normal"
+variant = "ddc-s60-12.7-ddec4"
+value = 88
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Coolant temperature normal - C ( F) 88 (190) 88 (190)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_flow"
+variant = "ddc-s60-12.7-ddec4"
+value = 341
+unit = "L_per_min"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Coolant flow at full load speed-L/min (gal/min) 341 (90) 276 (73)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, full load speed"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_flow"
+variant = "ddc-s60-12.7-ddec4"
+value = 276
+unit = "L_per_min"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Coolant flow at full load speed-L/min (gal/min) 341 (90) 276 (73)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, full load speed"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 23
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Engine coolant capacity - liters (quarts) 23 (24) 23 (24)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, engine only"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 23
+unit = "L"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Engine coolant capacity - liters (quarts) 23 (24) 23 (24)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, engine only"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "ddc-s60-12.7-ddec4"
+value = 69
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Minimum pressure cap - kPa (lb/in.2): 69 (10) 69 (10)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, minimum rating"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "ddc-s60-12.7-ddec4"
+value = 69
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Minimum pressure cap - kPa (lb/in.2): 69 (10) 69 (10)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, minimum rating"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 99
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Maximum top tank temperature - C ( F) 99 (210) 99 (210)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, top tank"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 99
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Maximum top tank temperature - C ( F) 99 (210) 99 (210)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, top tank"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_temp.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 71
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Minimum top tank temperature - C ( F) 71 (160) 71 (160)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, top tank"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_temp.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 71
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Minimum top tank temperature - C ( F) 71 (160) 71 (160)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, top tank"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.thermostat.start_open"
+variant = "ddc-s60-12.7-ddec4"
+value = 88
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Start to open - C ( F) 88 (190) 88 (190)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.thermostat.start_open"
+variant = "ddc-s60-12.7-ddec4"
+value = 88
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Start to open - C ( F) 88 (190) 88 (190)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "ddc-s60-12.7-ddec4"
+value = 96
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Fully open - C ( F) 96 (205) 96 (205)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "ddc-s60-12.7-ddec4"
+value = 96
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Fully open - C ( F) 96 (205) 96 (205)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "cooling.coolant_capacity"
+variant = "ddc-s60-12.7-ddec4"
+value = 65
+unit = "qt_us"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 40
+locator = "p. 0002 00-10, Equipment Data, Capacities"
+quote = "Cooling System 65 qt (61.5 l) 65 qt (61.5 l) 65 qt (61.5 l) 65 qt (61.5 l) 65 qt (61.5 l)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 installation, complete cooling system including radiator"
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "ddc-s60-12.7-ddec4"
+value = 10
+unit = "psi"
+pressure_ref = "gauge"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 41
+locator = "p. 0002 00-11, Equipment Data, Cooling System"
+quote = "Radiator Working 10 psi 10 psi 10 psi 10 psi 10 psi Pressure (69 kPa) (69 kPa) (69 kPa) (69 kPa) (69 kPa)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 installation, radiator working pressure"
+
+[[fact]]
+key = "cooling.thermostat.start_open.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 86
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1256
+locator = "p. 4-82, section 4.5 Thermostat"
+quote = "At coolant temperatures below approximately 86 - 89 C (186 - 193 F) for vehicle, industrial, and keel-cooled marine engines"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, section 4.5 description"
+
+[[fact]]
+key = "cooling.thermostat.start_open.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 89
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1256
+locator = "p. 4-82, section 4.5 Thermostat"
+quote = "At coolant temperatures below approximately 86 - 89 C (186 - 193 F) for vehicle, industrial, and keel-cooled marine engines"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, section 4.5 description"
+
+[[fact]]
+key = "cooling.thermostat.full_open"
+variant = "ddc-s60-12.7-ddec4"
+value = 97
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1256
+locator = "p. 4-82, section 4.5 Thermostat"
+quote = "When the coolant temperature reaches approximately 97 C (207 F) (or 82 C [179 F] for heat exchanger-cooled marine engines), the thermostat valves are fully open"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, section 4.5 description"
+notes = "Table 11-2 gives 96 C (205 F)."
+
+[[fact]]
+key = "cooling.thermostat.count"
+variant = "ddc-s60-12.7-ddec4"
+value = 2
+unit = "count"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1178
+locator = "p. 4-4, section 4.1 Cooling System Overview"
+quote = "Two full blocking-type thermostats are used in the water outlet passage to control the flow of coolant"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines"
+derived = true
+derivation = "\"Two\" spelled out in the quote"
+
+[[fact]]
+key = "cooling.coolant_temp.normal.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 86
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1256
+locator = "p. 4-82, section 4.5 Thermostat"
+quote = "If the engine operating temperature deviates from the normal range of 86 - 99 C (186-210 F)"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, normal operating range"
+
+[[fact]]
+key = "cooling.coolant_temp.normal.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 99
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1256
+locator = "p. 4-82, section 4.5 Thermostat"
+quote = "If the engine operating temperature deviates from the normal range of 86 - 99 C (186-210 F)"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, normal operating range"
+
+[[fact]]
+key = "cooling.pressure_cap"
+variant = "ddc-s60-12.7-ddec4"
+value = 62
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1269
+locator = "p. 4-95, section 4.6 Coolant Pressure Control Cap"
+quote = "It is recommended that all Series 60 on-highway vehicle and keel-cooled marine engines use a minimum 62 kPa (9 lb/in.2) pressure control cap."
+confidence = "A"
+verification = "quote"
+condition = "on-highway vehicle engines, recommended minimum cap rating"
+notes = "Table 11-2 lists a minimum pressure cap of 69 kPa (10 lb/in.2); replace a 62 kPa cap that does not open between 55 and 69 kPa."
+
+[[fact]]
+key = "cooling.coolant_temp.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 99
+unit = "degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1266
+locator = "p. 4-92, section 4.6 Coolant Pressure Control Cap"
+quote = "The maximum allowable coolant temperature, regardless of the pressure cap used, is 99 C (210 F)."
+confidence = "A"
+verification = "quote"
+condition = "any pressure cap"
+
+[[fact]]
+key = "cooling.coolant_specification"
+variant = "ddc-s60-12.7-ddec4"
+value = "50% concentration of antifreeze (50% antifreeze, 50% water)"
+unit = "text"
+source = "ddc-7se298-coolant-requirements-2007"
+page = 13
+locator = "7SE298 p. 3-3, section 3.1.1.1"
+quote = "For best overall performance, a coolant consisting of 50% concentration of antifreeze (50% antifreeze, 50% water) is recommended."
+confidence = "A"
+verification = "quote"
+condition = "ethylene or propylene glycol, all DDC four-stroke engines"
+notes = "Above 67% or below 33% antifreeze is not recommended."
+
+[[fact]]
+key = "cooling.coolant_freeze_boil_table"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["ethylene_glycol", "freezing_point", "boiling_point"]
+units = ["percent_vol", "degC", "degC"]
+value = [[0, 0, 100.0], [20, -9.5, 101.7], [25, -12.6, 102.5], [30, -16.1, 103.4], [35, -20.2, 104.3], [40, -25.0, 105.2], [45, -30.9, 106.1], [50, -37.9, 107.2], [55, -46.5, 108.4], [60, -56.8, 110.1]]
+source = "ddc-7se298-coolant-requirements-2007"
+page = 13
+locator = "7SE298 p. 3-3, Table 3-3 Coolant Freezing and Boiling Temperatures vs. IEG Concentration (Sea Level), degC columns"
+quote = "50 –36.2 –37.9 225.1 107.2"
+confidence = "A"
+verification = "quote"
+condition = "sea level, inhibited ethylene glycol"
+notes = "The 10 % row is omitted: its freezing point lost the minus sign in the text layer."
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 7950
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Heat Rejection to Engine Coolant Circuit 7950"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.heat_rejection"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 7000
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Heat Rejection to Engine Coolant Circuit 7000"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 5150
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Heat Rejection to Air in Charge Air Circuit 5150"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.cac_heat_rejection"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 4750
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Heat Rejection to Air in Charge Air Circuit 4750"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.radiated_heat"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 3950
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Radiated Heat Rejection 3950"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.radiated_heat"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 3950
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Radiated Heat Rejection 3950"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.coolant_flow"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 96
+unit = "gal_us_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Coolant Flow Rate in Engine Circuit 96"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.fuel_heat_rejection"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 150
+unit = "BTU_per_min"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Heat Rejection to Fuel 150"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "cooling.radiator_design_ambient"
+variant = "ddc-s60-12.7-industrial-6063mk33"
+value = 40
+unit = "degC"
+source = "mtu-ddc-series-60-industrial-spec-sheets-2005"
+page = 6
+locator = "12.7 lit. sheet, Standard Equipment, Coolant System"
+quote = "engine coolant circuit designed for 100% engine power, cooling air pressure loss 200 Pa , 40° C / 104 ° F ambient air temperature"
+confidence = "C"
+verification = "quote"
+condition = "standard radiator-cooler with mechanically driven fan of the stationary industrial engine, at 100 % engine power and 200 Pa cooling-air pressure loss"
+notes = "The ambient the supplied radiator carries full power at, not an air-to-boil temperature and not a truck installation."
+
+[[fact]]
+key = "cooling.coolant_glycol_concentration"
+variant = "ddc-s60-12.7-ddec4"
+value = 50
+unit = "percent_vol"
+source = "ddc-7se298-coolant-requirements-2007"
+page = 13
+locator = "7SE298 section 3.1.1.1"
+quote = "For best overall performance, a coolant consisting of 50% concentration of antifreeze (50% antifreeze, 50% water) is recommended."
+confidence = "A"
+verification = "quote"
+condition = "ethylene or propylene glycol antifreeze mixed with water, all DDC four-stroke engines; recommended concentration"
+notes = "By volume: the mixing instruction is parts of antifreeze and water, and Table 3-3 on the same page is headed 'Ethylene Glycol Volume %'. 50 % by volume is 52.7 % ethylene glycol by mass at 20 degC (52 wt % = 49.27 vol %, 53 wt % = 50.27 vol %, meglobal-2024-ethylene-glycol-product-guide p.12, Table 6)."
+
+[[fact]]
+key = "cooling.coolant_glycol_concentration.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 67
+unit = "percent_vol"
+source = "ddc-7se298-coolant-requirements-2007"
+page = 13
+locator = "7SE298 section 3.1.1.1"
+quote = "An antifreeze concentration of over 67% (67% antifreeze, 33% water) is not recommended due to poor heat transfer, reduced freeze protection (IEG only), and possible silicate dropout."
+confidence = "A"
+verification = "quote"
+condition = "upper limit of the recommended antifreeze concentration"
+notes = "By volume; 69.4 % ethylene glycol by mass at 20 degC (69 wt % = 66.62 vol %, 70 wt % = 67.66 vol %, meglobal-2024-ethylene-glycol-product-guide p.12)."
+
+[[fact]]
+key = "cooling.coolant_glycol_concentration.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 33
+unit = "percent_vol"
+source = "ddc-7se298-coolant-requirements-2007"
+page = 13
+locator = "7SE298 section 3.1.1.1"
+quote = "An antifreeze concentration below 33% (33% antifreeze, 67% water) offers too little freeze and/or corrosion protection and is not recommended."
+confidence = "A"
+verification = "quote"
+condition = "lower limit of the recommended antifreeze concentration"
+notes = "By volume; 35.5 % ethylene glycol by mass at 20 degC (35 wt % = 32.56 vol %, 36 wt % = 33.53 vol %, meglobal-2024-ethylene-glycol-product-guide p.12)."

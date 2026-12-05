@@ -1,0 +1,16 @@
+id = "rausand-ntnu-ch9-optimization-of-replacement-intervals"
+title = "Chapter 9 Optimization of Replacement Intervals"
+publisher = "Norwegian University of Science and Technology (NTNU), RAMS Group"
+authors = ["Marvin Rausand"]
+kind = "training-material"
+engines = []
+topics = ["maintenance", "reliability"]
+url = "https://www.ntnu.edu/documents/624876/1277590549/chapt09-opt.pdf/ae9da81d-6755-40e8-b2c4-08cf46188827"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Optimization of Replacement Intervals"
+pages = 29
+blob = "sha256:0259a496509ab6e598b5fc265a9f31d6f0d6b141b256b34c13c2d0027259c316"
+blob_ext = "pdf"
+notes = "Lecture slides accompanying Rausand and Hoyland, System Reliability Theory: age replacement, block replacement, condition-based replacement and P-F intervals, with Weibull examples (optimal interval as a fraction of MTTF versus shape parameter)."

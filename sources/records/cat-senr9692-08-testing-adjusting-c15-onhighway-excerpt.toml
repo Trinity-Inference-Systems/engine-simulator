@@ -1,0 +1,16 @@
+id = "cat-senr9692-08-testing-adjusting-c15-onhighway-excerpt"
+title = "Testing and Adjusting C15 On-Highway Engines (S/N BXS, MXS)"
+publisher = "Caterpillar Inc."
+doc_number = "SENR9692-08"
+published = "2012-12"
+kind = "service-manual"
+engines = ["cat-c15"]
+topics = ["fuel-system", "air-system", "diagnostics"]
+url = "https://jahancompressor.com/wp-content/uploads/2025/04/Testing-Adjusting-C15-On-Highway-Engines-SN-BXS00001-UP-SN-MXS00001-UP.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Injector height gauge (4) is used in order to obtain a dimension of 78.0 ± 0.2 mm (3.07 ± 0.01 inch)."
+pages = 50
+variants = ["C15 ACERT on-highway BXS, MXS"]
+notes = "SIS print collection of selected testing and adjusting procedures (BrakeSaver, fuel system air check, injector height 78.0 mm, compression brake oil pressure, starter pinion clearance). Not the complete manual: no specifications volume, no clearances or wear limits."

@@ -1,0 +1,16 @@
+id = "cat-sebu6385-08-onhighway-fluids-recommendations-2009"
+title = "Caterpillar On-Highway Diesel Engine Fluids Recommendations"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU6385-08"
+published = "2009-11"
+kind = "operators-manual"
+engines = ["cat-c15", "cat-c7"]
+topics = ["fluids", "lube", "cooling", "maintenance"]
+url = "https://engine.od.ua/ufiles/SEBU6385-08-Caterpillar-On-Highway-Diesel-Engine-Fluids-Recommendations.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Cat ECF-3 is related to \"API CJ-4\" oil category."
+pages = 129
+variants = ["All Cat on-highway engines incl. 3126B/E, C7, 3406E, C-15, C15 (pre-2007 and EPA 2007)"]
+notes = "Oil specs ECF-1-a/ECF-2/ECF-3 (ECF-1-a requires an extra Cat 1P SCOTE single-cylinder test), viscosity vs ambient tables, coolant EC-1/ELC and SCA rules, fuel and biodiesel limits (EPA 2007 C13/C15 up to B20, C7/C9 B5-B10)."

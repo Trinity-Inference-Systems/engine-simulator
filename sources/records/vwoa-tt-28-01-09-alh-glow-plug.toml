@@ -1,0 +1,16 @@
+id = "vwoa-tt-28-01-09-alh-glow-plug"
+title = "TT 28-01-09: 1999-2003 Golf, Jetta, and New Beetle Equipped with ALH TDI Engine - Glow Plug Replacement Tip"
+publisher = "Volkswagen of America, Inc."
+doc_number = "TT 28-01-09"
+published = "2001"
+kind = "service-bulletin"
+engines = ["vw-tdi19"]
+topics = ["dtc", "maintenance", "diagnostics"]
+url = "https://static.nhtsa.gov/odi/tsbs/2013/MC-10125836-9999.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Be aware that there are 2 suppliers for the TDI glow plugs-Bosch and Beru."
+pages = 1
+variants = ["ALH, 1999-2003 Golf, Jetta, New Beetle (US)"]
+notes = "Tech tip filed with NHTSA (applicability update 2013). Mixed glow-plug suppliers set DTC P0380. The NHTSA TSB database holds further VW tech tips for ALH and BEW."

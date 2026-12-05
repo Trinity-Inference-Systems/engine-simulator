@@ -1,0 +1,583 @@
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04"
+value = ["1842216C92", "1842218C92", "1842219C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "Turbocharger part number 1842216C92, 1842218C92, 1842219C92"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04"
+value = ["1842216C92", "1842218C92", "1842219C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "Turbocharger part number 1842216C92, 1842218C92, 1842219C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04"
+value = ["1842216C92", "1842218C92", "1842219C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "Turbocharger part number 1842216C92, 1842218C92, 1842219C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = ["1842337C92", "1842338C92", "1842339C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "Turbocharger part number 1842337C92, 1842338C92, 1842339C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04"
+value = ["1842216C92", "1842218C92", "1842219C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "Turbocharger part number 1842216C92, 1842218C92, 1842219C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = ["1842337C92", "1842338C92", "1842339C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "Turbocharger part number 1842337C92, 1842338C92, 1842339C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = ["1842337C92", "1842338C92", "1842339C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "Turbocharger part number 1842337C92, 1842338C92, 1842339C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = ["1842337C92", "1842338C92", "1842339C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "Turbocharger part number 1842337C92, 1842338C92, 1842339C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = ["1842337C92", "1842338C92", "1842339C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "Turbocharger part number 1842337C92, 1842338C92, 1842339C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = ["1842337C92", "1842338C92", "1842339C92"]
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "Turbocharger part number 1842337C92, 1842338C92, 1842339C92"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "air.vgt.duty_cycle"
+variant = "navistar-dt466-epa04"
+value = 65
+unit = "percent"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "KOEO VGT Duty Cycle 65 %"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, key on engine off"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.egr.position"
+variant = "navistar-dt466-epa04"
+value = 0
+unit = "percent"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "EGRP starting 0%"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, engine starting (EGRP starting)"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "navistar-dt466-epa04"
+value = 3.1
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at high idle, no load, stabilized operating temperature Air cleaner restriction, maximum 3.1 kPa (12.5 in H2O) Injection Control Pressure/voltage 15 ± 2 MPa (2175 ± 300 psi) / 2.5 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 480 kPa (70 psi) / 4.1 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, high idle, no load, air cleaner"
+notes = "The same value is printed on every DT 466 rating page of Appendix A. Printed 3.1 kPa (12.5 in H2O)."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "navistar-dt466-epa04"
+value = 6.2
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Air cleaner restriction, maximum 6.2 kPa (25 in H2O)"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, full load, rated speed, air cleaner"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.exhaust_backpressure.max"
+variant = "navistar-dt466-epa04"
+value = 16.1
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Exhaust restriction (after turbocharger), maximum 16.1 kPa (4.75 in Hg) @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, full load, 2300 rpm, after turbocharger"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.vgt.duty_cycle"
+variant = "navistar-dt466-epa04-245hp"
+value = 65
+unit = "percent"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "KOEO VGT Duty Cycle 65 %"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, key on engine off"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.egr.position"
+variant = "navistar-dt466-epa04-245hp"
+value = 0
+unit = "percent"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "EGRP starting 0%"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, engine starting (EGRP starting)"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "navistar-dt466-epa04-245hp"
+value = 3.1
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at high idle, no load, stabilized operating temperature Air cleaner restriction, maximum 3.1 kPa (12.5 in H2O) Injection Control Pressure/voltage 15 ± 2 MPa (2175 ± 300 psi) / 2.5 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 480 kPa (70 psi) / 4.1 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, high idle, no load, air cleaner"
+notes = "The same value is printed on every DT 466 rating page of Appendix A. Printed 3.1 kPa (12.5 in H2O)."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "navistar-dt466-epa04-245hp"
+value = 6.2
+unit = "kPa"
+pressure_ref = "differential"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Air cleaner restriction, maximum 6.2 kPa (25 in H2O)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, full load, rated speed, air cleaner"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.exhaust_backpressure.max"
+variant = "navistar-dt466-epa04-245hp"
+value = 16.1
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Exhaust restriction (after turbocharger), maximum 16.1 kPa (65 in H2O) @ 2300 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, full load, 2300 rpm, after turbocharger"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "navistar-dt466-epa04"
+value = "S300V111"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 2
+locator = "p. 2, Cross Reference table"
+quote = "1842216C92 179032 479032 S300V111"
+confidence = "C"
+verification = "quote"
+condition = "OE turbocharger part number 1842216C92"
+notes = "Turbocharger maker BorgWarner; the folder cross-references International OE part numbers to BorgWarner aftermarket numbers (new 179032, reman 479032). Confidence C: turbocharger maker document, not the engine manufacturer."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "navistar-dt466-epa04"
+value = "S300V111"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 2
+locator = "p. 2, Cross Reference table"
+quote = "1842218C92 179033 479033 S300V111"
+confidence = "C"
+verification = "quote"
+condition = "OE turbocharger part number 1842218C92"
+notes = "Turbocharger maker BorgWarner; the folder cross-references International OE part numbers to BorgWarner aftermarket numbers (new 179033, reman 479033). Confidence C: turbocharger maker document, not the engine manufacturer."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "navistar-dt466-epa04"
+value = "S300V111"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 2
+locator = "p. 2, Cross Reference table"
+quote = "1842219C92 179033 479033 S300V111"
+confidence = "C"
+verification = "quote"
+condition = "OE turbocharger part number 1842219C92"
+notes = "Turbocharger maker BorgWarner; the folder cross-references International OE part numbers to BorgWarner aftermarket numbers (new 179033, reman 479033). Confidence C: turbocharger maker document, not the engine manufacturer."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "navistar-dt466-epa04-245hp"
+value = "S300V110"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 2
+locator = "p. 2, Cross Reference table"
+quote = "1842337C92 179030 479030 S300V110"
+confidence = "C"
+verification = "quote"
+condition = "OE turbocharger part number 1842337C92"
+notes = "Turbocharger maker BorgWarner; the folder cross-references International OE part numbers to BorgWarner aftermarket numbers (new 179030, reman 479030). Confidence C: turbocharger maker document, not the engine manufacturer."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "navistar-dt466-epa04-245hp"
+value = "S300V110"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 2
+locator = "p. 2, Cross Reference table"
+quote = "1842338C92 179031 479031 S300V110"
+confidence = "C"
+verification = "quote"
+condition = "OE turbocharger part number 1842338C92"
+notes = "Turbocharger maker BorgWarner; the folder cross-references International OE part numbers to BorgWarner aftermarket numbers (new 179031, reman 479031). Confidence C: turbocharger maker document, not the engine manufacturer."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "navistar-dt466-epa04-245hp"
+value = "S300V110"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 2
+locator = "p. 2, Cross Reference table"
+quote = "1842339C92 179031 479031 S300V110"
+confidence = "C"
+verification = "quote"
+condition = "OE turbocharger part number 1842339C92"
+notes = "Turbocharger maker BorgWarner; the folder cross-references International OE part numbers to BorgWarner aftermarket numbers (new 179031, reman 479031). Confidence C: turbocharger maker document, not the engine manufacturer."
+
+[[fact]]
+key = "air.turbocharger.manufacturer"
+variant = "navistar-dt466-epa04"
+value = "BorgWarner"
+unit = "text"
+source = "borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017"
+page = 1
+locator = "p. 1, title"
+quote = "S300V and BV63 Turbochargers for Navistar DT Series EPA04 and EPA07 engines"
+confidence = "C"
+verification = "quote"
+derived = true
+derivation = "The folder is published by BorgWarner Turbo Systems and titled S300V and BV63 turbochargers for Navistar DT series EPA04 engines; its cross reference maps the DT 466 OE turbocharger part numbers to BorgWarner models."
+
+[[fact]]
+key = "air.vgt.linkage_rotation"
+variant = "navistar-dt466-epa04"
+value = 90
+unit = "deg"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 437
+locator = "p. 433, Appendix A, Table 58 VGT Specifications"
+quote = "VGT axial linkage shaft Must strike open and closed stops in actuator, 90° rotation"
+confidence = "A"
+verification = "quote"
+condition = "axial linkage shaft must strike open and closed stops in actuator"
+
+[[fact]]
+key = "air.egr.actuator"
+variant = "navistar-dt466-epa04"
+value = "DC motor pushing directly on a valve assembly with two valve heads on a common shaft"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 27
+locator = "p. 23, Engine Systems, EGR Control Valve"
+quote = "The EGR valve uses a DC motor to control the position of the valve assembly. The motor pushes directly on the valve assembly. The valve assembly has two valve heads on a common shaft"
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quote."
+
+[[fact]]
+key = "air.egr.control"
+variant = "navistar-dt466-epa04"
+value = "EGR drive module receives desired position from the ECM over CAN 2 and drives the actuator with three pulse width modulated signals; closed loop on the three Hall position signals"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 418
+locator = "p. 414, EGR Actuator"
+quote = "The ECM uses sensor input from the BAP, EBP, MAT, MAP, APS, EOT, ECT, and VGT control to calculate the desired position of the EGR actuator. The EGR drive module receives the desired EGR actuator position from the ECM across the CAN 2 datalink to activate the valve for exhaust gas recirculation. The EGR drive module provides feedback to the ECM on the valve position. The EGR drive module interprets the ECM command and sends the command using three pulse width modulated signals to the valve actuator. The system is closed loop control using the EGR position signals."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quote."
+
+[[fact]]
+key = "air.vgt.actuator"
+variant = "navistar-dt466-epa04"
+value = "control module with a microchip and a DC motor rotating a crank lever that moves a unison ring linking all vanes"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 26
+locator = "p. 22, Engine Systems, VGT Control"
+quote = "The VGT actuator is a control module that contains a microchip and a DC motor. The VGT actuator is located below the turbocharger. The microchip operates a DC motor which rotates a crank lever controlling the vane position in the turbine housing. The position of the vanes is based off the pulse-width modulated signal sent from the ECM. Actuated vanes are mounted around the inside circumference of the turbine housing. A unison ring links all the vanes. When the unison ring moves, all vanes move to the same position."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quote."
+
+[[fact]]
+key = "air.vgt.control"
+variant = "navistar-dt466-epa04"
+value = "ECM PWM duty cycle to the VGT control module; closed loop on exhaust back pressure; high duty cycle commands high exhaust back pressure"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 530
+locator = "p. 526, VGT Circuit Operation"
+quote = "The ECM controls the VGT actuator by sending a pulse width modulated signal from the ECM, Pin X1-18 to the actuator harness connector Pin 3. The VGT actuator is controlled by varying the percentage of ON/OFF time of the VGT actuator control signal to control module. A high duty cycle indicates a high amount of exhaust back pressure is being commanded. A low duty cycle indicates less pressure being commanded."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Summary of the quote."
+
+[[fact]]
+key = "air.vgt.ecu_pin"
+variant = "navistar-dt466-epa04"
+value = "PWM signal ECM X1-18 to actuator pin 3; power pin 1 via 12-pin connector pin 10 from ECM main power relay; ground pin 2 via 12-pin connector pin 4"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 530
+locator = "p. 526, VGT Circuit Operation"
+quote = "The VGT actuator receives power at Pin 1, through the 12-pin connector Pin 10, from the ECM main power relay Pin 87. Ground for the VGT actuator is supplied at Pin 2, through the 12-pin connector Pin 4 from battery ground. The ECM controls the VGT actuator by sending a pulse width modulated signal from the ECM, Pin X1-18 to the actuator harness connector Pin 3."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Pins in the quote."
+
+[[fact]]
+key = "air.cac.type"
+variant = "navistar-dt466-epa04"
+value = "chassis mounted air-to-air, on top of the radiator"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 24
+locator = "p. 20, Engine Systems, Charge Air Cooler (CAC)"
+quote = "The CAC is mounted on top of the radiator. Air from the turbocharger passes through a network of heat exchanger tubes before entering the EGR mixer duct. Outside air flowing over the tubes and fins cools the charged air."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "The CAC is chassis mounted (air management list) and sits on top of the radiator; outside air flows over its tubes and fins."
+
+[[fact]]
+key = "air.egr.cooler"
+variant = "navistar-dt466-epa04"
+value = "three EGR coolers available depending on application; coolant supplied from the front cover, exits at the rear into the cylinder head"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 15
+locator = "p. 11, Engine Description"
+quote = "An EGR control valve regulates cooled exhaust gases entering the inlet air stream. Cool exhaust gas increases engine tolerance for EGR, while reducing smoke formed by gas dilution in the mixture. Three EGR coolers are available depending on applications."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Joined from the quote and the cooling system description on p. 41."
+
+[[fact]]
+key = "air.egr.path"
+variant = "navistar-dt466-epa04"
+value = "exhaust manifold to EGR cooler to exhaust gas crossover to EGR valve to intake and EGR mixer duct downstream of the CAC (high-pressure loop)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 27
+locator = "p. 23, EGR Flow"
+quote = "Some exhaust from the exhaust manifold flows into the EGR cooler. Exhaust from the EGR cooler flows through the exhaust gas crossover to the EGR valve. When EGR is commanded, the EGR control valve opens allowing cooled exhaust gases to enter the EGR mixer duct to be mixed with filtered intake air."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Path described in the quote; mixing downstream of the CAC from p. 20."
+
+[[fact]]
+key = "air.egr.inputs"
+variant = "navistar-dt466-epa04"
+value = "BAP, EBP, MAT, MAP, APS, EOT, ECT and VGT control"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 418
+locator = "p. 414, EGR Actuator"
+quote = "The ECM uses sensor input from the BAP, EBP, MAT, MAP, APS, EOT, ECT, and VGT control to calculate the desired position of the EGR actuator."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Inputs listed in the quote for the desired EGR position."
+
+
+[[fact]]
+key = "air.egr.valve.part_number"
+variant = "navistar-dt466-epa04"
+value = "1845018C1"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94522"
+quote = "EGR Valve;1845018C1;EGR Cooler;1842353C2"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models (the other rows refer to D300); unchanged in 2005 and 2006"
+
+[[fact]]
+key = "air.egr.cooler.part_number"
+variant = "navistar-dt466-epa04"
+value = "1842353C2"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94522"
+quote = "EGR Valve;1845018C1;EGR Cooler;1842353C2"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models (the other rows refer to D300)"
+notes = "2005 and 2006 families: 1842837C2 for D300CFF and the models referring to it, 1842839C2 (2005) and 1848248C1 (2006) for DH225CFF and below."
+
+[[fact]]
+key = "air.egr.cooler.length"
+variant = "navistar-dt466-epa04"
+value = 11.5
+unit = "in"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 99
+locator = "p. 95, Table 9 EGR Cooler - Applications"
+quote = "11.5 DT 466 225 and below DT 466 245 and above 17.0"
+confidence = "A"
+verification = "quote"
+condition = "DT 466, rated brake horsepower 225 and below"
+notes = "One of the three EGR coolers of the engine family: 11.5 in for the DT 466 up to 225 bhp, 17.0 in for the DT 466 from 245 bhp and the 570 up to 295 bhp, 21.0 in for the 570 from 300 bhp."
+
+[[fact]]
+key = "air.egr.cooler.length"
+variant = "navistar-dt466-epa04-245hp"
+value = 17.0
+unit = "in"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 99
+locator = "p. 95, Table 9 EGR Cooler - Applications"
+quote = "11.5 DT 466 225 and below DT 466 245 and above 17.0"
+confidence = "A"
+verification = "quote"
+condition = "DT 466, rated brake horsepower 245 and above"
+notes = "In the printed table the 17.0 cell spans the rows 'DT 466, 245 and above' and 'DT and HT 570, 295 and below' (checked on the page image); the text layer puts the number after the DT 466 row."
+
+[[fact]]
+key = "air.egr.cooler.flow_arrangement"
+variant = "navistar-dt466-epa04"
+value = "counterflow"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 98
+locator = "p. 94, Figure 88 EGR system"
+quote = "13. Gasket, hot side 14. Gasket, cool side"
+confidence = "A"
+verification = "visual"
+derived = true
+derivation = "Figure 88 draws the cooler lengthwise beside the exhaust manifold: the hot-side gasket (13) is at the end next to the manifold flange, towards the rear of the engine, and the cool-side gasket (14) and the EGR tube to the valve are at the front end, so the gas flows from rear to front. The coolant supply tube (11) comes from the front cover to the front of the cooler and the return tube (6) leaves at the rear; the diagnostic manual (EGES-270-1 p. 45) prints 'Coolant flows from the front of the cooler and exits the rear of the cooler'. Gas and coolant run in opposite directions."
+notes = "Read from the exploded drawing and the parts legend; the front of the engine is identified by the front cover drawn at the lower left. Reading uncertainty: the drawing is an exploded view, so the ends were assigned from the position of the manifold flange and of the supply tube, not from a section of the cooler; the internal passes of the core are not shown."

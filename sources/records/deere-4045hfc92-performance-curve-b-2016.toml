@@ -1,0 +1,17 @@
+id = "deere-4045hfc92-performance-curve-b-2016"
+title = "Engine Performance Curve 4045HFC92_B (PowerTech PWX 4.5L, Intermittent, 86 kW at 2400 rpm)"
+publisher = "John Deere Power Systems"
+published = "2016-03"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "aftertreatment", "cooling", "fuel-system", "lube"]
+url = "https://partslookup.frontierpower.com/vendorcd/deereeascd/Acrobat/misc/engapp/PCurvesInd/4045HFC92_B.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "Performance Curve: 4045HFC92_B Engine Performance Curves 4045 - Industrial"
+blob = "sha256:ac967c91ba88d01bd127502226177319de3ef0ad67ef3649b767c37a24569e97"
+blob_ext = "pdf"
+pages = 4
+variants = ["4045HFC92 PowerTech PWX, Interim Tier 4 / Stage IIIB, Intermittent rating 86 kW (115 hp) gross at 2400 rpm, L23 controller, Denso HP3, wastegate turbocharger"]
+notes = "Full-load table 800 rpm to rated (power, torque, BSFC); rated-point energy balance, air flow, intake manifold pressure, compressor discharge temperature, exhaust flow and temperature, exhaust filter size and clean pressure drop, friction power, oil pressures. Distributor-hosted Deere engine application CD copy."

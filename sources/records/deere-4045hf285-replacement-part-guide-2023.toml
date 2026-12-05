@@ -1,0 +1,17 @@
+id = "deere-4045hf285-replacement-part-guide-2023"
+title = "Replacement Part Guide 4045HF285 PowerTech 4.5L OEM (4045 Tier 3 Engine)"
+publisher = "Deere & Company"
+published = "2023-05"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["maintenance"]
+url = "https://www.deere.com/assets/pdfs/common/qrg/4045HF285.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "500 hrs of operation or every 12 months."
+blob = "sha256:3f3258e0560c760441ed8985927caec4c6f74c5339972eab20cb74bd7de31d51"
+blob_ext = "pdf"
+pages = 3
+variants = ["4045HF285 Tier 3"]
+notes = "Quick reference of service parts (filters, belts, starters, alternators, reman parts) with option codes; fuel filter interval note. Page 2 text extraction incomplete."

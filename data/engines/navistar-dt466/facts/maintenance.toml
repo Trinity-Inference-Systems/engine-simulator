@@ -1,0 +1,364 @@
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-epa04"
+value = 15000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "vehicles without drive/steering axle; or 6 months or 550 hours, whichever first"
+notes = "Printed 24,100 km (15,000 miles), 6 months, 550 hours; includes oil filter and optional secondary filtration filter. Reduce the oil interval if fuel sulfur exceeds 0.05 %. The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-epa04"
+value = 550
+unit = "h"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "vehicles without drive/steering axle; or 15,000 miles or 6 months, whichever first"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-epa04"
+value = 6
+unit = "month"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "vehicles without drive/steering axle; or 15,000 miles or 550 hours, whichever first"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-epa04"
+value = 12000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "vehicles with drive/steering axle; or 6 months or 450 hours, whichever first"
+notes = "Printed \"Change oil every 19,312 km (12,000 miles), 6 months, or 450 hours\" for vehicles equipped with the drive/steering axle. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-epa04"
+value = 450
+unit = "h"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "vehicles with drive/steering axle; or 12,000 miles or 6 months, whichever first"
+notes = "Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.fuel_filter.interval"
+variant = "navistar-dt466-epa04"
+value = 30000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "change fuel filter and clean strainer; or 12 months or 1,100 hours, whichever first"
+notes = "Printed 48,300 km (30,000 miles), 12 months, 1,100 hours. The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.fuel_filter.interval"
+variant = "navistar-dt466-epa04"
+value = 1100
+unit = "h"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "change fuel filter and clean strainer; or 30,000 miles or 12 months, whichever first"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "navistar-dt466-epa04"
+value = 120000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "adjust engine valve lash (and engine brake lash, vibration damper inspection); or 5,000 hours"
+notes = "Printed 193,100 km (120,000 miles), 5,000 hours. The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "navistar-dt466-epa04"
+value = 5000
+unit = "h"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "or 120,000 miles, whichever first"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.damper_inspect.interval"
+variant = "navistar-dt466-epa04"
+value = 120000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "inspect vibration damper; or 5,000 hours"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.turbocharger_inspect.interval"
+variant = "navistar-dt466-epa04"
+value = 180000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "inspect turbocharger and measure crankcase pressure; lower bound of 180,000 to 200,000 miles (6,700 to 7,500 hours)"
+notes = "Printed 290,000 to 322,000 km (180,000 to 200,000 miles), 6,700 to 7,500 hours. The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.crankcase_vent.interval"
+variant = "navistar-dt466-epa04"
+value = 180000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+condition = "measure crankcase pressure; lower bound of 180,000 to 200,000 miles (6,700 to 7,500 hours)"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.air_filter.interval"
+variant = "navistar-dt466-epa04"
+value = "daily: inspect air restriction indicator; service elements as required"
+unit = "text"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.fuel_water_separator.interval"
+variant = "navistar-dt466-epa04"
+value = "daily: drain water separator"
+unit = "text"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 73-74, Section 7, Table 3 International DT 466 Diesel Engine Maintenance Schedule"
+confidence = "C"
+verification = "none"
+notes = "The table text is interleaved by column in the source; the pairing of interval and item follows the line order and was not checked against a page image. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "navistar-dt466-epa04"
+value = 300000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 63-64, Section 6, Cooling System Specifications and Inhibitor Concentration Maintenance"
+confidence = "C"
+verification = "none"
+condition = "extended life coolant; or 5 years or 12,000 hours"
+notes = "Printed \"service intervals to 5 years, 300,000 miles (483,000 kilometers) or 12,000 hours, with the addition of extender chemistry only at the half way point: 30 months, 150,000 miles (241,000 kilometers) or 6,000 hours\". Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "navistar-dt466-epa04"
+value = 12000
+unit = "h"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 63-64, Section 6, Cooling System Specifications and Inhibitor Concentration Maintenance"
+confidence = "C"
+verification = "none"
+condition = "extended life coolant; or 5 years or 300,000 miles"
+notes = "Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.coolant_test.interval"
+variant = "navistar-dt466-epa04"
+value = 150000
+unit = "mi"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 63-64, Section 6, Cooling System Specifications and Inhibitor Concentration Maintenance"
+confidence = "C"
+verification = "none"
+condition = "add ELC extender at the half way point; or 30 months or 6,000 hours"
+notes = "Printed 150,000 miles (241,000 kilometers), 30 months, 6,000 hours; Chart 2 prints 241,402 km (150,00 miles). Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.coolant_change.specification"
+variant = "navistar-dt466-epa04"
+value = "Extended life coolant meeting International specification B-1, Type III; 50/50 ethylene glycol/water recommended; do not exceed 68 % ethylene glycol"
+unit = "text"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 63-64, Section 6, Cooling System Specifications and Inhibitor Concentration Maintenance"
+confidence = "C"
+verification = "none"
+notes = "Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "maintenance.oil_change.specification"
+variant = "navistar-dt466-epa04"
+value = "API licensed oil meeting API category CI-4 PLUS; CH-4, CH-4/ST or CI-4 only when CI-4 PLUS is not available"
+unit = "text"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 67-69, Section 6, Lubrication Requirements"
+confidence = "C"
+verification = "none"
+notes = "Appendix A of EGES-270-1 prints API CI-4, CI-4 PLUS. Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-e-2002"
+value = 15000
+unit = "mi"
+source = "international-cge-533-2-dt466-dt530-brochure-2002"
+page = 2
+locator = "p. 2, Preventive Maintenance Schedule"
+quote = "Up to 15,000 mi (24,140 km)/ 550 hrs"
+confidence = "C"
+verification = "quote"
+condition = "distance limit; 30-qt (28.4 L) oil capacity; depending on duty cycle; less than 7 mpg: 2,100 gallons of fuel"
+notes = "Sibling: 2002-2003 DT 466E. The 28-qt capacity engines are printed at up to 13,000 mi / 500 hrs."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "navistar-dt466-e-2002"
+value = 550
+unit = "h"
+source = "international-cge-533-2-dt466-dt530-brochure-2002"
+page = 2
+locator = "p. 2, Preventive Maintenance Schedule"
+quote = "Up to 15,000 mi (24,140 km)/ 550 hrs"
+confidence = "C"
+verification = "quote"
+condition = "operating-hour limit; 30-qt (28.4 L) oil capacity; depending on duty cycle; less than 7 mpg: 2,100 gallons of fuel"
+notes = "Sibling: 2002-2003 DT 466E."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "navistar-dt466-e-2002"
+value = 300000
+unit = "mi"
+source = "international-cge-533-2-dt466-dt530-brochure-2002"
+page = 2
+locator = "p. 2, Preventive Maintenance Schedule"
+quote = "300,000 mi (482,800 km)/ 11,000 hrs"
+confidence = "C"
+verification = "quote"
+condition = "distance limit; extended-life coolant; extender added at 150,000 mi / 6,000 hrs / 2.5 yrs"
+notes = "Sibling: 2002-2003 DT 466E."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "navistar-dt466-e-2002"
+value = 11000
+unit = "h"
+source = "international-cge-533-2-dt466-dt530-brochure-2002"
+page = 2
+locator = "p. 2, Preventive Maintenance Schedule"
+quote = "300,000 mi (482,800 km)/ 11,000 hrs"
+confidence = "C"
+verification = "quote"
+condition = "operating-hour limit; extended-life coolant; extender added at 150,000 mi / 6,000 hrs / 2.5 yrs"
+notes = "Sibling: 2002-2003 DT 466E."
+
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "navistar-dt466-maxxforce-dt-epa10"
+value = 120000
+unit = "mi"
+source = "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015"
+page = 66
+locator = "printed p. 58, Section 5, Maintenance Schedule (cont.)"
+quote = "120,000 miles (193,000 km) 5,000 hours Inspect vibration damper. Adjust engine valve lash."
+confidence = "C"
+verification = "quote"
+condition = "distance limit; whichever comes first"
+notes = "Sibling: MaxxForce DT EPA 10."
+
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "navistar-dt466-maxxforce-dt-epa10"
+value = 5000
+unit = "h"
+source = "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015"
+page = 66
+locator = "printed p. 58, Section 5, Maintenance Schedule (cont.)"
+quote = "120,000 miles (193,000 km) 5,000 hours Inspect vibration damper. Adjust engine valve lash."
+confidence = "C"
+verification = "quote"
+condition = "operating-hour limit; whichever comes first"
+notes = "Sibling: MaxxForce DT EPA 10."
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "navistar-dt466-maxxforce-dt-epa10"
+value = 12000
+unit = "h"
+source = "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015"
+page = 67
+locator = "printed p. 59, Section 5, Maintenance Schedule (cont.)"
+quote = "300,000 miles (500,000 km) 5 years, 12,000 hours Service cooling system"
+confidence = "C"
+verification = "quote"
+condition = "operating-hour limit; extended life coolant; 300,000 miles, 5 years or 12,000 hours, whichever comes first"
+notes = "Sibling: MaxxForce DT EPA 10."
+
+[[fact]]
+key = "maintenance.oil_analysis.viscosity_100c.min"
+variant = "navistar-dt466-epa04"
+value = 12
+unit = "cSt"
+source = "navistar-ik1200776-understanding-used-oil-analysis-2014"
+page = 3
+locator = "p. 3 of 4, Abnormal & Critical Levels for 15W-40, 5W-40 Oils, Abnormal Levels, row All Others - Pre 2007"
+quote = "20 40 50 12 16.5 0.2 4 3.5"
+confidence = "A"
+verification = "quote"
+condition = "used SAE 15W-40 or 5W-40 oil, abnormal level; critical level 11 cSt"
+notes = "Row order: Si, Na, K (ppm), minimum and maximum viscosity (cSt), water (%), soot (%), TBN (mg KOH/g). The row covers all Navistar engines before 2007 and carries footnote g on minimum viscosity (oil-actuated fuel systems shear the oil). Critical row printed as 30 100 150 11 17.5 0.5 5 3."
+
+[[fact]]
+key = "maintenance.oil_analysis.soot.max"
+variant = "navistar-dt466-epa04"
+value = 4
+unit = "percent"
+source = "navistar-ik1200776-understanding-used-oil-analysis-2014"
+page = 3
+locator = "p. 3 of 4, Abnormal & Critical Levels for 15W-40, 5W-40 Oils, Abnormal Levels, row All Others - Pre 2007"
+quote = "20 40 50 12 16.5 0.2 4 3.5"
+confidence = "A"
+verification = "quote"
+condition = "used SAE 15W-40 or 5W-40 oil, abnormal level; critical level 5 %"
+notes = "Row order as in maintenance.oil_analysis.viscosity_100c.min of this source."
+
+[[fact]]
+key = "maintenance.oil_analysis.tbn.min"
+variant = "navistar-dt466-epa04"
+value = 3.5
+unit = "mg_KOH_per_g"
+source = "navistar-ik1200776-understanding-used-oil-analysis-2014"
+page = 3
+locator = "p. 3 of 4, Abnormal & Critical Levels for 15W-40, 5W-40 Oils, Abnormal Levels, row All Others - Pre 2007"
+quote = "20 40 50 12 16.5 0.2 4 3.5"
+confidence = "A"
+verification = "quote"
+condition = "used SAE 15W-40 or 5W-40 oil, abnormal level, ASTM D4739; critical level 3"
+notes = "Row order as in maintenance.oil_analysis.viscosity_100c.min of this source."

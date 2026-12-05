@@ -1,0 +1,13 @@
+id = "everllence-two-stroke-engines-portfolio-page"
+title = "Two-stroke marine engines: Navigate the future of shipping"
+publisher = "Everllence"
+kind = "web-page"
+engines = ["manbw-2stroke"]
+topics = ["population", "performance"]
+url = "https://www.everllence.com/marine/products/two-stroke-engines"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Everllence B&W two-stroke marine engines (formerly known as MAN B&W two-stroke marine engines) offer unrivaled fuel flexibility, and thus, future-proof propulsion."
+variants = ["Current Everllence (MAN) B&W ME-C, ME-GI, ME-LGIM, ME-LGIP, ME-GIE, ME-LGIA portfolio"]
+notes = "Product overview: ME-C speed 56-167 rpm, output 4,350-82,440 kW at L1, bores 35-95 cm; states more than 1800 dual-fuel engines on order or in service. Gives no total installed base for MC or ME-C engines."

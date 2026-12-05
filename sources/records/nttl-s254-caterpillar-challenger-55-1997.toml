@@ -1,0 +1,16 @@
+id = "nttl-s254-caterpillar-challenger-55-1997"
+title = "Nebraska Summary S254: Caterpillar Challenger 55 (OECD test 1752)"
+publisher = "University of Nebraska-Lincoln, Nebraska Tractor Test Laboratory"
+published = "1997"
+kind = "report"
+engines = ["cat-c7"]
+topics = ["performance", "validation-data"]
+url = "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=3801&context=tractormuseumlit"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Rated eng.ine speed 2100 Bore and stroke 4.33\" x 5.00\"(110.0 mm x 127.0 mm)"
+landing_url = "https://digitalcommons.unl.edu/tractormuseumlit/2778"
+pages = 5
+variants = ["Caterpillar 7.2 L six-cylinder turbocharged air-to-air intercooled (3126-family bore/stroke; model name not printed), rated 2100 rpm, CR 16.7:1, ag tractor 1997"]
+notes = "Scanned summary; text layer is OCR with errors. PTO full-throttle sweep: power, crankshaft speed, fuel rate and specific fuel consumption at 6 load points, max torque 839 lb-ft at 1252 rpm; drawbar fuel consumption points. Independent measurement, but the engine model designation must be confirmed from the full OECD report."

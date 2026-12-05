@@ -1,0 +1,16 @@
+id = "carb-eo-a-013-0187-1-caterpillar-c7-2007"
+title = "Executive Order A-013-0187-1, New On-Road Heavy-Duty Engines, Caterpillar Inc. (engine family 7CPXH0442H1K)"
+publisher = "California Air Resources Board"
+doc_number = "A-013-0187-1"
+published = "2007-10-22"
+kind = "regulatory-filing"
+engines = ["cat-c7"]
+topics = ["emissions", "performance", "aftertreatment"]
+url = "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/onroad/cert/mdehdehdv/2007/caterpillar_mhdd_a0130187r1_7d2_1d3-0d01.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The engine and emission control systems produced by the manufacturer are certified as described below for use in on-road motor vehicles with a manufacturer's GVWR over 14,000 pounds."
+pages = 5
+variants = ["2007 model year C7 on-highway 7.2 L, MHDD, series turbochargers TC(2), CAC, EGR, DPF (PTOX), ratings 207-360 hp"]
+notes = "Scanned engine model summary (OCR noisy): per rating hp@rpm, fuel mm3/stroke and lb/h at peak power, torque@rpm and fuel at peak torque; certification NMHC/NOx/CO/PM. Supersedes A-013-0187."

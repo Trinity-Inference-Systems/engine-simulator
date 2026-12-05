@@ -1,0 +1,15 @@
+id = "invasionauto-borgwarner-s200g-re531073"
+title = "2009-12 John Deere PowerTech S200G Turbo RE531073"
+publisher = "Invasion Auto Products"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://www.invasionautoproducts.com/jodeeamos2tu.html"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "2009-12 John Deere PowerTech S200G Turbo RE531073"
+blob = "sha256:96ad721a0452c0301425890171ddf04ca231dd32c982b505690b67d08880706e"
+blob_ext = "md"
+variants = ["BorgWarner S200G part 173183, Deere RE531073, remanufactured SE502195"]
+notes = "Reseller page, stored as page text. Names the Deere turbocharger RE531073 as a BorgWarner (Schwitzer) S200G, part 173183, lists RE528771 as its substitute and names the 4045HF285 among the applications. The product photographs show no wastegate actuator. Reseller claim, a lead only."

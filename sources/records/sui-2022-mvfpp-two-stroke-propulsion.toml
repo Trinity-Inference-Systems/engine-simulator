@@ -1,0 +1,17 @@
+id = "sui-2022-mvfpp-two-stroke-propulsion"
+title = "Mean value first principle engine model for predicting dynamic behaviour of two-stroke marine diesel engine in various ship propulsion operations"
+publisher = "International Journal of Naval Architecture and Ocean Engineering"
+authors = ["Congbiao Sui", "Peter de Vos", "Douwe Stapersma", "Klaas Visser", "Hans Hopman", "Yu Ding"]
+published = "2022"
+kind = "paper"
+engines = ["manbw-2stroke"]
+topics = ["modeling", "air-system", "performance"]
+url = "https://repository.tudelft.nl/file/File_4542b920-6002-4068-8d53-47162846fed8"
+doi = "10.1016/j.ijnaoe.2021.100432"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "An upgraded thermodynamic-based MVFPP model for two-stroke marine diesel engines is presented, in particular a newly developed MVFPP gas exchange model."
+license = "CC BY-NC-ND 4.0"
+variants = ["Benchmark chemical-tanker main engine; reference list cites MAN B&W S35ME-B9.3/9.5 project guides (ME-B, sibling of ME-C); exact engine identity not confirmed in pages read"]
+notes = "Vol. 14, article 100432. Mean Value First Principle Parametric model with two-zone scavenge model, integrated with ship propulsion model; thermal overload analysis during acceleration, deceleration, crash stop. TU Delft repository copy."

@@ -1,0 +1,16 @@
+id = "cantera-gri30-yaml"
+title = "GRI-Mech 3.0 in Cantera YAML format (gri30.yaml)"
+publisher = "Cantera Developers"
+published = "2019-12-11"
+kind = "dataset"
+engines = []
+topics = ["combustion", "modeling"]
+url = "https://raw.githubusercontent.com/Cantera/cantera/v3.2.0/data/gri30.yaml"
+landing_url = "https://github.com/Cantera/cantera/blob/v3.2.0/data/gri30.yaml"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "GRI-Mech Version 3.0 7/30/99  CHEMKIN-II format"
+blob = "sha256:06650b1e0ee0012f6903d5328b1bb218cb6007d07f8ebe375d18f24811039345"
+blob_ext = "yaml"
+notes = "NASA 7-coefficient thermodynamic data of 53 species, converted by Cantera's ck2yaml from the GRI-Mech 3.0 thermo file. The stored copy is cantera/data/gri30.yaml from the Cantera 3.2.0 Python package (1778 lines, same header as the tagged file). Reference pressure of the NASA7 data: 1 atm."

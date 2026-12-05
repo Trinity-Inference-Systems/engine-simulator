@@ -1,0 +1,1211 @@
+[[fact]]
+key = "rating.power"
+variant = "deere-4045-hf285-t3"
+value = 86
+unit = "kW"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Rated Power--hp (kW) ........................................... 115 (86)"
+confidence = "A"
+verification = "quote"
+condition = "gross power, SAE J1995 / ISO 3046, Industrial Heavy Duty, rated speed 2200 rpm"
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-hf285-t3"
+value = 2200
+unit = "rpm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Rated Speed--rpm ...................................................... 2200"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW"
+
+[[fact]]
+key = "rating.breakaway_speed"
+variant = "deere-4045-hf285-t3"
+value = 2270
+unit = "rpm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Breakaway Speed--rpm .............................................. 2270"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "deere-4045-hf285-t3"
+value = 2400
+unit = "rpm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Fast Idle Speed--rpm .................................................. 2400"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "deere-4045-hf285-t3"
+value = 480
+unit = "N_m"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Peak Torque--lb-ft (N•m)...................................... 354 (480)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+notes = "The full-load table on the same sheet lists 481 N m at 1500 and 1600 rpm and 480 N m at 1000-1400 rpm."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "deere-4045-hf285-t3"
+value = 1500
+unit = "rpm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Peak Torque Speed--rpm ........................................... 1500"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "deere-4045-hf285-t3"
+value = 800
+unit = "rpm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Low Idle Speed--rpm .................................................... 800"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.bmep"
+variant = "deere-4045-hf285-t3"
+value = 1042
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "BMEP--psi (kPa) ................................................ 151 (1042)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Mean effective pressure (work per displacement); pressure_ref gauge by convention."
+
+[[fact]]
+key = "rating.altitude_capability"
+variant = "deere-4045-hf285-t3"
+value = 3050
+unit = "m"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Altitude Capability--ft (m) .............................. 10,000 (3050)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "rating.smoke"
+variant = "deere-4045-hf285-t3"
+value = "<1"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Smoke @ Rated Speed--Bosch No. ............................... <1"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+notes = "Bosch smoke number."
+
+[[fact]]
+key = "rating.noise"
+variant = "deere-4045-hf285-t3"
+value = 90.3
+unit = "1"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Noise--dB(A) @ 1 m .................................................... 90.3"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load; dB(A) at 1 m"
+
+[[fact]]
+key = "rating.power_bulge"
+variant = "deere-4045-hf285-t3"
+value = 5
+unit = "percent"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Power Bulge--% ................................................................ 5"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.power_bulge_speed"
+variant = "deere-4045-hf285-t3"
+value = 2000
+unit = "rpm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Power Bulge Speed--rpm ........................................... 2000"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.torque_rise"
+variant = "deere-4045-hf285-t3"
+value = 29
+unit = "percent"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Torque Rise--%............................................................... 29"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-hf285-t3"
+columns = ["speed", "power_hp", "power_kw", "torque_lbft", "torque_nm", "bsfc_lb_per_hp_h", "bsfc_g_per_kwh"]
+units = ["rpm", "hp", "kW", "lbf_ft", "N_m", "lb_per_hp_h", "g_per_kWh"]
+value = [[2200, 115, 86, 275, 373, 0.384, 234], [2000, 120, 89, 316, 429, 0.383, 233], [1800, 115, 85, 334, 453, 0.376, 229], [1600, 108, 81, 355, 481, 0.376, 229], [1500, 101, 76, 355, 481, 0.367, 223], [1400, 94, 70, 354, 480, 0.369, 225], [1200, 81, 60, 354, 480, 0.363, 221], [1000, 67, 50, 354, 480, 0.359, 219]]
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data table"
+quote = "2200 115 (86) 275 (373) 0.384 (234)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, full load, SAE J1995 / ISO 3046 standard conditions"
+notes = "Checked against the rendered sheet. Gross power guaranteed within +/-5 %."
+
+[[fact]]
+key = "rating.test_intake_restriction"
+variant = "deere-4045-hf285-t3"
+value = 3
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "Air Intake Restriction ...................12 in.H2O (3 kPa)"
+confidence = "A"
+verification = "quote"
+condition = "standard conditions for the gross power rating"
+
+[[fact]]
+key = "rating.test_exhaust_backpressure"
+variant = "deere-4045-hf285-t3"
+value = 7.5
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "Exhaust Back Pressure ........... 30 in.H2O (7.5 kPa)"
+confidence = "A"
+verification = "quote"
+condition = "standard conditions for the gross power rating"
+
+[[fact]]
+key = "rating.test_air_temp"
+variant = "deere-4045-hf285-t3"
+value = 25
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "77 °F (25 °C) air inlet temperature"
+confidence = "A"
+verification = "quote"
+condition = "standard conditions, SAE J1995 and ISO 3046"
+
+[[fact]]
+key = "rating.test_barometer"
+variant = "deere-4045-hf285-t3"
+value = 99
+unit = "kPa"
+pressure_ref = "absolute"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "29.31 in.Hg (99 kPa) barometer"
+confidence = "A"
+verification = "quote"
+condition = "standard conditions, SAE J1995 and ISO 3046"
+
+[[fact]]
+key = "rating.test_fuel_temp"
+variant = "deere-4045-hf285-t3"
+value = 40
+unit = "degC"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "104 °F (40 °C) fuel inlet temperature"
+confidence = "A"
+verification = "quote"
+condition = "standard conditions, SAE J1995 and ISO 3046"
+
+[[fact]]
+key = "rating.power_tolerance"
+variant = "deere-4045-hf285-t3"
+value = 5
+unit = "percent"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2, Standard Conditions"
+quote = "Gross power guaranteed within + or - 5%"
+confidence = "A"
+verification = "quote"
+condition = "gross power, SAE J1995 and ISO 3046 conditions"
+
+[[fact]]
+key = "rating.power.min"
+variant = "deere-4045-hf285-t3"
+value = 86
+unit = "kW"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, Performance data range"
+quote = "60(1800) 86-134 115-180 94-147 126-197 88-92 5.2-6.5"
+confidence = "A"
+verification = "quote"
+condition = "generator drive rating, 60 Hz (1800 rpm), range over the 4045HF285 genset ratings, prime power"
+notes = "Prime power per ISO 3046 and SAE J1995."
+
+[[fact]]
+key = "rating.power.max"
+variant = "deere-4045-hf285-t3"
+value = 134
+unit = "kW"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, Performance data range"
+quote = "60(1800) 86-134 115-180 94-147 126-197 88-92 5.2-6.5"
+confidence = "A"
+verification = "quote"
+condition = "generator drive rating, 60 Hz (1800 rpm), range over the 4045HF285 genset ratings, prime power"
+
+[[fact]]
+key = "rating.power.min"
+variant = "deere-4045-hf285-t3"
+value = 94
+unit = "kW"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, Performance data range"
+quote = "60(1800) 86-134 115-180 94-147 126-197 88-92 5.2-6.5"
+confidence = "A"
+verification = "quote"
+condition = "generator drive rating, 60 Hz (1800 rpm), range over the 4045HF285 genset ratings, standby power"
+notes = "Standby: up to 200 hours per year per ISO 8528-1."
+
+[[fact]]
+key = "rating.power.max"
+variant = "deere-4045-hf285-t3"
+value = 147
+unit = "kW"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, Performance data range"
+quote = "60(1800) 86-134 115-180 94-147 126-197 88-92 5.2-6.5"
+confidence = "A"
+verification = "quote"
+condition = "generator drive rating, 60 Hz (1800 rpm), range over the 4045HF285 genset ratings, standby power"
+
+[[fact]]
+key = "rating.fan_power.min"
+variant = "deere-4045-hf285-t3"
+value = 5.2
+unit = "kW"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, Performance data range"
+quote = "60(1800) 86-134 115-180 94-147 126-197 88-92 5.2-6.5"
+confidence = "A"
+verification = "quote"
+condition = "generator drive rating, 60 Hz (1800 rpm), range over the 4045HF285 genset ratings, rated fan power"
+
+[[fact]]
+key = "rating.fan_power.max"
+variant = "deere-4045-hf285-t3"
+value = 6.5
+unit = "kW"
+source = "deere-4045hf285-genset-spec-sheet-2016"
+page = 1
+locator = "Generator Drive Engine Specifications, page 1, Performance data range"
+quote = "60(1800) 86-134 115-180 94-147 126-197 88-92 5.2-6.5"
+confidence = "A"
+verification = "quote"
+condition = "generator drive rating, 60 Hz (1800 rpm), range over the 4045HF285 genset ratings, rated fan power"
+
+[[fact]]
+key = "rating.power"
+variant = "deere-4045-hf285-t3"
+value = 86
+unit = "kW"
+source = "deere-ctm104-base-engine-2014"
+page = 578
+locator = "p. 06-210-10, Power Ratings on Dynamometer for OEM Engines (4 Cyl.)"
+quote = "(12V) 72ND Electronic 2200 2400 86 (115)"
+confidence = "A"
+verification = "quote"
+condition = "bare engine flywheel power at full load, rated speed 2200 rpm, software 72ND/72NE"
+notes = "Power ratings are for a bare engine without fan or accessory drag (footnote b)."
+
+[[fact]]
+key = "rating.bmep"
+variant = "deere-4045-tf285-t3"
+value = 896
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Performance Data"
+quote = "BMEP, Rated 896 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "deere-4045-tf285-t3"
+value = 370
+unit = "N_m"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Performance Data"
+quote = "Peak Torque 370 N·m 273 lb-ft"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "deere-4045-tf285-t3"
+value = 1600
+unit = "rpm"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Performance Data"
+quote = "Peak Torque Speed 1600 rpm"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW at 2200 rpm"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-tf285-t3"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 74, 99, 321, 237, 245, 0.402], [2000, 74, 99, 353, 260, 240, 0.394], [1800, 67, 90, 358, 264, 239, 0.392], [1600, 62, 83, 370, 273, 245, 0.402], [1400, 52, 70, 357, 263, 241, 0.395], [1200, 44, 59, 348, 257, 234, 0.384], [1000, 35, 47, 330, 243, 231, 0.379], [800, 26, 35, 312, 230, 237, 0.389]]
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Performance Data table"
+quote = "2200 74 99 321 237 245 0.402"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, full load, SAE J1995 / ISO 3046 standard conditions"
+notes = "Checked against the rendered sheet. Sibling of the 4045HF285 without charge air cooling; not to be used for the HF285 plant."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-6330-tractor-t3"
+value = 2300
+unit = "rpm"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "Rated engine speed 2300"
+confidence = "B"
+verification = "quote"
+
+[[fact]]
+key = "rating.pto_varying_power"
+variant = "deere-4045-6330-tractor-t3"
+columns = ["pto_power_hp", "pto_power_kw", "engine_speed", "fuel_gal_per_h", "fuel_l_per_h", "sfc_lb_per_hp_h", "sfc_kg_per_kwh"]
+units = ["hp", "kW", "rpm", "gal_us_per_h", "L_per_h", "lb_per_hp_h", "1"]
+value = [[87.7, 65.4, 2300, 5.47, 20.69, 0.436, 0.265], [76.4, 57.0, 2360, 5.07, 19.18, 0.464, 0.282], [58.2, 43.4, 2389, 4.29, 16.25, 0.516, 0.314], [39.4, 29.4, 2429, 3.53, 13.37, 0.626, 0.381], [20.0, 14.9, 2458, 2.7, 10.21, 0.944, 0.574]]
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "76.4 2360 5.07 0.464 15.08 64°F (19°C) cylinder vertical with turbocharger and intercooler (57.0) (19.18) (0.282)"
+confidence = "B"
+verification = "quote"
+condition = "PTO, varying power and fuel consumption, unboosted, 19 degC air, 100.5 kPa barometer; no-load point 2460 rpm at 7.40 L/h omitted"
+notes = "PTO power, not flywheel power. kg/kW.h column stored with unit 1 because kg/kWh is not in the unit list (multiply by 1000 for g/kWh). Checked against the rendered page."
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "deere-4045-6330-tractor-t3"
+value = 400
+unit = "N_m"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "Maximum Torque - 295 lb.-ft. (400 Nm) at 1500 rpm"
+confidence = "B"
+verification = "quote"
+condition = "PTO, unboosted"
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "deere-4045-6330-tractor-t3"
+value = 1500
+unit = "rpm"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "Maximum Torque - 295 lb.-ft. (400 Nm) at 1500 rpm"
+confidence = "B"
+verification = "quote"
+condition = "PTO, unboosted"
+
+[[fact]]
+key = "rating.power"
+variant = "deere-4045-6330-tractor-t3"
+value = 75.2
+unit = "kW"
+source = "nttl-s629-john-deere-6330-2007"
+page = 2
+locator = "Nebraska Summary 629 (OECD Test 2417), page 2"
+quote = "100.8 1900 5.83 0.404 17.30 (75.2)"
+confidence = "B"
+verification = "quote"
+condition = "PTO maximum power (1 hour) at 1900 rpm, unboosted"
+notes = "PTO power."
+
+[[fact]]
+key = "rating.power"
+variant = "deere-4045-6330-tractor-t3"
+value = 73.7
+unit = "kW"
+source = "nttl-s629-john-deere-6330-2007"
+page = 4
+locator = "Nebraska Summary 629, page 4, boosted power PTO test"
+quote = "98.8 2300 5.88 0.416 16.80 (73.7)"
+confidence = "B"
+verification = "quote"
+condition = "PTO at rated speed 2300 rpm, power management boost active"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-hf285-t3"
+value = 22
+unit = "kW"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Friction Power @ Rated Speed--hp (kW) ................ 30 (22)"
+confidence = "A"
+verification = "quote"
+condition = "rated speed 2200 rpm"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-hf285-t3"
+value = 13
+unit = "kW"
+source = "deere-4045hf285-performance-curve-1800rpm-2007"
+page = 2
+locator = "Curve 4045HF2851800158, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Friction Power @ Rated Speed--hp (kW) .............. 17 (13).......... 17 (13)"
+confidence = "A"
+verification = "quote"
+condition = "rated speed 1800 rpm"
+notes = "Same 4045HF285 base engine (106 x 127 mm, 19.0:1 CR, 1/1 valves, Denso HP3, L16 ECU, 491 kg) on its 60 Hz generator sheet (107 kW Prime / 118 kW Standby at 1800 rpm); prints 17 hp (13 kW) for both Prime and Standby."
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-hf285-t3"
+value = 22
+unit = "kW"
+source = "deere-4045hf285-performance-curve-93kw-2006"
+page = 2
+locator = "Curve 4045HF285125_2400_0_30, Sheet 2 of 2, Engine Installation Criteria, Performance Data"
+quote = "Friction Power @ Rated Speed--hp (kW) ................ 30 (22)"
+confidence = "A"
+verification = "quote"
+condition = "rated speed 2400 rpm"
+notes = "Same 4045HF285 industrial engine at 93 kW / 2400 rpm."
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-tf285-t3"
+value = 13
+unit = "kW"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Performance Data"
+quote = "Friction Power @Rated Speed 13 kW 17 HP"
+confidence = "A"
+verification = "quote"
+condition = "rated speed 2200 rpm"
+notes = "The HF285 86 kW sheet prints 22 kW for the same base engine at the same speed."
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 91, 122, 395, 291, 224, 0.367], [2100, 91, 122, 413, 305, 221, 0.362], [2000, 91, 122, 434, 320, 218, 0.358], [1900, 89, 119, 447, 330, 214, 0.351], [1800, 88, 118, 465, 343, 211, 0.346], [1700, 85, 114, 479, 353, 211, 0.346], [1600, 81, 109, 481, 355, 210, 0.344], [1500, 75, 101, 480, 354, 210, 0.344], [1400, 70, 94, 480, 354, 211, 0.346], [1300, 64, 86, 472, 348, 207, 0.339], [1200, 58, 78, 464, 342, 209, 0.343], [1100, 53, 71, 457, 337, 220, 0.361], [1000, 47, 63, 450, 332, 230, 0.377], [900, 39, 52, 410, 302, 262, 0.43], [800, 30, 40, 360, 266, 258, 0.423]]
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_A, Sheet 4, power, torque and BSFC table"
+quote = "2200 91 122 395 291 224 0.367"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_A, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-a-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_A, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_A, Intermittent rating 91 kW (122 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2400, 86, 115, 342, 252, 240, 0.394], [2300, 86, 115, 358, 264, 236, 0.387], [2200, 86, 115, 374, 276, 223, 0.366], [2100, 86, 115, 389, 287, 225, 0.369], [2000, 85, 114, 405, 299, 225, 0.369], [1900, 84, 113, 421, 311, 221, 0.362], [1800, 82, 110, 436, 322, 219, 0.359], [1700, 80, 107, 452, 333, 218, 0.358], [1600, 77, 103, 460, 339, 218, 0.358], [1500, 72, 97, 460, 339, 218, 0.358], [1400, 67, 90, 454, 335, 222, 0.364], [1300, 61, 82, 445, 328, 211, 0.346], [1200, 55, 74, 436, 322, 214, 0.351], [1100, 49, 66, 428, 316, 218, 0.358], [1000, 44, 59, 419, 309, 220, 0.361], [900, 39, 52, 410, 302, 227, 0.372], [800, 30, 40, 360, 266, 232, 0.38]]
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_B, Sheet 4, power, torque and BSFC table"
+quote = "2400 86 115 342 252 240 0.394"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2400
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_B, Sheet 4, Performance Data"
+quote = "Rated Speed 2400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 40
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-b-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_B, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 40 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_B, Intermittent rating 86 kW (115 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 86, 115, 374, 276, 225, 0.369], [2100, 86, 115, 393, 290, 220, 0.361], [2000, 86, 115, 412, 304, 217, 0.356], [1900, 85, 114, 428, 316, 214, 0.351], [1800, 84, 113, 445, 328, 213, 0.349], [1700, 84, 113, 470, 347, 210, 0.344], [1600, 81, 109, 481, 355, 210, 0.344], [1500, 75, 101, 480, 354, 211, 0.346], [1400, 69, 93, 474, 350, 211, 0.346], [1300, 64, 86, 468, 345, 207, 0.339], [1200, 58, 78, 462, 341, 210, 0.344], [1100, 53, 71, 456, 336, 212, 0.348], [1000, 47, 63, 450, 332, 217, 0.356], [900, 39, 52, 410, 302, 223, 0.366], [800, 30, 40, 360, 266, 230, 0.377]]
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, power, torque and BSFC table"
+quote = "2200 86 115 374 276 225 0.369"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_C, Heavy Duty rating 86 kW (115 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2400, 74, 99, 295, 218, 247, 0.405], [2300, 74, 99, 308, 227, 239, 0.392], [2200, 74, 99, 321, 237, 233, 0.382], [2100, 73, 98, 333, 246, 229, 0.376], [2000, 72, 97, 345, 254, 227, 0.372], [1900, 71, 95, 356, 263, 225, 0.369], [1800, 69, 93, 368, 271, 221, 0.362], [1700, 67, 90, 379, 280, 219, 0.359], [1600, 66, 89, 391, 288, 218, 0.358], [1500, 61, 82, 391, 288, 219, 0.359], [1400, 56, 75, 383, 282, 221, 0.362], [1300, 52, 70, 383, 282, 210, 0.344], [1200, 48, 64, 383, 282, 214, 0.351], [1100, 44, 59, 383, 282, 215, 0.353], [1000, 40, 54, 383, 282, 218, 0.358], [900, 36, 48, 383, 282, 222, 0.364], [800, 30, 40, 360, 266, 230, 0.377]]
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_D, Sheet 4, power, torque and BSFC table"
+quote = "2400 74 99 295 218 247 0.405"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2400
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_D, Sheet 4, Performance Data"
+quote = "Rated Speed 2400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 40
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-d-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_D, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 40 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_D, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2400, 74, 99, 295, 218, 247, 0.405], [2300, 77, 103, 321, 237, 239, 0.392], [2200, 80, 107, 347, 256, 231, 0.379], [2100, 78, 105, 354, 261, 229, 0.376], [2000, 76, 102, 362, 267, 225, 0.369], [1900, 73, 98, 369, 272, 223, 0.366], [1800, 71, 95, 376, 277, 220, 0.361], [1700, 68, 91, 384, 283, 219, 0.359], [1600, 66, 89, 391, 288, 218, 0.358], [1500, 61, 82, 391, 288, 218, 0.358], [1400, 56, 75, 383, 282, 221, 0.362], [1300, 52, 70, 383, 282, 212, 0.348], [1200, 47, 63, 375, 277, 214, 0.351], [1100, 43, 58, 372, 274, 215, 0.353], [1000, 39, 52, 368, 271, 217, 0.356], [900, 34, 46, 364, 268, 221, 0.362], [800, 30, 40, 360, 266, 230, 0.377]]
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_E, Sheet 4, power, torque and BSFC table"
+quote = "2400 74 99 295 218 247 0.405"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2400
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_E, Sheet 4, Performance Data"
+quote = "Rated Speed 2400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 40
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-e-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_E, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 40 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_E, Continuous rating 74 kW (99 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 74, 99, 321, 237, 233, 0.382], [2100, 74, 99, 337, 249, 227, 0.372], [2000, 74, 99, 354, 261, 223, 0.366], [1900, 74, 99, 372, 274, 219, 0.359], [1800, 74, 99, 390, 288, 215, 0.353], [1700, 73, 98, 409, 302, 212, 0.348], [1600, 72, 97, 427, 315, 211, 0.346], [1500, 67, 90, 427, 315, 212, 0.348], [1400, 61, 82, 416, 307, 212, 0.348], [1300, 56, 75, 410, 302, 213, 0.349], [1200, 51, 68, 405, 299, 213, 0.349], [1100, 47, 63, 405, 299, 214, 0.351], [1000, 42, 56, 405, 299, 218, 0.358], [900, 38, 51, 405, 299, 223, 0.366], [800, 34, 46, 405, 299, 224, 0.367]]
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_F, Sheet 4, power, torque and BSFC table"
+quote = "2200 74 99 321 237 233 0.382"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_F, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-f-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_F, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_F, Heavy Duty rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 74, 99, 322, 237, 229, 0.376], [2100, 77, 103, 351, 259, 222, 0.364], [2000, 80, 107, 381, 281, 219, 0.359], [1900, 78, 105, 393, 290, 216, 0.354], [1800, 76, 102, 404, 298, 213, 0.349], [1700, 74, 99, 416, 307, 213, 0.349], [1600, 72, 97, 427, 315, 211, 0.346], [1500, 67, 90, 427, 315, 212, 0.348], [1400, 61, 82, 418, 308, 212, 0.348], [1300, 57, 76, 418, 308, 210, 0.344], [1200, 53, 71, 418, 308, 211, 0.346], [1100, 48, 64, 418, 308, 213, 0.349], [1000, 44, 59, 418, 308, 217, 0.356], [900, 39, 52, 410, 302, 223, 0.366], [800, 30, 40, 360, 266, 231, 0.379]]
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_G, Sheet 4, power, torque and BSFC table"
+quote = "2200 74 99 322 237 229 0.376"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_G, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-g-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_G, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_G, Continuous rating 74 kW (99 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2400, 63, 84, 251, 185, 254, 0.417], [2300, 63, 84, 262, 193, 248, 0.407], [2200, 63, 84, 274, 202, 242, 0.397], [2100, 62, 83, 283, 209, 237, 0.389], [2000, 61, 82, 293, 216, 233, 0.382], [1900, 60, 80, 303, 223, 230, 0.377], [1800, 59, 79, 313, 231, 227, 0.372], [1700, 58, 78, 323, 238, 224, 0.367], [1600, 56, 75, 333, 246, 222, 0.364], [1500, 52, 70, 333, 246, 221, 0.362], [1400, 48, 64, 326, 240, 223, 0.366], [1300, 43, 58, 319, 235, 225, 0.369], [1200, 39, 52, 312, 230, 214, 0.351], [1100, 35, 47, 305, 225, 216, 0.354], [1000, 31, 42, 298, 220, 217, 0.356], [900, 27, 36, 291, 215, 218, 0.358], [800, 24, 32, 284, 209, 224, 0.367]]
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_H, Sheet 4, power, torque and BSFC table"
+quote = "2400 63 84 251 185 254 0.417"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2400
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_H, Sheet 4, Performance Data"
+quote = "Rated Speed 2400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 40
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-h-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_H, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 40 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_H, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2400, 63, 84, 251, 185, 255, 0.418], [2300, 66, 89, 273, 201, 246, 0.403], [2200, 68, 91, 295, 218, 240, 0.394], [2100, 66, 89, 302, 223, 235, 0.385], [2000, 65, 87, 308, 227, 234, 0.384], [1900, 62, 83, 314, 232, 230, 0.377], [1800, 60, 80, 320, 236, 226, 0.371], [1700, 58, 78, 326, 240, 223, 0.366], [1600, 56, 75, 333, 246, 223, 0.366], [1500, 52, 70, 333, 246, 221, 0.362], [1400, 48, 64, 326, 240, 223, 0.366], [1300, 43, 58, 319, 235, 224, 0.367], [1200, 39, 52, 312, 230, 215, 0.353], [1100, 35, 47, 305, 225, 216, 0.354], [1000, 31, 42, 298, 220, 217, 0.356], [900, 27, 36, 291, 215, 219, 0.359], [800, 24, 32, 284, 209, 224, 0.367]]
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_I, Sheet 4, power, torque and BSFC table"
+quote = "2400 63 84 251 185 255 0.418"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2400
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_I, Sheet 4, Performance Data"
+quote = "Rated Speed 2400 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 40
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-i-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_I, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 40 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_I, Continuous rating 63 kW (84 hp) gross at 2400 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 63, 84, 274, 202, 236, 0.387], [2100, 63, 84, 288, 212, 228, 0.374], [2000, 63, 84, 302, 223, 224, 0.367], [1900, 63, 84, 318, 235, 219, 0.359], [1800, 63, 84, 335, 247, 215, 0.353], [1700, 62, 83, 350, 258, 213, 0.349], [1600, 61, 82, 363, 268, 212, 0.348], [1500, 57, 76, 363, 268, 212, 0.348], [1400, 52, 70, 354, 261, 210, 0.344], [1300, 48, 64, 350, 258, 211, 0.346], [1200, 43, 58, 345, 254, 208, 0.341], [1100, 39, 52, 340, 251, 208, 0.341], [1000, 37, 50, 356, 263, 207, 0.339], [900, 34, 46, 356, 263, 209, 0.343], [800, 30, 40, 356, 263, 215, 0.353]]
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_J, Sheet 4, power, torque and BSFC table"
+quote = "2200 63 84 274 202 236 0.387"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_J, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-j-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_J, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_J, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 63, 84, 274, 202, 238, 0.39], [2100, 66, 89, 299, 221, 230, 0.377], [2000, 68, 91, 325, 240, 225, 0.369], [1900, 67, 90, 335, 247, 221, 0.362], [1800, 65, 87, 344, 254, 218, 0.358], [1700, 63, 84, 354, 261, 217, 0.356], [1600, 61, 82, 363, 268, 216, 0.354], [1500, 57, 76, 363, 268, 215, 0.353], [1400, 52, 70, 354, 261, 216, 0.354], [1300, 48, 64, 350, 258, 217, 0.356], [1200, 43, 58, 345, 254, 216, 0.354], [1100, 39, 52, 340, 251, 216, 0.354], [1000, 36, 48, 340, 251, 216, 0.354], [900, 32, 43, 340, 251, 218, 0.358], [800, 28, 38, 340, 251, 220, 0.361]]
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_K, Sheet 4, power, torque and BSFC table"
+quote = "2200 63 84 274 202 238 0.390"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_K, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-k-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_K, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_K, Continuous rating 63 kW (84 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.full_load_curve"
+variant = "deere-4045-it4-below-130kw"
+columns = ["speed", "power_kw", "power_hp", "torque_nm", "torque_lbft", "bsfc_g_per_kwh", "bsfc_lb_per_hp_h"]
+units = ["rpm", "kW", "hp", "N_m", "lbf_ft", "g_per_kWh", "lb_per_hp_h"]
+value = [[2200, 102, 137, 443, 327, 224, 0.367], [2100, 101, 135, 459, 339, 223, 0.366], [2000, 100, 134, 476, 351, 217, 0.356], [1900, 98, 131, 492, 363, 214, 0.351], [1800, 94, 126, 501, 370, 212, 0.348], [1700, 90, 121, 508, 375, 210, 0.344], [1600, 87, 117, 517, 381, 209, 0.343], [1500, 81, 109, 517, 381, 207, 0.339], [1400, 75, 101, 511, 377, 211, 0.346], [1300, 70, 94, 511, 377, 213, 0.349], [1200, 60, 80, 480, 354, 214, 0.351], [1100, 53, 71, 457, 337, 215, 0.353], [1000, 47, 63, 450, 332, 217, 0.356], [900, 39, 52, 410, 302, 219, 0.359], [800, 30, 40, 360, 266, 221, 0.362]]
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_L, Sheet 4, power, torque and BSFC table"
+quote = "2200 102 137 443 327 224 0.367"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+notes = "Full-load table, rated speed first."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2200
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_L, Sheet 4, Performance Data"
+quote = "Rated Speed 2200 rpm"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.friction_power"
+variant = "deere-4045-it4-below-130kw"
+value = 33
+unit = "kW"
+source = "deere-4045hfc92-performance-curve-l-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_L, Sheet 4, Performance Data"
+quote = "Friction Power @Rated Speed 33 kW"
+confidence = "A"
+verification = "quote"
+condition = "Performance Curve 4045HFC92_L, Intermittent rating 102 kW (137 hp) gross at 2200 rpm; rated speed and full load"
+
+[[fact]]
+key = "rating.test_intake_restriction"
+variant = "deere-4045-it4-below-130kw"
+value = 3
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 1
+locator = "Performance Curve 4045HFC92_C, Sheet 1, Standard Conditions"
+quote = "Air Intake Restriction......................................12 in.H2O (3 kPa)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.test_exhaust_backpressure"
+variant = "deere-4045-it4-below-130kw"
+value = 7.5
+unit = "kPa"
+pressure_ref = "differential"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 1
+locator = "Performance Curve 4045HFC92_C, Sheet 1, Standard Conditions"
+quote = "Exhaust Back Pressure...............................30 in.H2O (7.5 kPa)"
+confidence = "A"
+verification = "quote"
+notes = "The sheet does not say whether the exhaust filter is included (assumption I in it4-assumptions.toml)."
+
+[[fact]]
+key = "rating.test_air_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 25
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 1
+locator = "Performance Curve 4045HFC92_C, Sheet 1, Standard Conditions"
+quote = "77 °F (25 °C) air inlet temperature"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.test_barometer"
+variant = "deere-4045-it4-below-130kw"
+value = 99
+unit = "kPa"
+pressure_ref = "absolute"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 1
+locator = "Performance Curve 4045HFC92_C, Sheet 1, Standard Conditions"
+quote = "29.31 in.Hg (99 kPa) barometer"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.test_fuel_temp"
+variant = "deere-4045-it4-below-130kw"
+value = 40
+unit = "degC"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 1
+locator = "Performance Curve 4045HFC92_C, Sheet 1, Standard Conditions"
+quote = "104 °F (40 °C) fuel inlet temperature"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.high_idle_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2360
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Performance Data"
+quote = "Max. Fast Idle Speed 2360 rpm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 800
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Performance Data"
+quote = "Low Idle Speed 800 rpm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.breakaway_speed"
+variant = "deere-4045-it4-below-130kw"
+value = 2250
+unit = "rpm"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 4
+locator = "Performance Curve 4045HFC92_C, Sheet 4, Performance Data"
+quote = "Breakaway Speed 2250 rpm"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "rating.gross_power.definition"
+variant = "deere-4045-hf285-t3"
+value = "flywheel power without fan"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 25
+locator = "p. 01-001-3, note on the emissions certification label rating"
+quote = "The hp/kW rating on the engine emissions certification label specifies the gross engine hp/kW, which is flywheel power without fan."
+confidence = "A"
+verification = "quote"
+notes = "States what the gross rating excludes; the same sentence is on p.30 of deere-ctm114619-4045-it4-below-130kw-2015. The water pump is not mentioned."
+
+[[fact]]
+key = "rating.friction_power.definition"
+variant = "deere-4045-hf285-t3"
+value = "without anything connected to the engine including fan"
+unit = "text"
+source = "deere-engine-performance-curves-intro-2015"
+page = 24
+locator = "p. Intro - 24, Performance Data, field 18 Friction Power @ Rated Speed"
+quote = "This is without anything connected to the engine including fan."
+confidence = "A"
+verification = "quote"
+notes = "Preceding sentence: The power required to overcome engine friction and parasitic loads when the operated at the specified speed. The test method (motoring or other) is not stated. The introduction is dated 2014 to 2015, the 4045HF285 curve 2006."
+
+[[fact]]
+key = "rating.gross_power.definition"
+variant = "deere-4045-hf285-t3"
+value = "rated power that can be produced without a fan installed"
+unit = "text"
+source = "deere-engine-performance-curves-intro-2015"
+page = 6
+locator = "p. Intro - 6, Sheet 1 Data, field 2 Rated Power (Gross)"
+quote = "The engine rated power that can be produced without a fan installed."
+confidence = "A"
+verification = "quote"
+condition = "performance curve sheets, field Rated Power (Gross)"
+notes = "Agrees with the service manual's definition (flywheel power without fan). Net power is defined on the same page as the power with a fan installed at the factory."
+
+[[fact]]
+key = "rating.certified_power"
+variant = "deere-4045-hf285-t3"
+value = "115.33@2200"
+unit = "text"
+source = "epa-nonroad-ci-certification-archive-1996-2011-deere-4045hf285"
+page = 1
+locator = "Models Info rows, engine code 4045HF285D, column BHP@RPM"
+quote = "4045HF285D|4045H|115.33@2200|90.40@2200|44.71@2200|354.72@1600|113.7@1600"
+confidence = "A"
+verification = "quote"
+condition = "engine code 4045HF285D, model years 2007 to 2011"
+notes = "bhp at rpm; 115.33 bhp is 86 kW. Next fields: fuel rate at peak power 90.40 mm3 per stroke and 44.71 lb/h, torque 354.72 lbf ft at 1600 rpm, fuel rate at peak torque 113.7 mm3 per stroke. Emission control abbreviations of the row: EM EC SPL DFI TC CAC."

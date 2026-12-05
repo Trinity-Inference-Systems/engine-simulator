@@ -1,0 +1,17 @@
+id = "deif-agc150-engine-communication"
+title = "AGC 150 Engine communication"
+publisher = "DEIF A/S"
+doc_number = "4189341302A"
+kind = "application-guide"
+engines = ["deere-4045"]
+topics = ["datalink", "ecu"]
+url = "https://www.deif.com/media/s53n4n0r/engine-communication-agc-150-4189341302-uk.pdf?v=5"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:89134e0deb9505106a3ab9940ab7a0ce3a813c0ef33bdefbb014e43d5439ac84"
+blob_ext = "pdf"
+pages = 173
+evidence = "John Deere PowerTech M, E and Plus ... ECU(s) JDEC ... Engine interface protocol (parameter 7561) John Deere"
+variants = ["John Deere JDEC, PowerTech M, E and Plus (as read by a generator-set controller)"]
+notes = "Generator-set controller maker's description of the J1939 traffic it exchanges with engine ECUs, per engine make. Section 3.13.1 covers John Deere JDEC on PowerTech M, E and Plus: speed control by TSC1 from source address 3, DM1 lamps and DM2 supported, list of analogue values the controller reads. General defaults: 250 kb/s, engine ECU expected at source address 0. A secondary source: it states what the controller expects and reads, not Deere's own message list, and does not separate the Level 16 controller from other JDEC levels."

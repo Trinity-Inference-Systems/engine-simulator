@@ -1,0 +1,15 @@
+id = "hairer-wanner-1996-solving-odes-ii-stiff"
+title = "Solving Ordinary Differential Equations II: Stiff and Differential-Algebraic Problems, 2nd revised edition"
+publisher = "Springer"
+authors = ["Ernst Hairer", "Gerhard Wanner"]
+published = "1996"
+kind = "textbook"
+engines = []
+topics = ["numerics"]
+url = "https://link.springer.com/book/10.1007/978-3-642-05221-7"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+doi = "10.1007/978-3-642-05221-7"
+notes = "Springer Series in Computational Mathematics 14. Cited for L-stability, stiffly accurate SDIRK methods, simplified Newton iteration and order reduction of implicit Runge-Kutta methods on stiff problems (chapter IV). Content not opened for this project."

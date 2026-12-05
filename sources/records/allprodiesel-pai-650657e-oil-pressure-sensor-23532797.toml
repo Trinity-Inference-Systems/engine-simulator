@@ -1,0 +1,15 @@
+id = "allprodiesel-pai-650657e-oil-pressure-sensor-23532797"
+title = "Detroit Diesel 23532797 Oil Pressure Sensor Replacement for Non EGR Series 60"
+publisher = "All Pro Truck Parts"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://www.allprodiesel.net/products/detroit-diesel-23532797-oil-pressure-sensor"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "direct replacement for Detroit Diesel 23532797 (also 23511176)"
+blob = "sha256:551b02d3e11f1f2edca9b1c1e478ec692c1f3fe617e2ef3b5bf248fa737a5543"
+blob_ext = "md"
+variants = ["PAI Industries 650657E, replacement for Detroit Diesel oil pressure sensor 23532797 and 23511176"]
+notes = "Seller's listing of an aftermarket replacement (PAI 650657E): cross-references Detroit Diesel 23532797 and 23511176, 1/4-18 NPT thread, 3-pin connector; no pressure range, output characteristic or original maker. Used as a lead only."

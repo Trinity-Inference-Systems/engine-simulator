@@ -1,0 +1,14 @@
+id = "scania-dc13-312a-294kw-spec-sheet"
+title = "13-litre engine, DC13 312A. 294 kW (Scania industrial engine: EU Stage V, Korean Tier 5)"
+publisher = "Scania CV AB"
+kind = "spec-sheet"
+engines = ["scania-dc13"]
+topics = ["performance", "energy-balance", "aftertreatment", "sensors", "fuel-system"]
+url = "https://www.scania.com/content/dam/www/market/master/products/power-solutions/engine-pdfs/industrial/DC13-312A_294kW_ATS.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Scania industrial engine: EU stage V, KOREAN TIER 5"
+pages = 4
+variants = ["DC13 312A industrial, 294 kW at 2100 rpm (ICFN), XPI common rail, VGT, DPF (with integrated DOC) + SCR, EU Stage V, Edition 06"]
+notes = "Gross power, torque, BSFC at full load, reductant consumption and heat rejection to coolant at 1200/1500/1800/2100 rpm; power, torque, fuel and reductant curves; aftertreatment sensor layout (upstream/downstream NOx sensors, SCR temperature sensors, DPF differential pressure sensor). EGR is not listed in standard equipment."

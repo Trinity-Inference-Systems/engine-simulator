@@ -1,0 +1,13 @@
+id = "wikipedia-navistar-dt-engine"
+title = "Navistar DT engine"
+publisher = "Wikipedia"
+kind = "web-page"
+engines = ["navistar-dt466"]
+topics = ["population", "fuel-system"]
+url = "https://en.wikipedia.org/wiki/Navistar_DT_engine"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "From 1997 to 2004, the DT was also rebadged and sold by Detroit Diesel as the Series 40."
+variants = ["DT 466 family 1971-2016 incl. DT 466E HEUI, 2004+ G2/EGR, MaxxForce DT, MaxxForce D7.6I6 defense"]
+notes = "Secondary source. Fuel-system history (Bosch PLN to 1995/97, HEUI 1994-2004, G2 2004+), 2007 and 2010 updates, end of production 2015-2016, Series 40 rebadge."

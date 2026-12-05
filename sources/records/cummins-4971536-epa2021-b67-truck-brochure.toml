@@ -1,0 +1,16 @@
+id = "cummins-4971536-epa2021-b67-truck-brochure"
+title = "EPA 2021 B6.7 for truck applications"
+publisher = "Cummins Inc."
+doc_number = "4971536"
+published = "2024-11"
+kind = "spec-sheet"
+engines = ["cummins-b67"]
+topics = ["performance", "maintenance", "population"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0032192.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "It’s been tested and proven with more than 12 million engines produced over nearly 40 years, with billions of miles driven."
+pages = 6
+variants = ["B6.7 EPA 2021 truck, Efficiency Series 200-260 hp and Performance Series 280-325 hp, VGT, HPCR, single-module aftertreatment"]
+notes = "Rating table (advertised hp, peak torque and speed for nine ratings), governed speed 2600 rpm, dry weight, maintenance intervals with 19-quart pan (oil 30,000 mi/1000 h/18 months; overhead 150,000 mi; DPF and DEF filter 200,000 mi), warranty terms. The 12 million figure covers the whole B-series, not B6.7 alone."

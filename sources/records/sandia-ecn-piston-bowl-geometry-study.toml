@@ -1,0 +1,13 @@
+id = "sandia-ecn-piston-bowl-geometry-study"
+title = "Piston Bowl Geometry Study"
+publisher = "Sandia National Laboratories, Engine Combustion Network"
+kind = "dataset"
+engines = ["ford-psd67"]
+topics = ["combustion", "validation-data"]
+url = "https://ecn.sandia.gov/engines/small-bore-diesel-engine/experimental-data/piston-bowl-geometry-study/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A stepped-lip piston bowl (SL) that has been derived from the pistons employed in the Ford 6.7L Scorpion™ engine (no valve cutouts)"
+variants = ["stepped-lip bowl derived from the 6.7L piston, run in a small-bore single-cylinder optical engine"]
+notes = "Open downloads: cylinder pressure, injection rate and heat-release data (xlsx), PIV, Mie, PLIF, CIV (mat). Geometry-scale combustion data, not full-engine validation data."

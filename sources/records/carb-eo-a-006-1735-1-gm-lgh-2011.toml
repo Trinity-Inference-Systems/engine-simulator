@@ -1,0 +1,15 @@
+id = "carb-eo-a-006-1735-1-gm-lgh-2011"
+title = "Executive Order A-006-1735-1, General Motors LLC, New Engines for Diesel or Incomplete Medium-Duty Vehicles"
+publisher = "California Air Resources Board"
+doc_number = "A-006-1735-1"
+published = "2010-07-19"
+kind = "regulatory-filing"
+engines = ["gm-duramax66"]
+topics = ["emissions", "performance"]
+url = "http://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/MDE-HDE/2011/0001/mde-hde_mdde_a-6-1735-1__sdt--20100719.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This Executive Order hereby supersedes and cancels Executive Order A-006-1735 dated May 20, 2010."
+variants = ["2011 MY engine family BGMXH06.6590, LGH codes 1 and 2 (rated 338 hp and 261 hp per the scanned table)"]
+notes = "Scanned document with OCR errors; ECS list DDI, TC, CAC, ECM, EGR, OC, PTOX, SCR. Other GM Duramax EOs (A-006-1426 2007, A-006-1738-1 2011 LHDD, A-006-1913 2015, A-006-2026 2016) exist in the same archive (not opened)."

@@ -1,0 +1,14 @@
+id = "scania-opm-2998163-dc13-xpi-industrial"
+title = "Operator's manual DC13 XPI Industrial engine"
+publisher = "Scania CV AB"
+doc_number = "2 998 163, Issue 16.0"
+kind = "operators-manual"
+engines = ["scania-dc13"]
+topics = ["maintenance", "fluids", "diagnostics", "aftertreatment", "duty-cycle"]
+url = "https://test-til.scania.com/groups/opm_pub/documents/opm/xzaw/mda3/~edisp/opm_0000701_01.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The coolant should always contain 35-55 per cent by volume of antifreeze and corrosion protection so that the coolant properties ensure that the coolant works correctly."
+variants = ["DC13 XPI industrial engines, EU Stage 3/US Tier 3 through EU Stage V (EGR/SCR/DPF versions), including 2022 US off-road warranty text"]
+notes = "Power class definitions (ICFN, IFN, PRP, COP), maintenance schedule by interval, oil change interval table for Stage V by fuel consumption (l/h) and oil grade (LDF-4 750 h, others 500/400 h), oil grades (Scania LDF-4, E7, ACEA/API), coolant spec, particulate-filter intervals, warning-lamp and torque-reduction inducement tables for SCR/emission faults. No fault-code list. Hosted on a Scania TIL server without login."

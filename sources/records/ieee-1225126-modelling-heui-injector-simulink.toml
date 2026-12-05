@@ -1,0 +1,14 @@
+id = "ieee-1225126-modelling-heui-injector-simulink"
+title = "Modelling HEUI injector in MATLAB Simulink"
+publisher = "IEEE"
+published = "2003"
+kind = "paper"
+engines = ["cat-c7"]
+topics = ["fuel-system", "modeling"]
+url = "https://ieeexplore.ieee.org/document/1225126"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["Generic HEUI injector (engine not identified in the abstract)"]
+notes = "Only the abstract was seen in search listings: solenoid, hydraulic and injector sub-models with partial validation. Full text behind IEEE Xplore; an Academia.edu copy requires login. Not opened; relevance to the Cat 3126/C7 injector unconfirmed."

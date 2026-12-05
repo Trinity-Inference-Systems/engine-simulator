@@ -1,0 +1,17 @@
+id = "larsen-2015-dtu-machinery-systems-large-ships"
+title = "Design and modelling of innovative machinery systems for large ships"
+publisher = "Technical University of Denmark"
+authors = ["Ulrik Larsen"]
+published = "2015"
+kind = "thesis"
+engines = []
+topics = ["modeling", "combustion", "cooling"]
+url = "https://backend.orbit.dtu.dk/ws/files/108666042/S176_Ulrik_Larsen.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Woschni formulated in 1967 [69] a method for determining the heat transfer coefficient in internal combustion engines"
+blob = "sha256:e8316ce2a65142ed66b620a0118a28d911bf9145e1a54d4e5febc275d6b86209"
+blob_ext = "pdf"
+pages = 239
+notes = "PhD thesis. Section 2.2: zero-dimensional two-stroke engine model with Woschni wall heat (phase constants 6.18, 2.28 and 3.24e-3), the statement that Woschni is generally expected to under-predict heat transfer and that the model greatly under-estimated the cooling load, Hardenberg and Hase ignition delay with cetane number 45, and the Miyamoto double Wiebe with premixed shape 3, premixed duration 7 degrees and diffusion shape 0.9 held constant across BMEP for direct-injection diesels."

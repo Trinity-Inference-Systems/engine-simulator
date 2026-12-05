@@ -1,0 +1,15 @@
+id = "turbomaster-garrett-714788-5001s"
+title = "714788-5001S \u00b7 Garrett GTA4294 turbocharger (714788-0001)"
+publisher = "TurboMaster"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://www.turbomaster.com/en/turbo/garrett/714788-5001s/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Garrett GTA4294 turbocharger"
+blob = "sha256:93e6d3f804ea7fc68b7d316204f80568883b6c2a6f2e7fb057d483329661255b"
+blob_ext = "md"
+variants = ["Garrett 714788-5001S (GTA4294), OEM number Detroit Diesel 23528065, Series 60 12.7 L highway truck"]
+notes = "Distributor's catalogue page (official Garrett distributor): Garrett 714788-5001S, model GTA4294, CHRA 712402-5007S, turbine wheel 714470-0001, compressor wheel 712340-0002, OEM number 23528065 Detroit Diesel, supersedes 702015-5001S; application Detroit Diesel highway truck, Series 60, 12,700 cc. The same catalogue gives CHRA 712402-5007S and both wheel numbers for the performance turbocharger 731376-5001S (turbomaster-garrett-731376-5001s). No wheel dimensions, housing A/R or map."

@@ -1,0 +1,14 @@
+id = "wahlstrom-2005-ifac-pid-egr-vgt"
+title = "PID Controllers and Their Tuning for EGR and VGT Control in Diesel Engines"
+publisher = "IFAC World Congress 2005"
+authors = ["Johan Wahlström", "Lars Eriksson", "Lars Nielsen", "Magnus Pettersson"]
+published = "2005"
+kind = "paper"
+engines = []
+topics = ["modeling", "air-system", "ecu"]
+url = "https://skoge.folk.ntnu.no/prost/proceedings/ifac2005/Fullpapers/04443.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A PID structure is proposed and investigated for coordinated control of EGR-valve and VGT-position in heavy duty diesel engines."
+notes = "Mean value model with states p_im, p_em, n_t; inputs fuel, EGR valve, VGT; control of lambda, EGR fraction and turbo speed on the European Transient Cycle. Co-author from Scania CV AB; engine model not named in pages read. Hosted on an NTNU staff mirror of the IFAC proceedings."

@@ -1,0 +1,15 @@
+id = "technicaltoolboxes-astm-d341-knowledge-base"
+title = "ASTM D 341 Viscosity – Temperature Relations for Hydrocarbons"
+publisher = "Technical Toolboxes"
+published = "2024-01-04"
+kind = "web-page"
+engines = []
+topics = ["lube", "fluids", "modeling"]
+url = "https://help.technicaltoolboxes.com/knowledge-base/astm-d-341-viscosity-temperature-relations-for-hydrocarbons"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Terms C through H are exponentials on the natural base e."
+blob = "sha256:28c0f26f63d41c237d51dfa63a971c2d11406bc876df248cd82f7f96af14365b"
+blob_ext = "html"
+notes = "Software help page restating the ASTM D341 equations: log log Z = A - B log T with T in kelvin and kinematic viscosity in cSt, the low-viscosity correction Z = v + 0.7 + exp(-1.47 - 1.84 v - 0.51 v^2) and its inverse v = (Z - 0.7) - exp(-0.7487 - 3.295 (Z - 0.7) + 0.6119 (Z - 0.7)^2 - 0.3193 (Z - 0.7)^3). The page's two-point formula for B is garbled and its kelvin conversion is printed as F + 273; neither is used."

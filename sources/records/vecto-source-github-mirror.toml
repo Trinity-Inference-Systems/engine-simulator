@@ -1,0 +1,13 @@
+id = "vecto-source-github-mirror"
+title = "VECTO: Vehicle Energy Consumption calculation TOol (source repository mirror)"
+publisher = "European Commission, DG CLIMA / JRC"
+kind = "software"
+engines = []
+topics = ["modeling", "performance", "duty-cycle"]
+url = "https://github.com/mattijsing/vecto"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "VECTO is the offical vehicle simulator developed by the European Commission"
+license = "EUPL-1.2"
+notes = "Mirror of https://code.europa.eu/vecto/vecto (official repository; only its activity feed rendered). Includes Generic Vehicles with engine fuel maps (.vmap), full-load curves (.vfld), engine files (.veng) and mission-profile drive cycles (.vdri)."

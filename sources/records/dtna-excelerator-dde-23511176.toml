@@ -1,0 +1,15 @@
+id = "dtna-excelerator-dde-23511176"
+title = "Sup to: DDE 23532797 | DDE 23511176 | Excelerator Parts - DTNA"
+publisher = "Daimler Truck North America"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://www.excelerator.com/truck-parts/en/p/DDE+23511176"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Sup to: DDE 23532797"
+blob = "sha256:039a07243b13e30d6ef1b4b8cd9c7dc57885cae55ebed95cb5999c587f24eea5"
+blob_ext = "md"
+variants = ["Detroit Diesel oil pressure sensor 23511176 (the M915A3 number), superseded to 23532797"]
+notes = "The manufacturer's parts site: the page of DDE 23511176 is titled 'Sup to: DDE 23532797' and names DDE 23532797 as its replacement. No data of the sensor."

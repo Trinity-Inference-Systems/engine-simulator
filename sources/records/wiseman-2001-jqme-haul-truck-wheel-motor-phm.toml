@@ -1,0 +1,17 @@
+id = "wiseman-2001-jqme-haul-truck-wheel-motor-phm"
+title = "Optimizing a mine haul truck wheel motors’ condition monitoring program: Use of proportional hazards modeling"
+publisher = "Journal of Quality in Maintenance Engineering"
+authors = ["T. Joseph", "Murray Wiseman", "Dragan Banjevic"]
+published = "2001"
+kind = "paper"
+engines = []
+topics = ["maintenance", "reliability", "lube"]
+url = "https://www.academia.edu/20782662/Optimizing_a_mine_haul_truck_wheel_motors_condition_monitoring_program_Use_of_proportional_hazards_modeling"
+doi = "10.1108/EUM0000000006007"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The software enables sensitivity analysis to be undertaken and generates a graph and corresponding tabular data"
+blob = "sha256:7b2717ed9583beed4578b36f13b250e0aa3f9971a3b38612cb750b0997a7bea9"
+blob_ext = "html"
+notes = "Stored as the academia.edu page HTML (full text in the page). Weibull proportional-hazards model on oil-analysis covariates (Fe, Si and others) with EXAKT software, data cleaning, cost-ratio sensitivity of the optimal CBM policy (about 6 % cost penalty for using CR=3 when the actual ratio is 5). Wheel motors, not engines; the method is the one Jardine applied to diesel engines."

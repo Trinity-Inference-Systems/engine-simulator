@@ -1,0 +1,16 @@
+id = "ddc-3sa353-series-60-truck-spec-sheet-2005"
+title = "Series 60 Truck Power, Ratings 380-515 Horsepower"
+publisher = "Detroit Diesel Corporation"
+doc_number = "3SA353 0501"
+published = "2005"
+kind = "spec-sheet"
+engines = ["ddc-s60"]
+topics = ["performance", "geometry"]
+url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Spec%20Sheets/2006_S60_specs.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Rating conditions of SAE: 77°F (25°C) and 29.31 in Hg (99 kPa) Barometer (Dry)"
+pages = 2
+variants = ["Series 60 12.7 L and 14.0 L on-highway with DDEC V and cooled EGR (2004-2006), ratings 380-515 hp"]
+notes = "Rating list (hp at 1800 rpm, peak torque at 1200 rpm), bore/stroke, compression ratio 17.25:1 (12.7 L) and 16.75:1 (14.0 L), dry weight, one full-load power and torque curve for 515 hp (graphic). No fuel consumption."

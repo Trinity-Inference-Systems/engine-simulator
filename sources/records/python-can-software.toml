@@ -1,0 +1,14 @@
+id = "python-can-software"
+title = "python-can"
+publisher = "hardbyte (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink"]
+url = "https://github.com/hardbyte/python-can/tree/4eaf26c65c8e079916fdc2eeadcb8355dfab0977"
+landing_url = "https://github.com/hardbyte/python-can"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "providing common abstractions to different hardware devices, and a suite of utilities for sending and receiving messages on a can bus."
+license = "LGPL-3.0"
+notes = "Python CAN library: can.Bus(interface='socketcan', channel='vcan0'), notifiers, log readers and writers including the candump format. pretty_j1939 uses it for live capture. File not stored."

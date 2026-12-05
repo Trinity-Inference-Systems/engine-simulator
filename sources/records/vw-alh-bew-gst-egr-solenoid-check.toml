@@ -1,0 +1,14 @@
+id = "vw-alh-bew-gst-egr-solenoid-check"
+title = "EGR Vacuum Regulator Solenoid Valve, checking (Repair Group 26, 1.9 Liter 4-Cyl. 2V TDI and TDI PD Generic Scan Tool, Engine Code(s): ALH, BEW)"
+publisher = "Volkswagen of America, Inc."
+kind = "troubleshooting-manual"
+engines = ["vw-tdi19"]
+topics = ["wiring", "ecu", "air-system", "emissions", "diagnostics", "dtc"]
+url = "http://pics.tdiclub.com/data/500/0401.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "1.9 Liter 4-Cyl. 2V TDI and TDI PD Generic Scan Tool, Engine Code(s): ALH, BEW"
+pages = 7
+variants = ["ALH (80-pin and 121-pin J248 control modules)", "BEW (N18 with potentiometer G212)"]
+notes = "Printout of one page of the factory Generic Scan Tool (OBD II) manual. Gives N18 coil resistance (14-20 ohm) for ALH, J248 socket numbers for 80-pin and 121-pin ECMs, wire-resistance limits, and the BEW 6-pin N18/G212 check. Shows that the full GST manual contains ECM pin-level test procedures; only fragments are openly mirrored."

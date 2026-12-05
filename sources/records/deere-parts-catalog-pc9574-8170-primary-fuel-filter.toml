@@ -1,0 +1,17 @@
+id = "deere-parts-catalog-pc9574-8170-primary-fuel-filter"
+title = "PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285 - PC9574, 810 Primary Fuel Filter: 8170 Primary Fuel Filter - ST58171"
+publisher = "Deere & Company (John Deere Parts Catalog)"
+doc_number = "PC9574"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors", "fuel-system"]
+url = "https://partscatalog.deere.com/jdrc/sidebyside/equipment/1691/referrer/navigation/pgId/7790719"
+landing_url = "https://partscatalog.deere.com/jdrc/navigation/equipment/1691"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:aacd7e25f23a2e4e0bf81d00d8174aca69c53a771ee5dc0ee5d20f44622c68e7"
+blob_ext = "txt"
+evidence = "Primary Fuel Filter Assembly with Water In Fuel Sensor"
+variants = ["PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285, parts catalogue PC9574"]
+notes = "Maker's online parts catalogue page, stored as the page text. Lists the water-in-fuel sensor RE519696 on the primary fuel filter assembly RE529641. The final fuel filter group (350) lists no sensor. No electrical data."

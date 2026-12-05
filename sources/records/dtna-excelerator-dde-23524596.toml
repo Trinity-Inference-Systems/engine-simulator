@@ -1,0 +1,15 @@
+id = "dtna-excelerator-dde-23524596"
+title = "Sup to: DDE 23529171 | DDE 23524596 | Excelerator Parts - DTNA"
+publisher = "Daimler Truck North America"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["geometry", "maintenance"]
+url = "https://www.excelerator.com/truck-parts/en/product-category/engine/service-kits/engine-kit-pistons-sleeves-rings/sup-to-dde-23529171/p/DDE+23524596"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "KIT - CYLINDER, BUSHLESS, 3MM RING, LINER S60"
+blob = "sha256:adcaf2d565a65f9620e7aaca0166325ee8d602766f2f9dbf8173e97d74491787"
+blob_ext = "md"
+variants = ["Detroit Diesel cylinder kit 23524596 (the M915A3 kit), superseded through 23529171 to R23532554"]
+notes = "The manufacturer's parts site. The page of part DDE 23524596 is titled 'Sup to: DDE 23529171' and names DDE R23532554, 'KIT - CYLINDER, BUSHLESS, 3MM RING, LINER S60', as its replacement. No compression ratio is printed."

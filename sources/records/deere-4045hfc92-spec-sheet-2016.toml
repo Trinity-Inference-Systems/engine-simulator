@@ -1,0 +1,17 @@
+id = "deere-4045hfc92-spec-sheet-2016"
+title = "PowerTech PWX 4045HFC92 Diesel Engine, Industrial Engine Specifications"
+publisher = "John Deere Power Systems"
+published = "2016-10"
+kind = "spec-sheet"
+engines = ["deere-4045"]
+topics = ["geometry", "performance", "aftertreatment"]
+url = "https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/4045HFC92_A.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "DOC/DPF Dimensions Size 2 Diameter - mm (in) 260.71 (10.3) Length - mm (in) 572.59 (22.5)"
+blob = "sha256:aadf738c717535199478c6d144b6957e6c0dd2c0513f3c6d62f5d45477e20af4"
+blob_ext = "pdf"
+pages = 2
+variants = ["4045HFC92 PowerTech PWX, Interim Tier 4 / Stage IIIB, 63-91 kW rating range"]
+notes = "Rating ranges by application, dimensions, DOC/DPF canister size 2 dimensions; features (wastegate turbocharger, cooled EGR, HPCR up to 1975 bar, 4-valve head)."

@@ -1,0 +1,14 @@
+id = "nasa-earth-fact-sheet"
+title = "Earth Fact Sheet"
+publisher = "NASA Goddard Space Flight Center, NSSDCA"
+authors = ["David R. Williams"]
+published = "2024-11-15"
+kind = "web-page"
+engines = []
+topics = ["modeling"]
+url = "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Atmospheric composition (by volume, dry air): Major      : 78.08% Nitrogen (N2), 20.95% Oxygen (O2), Minor (ppm): Argon (Ar) - 9340; Carbon Dioxide (CO2) - 420"
+notes = "Dry air composition used for the working gas: N2, O2, Ar and CO2, normalized; the page lists Ne, He, CH4, Kr and H2 as further minor constituents."

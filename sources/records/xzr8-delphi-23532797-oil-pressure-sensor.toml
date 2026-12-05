@@ -1,0 +1,15 @@
+id = "xzr8-delphi-23532797-oil-pressure-sensor"
+title = "Delphi 23532797 Oil Pressure Sensor"
+publisher = "XZR8"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["sensors"]
+url = "https://www.xzr8.com/info/23532797-delphi-oil-pressure-sensor"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Delphi 23532797 Oil Pressure Sensor"
+blob = "sha256:9ea23caad2c804f84d1317a06f5a0cc120e3978cafb1e184e9d076380983ce91"
+blob_ext = "md"
+variants = ["Oil pressure sensor 23532797 (also 23511176, 8929184), attributed to Delphi by the seller"]
+notes = "Seller's listing that files 23532797 under the brand Delphi and lists OEM numbers 23532797, 23511176 and 8929184; applications Series 50, Series 60 12.7 L and 14 L. The attribution to Delphi is the seller's catalogue heading, not a statement on a part; no pressure range or output characteristic. Used as a lead only."

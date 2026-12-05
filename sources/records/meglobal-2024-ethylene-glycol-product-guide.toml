@@ -1,0 +1,16 @@
+id = "meglobal-2024-ethylene-glycol-product-guide"
+title = "Ethylene Glycol Product Guide"
+publisher = "MEGlobal"
+published = "2024-03"
+kind = "datasheet"
+engines = []
+topics = ["fluids", "cooling"]
+url = "https://www.meglobal.biz/wp-content/uploads/2024/03/MEG_Guide_Rev_2024_W2.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Figure 8: Specific Heats of Aqueous Ethylene Glycol Solutions"
+blob = "sha256:63bdc722f12c171b179ad5084996ba18ff32138a75895844aa563756b89b0766"
+blob_ext = "pdf"
+pages = 34
+notes = "Property correlations for aqueous ethylene glycol: specific heat A + BT + CT^2 (T in C, coefficients by weight percent, Figure 8), specific gravity A + Bx + Cx^2 (x weight percent, coefficients by temperature in F, Figure 17), viscosity, thermal conductivity, freezing and boiling points. Text extraction duplicates some table cells; read coefficients from the page image."

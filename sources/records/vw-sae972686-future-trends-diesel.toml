@@ -1,0 +1,15 @@
+id = "vw-sae972686-future-trends-diesel"
+title = "Realizing Future Trends in Diesel Engine Development"
+publisher = "SAE International"
+doc_number = "972686"
+published = "1997"
+kind = "paper"
+engines = ["vw-tdi19"]
+topics = ["combustion", "fuel-system", "emissions", "performance"]
+url = "https://pics.tdiclub.com/data/500/19210sae972686.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = false
+evidence = ""
+variants = ["Volkswagen 1.9 TDI, US-market distributor-pump generation (1990s)"]
+notes = "Volkswagen-authored SAE paper on its first US direct-injection diesel. The PDF opened but is a 13-page scan without a text layer; no content could be quoted. Original is paywalled at SAE; this is a forum-hosted copy. Title taken from the scan header as rendered in a search listing; verify on rendering."

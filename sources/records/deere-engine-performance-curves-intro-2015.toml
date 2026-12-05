@@ -1,0 +1,17 @@
+id = "deere-engine-performance-curves-intro-2015"
+title = "Engine Performance Curves, Introduction"
+publisher = "Deere & Company (John Deere Power Systems)"
+published = "2015-02"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "cooling", "aftertreatment"]
+url = "https://partslookup.frontierpower.com/vendorcd/deereeascd/Acrobat/misc/engapp/PCurvesIntro/Intro.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "This is without anything connected to the engine including fan."
+pages = 27
+blob = "sha256:39015297ec9fbf5bf34c50e4945b814719c60fef4ecc1618c69e940052909e2c"
+blob_ext = "pdf"
+variants = ["All John Deere OEM engine performance curves (industrial and generator drive), every data field of the sheets defined"]
+notes = "Introduction to the performance curve sheets from the Deere engine application CD; pages dated August 2014 to February 2015, later than the 2006 curve of the 4045HF285 it is used to read. Defines every data field of the sheets: standards followed (SAE J1228, J1995, ISO 3046, 8528, 8665), gross and net power, standard conditions, engine air flow and exhaust flow as actual volume flow, heat rejection as a calculation from coolant temperature difference and external flow, coolant flow at 15-20 kPa restriction when only one flow is given, exhaust temperature at the exhaust elbow, exhaust filter pressure drop (clean), altitude capability, friction power. Does not give the heating value or density of the reference fuel, nor the test method behind the friction power line."

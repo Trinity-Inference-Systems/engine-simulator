@@ -1,0 +1,16 @@
+id = "salmon-2011-sc11-random123-counter-based-prng"
+title = "Parallel Random Numbers: As Easy as 1, 2, 3"
+publisher = "ACM (SC11: International Conference for High Performance Computing, Networking, Storage and Analysis)"
+authors = ["John K. Salmon", "Mark A. Moraes", "Ron O. Dror", "David E. Shaw"]
+published = "2011-11"
+kind = "paper"
+engines = []
+topics = ["numerics"]
+url = "https://www.thesalmons.org/john/random123/papers/random123sc11.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "This approach permits deterministic results across different computing platforms, a boon for debugging and repeatability."
+doi = "10.1145/2063384.2063405"
+pages = 6
+notes = "Counter-based generators x_n = b_k(n) keyed by k; Philox and Threefry families; streams derived from application variables rather than thread or machine identity. Author-hosted copy of the SC11 paper."

@@ -1,0 +1,16 @@
+id = "cummins-a042j613-cfp15e-fire-pump-spec"
+title = "Specification sheet, Fire pump drive engine CFP15E-F30 CFP15EVS-F30"
+publisher = "Cummins Inc."
+doc_number = "A042J613 Rev. 4"
+published = "2021-04"
+kind = "spec-sheet"
+engines = ["cummins-x15"]
+topics = ["performance", "energy-balance", "cooling", "fuel-system", "emissions"]
+url = "https://www.cummins.com/sites/default/files/files/Fire_Pump_Spec_Sheets/FP_spec_sheets/a042j613_cfp15e_f30_specification_sheet.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The speed-range tested CFP15E Industrial model with the Variable Speed Pressure Limiting Control (VSPLC) option is the right choice for the heavy duty engine market."
+pages = 7
+variants = ["QSX15 fire pump drive CFP15E-F30, HPI fuel system, EPA NSPS Tier 3, 418-575 bhp at 1470-2250 rpm (sibling of ISX15/X15, not the XPI on-highway engine)"]
+notes = "Table at five speeds: output, ventilation air, exhaust gas flow (cfm), exhaust temperature, heat rejection to coolant and ambient, fuel rate; bore x stroke 137 x 169 mm, 15.0 L, compression ratio 17.0:1; lube and coolant capacities; thermostat range; exhaust back pressure limit; D2-cycle emissions. Sibling data only."

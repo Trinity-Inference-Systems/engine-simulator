@@ -1,0 +1,303 @@
+[[fact]]
+key = "lube.oil_pressure"
+variant = "deere-4045-hf285-t3"
+value = 400
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Lubrication System"
+quote = "Oil Pressure at Rated Speed--psi (kPa) ................ 58 (400)"
+confidence = "A"
+verification = "quote"
+condition = "rating 86 kW (115 hp) gross at 2200 rpm, Industrial Heavy Duty; rated speed and full load"
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 105
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Lubrication System"
+quote = "Min. Allowed Oil Pressure--psi (kPa) ..................... 15 (105)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "lube.oil_pressure"
+variant = "deere-4045-hf285-t3"
+value = 400
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 543
+locator = "p. 06-200-5, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design), continued"
+quote = "Oil Pressure At Rated Speed, Full Load (± 400 kPa (58 psi) 400 kPa (58 psi) 375 kPa (54 psi)"
+confidence = "A"
+verification = "quote"
+condition = "rated speed, full load; tolerance +/-15 psi as printed"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page."
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 105
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 543
+locator = "p. 06-200-5, General OEM Engine Specifications, Tier 3 Engines (HPCR/2-Valve Head Design), continued"
+quote = "Oil Pressure At Low Idle (Minimum) 105 kPa (15 psi) 105 kPa (15 psi) 105 kPa (15 psi)"
+confidence = "A"
+verification = "quote"
+condition = "low idle"
+notes = "Three-column table (4045TF285, 4045HF285, 6068HF285); 4045HF285 column checked against the rendered page."
+
+[[fact]]
+key = "lube.regulating_valve_spring.free_length"
+variant = "deere-4045-hf285-t3"
+value = 115.5
+unit = "mm"
+source = "deere-ctm104-base-engine-2014"
+page = 561
+locator = "p. 06-200-23, Lubrication System Specifications"
+quote = "4-Cylinder Engines (Except for Spring Free Length 115.5 mm (4.55 in.)"
+confidence = "A"
+verification = "quote"
+condition = "4-cylinder engines except listed Saran CD engines"
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 105
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 458
+locator = "p. 04-150-20, Check Engine Oil Pressure"
+quote = "93°C (200°F) Oil Temperature—Minimum Pressure........................................................ 105 kPa (1.05 bar) (15 psi)"
+confidence = "A"
+verification = "quote"
+condition = "no load, slow idle, 93 degC oil temperature, main oil gallery"
+
+[[fact]]
+key = "lube.oil_pressure.min"
+variant = "deere-4045-hf285-t3"
+value = 275
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 458
+locator = "p. 04-150-20, Check Engine Oil Pressure"
+quote = "105°C (220°F) Oil Temperature—Minimum Pressure........................................................ 275 kPa (2.75 bar) (40 psi)"
+confidence = "A"
+verification = "quote"
+condition = "full load, rated speed, 105 degC oil temperature, main oil gallery"
+
+[[fact]]
+key = "lube.oil_pressure.max"
+variant = "deere-4045-hf285-t3"
+value = 586
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-ctm104-base-engine-2014"
+page = 458
+locator = "p. 04-150-20, Check Engine Oil Pressure"
+quote = "result in the gauge reading up to 586 kPa (5.86 bar)"
+confidence = "A"
+verification = "quote"
+condition = "tolerance extremes and gauge fluctuation, not detrimental"
+
+[[fact]]
+key = "lube.oil_specification"
+variant = "deere-4045-hf285-t3"
+value = "John Deere Plus-50™ II oil is preferred."
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 36
+locator = "p. 10-7, Diesel Engine Oil — Tier 3 and Stage III"
+quote = "John Deere Plus-50™ II oil is preferred."
+confidence = "A"
+verification = "quote"
+notes = "Also allowed: Torq-Gard, API CK-4, CJ-4, CI-4 PLUS, CI-4, ACEA E9, E7, E6, E5, E4."
+
+[[fact]]
+key = "lube.oil_specification"
+variant = "deere-4045-hf285-t3"
+value = "API Service Category CK-4"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 36
+locator = "p. 10-7, Diesel Engine Oil — Tier 3 and Stage III"
+quote = "• API Service Category CK-4"
+confidence = "A"
+verification = "quote"
+condition = "alternative oils (any one of the listed standards)"
+
+[[fact]]
+key = "lube.oil_viscosity"
+variant = "deere-4045-hf285-t3"
+value = "SAE 15W-40"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 36
+locator = "p. 10-7, Diesel Engine Oil — Tier 3 and Stage III"
+quote = "SAE 15W-40"
+confidence = "A"
+verification = "quote"
+notes = "Viscosity chart by air temperature (figure TS1691); 15W-40 is the highest-temperature band shown. Read the chart for band limits."
+
+[[fact]]
+key = "lube.oil_viscosity"
+variant = "deere-4045-hf285-t3"
+value = 128
+unit = "cSt"
+source = "deere-plus-50-ii-product-specification-sheet"
+page = 1
+locator = "Chemical and Physical Properties table, 15W-40 column"
+quote = "Viscosity @ 40°C 128 cSt"
+confidence = "C"
+verification = "quote"
+condition = "John Deere Plus-50 II SAE 15W-40, typical kinematic viscosity at 40 degC"
+notes = "Oil specification sheet, not an engine document; the operator manual names Plus-50 II and SAE 15W-40 for this engine (lube.oil_specification, lube.oil_viscosity). The 15W-40 column is the first of the four grade columns."
+
+[[fact]]
+key = "lube.oil_viscosity"
+variant = "deere-4045-hf285-t3"
+value = 15.6
+unit = "cSt"
+source = "deere-plus-50-ii-product-specification-sheet"
+page = 1
+locator = "Chemical and Physical Properties table, 15W-40 column"
+quote = "Viscosity @ 100°C 15.6 cSt"
+confidence = "C"
+verification = "quote"
+condition = "John Deere Plus-50 II SAE 15W-40, typical kinematic viscosity at 100 degC"
+notes = "Oil specification sheet, not an engine document; the operator manual names Plus-50 II and SAE 15W-40 for this engine (lube.oil_specification, lube.oil_viscosity). The 15W-40 column is the first of the four grade columns."
+
+[[fact]]
+key = "lube.oil_capacity"
+variant = "deere-4045-hf285-t3"
+columns = ["oil_pan_option_code", "capacity_l", "capacity_qt"]
+units = ["text", "L", "qt_us"]
+value = [["1903", 13.0, 13.7], ["1923", 15.0, 15.8], ["1949", 12.0, 12.7], ["1972", 14.0, 14.8], ["1976", 20.5, 21.6], ["19AB", 16.0, 16.9], ["19AE", 15.2, 16.1], ["19BB", 13.0, 13.7], ["19BC", 14.7, 15.5], ["19CX", 21.0, 22.2]]
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 149
+locator = "p. 60-4, Engine Crankcase Oil Fill Quantities"
+quote = "4045 1903 13.0 (13.7)"
+confidence = "A"
+verification = "quote"
+condition = "4045 engines, by oil pan option code"
+notes = "Crankcase oil fill; may vary slightly; fill to crosshatch on dipstick."
+
+[[fact]]
+key = "lube.oil_pressure"
+variant = "deere-4045-tf285-t3"
+value = 400
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045tf285-performance-curve-2016"
+page = 3
+locator = "Performance Curve 4045TF285_H, Sheet 3, Lubrication System"
+quote = "Oil Pressure at Rated Speed 400 kPa 58 psi"
+confidence = "A"
+verification = "quote"
+condition = "rating 74 kW (99 hp) gross at 2200 rpm, rated speed and full load"
+
+[[fact]]
+key = "lube.oil_base_number"
+variant = "deere-4045-hf285-t3"
+value = 10.5
+unit = "mg_KOH_per_g"
+source = "deere-plus-50-ii-product-specification-sheet"
+page = 1
+locator = "Chemical and Physical Properties table, 15W-40 column"
+quote = "Total Base Number (TBN) mg KOH/g 10.5"
+confidence = "C"
+verification = "quote"
+condition = "John Deere Plus-50 II SAE 15W-40, new oil, typical"
+notes = "Oil specification sheet, not an engine document; the operator manual names Plus-50 II for this engine (lube.oil_specification)."
+
+[[fact]]
+key = "lube.oil_sulfated_ash"
+variant = "deere-4045-hf285-t3"
+value = 1.0
+unit = "percent_mass"
+source = "deere-plus-50-ii-product-specification-sheet"
+page = 1
+locator = "Chemical and Physical Properties table, 15W-40 column"
+quote = "Sulfated ash level 1.0 mass %"
+confidence = "C"
+verification = "quote"
+condition = "John Deere Plus-50 II SAE 15W-40, new oil, typical"
+notes = "Oil specification sheet; Plus-50 II is the preferred oil of the Tier 4 engines too."
+
+[[fact]]
+key = "lube.oil_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 327
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Lubrication System"
+quote = "Oil Pressure at Rated Speed 327 kPa"
+confidence = "A"
+verification = "quote"
+condition = "rated speed"
+
+[[fact]]
+key = "lube.oil_pressure"
+variant = "deere-4045-it4-below-130kw"
+value = 171
+unit = "kPa"
+pressure_ref = "gauge"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 3
+locator = "Performance Curve 4045HFC92_C, Sheet 3, Lubrication System"
+quote = "Oil Pressure at Low Idle 171 kPa"
+confidence = "A"
+verification = "quote"
+condition = "low idle"
+
+[[fact]]
+key = "lube.oil_sulfated_ash.max"
+variant = "deere-4045-it4-below-130kw"
+value = 1.0
+unit = "percent"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 36
+locator = "Engine oil specifications, engines with exhaust filter"
+quote = "DO NOT use engine oil containing more than 1.0% sulfated ash, 0.12% phosphorus, or 0.4% sulfur."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "lube.oil_consumption.max"
+variant = "deere-4045-hf285-t3"
+value = 0.95
+unit = "L"
+source = "deere-ctm104-base-engine-2014"
+page = 440
+locator = "p. 04-150-2, Guideline for Acceptable Oil Consumption"
+quote = "should not exceed 0.95 L (1 qt) of oil for every 379 L (100 gal) of fuel burned"
+confidence = "A"
+verification = "quote"
+condition = "oil used per 379 L (100 gal) of fuel burned; long-term, three oil drain intervals after engine break-in"
+notes = "An upper limit for acceptable consumption (fuel to oil 400:1 by volume), not a typical value. The manual covers all PowerTech 4.5 L and 6.8 L engines."
+
+[[fact]]
+key = "lube.oil_density"
+variant = "deere-4045-hf285-t3"
+value = 0.8795
+unit = "g_per_cm3"
+source = "chevron-deere-plus-50-ii-15w-40-sds-2017"
+page = 4
+locator = "Section 9, Physical and Chemical Properties"
+quote = "Density: 0.8795 kg/l @ 15°C (59°F) (Typical)"
+confidence = "C"
+verification = "quote"
+condition = "John Deere Plus-50 II Premium Engine Oil SAE 15W-40, new, at 15 degC"
+notes = "Printed in kg/l, which equals g/cm3. Property of the oil the operator's manual recommends, from the blender's safety data sheet; typical value, the same sheet gives a specific gravity range of 0.8750-0.90."

@@ -1,0 +1,16 @@
+id = "usseal-v01566-series-60-exhaust-valve"
+title = "Detroit Diesel Series 60 Exhaust Engine Valve - 21-4N Stainless, US Seal Part# V01566"
+publisher = "US Seal Inc."
+doc_number = "V01566"
+kind = "parts-catalog"
+engines = ["ddc-s60"]
+topics = ["geometry"]
+url = "https://ussealparts.com/v01566.html"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Cross-references with Detroit Diesel# 23506350 , 23507504 , 23524521 , 8929590"
+blob = "sha256:64daacf657cd2c0eab22b3e33f6a496651a13b8d0c08084b70bb9086d534fd7e"
+blob_ext = "md"
+variants = ["Series 60 11.1, 12.7 and 14.0 L exhaust valve, Detroit Diesel 23506350, 23507504, 23524521, 8929590"]
+notes = "Catalogue page of an aftermarket valve maker with the valve's dimensions (head 1.556 in, length 8.497 in, stem 0.343 in, seat angle 30 degrees) and its cross-reference to Detroit Diesel numbers, among them 23507504, the exhaust valve of the M915A3 parts manual. Replacement-part dimensions, not a Detroit Diesel drawing."

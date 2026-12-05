@@ -1,0 +1,13 @@
+id = "apache-parquet-file-format"
+title = "File Format | Parquet"
+publisher = "The Apache Software Foundation"
+kind = "web-page"
+engines = []
+topics = ["numerics"]
+url = "https://parquet.apache.org/docs/file-format/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "File metadata is written after the data to allow for single pass writing."
+license = "Apache-2.0"
+notes = "Layout of a Parquet file: magic number, column chunks grouped in row groups, file metadata (Thrift) with key-value metadata, footer length, magic number. Subpages cover types, data pages and the metadata definition."

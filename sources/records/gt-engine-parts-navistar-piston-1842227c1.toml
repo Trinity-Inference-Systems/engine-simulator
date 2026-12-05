@@ -1,0 +1,13 @@
+id = "gt-engine-parts-navistar-piston-1842227c1"
+title = "1842227C1 PISTON made to fit NAVISTAR"
+publisher = "G&T Engine Parts"
+kind = "web-page"
+engines = ["navistar-dt466"]
+topics = ["geometry"]
+url = "https://gtengineparts.com/navistar/1842227c1"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "1842227C1 PISTON. Price: $219.94 Stock: 5 available. Related Items: M-1842227C1. Weight: 4.76 lbs. Dimensions: 6.2x5.45x5.55 in."
+variants = ["Piston 1842227C1 of the DT 466 of 2004-2006, 210-225 hp"]
+notes = "Seller listing (condition 'New OEM') with a weight of 4.76 lb (2.16 kg) and package dimensions; the same figure appears on a dealer parts site that could not be opened (human check). A package weight, not a bare piston mass. Aftermarket versions of the same piston are listed elsewhere at 3.6 to 4.8 lb shipping weight. The page opened in a reader but the file could not be downloaded for storage, so facts from it are unverified."

@@ -1,0 +1,15 @@
+id = "turbomaster-garrett-731376-5001s"
+title = "731376-5001S \u00b7 Garrett GT4294 turbocharger (731376-0001)"
+publisher = "TurboMaster"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://www.turbomaster.com/en/turbo/garrett/731376-5001s/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Garrett GT4294 turbocharger"
+blob = "sha256:6d1049423b09d55ca4c3f621528a5477b2051c4b9a942a5e1165140c162ab8a7"
+blob_ext = "md"
+variants = ["Garrett 731376-5001S (GT4294, performance catalogue unit, also 731376-0001 and 731376-1)"]
+notes = "Distributor's catalogue page (official Garrett distributor) of the catalogue turbocharger whose maps are stored under garrett-gt4294-731376-1-catalog-sheet-2005: CHRA 712402-5007S, turbine wheel 714470-0001, compressor wheel 712340-0002, A/R 1.15; segment Performance, 'Tuning only'. CHRA and both wheel part numbers are those of the Detroit Diesel unit 714788-5001S."

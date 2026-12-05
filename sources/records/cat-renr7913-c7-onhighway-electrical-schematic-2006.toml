@@ -1,0 +1,16 @@
+id = "cat-renr7913-c7-onhighway-electrical-schematic-2006"
+title = "C7 On-Highway Engine Electrical System schematic"
+publisher = "Caterpillar Inc."
+doc_number = "RENR7913"
+published = "2006-07"
+kind = "wiring-diagram"
+engines = ["cat-c7"]
+topics = ["wiring", "sensors", "ecu"]
+url = "https://yabb.autonerdz.com/yabbfiles/Attachments/06-C7-schematic.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "CONNECTOR AND SPLICE LOCATIONS"
+pages = 2
+variants = ["C7 on-highway KAL, SAP3956-up, WAX, LBM, NPH (2004-2006 ACERT, HEUI)"]
+notes = "Forum attachment of the factory schematic: engine harness connectors with wire numbers, colours and ECM J2 terminal per sensor (coolant temp, IMAT, boost, atmospheric, oil pressure, IAP sensor, IAP control valve, speed/timing, wastegate solenoid, fuel pressure, injectors)."

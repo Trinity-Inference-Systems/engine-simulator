@@ -1,0 +1,13 @@
+id = "sa0-2013-cummins-fault-code-chart"
+title = "SA 0 SAE Diagnostic Trouble Codes and Cummins Fault Codes (2013 ISX15, ISX12, ISL9, ISB6.7)"
+publisher = "Not stated"
+kind = "troubleshooting-manual"
+engines = ["cummins-b67", "cummins-x15"]
+topics = ["dtc", "datalink"]
+url = "https://www.irv2.com/attachments/faultcodes_cummins-pdf.2267579"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "SA 0 SAE Diagnostic Trouble Codes and Cummins Fault Codes"
+variants = ["2013 ISX15 (CM2350)", "2013 ISB6.7 (CM2350)"]
+notes = "Fault code chart for source address 0: J1939 SPN, FMI, lamp colour, MIL status, J1939 description, Cummins fault code and description, with applicability marks per engine (2013 ISX15, ISX12, ISL9, ISB6.7). Publisher not printed on the pages read (likely a truck OEM or dealer chart). No trigger thresholds. Another copy is hosted on an Atlas Copco site (not opened)."

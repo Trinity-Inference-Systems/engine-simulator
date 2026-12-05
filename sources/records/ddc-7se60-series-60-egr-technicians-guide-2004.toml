@@ -1,0 +1,15 @@
+id = "ddc-7se60-series-60-egr-technicians-guide-2004"
+title = "Series 60 EGR Technician's Guide"
+publisher = "Detroit Diesel Corporation"
+doc_number = "7SE60"
+published = "2004-04"
+kind = "training-material"
+engines = ["ddc-s60"]
+topics = ["air-system", "turbocharger", "dtc", "diagnostics", "sensors", "wiring", "population"]
+url = "http://granddiesel.ru/f/series_60_egr_tech_guide.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Since its introduction in 1987, over 729,000 Series 60 engines have been introduced in the market."
+variants = ["Series 60 EGR (October 2002 through 2004 production), DDEC IV and DDEC V"]
+notes = "EGR/VNT components and operating modes, EGR-related codes, DDEC IV and DDEC V test procedures (VPOD supply and output pressure values, EGR valve actuator coil resistance vs temperature, Table 9-2), DDDL snapshot examples, DDEC IV wiring schematics (Appendix B). Also on generator-info.com as S60 EGR Technician's Manual - 7SE60.pdf."

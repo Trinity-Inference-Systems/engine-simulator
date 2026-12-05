@@ -1,0 +1,19 @@
+id = "lienhard-2024-a-heat-transfer-textbook-6e"
+title = "A Heat Transfer Textbook, Sixth Edition"
+publisher = "Phlogiston Press"
+authors = ["John H. Lienhard V", "John H. Lienhard IV"]
+published = "2024"
+kind = "textbook"
+engines = []
+topics = ["modeling", "cooling"]
+url = "https://ahtt.mit.edu/wp-content/uploads/2024/04/AHTTv600.pdf"
+landing_url = "https://ahtt.mit.edu/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The heat exchanger effectiveness is defined as"
+license = "Free download and printing for personal or non-profit instructional use; all other rights reserved"
+blob = "sha256:d318176a9cac997d415ec5ee95b30979dcdaed0392705185393735c7d59a447a"
+blob_ext = "pdf"
+pages = 810
+notes = "Version 6.00. Effectiveness-NTU definitions and closed forms for parallel flow, counterflow and crossflow exchangers (Section 3.3, eqns. 3.16-3.21, Table 3.1, Example 3.5); fouling resistance Rf = 1/U_old - 1/U_new with typical values (eqn. 2.36, Table 2.3); turbulent pipe correlations (Colburn, Dittus-Boelter, Gnielinski, eqns. 7.39-7.42); laminar fully developed Nusselt numbers for circular and square ducts (eqns. 7.22-7.23, Table 7.4); metal properties (Table A.1) and total emittances (Table 10.1)."

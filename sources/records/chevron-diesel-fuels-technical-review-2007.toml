@@ -1,0 +1,17 @@
+id = "chevron-diesel-fuels-technical-review-2007"
+title = "Diesel Fuels Technical Review"
+publisher = "Chevron Products Company"
+doc_number = "MS-9115 (06-07)"
+published = "2007"
+kind = "report"
+engines = []
+topics = ["fuel-system", "fluids", "combustion"]
+url = "https://www.chevron.com/-/media/chevron/operations/documents/diesel-fuel-tech-review.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Typical Density and Net Heating Value of Different Fuels"
+blob = "sha256:df0938a96104a6cb812a082797ec3a81cbd373219a6884efd6b2088113969a2b"
+blob_ext = "pdf"
+pages = 116
+notes = "p.41 Table 4.3: diesel fuel 0.850 g/cm3 at 15 C, net heating value 42,640 kJ/kg (18,330 Btu/lb). p.10: one degree API gravity (0.0054 specific gravity) is about two percent of volumetric energy content."

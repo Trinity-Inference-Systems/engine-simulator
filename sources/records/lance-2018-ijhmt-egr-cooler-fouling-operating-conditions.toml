@@ -1,0 +1,16 @@
+id = "lance-2018-ijhmt-egr-cooler-fouling-operating-conditions"
+title = "The effect of engine operating conditions on exhaust gas recirculation cooler fouling"
+publisher = "International Journal of Heat and Mass Transfer (Oak Ridge National Laboratory accepted manuscript on OSTI)"
+authors = ["Michael J. Lance", "Zachary G. Mills", "Joshua C. Seylar", "John M.E. Storey", "C. Scott Sluder"]
+published = "2018"
+kind = "paper"
+engines = []
+topics = ["air-system", "degradation"]
+url = "https://www.osti.gov/servlets/purl/1437915"
+landing_url = "https://www.osti.gov/biblio/1437915"
+doi = "10.1016/j.ijheatmasstransfer.2018.05.069"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The deposit thickness was measured using two methods"
+notes = "Not stored: the PDF text layer uses a shifted font encoding, so extracted text cannot be checked; read from rendered pages. 20 tube-in-shell coolers fouled in a 5-factor, 3-level design; deposit thickness rises with inlet temperature near the inlet, HC concentration and flow rate dominate near the outlet; deposits densify by mud-cracking and spallation."

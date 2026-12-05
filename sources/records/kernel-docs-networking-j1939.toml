@@ -1,0 +1,15 @@
+id = "kernel-docs-networking-j1939"
+title = "J1939 Documentation"
+publisher = "The Linux Kernel documentation (kernel.org)"
+kind = "web-page"
+engines = []
+topics = ["datalink"]
+url = "https://docs.kernel.org/networking/j1939.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "If no-one else contests the address claim within 250ms after transmission, the kernel marks the NAME-SA assignment as valid."
+blob = "sha256:bdb6770f97cd155622ab812118f043882cb2b837b46b0f9176a7386b37efd6c2"
+blob_ext = "html"
+license = "GPL-2.0 OR MIT (SPDX header of Documentation/networking/j1939.rst)"
+notes = "Documentation of the Linux kernel J1939 socket stack (net/can/j1939). Covers the 29-bit identifier split into priority, PGN and source address, PDU1/PDU2 rules, 64-bit NAME, address claiming, TP (up to 1785 bytes, BAM or RTS/CTS) and ISO 11783 ETP, error codes. No SPN or PGN content definitions."

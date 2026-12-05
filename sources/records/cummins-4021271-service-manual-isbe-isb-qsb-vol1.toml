@@ -1,0 +1,16 @@
+id = "cummins-4021271-service-manual-isbe-isb-qsb-vol1"
+title = "Service Manual ISBe, ISB, and QSB (Common Rail Fuel System) Volume 1"
+publisher = "Cummins Inc."
+doc_number = "4021271"
+published = "2014-10"
+kind = "service-manual"
+engines = ["cummins-b67"]
+topics = ["geometry", "maintenance", "wear-limits", "sensors"]
+url = "https://marine-diesel-engine-manuals.com/minxyzpdf/cu/cupdf101.pdf"
+landing_url = "https://marine-diesel-engine-manuals.com/preview/preview_1.php?url=cupdf101"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Bulletin 4021271 Printed 29-OCTOBER-2014"
+variants = ["ISBe, ISB and QSB common-rail engines; preview pages show 5.9 L engine views; 6.7 L coverage not confirmed from the preview"]
+notes = "Only a few preview pages are free (title, table of contents, engine identification and component location views listing sensors). The full manual on this site requires a donation-based download code; treat the full text as not obtained. Complete OEM overhaul manual (specifications, clearances, torques) per its table of contents."

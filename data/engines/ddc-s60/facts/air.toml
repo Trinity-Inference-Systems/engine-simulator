@@ -1,0 +1,881 @@
+[[fact]]
+key = "air.charge_air_cooler"
+variant = "ddc-s60-12.7-ddec4"
+value = "air-to-air charge air cooler mounted ahead of the cooling system radiator"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "after passing through an air-to-air charge air cooler mounted ahead of the cooling system radiator"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 5.0
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Dirty air cleaner 5.0 (20) 5.0 (20)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, full load, dirty air cleaner"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 5.0
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Dirty air cleaner 5.0 (20) 5.0 (20)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, full load, dirty air cleaner"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.0
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Clean air cleaner 3.0 (12) 3.0 (12)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, full load, clean air cleaner"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 3.0
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Clean air cleaner 3.0 (12) 3.0 (12)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, full load, clean air cleaner"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.exhaust_backpressure.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 10.1
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Exhaust back pressure, maximum kPa (in. Hg): Full load 10.1 (3.0) 10.1 (3.0)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, full load"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.exhaust_backpressure.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 10.1
+unit = "kPa"
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Exhaust back pressure, maximum kPa (in. Hg): Full load 10.1 (3.0) 10.1 (3.0)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, full load"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.inlet_temp_rise.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 16.7
+unit = "delta_degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Maximum allowable temperature rise (ambient air 16.7 (30) 16.7 (30)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min, ambient air to engine inlet"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.inlet_temp_rise.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 16.7
+unit = "delta_degC"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Maximum allowable temperature rise (ambient air 16.7 (30) 16.7 (30)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min, ambient air to engine inlet"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.cac.pressure_drop.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 10.1
+unit = "kPa"
+pressure_ref = "differential"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Maximum allowable charge air cooler pressure drop - kPa (in. Hg) 10.1 (3.0) 10.1 (3.0)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 2100 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.cac.pressure_drop.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 10.1
+unit = "kPa"
+pressure_ref = "differential"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1681
+locator = "p. 11-13, Table 11-2 Series 60 Engine Air System, Fuel System, and Cooling System Parameters"
+quote = "Maximum allowable charge air cooler pressure drop - kPa (in. Hg) 10.1 (3.0) 10.1 (3.0)"
+confidence = "A"
+verification = "quote"
+condition = "operating limits at 1800 r/min"
+notes = "Table 11-1/11-2 apply to Series 60 diesel engines generally (not split by displacement or model year); both rated-speed columns are printed side by side in the quote, first 2100 r/min then 1800 r/min."
+
+[[fact]]
+key = "air.turbocharger.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23522188"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 Turbochargers, item 1"
+quote = "1 PBFHH 72582 23522188 TURBOSUPERCHARGER,E GARRETT MODEL.. 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 (CAGE 72582 = Detroit Diesel part number)"
+notes = "The same DDC part number 23522188 is listed as item 33 \"TURBOSUPERCHARGER,E WARNER TYPE\" (p. 34-2): either a Garrett or a BorgWarner unit is supplied under one part number."
+
+[[fact]]
+key = "air.turbocharger.manufacturer"
+variant = "ddc-s60-12.7-ddec4"
+value = "GARRETT"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 1"
+quote = "23522188 TURBOSUPERCHARGER,E GARRETT MODEL"
+confidence = "B"
+verification = "quote"
+condition = "M915A3, part 23522188, Garrett version"
+
+[[fact]]
+key = "air.turbocharger.manufacturer"
+variant = "ddc-s60-12.7-ddec4"
+value = "WARNER"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 92
+locator = "TM 9-2320-302-24P p. 34-2, Figure 34 item 33"
+quote = "33 PBFHH 72582 23522188 TURBOSUPERCHARGER,E WARNER TYPE.... 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3, part 23522188, BorgWarner (3K) version"
+
+[[fact]]
+key = "air.turbocharger.compressor_housing_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "451911-27"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 2"
+quote = "2 XDHHH 08179 451911-27 .HOUSING,AIR COMPRES USE WITH 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3, Garrett version (CAGE 08179 = Garrett)"
+
+[[fact]]
+key = "air.turbocharger.turbine_housing_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "451638-7"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 11"
+quote = "11 PFHZZ 08179 451638-7 .HOUSING,SUPERCHARGE USE WITH 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3, Garrett version"
+notes = "Description reads \"HOUSING,SUPERCHARGE\"; identified as turbine housing only by its position in the figure; not confirmed."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "ddc-s60-12.7-ddec4"
+value = "TMF"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1385
+locator = "p. 6-29, section 6.6 Turbocharger (Diesel)"
+quote = "The TMF turbocharger is used on 1990 and later 12.7 liter displacement engines, except heat exchanger-cooled pleasure craft marine engines."
+confidence = "A"
+verification = "quote"
+condition = "12.7 L, 1990 and later (Garrett family per Table 6-1)"
+
+[[fact]]
+key = "air.turbocharger.wastegate_calibration"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["manufacturer", "model", "rating", "can_pressure_min", "can_pressure_max", "rod_travel_min", "rod_travel_max"]
+units = ["text", "text", "text", "kPa", "kPa", "mm", "mm"]
+value = [["Garrett", "12.7L", "330–500 Hp", 210.29, 217.19, 1.016, 1.016], ["BorgWagner Turbo Systems", "12.7", "330–430 Hp", 234.22, 234.63, 1.45, 2.26]]
+pressure_ref = "gauge"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1400
+locator = "p. 6-44, Table 6-1 Wastegate Calibrations, 12.7 L rows"
+quote = "Garrett® 12.7L 330–500 Hp 30.5–31.5 lb·in.2 (210.29-217.19 kPa) 0.040 in. (1.016 mm)"
+confidence = "A"
+verification = "quote"
+condition = "12.7 L, wastegate actuator calibration: rod travel at applied can pressure"
+notes = "Checked on the rendered page. Within ±3.4 kPa of the listed pressure a calibrated actuator gives the listed rod travel. The wastegate opening point of the engine (boost at which the wastegate opens) is not given."
+
+[[fact]]
+key = "air.turbocharger.wastegate_calibration_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 31
+unit = "psi"
+pressure_ref = "gauge"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 400
+locator = "TM 9-2320-302-34 p. 0047 00-4, Garrett wastegate actuator adjustment"
+quote = "Actuator adjustment should be set for an indication of 0.040 (1.02 mm) at 31 psi (214 kPa) pressure setting."
+confidence = "B"
+verification = "quote"
+condition = "M915A3, Garrett turbocharger, 1.02 mm actuator rod travel"
+
+[[fact]]
+key = "air.turbocharger.wastegate_calibration_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 34
+unit = "psi"
+pressure_ref = "gauge"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 394
+locator = "TM 9-2320-302-34 p. 0046 00-4, 3K wastegate actuator adjustment"
+quote = "Actuator adjustment should be set for an indication of 0.070-0.075 in (1.79-1.91 mm) actuator rod travel at 34 psi (234 kPa) pressure setting."
+confidence = "B"
+verification = "quote"
+condition = "M915A3, 3K (BorgWarner) turbocharger, 1.79-1.91 mm actuator rod travel"
+
+[[fact]]
+key = "air.turbocharger.mass"
+variant = "ddc-s60-12.7-ddec4"
+value = 50
+unit = "lb"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 384
+locator = "TM 9-2320-302-34 p. 0044 00-2, warning"
+quote = "Turbocharger weighs 50 lb (23 kg)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3"
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 2903
+unit = "cfm"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Exhaust Flow Rate (volumetric) 2903"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.exhaust_flow"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 2657
+unit = "cfm"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Exhaust Flow Rate (volumetric) 2657"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 944
+unit = "degF"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Exhaust Temperature 944"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.exhaust_temp"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 871
+unit = "degF"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Exhaust Temperature 871"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.intake_flow"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 1105
+unit = "cfm"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Engine Air Flow Rate (volumetric) 1105"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.intake_flow"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 1070
+unit = "cfm"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Engine Air Flow Rate (volumetric) 1070"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 358
+unit = "degF"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Turbocharger Compressor Outlet Temp. 358"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.compressor_outlet_temp"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 345
+unit = "degF"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Turbocharger Compressor Outlet Temp. 345"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 62
+unit = "inHg"
+pressure_ref = "gauge"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Intake Manifold Pressure 62"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Pressure reference not printed; gauge inferred because 62 in. Hg absolute would be about one atmosphere of boost too low for 490 bhp from 14 L. Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.intake_manifold_pressure"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 58
+unit = "inHg"
+pressure_ref = "gauge"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 2
+locator = "6063HV35 performance data 06N04M8144 p. 2, Technical Data"
+quote = "Intake Manifold Pressure 58"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995, 100 % load"
+notes = "Pressure reference not printed; gauge inferred. Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = "GT47, Wastegated"
+unit = "text"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 3
+locator = "6063HV35 performance data 06N04M8144 p. 3, Additional Information"
+quote = "Turbocharger GT47, Wastegated"
+confidence = "C"
+verification = "visual"
+condition = "all ratings"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.intake_restriction.max"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 12
+unit = "inH2O"
+pressure_ref = "gauge"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 4
+locator = "6063HV35 performance data 06N04M8144 p. 4, Installation Data"
+quote = "Max. Intake Restriction for a Clean Air Cleaner 12 in. H2O"
+confidence = "C"
+verification = "visual"
+condition = "clean air cleaner"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.exhaust_backpressure.max"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 3.0
+unit = "inHg"
+pressure_ref = "gauge"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 4
+locator = "6063HV35 performance data 06N04M8144 p. 4, Installation Data"
+quote = "Max. Exhaust System Back Pressure 3.0 in. Hg"
+confidence = "C"
+verification = "visual"
+condition = "genset installation"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.cac.pressure_drop.max"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 4
+unit = "inHg"
+pressure_ref = "differential"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 4
+locator = "6063HV35 performance data 06N04M8144 p. 4, Installation Data"
+quote = "Max. CAC System Total Pressure Drop 4 in. Hg"
+confidence = "C"
+verification = "visual"
+condition = "genset installation"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "air.turbocharger.garrett_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "714788-5001S"
+unit = "text"
+source = "turboturbos-garrett-714788-5001"
+page = 1
+locator = "product description, Fits the following"
+quote = "Part Number: 714788-5001S"
+confidence = "D"
+verification = "quote"
+condition = "Garrett version of DDC 23522188; the listing gives 23522188, 23522189 and 23528065 as OEM numbers and GTA4294BNS as the model"
+notes = "Seller's cross-reference, not a Garrett or Detroit Diesel statement. Supported by the M915A3 parts manual, which lists Garrett part 451911-27 under 23522188 (air.turbocharger.compressor_housing_part_number): the listing gives 451911-0027 as the turbine housing with actuator of 714788. The service manual's family name TMF (air.turbocharger.model) is the older Garrett unit (TMF5502, Garrett 466713); sellers date the GTA4294 to 1997-2003 engines."
+
+[[fact]]
+key = "air.turbocharger.chra_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "712402-0007"
+unit = "text"
+source = "turboturbos-garrett-714788-5001"
+page = 1
+locator = "product description, component list"
+quote = "CHRA: 712402-0007 (712402-5007S, 23528070)"
+confidence = "D"
+verification = "quote"
+condition = "Garrett 714788 (GTA4294BNS), the Garrett version of DDC 23522188"
+notes = "Seller's component breakdown. Garrett's own catalogue sheet prints CHRA 712402-7 for the GT4294 turbocharger 731376-1 [garrett-gt4294-731376-1-catalog-sheet-2005 p.1], so the rotating assembly (compressor and turbine wheels, bearings) is the catalogue unit's; the housings differ."
+
+[[fact]]
+key = "air.turbocharger.turbine_housing_actuator_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "451911-0027"
+unit = "text"
+source = "turboturbos-garrett-714788-5001"
+page = 1
+locator = "product description, component list"
+quote = "Turbine Housing + Actuator: 451911-0027"
+confidence = "D"
+verification = "quote"
+condition = "Garrett 714788 (GTA4294BNS)"
+notes = "The M915A3 parts manual lists the same Garrett number 451911-27 as 'HOUSING,AIR COMPRES' (air.turbocharger.compressor_housing_part_number); the seller calls it the turbine housing with actuator and gives 447844-0013 as the compressor cover, where the parts manual has 447844-17. The two descriptions disagree on which housing 451911 is."
+
+[[fact]]
+key = "air.turbocharger.turbine_housing_a_r"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.28
+unit = "ratio"
+source = "turbochargersdirect-garrett-714788-5001s"
+page = 1
+locator = "product description"
+quote = "This turbo has a 82mm x 75mm turbine wheel inside of a 1.28 AR exhaust housing."
+confidence = "D"
+verification = "quote"
+condition = "Garrett 714788-5001S (GTA4294BNS), wastegated housing"
+notes = "Seller's statement; the same sentence gives the turbine wheel as 82 mm x 75 mm and the compressor wheel as 71 mm inducer, 94 mm overall. Garrett's catalogue prints 70.3 mm for the inducer of the same CHRA."
+
+[[fact]]
+key = "air.turbocharger.wheels"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["turbocharger", "chra", "compressor_inducer", "compressor_exducer", "compressor_trim", "compressor_a_r", "turbine_wheel", "turbine_trim", "turbine_a_r"]
+units = ["text", "text", "mm", "mm", "1", "ratio", "mm", "1", "ratio"]
+value = [["731376-1", "712402-7", 70.3, 94, 56, 0.60, 82, 84, 1.15]]
+source = "garrett-gt4294-731376-1-catalog-sheet-2005"
+page = 1
+locator = "GT4294 table under the maps"
+quote = "731376-1 712402-7 70.3mm 94mm 56 0.60 82mm 84 1.15 Free Float"
+confidence = "C"
+verification = "quote"
+condition = "Garrett GT4294 catalogue turbocharger 731376-1 with CHRA 712402-7, the CHRA a parts listing gives for the Series 60 unit 714788 (air.turbocharger.chra_part_number); free-float 1.15 A/R turbine housing and 0.60 A/R ported-shroud compressor housing of the catalogue unit"
+notes = "Maker's sheet for the catalogue turbocharger, not for the Detroit Diesel unit: the wheels transfer through the shared CHRA number, the housings do not (the Series 60 unit has a wastegated housing, 1.28 A/R by a seller's statement, and its own compressor cover). Trim 56 follows from the diameters, (70.3/94)^2 = 0.559; turbine trim 84 gives an exducer of 75.2 mm."
+
+[[fact]]
+key = "air.turbocharger.turbine_efficiency.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 74
+unit = "percent"
+source = "garrett-gt4294-731376-1-catalog-sheet-2005"
+page = 1
+locator = "Turbine Map, box"
+quote = "Maximum Efficiency 74%"
+confidence = "C"
+verification = "quote"
+condition = "Garrett GT4294 82 mm, 84 trim turbine in the catalogue free-float housings (1.01 to 1.44 A/R)"
+notes = "Catalogue turbine, same wheel as the CHRA of the Series 60 unit by part number; the compressor map and the turbine flow curves of this sheet are in data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml."
+
+[[fact]]
+key = "air.turbocharger.model"
+variant = "ddc-s60-12.7-ddec4"
+value = "GTA42"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1453
+locator = "p. 6-97, section 6.8, NOTE"
+quote = "On April 2000, all Series 60 engines with GT40 and GT42 turbochargers were replaced by GTA40 and GTA42 turbos. The GTA turbo has a CHRA (center housing rotating assembly) with a boreless compressor wheel."
+confidence = "A"
+verification = "quote"
+condition = "Series 60 engines built with a Garrett GT42 turbocharger, from April 2000 (GT42 before)"
+notes = "The note sits in the natural-gas section but speaks of all Series 60 engines. It does not say which ratings carry the GT42 and which the GT40; sellers' listings give the 12.7 L 430 hp unit 23522188 as Garrett 714788, a GTA4294 (air.turbocharger.garrett_part_number). The statement on file page 1385 that the TMF is used on 1990 and later 12.7 L engines predates this change and was not revised."
+
+[[fact]]
+key = "air.turbocharger.certified_part_numbers"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["part_number"]
+units = ["text"]
+value = [["23522188"], ["23522189"], ["23522306"], ["23522781"], ["23523039"], ["23523477"], ["23526272"], ["23526017"]]
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 128955-128963, Turbo"
+quote = "Parts Info;128955;2000;Yddxh12.7egl;1164;(std. power);;5236977;23522188;23519307"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, standard-power engine codes 1164-1195, list closed with '(all ratings)'"
+notes = "Eight alternative turbocharger part numbers for the whole standard-power group; the data do not tie one number to one rating or name the maker. 23522188 (the M915A3 number) is certified for every standard-power rating of the 1998, 1999 and 2000 families. Later submissions of the 2000 family add 23528052-23528069 and 23528089 (rows 129015-129044), among them 23528065, which sellers give as the successor of 23522188. The low-power codes list 23526679-23526685 and 23526692, the premium codes 23522190, 23522312, 23522191, 23523478, 23523040 and 23526271. Families: 1998 lists 23522188, 23522306, 23522189, 23522781, later 23523477 and 23523039; 1999 adds 23526272 and 23526271."
+
+[[fact]]
+key = "air.turbocharger.chra_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "451638-7"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 11"
+quote = "11 PFHZZ 08179 451638-7 .HOUSING,SUPERCHARGE USE WITH 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3, Garrett version of 23522188 (CAGE 08179 = Garrett)"
+notes = "Item 11 of Figure 34 (file page 89, read on the rendered page) is the centre section with both wheels, between the two V-band clamps (items 10 and 12): the centre housing rotating assembly, not a turbine housing. This corrects the earlier reading recorded as air.turbocharger.turbine_housing_part_number. The distributor's catalogue gives CHRA 451638-5007S for Garrett 702015-5001S, the GT4294JNS with OEM number 23522188 (turbomaster-garrett-702015-5001s), so the Garrett unit of this parts manual is the GT42 built before April 2000, not the GTA42 (CHRA 712402)."
+
+[[fact]]
+key = "air.turbocharger.turbine_housing_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "451911-27"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 2"
+quote = "2 XDHHH 08179 451911-27 .HOUSING,AIR COMPRES USE WITH 1"
+confidence = "C"
+verification = "quote"
+condition = "M915A3, Garrett version of 23522188"
+notes = "The parts list gives the stock name 'HOUSING,AIR COMPRES' to two different Garrett housings, items 2 (451911-27) and 9 (447844-17). In Figure 34 (file page 89, read on the rendered page) item 2 is the housing that carries the wastegate actuator (item 3, 23523120), item 9 the scroll with the round beaded outlet and the hose elbow (item 8). The actuator sits on the turbine housing, so 451911-27 is read as the turbine housing; a seller's breakdown of Garrett 714788 calls 451911-0027 the turbine housing with actuator and 447844-0013 the compressor cover (turboturbos-garrett-714788-5001). Identification by figure, hence grade C; this corrects the earlier fact air.turbocharger.compressor_housing_part_number = 451911-27."
+
+[[fact]]
+key = "air.turbocharger.compressor_housing_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "447844-17"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 9"
+quote = "9 XDHZZ 08179 447844-17 .HOUSING,AIR COMPRES USE WITH 1"
+confidence = "C"
+verification = "quote"
+condition = "M915A3, Garrett version of 23522188"
+notes = "Item 9 of Figure 34 (file page 89, rendered page): the scroll with the round beaded outlet and the elbow (item 8) to which the actuator hose (item 5) runs. Identification by figure. Its A/R and whether it has a ported shroud are not given anywhere found."
+
+[[fact]]
+key = "air.turbocharger.wastegate_actuator_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23523120"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 91
+locator = "TM 9-2320-302-24P p. 34-1, Figure 34 item 3"
+quote = "3 PFHZZ 72582 23523120 .ACTUATOR,LINEAR,AIR USE WITH 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3, Garrett version of 23522188; the Warner version uses actuator 23523811 (item 36, file page 92)"
+notes = "Listed as a separate Detroit Diesel part, mounted on housing 451911-27."
+
+[[fact]]
+key = "air.turbocharger.wastegate_sense_port"
+variant = "ddc-s60-12.7-ddec4"
+value = "compressor housing"
+unit = "text"
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 89
+locator = "TM 9-2320-302-24P Figure 34, Turbochargers (Sheet 1 of 2), items 3, 4, 5, 8 and 9"
+quote = "Figure 34. Turbochargers (Sheet 1 of 2)"
+confidence = "C"
+verification = "visual"
+condition = "M915A3, Garrett version of 23522188"
+notes = "Read from the rendered figure: a hose (item 5, 24 in. long by the parts list, with clips item 4) runs from the wastegate actuator (item 3) to a pipe-to-tube elbow (item 8) screwed into the compressor housing (item 9). The actuator therefore senses compressor housing pressure. A drawing, not a statement; the port's exact position on the scroll is not legible."
+
+[[fact]]
+key = "air.turbocharger.garrett_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "702015-5001S"
+unit = "text"
+source = "turbomaster-garrett-702015-5001s"
+page = 1
+locator = "catalogue page, OEM numbers"
+quote = "* [23522188](/en/search/?q=23522188&type=oem)Detroit Diesel Other Garrett part numbers for this turbo: 702015-0001 · 702015-1 Request a quote for 702015-5001S"
+confidence = "C"
+verification = "quote"
+condition = "Garrett version of Detroit Diesel 23522188 as first supplied (GT4294JNS); superseded by 714788-5001S"
+notes = "Official Garrett distributor's catalogue, a structured cross-reference. Model GT4294JNS, also numbered 702015-0001 and 702015-1; 'Replaced by 714788-5001S'. Agrees with the M915A3 parts manual through the CHRA number 451638-7."
+
+[[fact]]
+key = "air.turbocharger.chra_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "451638-5007S"
+unit = "text"
+source = "turbomaster-garrett-702015-5001s"
+page = 1
+locator = "catalogue page, Kits and CHRA"
+quote = "Cartridge (CHRA) : [451638-5007S](/en/search/?q=451638-5007S)"
+confidence = "C"
+verification = "quote"
+condition = "Garrett 702015-5001S (GT4294JNS), the Garrett version of 23522188 before the GTA42 change"
+notes = "Service number of CHRA 451638-7. Not the CHRA of the catalogue sheet (712402-7); wheel dimensions of this CHRA are not printed in any source found."
+
+[[fact]]
+key = "air.turbocharger.replacement_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "R23528065"
+unit = "text"
+source = "dtna-excelerator-dde-23522188"
+page = 1
+locator = "part page of DDE 23522188, Replaced by"
+quote = "Replaced by: [DDE R23528065](javascript:void(0))"
+confidence = "B"
+verification = "quote"
+condition = "Detroit Diesel turbocharger 23522188"
+notes = "The manufacturer's parts site. 23528065 is among the numbers added to the 2000 family's certification by running change (air.turbocharger.certified_part_numbers); the distributor's catalogue gives it as the OEM number of Garrett 714788-5001S and of BorgWarner 172743."
+
+[[fact]]
+key = "air.turbocharger.garrett_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "714788-5001S"
+unit = "text"
+source = "turbomaster-garrett-714788-5001s"
+page = 1
+locator = "catalogue page, heading; its OEM numbers list reads 23528065 Detroit Diesel"
+quote = "Turbocharger Garrett GTA4294 714788-5001S for DETROIT DIESEL"
+confidence = "C"
+verification = "quote"
+condition = "Garrett version of Detroit Diesel 23528065, the replacement of 23522188 (GTA4294, from April 2000)"
+notes = "Official Garrett distributor's catalogue: model GTA4294, 'Supersedes 702015-5001S', application Detroit Diesel highway truck Series 60, 12,700 cc. Confirms the sellers' cross-reference recorded earlier under the same key at grade D."
+
+[[fact]]
+key = "air.turbocharger.chra_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "712402-5007S"
+unit = "text"
+source = "turbomaster-garrett-714788-5001s"
+page = 1
+locator = "catalogue page, Kits and CHRA"
+quote = "Cartridge (CHRA) : [712402-5007S](/en/search/?q=712402-5007S)"
+confidence = "C"
+verification = "quote"
+condition = "Garrett 714788-5001S (GTA4294), Detroit Diesel 23528065"
+notes = "Service number of CHRA 712402-7, the CHRA Garrett's catalogue sheet prints for turbocharger 731376-1 [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]; the distributor's catalogue gives the same CHRA for 731376-5001S (turbomaster-garrett-731376-5001s)."
+
+[[fact]]
+key = "air.turbocharger.wheel_part_numbers"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["component", "part_number"]
+units = ["text", "text"]
+value = [["turbine wheel", "714470-0001"], ["compressor wheel", "712340-0002"]]
+source = "turbomaster-garrett-714788-5001s"
+page = 1
+locator = "catalogue page, Components"
+quote = "Turbine wheel : [714470-0001](/en/search/?q=714470-0001) Compressor wheel : [712340-0002](/en/search/?q=712340-0002)"
+confidence = "C"
+verification = "quote"
+condition = "Garrett 714788-5001S (GTA4294), Detroit Diesel 23528065"
+notes = "The distributor's catalogue lists the same two wheel numbers for the performance turbocharger 731376-5001S (air.turbocharger.catalogue_unit_components), so compressor wheel and turbine wheel of the fitted GTA4294 and of the catalogue GT4294 are the same parts."
+
+[[fact]]
+key = "air.turbocharger.catalogue_unit_components"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["component", "part_number"]
+units = ["text", "text"]
+value = [["CHRA", "712402-5007S"], ["turbine wheel", "714470-0001"], ["compressor wheel", "712340-0002"]]
+source = "turbomaster-garrett-731376-5001s"
+page = 1
+locator = "catalogue page, Kits and CHRA, Components"
+quote = "Cartridge (CHRA) : [712402-5007S](/en/search/?q=712402-5007S)"
+confidence = "C"
+verification = "quote"
+condition = "Garrett 731376-5001S (731376-0001, 731376-1), the catalogue turbocharger of garrett-gt4294-731376-1-catalog-sheet-2005; not a Detroit Diesel part"
+notes = "Recorded to tie the stored maps to the fitted unit: CHRA and both wheel numbers equal those of Garrett 714788-5001S. The page gives A/R 1.15 for this catalogue number and marks it 'Tuning only'; its housings are not the Detroit Diesel ones."
+
+[[fact]]
+key = "air.turbocharger.borgwarner_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "5331-988-7101"
+unit = "text"
+source = "turbomaster-borgwarner-5331-988-7101"
+page = 1
+locator = "catalogue page, OEM numbers"
+quote = "* [23522188](/en/search/?q=23522188&type=oem)Detroit Diesel Other BorgWarner part numbers for this turbo: 5331-970-7101 · 5331-998-7101 · 5331-990-7101 (Reman, recon, exchange or remanufactured) Request a quote for 5331-988-7101"
+confidence = "C"
+verification = "quote"
+condition = "BorgWarner (3K) version of Detroit Diesel 23522188, the 'Warner type' of the M915A3 parts manual"
+notes = "Official BorgWarner distributor's catalogue: model K31-3971QXAKB/24.92, CHRA 5331-710-0011, 'Replaced by 172743'. 23522188 is therefore one Detroit Diesel number supplied by two makers; no document found says which maker's unit a given engine received. No map of the K31 was found."
+
+[[fact]]
+key = "air.turbocharger.borgwarner_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "172743"
+unit = "text"
+source = "turbomaster-borgwarner-172743"
+page = 1
+locator = "catalogue page, OEM numbers"
+quote = "* [23526272](/en/search/?q=23526272&type=oem)Detroit Diesel * [23526680](/en/search/?q=23526680&type=oem)Detroit Diesel Request a quote for 172743"
+confidence = "C"
+verification = "quote"
+condition = "BorgWarner K31 172743, successor of 5331-988-7101; OEM numbers 23522781, 23525462, 23525463, 23526016, 23526017, 23526272, 23526680"
+notes = "Three of the eight turbocharger numbers certified for the standard-power group of the 2000 family (23522781, 23526017, 23526272) are in this BorgWarner unit's OEM list; a seller's listing had given 23526017 as Garrett 714789, which this contradicts."
+
+[[fact]]
+key = "air.turbocharger.compressor_map.corrected_flow_temperature_term"
+variant = "ddc-s60-12.7-ddec4"
+value = "√([Air Temp + 460]/545)"
+unit = "text"
+source = "garrett-performance-products-catalog-2002"
+page = 42
+locator = "printed p. 35, Tech info, Compressor Maps, 2. Corrected Airflow"
+quote = "Actual Flow √([Air Temp + 460]/545)"
+confidence = "C"
+verification = "quote"
+condition = "Garrett catalogue compressor maps (the convention of the maker's performance catalogue; the 2005 sheet of the GT4294 731376-1 prints none)"
+notes = "Air temperature in degF, so the reference is 545 degR = 85 degF = 302.6 K. Corrected flow = actual flow x sqrt(T_inlet/545 degR) / (p_inlet/13.95 psi). A property of the map convention, not of the engine; needed to turn the stored map (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml) into physical flow. The catalogue gives no speed correction formula; the same reference temperature is assumed for the speed lines."
+
+[[fact]]
+key = "air.turbocharger.compressor_map.reference_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 13.95
+unit = "psi"
+pressure_ref = "absolute"
+source = "garrett-performance-products-catalog-2002"
+page = 42
+locator = "printed p. 35, Tech info, Compressor Maps, 2. Corrected Airflow"
+quote = "Baro/13.95"
+confidence = "C"
+verification = "quote"
+condition = "Garrett catalogue compressor maps (the convention of the maker's performance catalogue; the 2005 sheet of the GT4294 731376-1 prints none)"
+notes = "96.18 kPa absolute. See air.turbocharger.compressor_map.corrected_flow_temperature_term."
+
+[[fact]]
+key = "air.turbocharger.turbine_map.corrected_flow_temperature_term"
+variant = "ddc-s60-12.7-ddec4"
+value = "√([Gas Temp + 460]/519)"
+unit = "text"
+source = "garrett-performance-products-catalog-2002"
+page = 41
+locator = "printed p. 34, Tech info, Turbine Maps, 2. Turbine Corrected Flow"
+quote = "Actual Flow √([Gas Temp + 460]/519)"
+confidence = "C"
+verification = "quote"
+condition = "Garrett catalogue turbine flow curves (the convention of the maker's performance catalogue)"
+notes = "Gas temperature in degF, so the reference is 519 degR = 59 degF = 288.2 K. Corrected flow = actual flow x sqrt(T_inlet/519 degR) / (p_inlet/14.7 psi), with inlet total pressure and the expansion ratio taken total-to-static ('Pressure Ratio (T/s) P1T/P2S')."
+
+[[fact]]
+key = "air.turbocharger.turbine_map.reference_pressure"
+variant = "ddc-s60-12.7-ddec4"
+value = 14.7
+unit = "psi"
+pressure_ref = "absolute"
+source = "garrett-performance-products-catalog-2002"
+page = 41
+locator = "printed p. 34, Tech info, Turbine Maps, 2. Turbine Corrected Flow"
+quote = "(Baro + EMP)/14.7"
+confidence = "C"
+verification = "quote"
+condition = "Garrett catalogue turbine flow curves (the convention of the maker's performance catalogue)"
+notes = "101.35 kPa absolute. See air.turbocharger.turbine_map.corrected_flow_temperature_term."
+
+[[fact]]
+key = "air.turbocharger.turbine_efficiency.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 69
+unit = "percent"
+source = "garrett-performance-products-catalog-2002"
+page = 32
+locator = "printed p. 27, GT42, turbine chart"
+quote = "Max Efficiency 69%"
+confidence = "C"
+verification = "quote"
+condition = "Garrett GT42 catalogue turbocharger 731376-1 (CHRA 712402-7), 82 mm, 84 trim turbine in the 1.15 A/R free-float housing, 2002 catalogue"
+notes = "The maker's 2005 sheet of the same turbocharger prints 'Maximum Efficiency 74%' (the other fact under this key). Two editions, two figures for the same wheel; neither says how the efficiency was measured or for which housing the later figure holds. The pair bounds the peak turbine efficiency of the catalogue unit at 69 to 74 %."

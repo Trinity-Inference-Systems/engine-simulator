@@ -1,0 +1,14 @@
+id = "open-sae-j1939-software"
+title = "Open SAE J1939"
+publisher = "Daniel Mårtensson (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink", "dtc"]
+url = "https://github.com/DanielMartensson/Open-SAE-J1939/tree/51982a797bc5b43556ca61727f674cad4bc2b756"
+landing_url = "https://github.com/DanielMartensson/Open-SAE-J1939"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "SAE J1939 protocol free to use for embedded systems or PC with CAN-bus"
+license = "MIT"
+notes = "C library: request, ACK, TP.CM/TP.DT (BAM and RTS/CTS), address claim with NAME packing, DM1/DM2/DM3/DM14-16, software and component identification. Enum_DM1_DM2.h lists FMI 0-21 and 31 and about 250 SPN numbers with names (e.g. 100 engine oil pressure, 110 coolant temperature, 190 engine speed). Defects seen at this commit: Enum_PGN.h sets PGN_ENGINE_HOURS_65253 to 0x00FE3F (65253 is 0xFEE5); PGN_ADDRESS_DELETE is marked non-standard by the author; a DM1 with one DTC of SPN 0 is read as no active faults. Commit pinned in url. File not stored."

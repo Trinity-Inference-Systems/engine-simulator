@@ -1,0 +1,14 @@
+id = "man-service-experience-2007-me-mc"
+title = "Service Experience 2007, MAN B&W Engines: The ME/ME-C and MC/MC-C Series"
+publisher = "MAN Diesel A/S"
+published = "2007"
+kind = "report"
+engines = ["manbw-2stroke"]
+topics = ["reliability", "degradation", "wear-limits", "sensors", "ecu", "maintenance", "population"]
+url = "https://engine.od.ua/marine-engineers/ufiles/MAN-Service_Experience_2007.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Service Experience 2007, MAN B&W Engines The ME/ME-C and MC/MC-C Series"
+variants = ["ME/ME-C (first commercial series, incl. 7S65ME-C prototype, S50ME-C, K98ME/ME-C)", "MC/MC-C (S90MC-C, K98MC, K90MC and others)"]
+notes = "Field failure modes with counts and fixes: ELFI/ELVA/FIVA valves, exhaust valve and booster feedback sensors (broken tips, connector damage), accumulator diaphragms, hydraulic power supply gearbox bushings, ECS software versions, Alpha lubricator, TBO of 32,000 h claim, liner scuffing on K98/K90, main and crosshead bearing damage trends. States that more than 300 ME engines were on order or delivered at the time."

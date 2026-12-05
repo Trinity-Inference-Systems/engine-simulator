@@ -1,0 +1,17 @@
+id = "deere-4045hfc92-performance-curve-k-2016"
+title = "Engine Performance Curve 4045HFC92_K (PowerTech PWX 4.5L, Continuous, 63 kW at 2200 rpm)"
+publisher = "John Deere Power Systems"
+published = "2016-03"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "aftertreatment", "cooling", "fuel-system", "lube"]
+url = "https://partslookup.frontierpower.com/vendorcd/deereeascd/Acrobat/misc/engapp/PCurvesInd/4045HFC92_K.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "Performance Curve: 4045HFC92_K Engine Performance Curves 4045 - Industrial"
+blob = "sha256:d99e9e8b57e22d27d738babe474d7d3635c028471c70afae30087784800c892d"
+blob_ext = "pdf"
+pages = 4
+variants = ["4045HFC92 PowerTech PWX, Interim Tier 4 / Stage IIIB, Continuous rating 63 kW (84 hp) gross at 2200 rpm, L23 controller, Denso HP3, wastegate turbocharger"]
+notes = "Full-load table 800 rpm to rated (power, torque, BSFC); rated-point energy balance, air flow, intake manifold pressure, compressor discharge temperature, exhaust flow and temperature, exhaust filter size and clean pressure drop, friction power, oil pressures. Distributor-hosted Deere engine application CD copy."

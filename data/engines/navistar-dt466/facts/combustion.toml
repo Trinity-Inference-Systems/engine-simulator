@@ -1,0 +1,37 @@
+[[fact]]
+key = "combustion.system"
+variant = "navistar-dt466-epa04"
+value = "Direct injection turbocharged"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Combustion system Direct injection turbocharged"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "combustion.system"
+variant = "navistar-dt466-epa04"
+value = "Direct injection turbocharged"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Combustion system Direct injection turbocharged"
+confidence = "A"
+verification = "quote"
+
+
+[[fact]]
+key = "combustion.injection_event.description"
+variant = "navistar-dt466-epa04"
+value = "before or slightly after the piston reaches top-dead-center"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 27
+locator = "p. 23, Exhaust Gas Recirculation (EGR) System"
+quote = "Combustion starts when fuel is injected into the cylinder before or slightly after the piston reaches top-dead-center."
+confidence = "A"
+verification = "quote"
+notes = "The only printed statement on injection timing; no angle is given."

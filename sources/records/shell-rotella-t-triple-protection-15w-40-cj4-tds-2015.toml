@@ -1,0 +1,16 @@
+id = "shell-rotella-t-triple-protection-15w-40-cj4-tds-2015"
+title = "Technical Data Sheet: Shell Rotella T Triple Protection 15W-40 (CJ-4)"
+publisher = "Shell"
+published = "2015-09"
+kind = "datasheet"
+engines = []
+topics = ["lube", "fluids"]
+url = "http://www.shell-livedocs.com/data/published/en-CA/1b930aa2-cbf7-4fb4-96e4-5119c59bf00b.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "API: CJ-4, CI-4 Plus, CI-4, CH-4, CG-4, CF-4, CF."
+pages = 2
+blob = "sha256:163723aad6183ad216c0401e5686215b805ed7c9aad5dec0ae0e9d93edeeb02c"
+blob_ext = "pdf"
+notes = "Oil maker's data sheet, version 2.2 of 25 September 2015. Typical properties of one widely sold SAE 15W-40 heavy-duty oil: kinematic viscosity 120 mm2/s at 40 degC and 15.5 mm2/s at 100 degC, viscosity index 135, density 0.879 kg/l at 15 degC, sulfated ash 1.0 %, TBN 10.1 mg KOH/g (D2896), flash point 204 degC. A CJ-4 oil, later than the CI-4 oils of the 2000-2006 registry engines."

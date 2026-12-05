@@ -1,0 +1,15 @@
+id = "carb-eo-a-010-2137-ford-67l-2019"
+title = "Executive Order A-010-2137, Ford Motor Company, New On-Road Heavy-Duty Engines"
+publisher = "California Air Resources Board"
+doc_number = "A-010-2137"
+published = "2018-06-26"
+kind = "regulatory-filing"
+engines = ["ford-psd67"]
+topics = ["emissions", "performance", "diagnostics"]
+url = "http://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/MDE-HDE/2019/0001/mde-hde_lhdd_a-10-2137__sdt--20180626.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Pursuant to the Ford 2019 model-year (MY) 6.7L diesel engines request letter (Ford Conditional OBD Request) dated June 25, 2018"
+variants = ["2019 MY engine family KFMXH06.7P4A, LHDD, 4V F-Series 330 hp (dynamometer-certified)"]
+notes = "Lists ECS (DFI, CAC, EGRC, ECM, PTOX, OC, SCRC, NOXS), FTP/SET certification levels, GHG FCL, and conditional HD-OBD approval with nine deficiencies. Marked superseded. Other Ford 6.7L EOs (A-010-2094, -2295, -2460, -2461) exist in the same archive (not opened)."

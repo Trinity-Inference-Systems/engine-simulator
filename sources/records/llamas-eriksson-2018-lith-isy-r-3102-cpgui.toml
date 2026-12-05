@@ -1,0 +1,18 @@
+id = "llamas-eriksson-2018-lith-isy-r-3102-cpgui"
+title = "LiU CPgui: A Toolbox for Parameterizing Compressor Models"
+publisher = "Linköping University, Department of Electrical Engineering"
+authors = ["Xavier Llamas", "Lars Eriksson"]
+doc_number = "LiTH-ISY-R-3102"
+published = "2018-01-15"
+kind = "report"
+engines = []
+topics = ["modeling", "turbocharger"]
+url = "https://www.diva-portal.org/smash/get/diva2:1175682/FULLTEXT01.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A toolbox for parameterizing the ellipse model, that is a control-oriented compressor model, to any given measured compressor map is described in detail in this document."
+blob = "sha256:99e0d46296c3ad8b0811b5c250169e21364443009a64f6219c779398c48de725"
+blob_ext = "pdf"
+pages = 45
+notes = "Full statement of the compressor model that LiU Diesel 2 uses: SAE-map corrected quantities (p. 4), Euler-work heat-transfer correction (pp. 5-6), Ellipse mass-flow model with base functions of normalized corrected speed (eq. 9-15, pp. 8-9), unstable-branch cubic, zero-flow pressure ratio with Gamma_PIcs = 1/2 and turbine-like negative-flow branch (eq. 16-19, pp. 10-11), enthalpy-based efficiency model (eq. 20-27, pp. 11-12), forward and surge-capable backward implementations with a Moore-Greitzer mass-flow state (eq. 28-33, pp. 12-15). Eq. 15 as printed has W_Ch where W_ZS belongs in the numerator; eq. 9 is the consistent form. Page numbers here are file pages."

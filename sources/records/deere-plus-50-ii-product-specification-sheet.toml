@@ -1,0 +1,15 @@
+id = "deere-plus-50-ii-product-specification-sheet"
+title = "Plus-50 II Premium Engine Oil"
+publisher = "John Deere"
+kind = "datasheet"
+engines = ["deere-4045"]
+topics = ["lube", "fluids"]
+url = "https://www.deere.com/assets/pdfs/common/parts-and-service/Plus50IIProductSpecificationSheet.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Viscosity @ 40°C"
+blob = "sha256:625e60cf5b517fa9f8e36e1ebe6eac9acd499351c59b4415aff5305757e322e6"
+blob_ext = "pdf"
+pages = 4
+notes = "Typical properties of the Deere-recommended engine oil in four grades: kinematic viscosity at 40 and 100 C (15W-40: 128 cSt and 15.6 cSt), viscosity index, HTHS viscosity at 150 C, pour and flash points, TBN, sulfated ash; air-temperature chart for grade selection. Undated."

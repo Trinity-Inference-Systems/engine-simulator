@@ -1,0 +1,17 @@
+id = "deere-4045hf285-performance-curve-1800rpm-2007"
+title = "Engine Performance Curve 4045HF285 144 hp Prime / 158 hp Standby @ 1800 rpm (Curve 4045HF2851800158)"
+publisher = "John Deere Power Systems"
+published = "2007-06"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "cooling", "fuel-system", "lube", "turbocharger"]
+url = "https://www.generator-info.com/John%20Deere/4045/G4045-T304-HF285_18001581.pdf"
+retrieved = 2026-12-07
+access = "unofficial-mirror"
+fetched = true
+evidence = "Curve 4045HF2851800158"
+blob = "sha256:65ddc0eeb6f7f63b5e01c8c0beec2d5f5185292f2bf4e6913c27eb979d201b85"
+blob_ext = "pdf"
+pages = 2
+variants = ["4045HF285 PowerTech E Tier 3/Stage IIIA, 107 kW Prime / 118 kW Standby at 1800 rpm, Generator (60 Hz), L16 controller, Denso HP3, turbocharged air-to-air aftercooled"]
+notes = "Two sheets (Sheet 1 dated June 2007, Sheet 2 revised May 2008): 25-100 % load fuel consumption at 1800 rpm, installation criteria for the same 4045HF285 engine (106 x 127 mm, 19.0:1 CR, 1/1 valves, 491 kg) including Friction Power @ Rated Speed 17 hp (13 kW) at 1800 rpm for both Prime and Standby ratings, heat rejection 54 / 62 kW, CAC heat rejection 17.6 / 19.8 kW, intake manifold pressure 149 / 165 kPa, air flow 7.73 / 8.16 m3/min."

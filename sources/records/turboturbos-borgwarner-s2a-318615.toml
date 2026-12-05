@@ -1,0 +1,15 @@
+id = "turboturbos-borgwarner-s2a-318615"
+title = "NEW S2A Turbo John Deere Gen Set 4045 4045T 4.5L Diesel Engine 318615"
+publisher = "TurboTurbos"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://turboturbos.com/products/tp03-0157-36"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Turbine Wheel: 314653 (Ind. 52.8 mm, Exd. 61 mm, 10 Blades)"
+blob = "sha256:53bb5f34412dd7bc5d6ebf2041570c0f2d7a68f84704789703e3d8f79e8ef34b"
+blob_ext = "html"
+variants = ["BorgWarner (Schwitzer) S2A / S2A090 318615, interchange 318614, 471049-5004S and Deere RE548726 among others; 83, 86 and 102 kW ratings of the 4045"]
+notes = "Turbocharger parts maker's product page with a component list for the BorgWarner alternate of the Deere turbocharger: CHRA 318613, compressor wheel 197611 (409096-0008) with inducer 38.1 mm, exducer 60.95 mm, 6+6 blades (the printed 'Trim 8.48' is not a trim; 38.1 squared over 60.95 squared gives 39), turbine wheel 314653 with 52.8 and 61 mm, 10 blades, turbine housing 318567, no A/R printed. 'Internal parts not interchangeable' with the Garrett unit. Seller data, not BorgWarner's."

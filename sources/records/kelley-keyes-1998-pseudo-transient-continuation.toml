@@ -1,0 +1,15 @@
+id = "kelley-keyes-1998-pseudo-transient-continuation"
+title = "Convergence Analysis of Pseudo-Transient Continuation"
+publisher = "SIAM Journal on Numerical Analysis"
+authors = ["C. T. Kelley", "David E. Keyes"]
+published = "1998"
+kind = "paper"
+engines = []
+topics = ["numerics"]
+url = "https://doi.org/10.1137/S0036142996304796"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+doi = "10.1137/S0036142996304796"
+notes = "Vol. 35, no. 2, pp. 508-523. Pseudo-transient continuation (Psi-tc) for steady states of dy/dt = F(y): (I/delta_k - J) dy = F with the switched evolution relaxation rule for delta_k. Content not opened for this project."

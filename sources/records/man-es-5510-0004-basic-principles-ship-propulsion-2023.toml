@@ -1,0 +1,17 @@
+id = "man-es-5510-0004-basic-principles-ship-propulsion-2023"
+title = "Basic principles of ship propulsion"
+publisher = "MAN Energy Solutions"
+doc_number = "5510-0004-05ppr"
+published = "2023-04"
+kind = "report"
+engines = []
+topics = ["performance", "duty-cycle", "modeling"]
+url = "https://www.man-es.com/docs/default-source/document-sync/basic-principles-of-ship-propulsion-eng.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "the power demanded for propelling a ship with a fixed pitch propeller at a speed V is proportional to"
+blob = "sha256:54aad21f72dd48faff548f0fa01ab805d347643ea03ac130754ed981287bb9c3"
+blob_ext = "pdf"
+pages = 78
+notes = "p.27: resistance proportional to the square of ship speed, propeller law P proportional to V^3. p.53: brake power P = c mep n^i, i = 3 for a fixed pitch propeller (propeller law)."

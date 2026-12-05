@@ -1,0 +1,17 @@
+id = "soler-2020-upv-thesis-radial-turbochargers-unsteady"
+title = "Simulation and modelling of the performance of radial turbochargers under unsteady flow"
+publisher = "Universitat Politècnica de València, Departamento de Máquinas y Motores Térmicos"
+authors = ["Pablo Soler Blanco"]
+published = "2020-02"
+kind = "thesis"
+engines = []
+topics = ["modeling", "turbocharger"]
+url = "https://riunet.upv.es/server/api/core/bitstreams/6729b025-13bf-4361-a87a-4acd3d452a22/content"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "the extrapolation procedure described in detail in [30] is based on modelling the turbine as a single equivalent nozzle."
+blob = "sha256:f51373953bb28b5ccf2298bf659d2960ce5c8e11a8ca248b080c68e3a8c6fbad"
+blob_ext = "pdf"
+pages = 230
+notes = "Doctoral thesis supervised by L. M. García-Cuevas (CMT, Valencia). Chapter 2 summarises the CMT turbine model: map adiabatization, extrapolation with an equivalent-nozzle area and blade-speed-ratio efficiency fitted per VGT position, linear interpolation between VGT positions, reduced mass flow m*sqrt(T0t)/p0t."

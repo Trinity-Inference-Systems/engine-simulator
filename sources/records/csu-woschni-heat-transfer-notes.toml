@@ -1,0 +1,12 @@
+id = "csu-woschni-heat-transfer-notes"
+title = "Instantaneous Heat Transfer Coefficients"
+publisher = "Colorado State University, Department of Mechanical Engineering"
+kind = "web-page"
+engines = []
+topics = ["modeling", "cooling"]
+url = "https://www.engr.colostate.edu/~allan/heat_trans/page7a/page7a.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Nusselt # = 0.035 (Reynolds #)^0.80"
+notes = "Course notes restating Woschni (1967): Nu = 0.035 Re^0.8, gas velocity 6.18 U_piston for gas exchange and 2.28 U_piston for compression, combustion term with reference state To, Vo, Po; equation images not text."

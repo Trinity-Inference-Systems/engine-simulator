@@ -1,0 +1,13 @@
+id = "cummins-b101-isb67-air-intake-exhaust-training"
+title = "Air Intake and Exhaust System ISB6.7 CM2350 B101, Version 1.2"
+publisher = "Cummins Inc."
+kind = "training-material"
+engines = ["cummins-b67"]
+topics = ["air-system", "turbocharger", "diagnostics"]
+url = "https://scannerdanner.com/media/kunena/attachments/13193/5-AirIntakeandExhaust-ISB6.7.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Maximum Back Pressure measured at the turbocharger outlet (at maximum engine rated speed and load) 1.5 psi"
+variants = ["ISB6.7 CM2350 B101 (EPA 2013 on-highway)"]
+notes = "Technician training module posted as a forum attachment. Intake restriction limits (10 in H2O clean, 25 in H2O dirty filter), charge air cooler temperature differential and 3 psi pressure-drop limit, intake throttle actuator role as EGR assist, VGT operating principle, exhaust brake valve-spring capability to 60 psi, maximum exhaust back pressure 1.5 psi."

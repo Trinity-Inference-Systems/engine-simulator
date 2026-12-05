@@ -1,0 +1,15 @@
+id = "cummins-6502111-isx-x15-repair-brochure"
+title = "Cummins keeps you moving: with options to repair your ISX/X15 (Canada)"
+publisher = "Cummins Inc."
+doc_number = "6502111"
+published = "2025-05"
+kind = "spec-sheet"
+engines = ["cummins-x15"]
+topics = ["reliability", "maintenance", "degradation"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0076396.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "recently released tiered CLASSIC (ISX15/ X15 EPA 98-21), PRO (ISX15/X15 EPA98-17), and ELITE (ISX15/X15 EPA 2010-17) overhaul kits"
+variants = ["ISX15/X15 EPA 1998-2021"]
+notes = "Repair marketing brochure: overhaul kit contents (pistons, rings, liners, bearings), ReCon short/long block scope, warning signs of midlife wear (oil consumption, fuel dilution, coolant in oil, metal in filter), 'Check around 500K' miles. Not a B-life statement."

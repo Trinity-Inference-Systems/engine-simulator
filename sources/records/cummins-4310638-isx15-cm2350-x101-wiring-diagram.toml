@@ -1,0 +1,15 @@
+id = "cummins-4310638-isx15-cm2350-x101-wiring-diagram"
+title = "ISX15 CM2350 X101 Wiring Diagram (EPA 2013)"
+publisher = "Cummins Inc."
+doc_number = "4310638"
+kind = "wiring-diagram"
+engines = ["cummins-x15"]
+topics = ["wiring", "ecu", "sensors", "aftertreatment"]
+url = "https://www.thetruckersreport.com/truckingindustryforum/attachments/isx15_cm2350_x101_epa-2013_4310638-pdf.309768/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "THE EQUIPMENT MANUFACTURER´S LITERATURE TO DETERMINE WHICH CIRCUITS ARE USED."
+pages = 1
+variants = ["ISX15 CM2350 X101, EPA 2013 on-highway"]
+notes = "Cummins one-sheet engine wiring diagram posted as a forum attachment. Shows ECM engine-harness and OEM connectors with pin numbers for every engine sensor and actuator (crank/cam position, intake manifold pressure/temperature, barometric, crankcase, oil pressure/temperature, coolant temperature, compressor inlet temperature, EGR temperature/differential/outlet pressure, exhaust pressure, rail pressure, fuel pump actuators, EGR valve motor and position, intake throttle, VGT actuator on J1939, six injector solenoids, engine brake solenoids), aftertreatment sensors, J1939/J1587 links and lamps. The text layer uses a substituted font encoding, so read it from the rendered page; bulletin number decoded from the file name."

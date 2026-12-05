@@ -1,0 +1,17 @@
+id = "epa-420-f-10-027-dpf-operation-maintenance"
+title = "Technical Bulletin: Diesel Particulate Filter Operation and Maintenance"
+publisher = "US Environmental Protection Agency, National Clean Diesel Campaign"
+doc_number = "EPA-420-F-10-027"
+published = "2010-05"
+kind = "report"
+engines = []
+topics = ["aftertreatment", "maintenance"]
+url = "https://www.epa.gov/sites/production/files/2016-03/documents/420f10027.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Cleaning of ash from retrofit DPFs is"
+pages = 2
+blob = "sha256:9e0a16a508f7b82a3b62cb918dc08bc4765f55dc6f7f36385ae66df22ff6e204"
+blob_ext = "pdf"
+notes = "Retrofit DPF guidance: backpressure monitoring, regeneration, ash cleaning typically every 6 to 12 months, causes of more frequent cleaning."

@@ -1,0 +1,13 @@
+id = "codata-molar-gas-constant"
+title = "CODATA Value: molar gas constant"
+publisher = "National Institute of Standards and Technology"
+published = "2022"
+kind = "web-page"
+engines = []
+topics = ["modeling"]
+url = "https://physics.nist.gov/cgi-bin/cuu/Value?r"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "molar gas constant ... Numerical value 8.314 462 618... J mol-1 K-1 Standard uncertainty (exact)"
+notes = "2022 CODATA recommended value. Exact since the 2019 SI revision as the product of the exact Avogadro and Boltzmann constants, 8.31446261815324 J/(mol K)."

@@ -1,0 +1,16 @@
+id = "sae-2001-01-2703-duramax-6600-design-concept"
+title = "The Design Concept of the Duramax 6600 Diesel Engine"
+publisher = "SAE International"
+doc_number = "2001-01-2703"
+published = "2001-11"
+kind = "paper"
+engines = ["gm-duramax66"]
+topics = ["geometry", "combustion", "fuel-system"]
+url = "https://www.sae.org/papers/design-concept-duramax-6600-diesel-engine-2001-01-2703"
+doi = "10.4271/2001-01-2703"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+variants = ["2001 LB7"]
+notes = "Not opened: SAE page did not render and the paper is sold by SAE. Listing states it was designed by Isuzu for a GM full-size pickup."

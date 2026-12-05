@@ -1,0 +1,14 @@
+id = "gm-2020-duramax-66-supplement"
+title = "2020 6.6L Duramax Diesel Engine Supplement"
+publisher = "General Motors"
+published = "2019"
+kind = "operators-manual"
+engines = ["gm-duramax66"]
+topics = ["maintenance", "fluids", "duty-cycle", "aftertreatment"]
+url = "https://www.chevrolet.com/ownercenter/content/dam/gmownercenter/gmna/dynamic/manuals/2020/chevrolet/multimodel/2020-6.6-duramax-diesel-supplement.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "When the vehicle is used with the PTO equipment or used in a way that requires extended idle time, one hour of use shall be deemed the same as 53 km (33 mi)."
+variants = ["2020 MY 6.6L L5P (Silverado/Sierra 2500HD/3500HD)"]
+notes = "Maintenance schedule with normal and severe service tables, oil life system, fuel filter life, PTO/idle equivalence; fluids: API CJ-4/CK-4 15W-40, DEX-COOL (GMW3420) for main and low-temperature circuits, ISO 22241 DEF."

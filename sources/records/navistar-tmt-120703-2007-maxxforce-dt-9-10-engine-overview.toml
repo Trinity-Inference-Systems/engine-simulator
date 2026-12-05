@@ -1,0 +1,15 @@
+id = "navistar-tmt-120703-2007-maxxforce-dt-9-10-engine-overview"
+title = "2007 MaxxForce DT, 9 & 10: Engine Overview, Study Guide"
+publisher = "International Truck and Engine Corporation"
+doc_number = "TMT-120703"
+published = "2007"
+kind = "training-material"
+engines = ["navistar-dt466"]
+topics = ["sensors", "air-system", "aftertreatment", "geometry"]
+url = "https://www.navistarlearning.com/dotnet/application/downloadcontent2.aspx?content_id=12401&flag"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The MaxxForce™ DT has a stroke of 119 mm (4.68 in) for a displacement of 466 cubic inches (7.6 L)."
+variants = ["2007 model year MaxxForce DT 7.6 L (EPA07: VGT, cooled EGR, intake throttle, DOC and DPF)", "MaxxForce 9 and 10 9.3 L siblings"]
+notes = "Component and sensor locations (CMP, CKP, EOT, EOP, ECT, MAP, MAT, BAP, EBP, WIF), VGT, EGR, aftertreatment description. No transfer functions."

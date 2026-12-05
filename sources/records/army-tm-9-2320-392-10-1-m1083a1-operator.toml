@@ -1,0 +1,15 @@
+id = "army-tm-9-2320-392-10-1-m1083a1-operator"
+title = "TM 9-2320-392-10-1 Operator's Manual for the M1083A1 Series 5 Ton 6x6 Medium Tactical Vehicles (MTV), Volume 1 of 2"
+publisher = "Department of the Army"
+doc_number = "TM 9-2320-392-10-1"
+kind = "military-tm"
+engines = ["cat-c7"]
+topics = ["performance", "fluids", "geometry"]
+url = "https://trucks5ton.tpub.com/TM-9-2320-392-10-1/TM-9-2320-392-10-10089.htm"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Model (Vehicle S/N 100,001 to 199,999).............................................. C7 ATAAC"
+landing_url = "https://trucks5ton.tpub.com/TM-9-2320-392-10-1/"
+variants = ["Military 3126 ATAAC (vehicle S/N 11,438-99,999) and C7 ATAAC (S/N 100,001-199,999), 330 hp SAE at 2600 rpm, governed 2860 rpm no load"]
+notes = "Page-by-page HTML mirror of the operator TM. Equipment data (bore, stroke, rated power, governed speeds, fluid capacities), JP-8/alternate fuels list, operator PMCS. The unit and direct-support maintenance volumes (-20, -34 series) for the A1 trucks were not found as open copies."

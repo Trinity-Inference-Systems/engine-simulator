@@ -1,0 +1,15 @@
+id = "turboturbos-garrett-t300-08-471049-5002"
+title = "NEW T300-08 Turbo John Deere Gen Set Construction Equipment 4045T 4.5L 471049-5002"
+publisher = "TurboTurbos"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://turboturbos.com/products/tp01-0191-07"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Compressor Wheel: 446340-0003 (Ind. 41.75 mm, Exd. 63 mm, Trim 44, 5+5(6+6) Blades, Super Back)"
+blob = "sha256:b8e69ae9955f6c33b82ebf0f0702354e46b0fa2ee32de3cc5c0277922b61ef02"
+blob_ext = "html"
+variants = ["Garrett T300-08 471049-5002 (interchange 471049-0001/-0002/-0003/-0008/-0012) with CHRA 446311-0006, the cartridge also used in 471049-5004S"]
+notes = "Turbocharger parts maker's product page with a component list: CHRA 446311-0006 (446311-5006S), compressor wheel 446340-0003 with inducer 41.75 mm, exducer 63 mm, trim 44, 6+6 blades; turbine wheel 445812-0001 printed as Ind. 54.5 mm, Exd. 61.55 mm, trim 79, 10 blades (for a radial turbine the larger diameter is the gas inlet, the smaller the outlet; 54.5 squared over 61.55 squared is 0.78); turbine housing 447467-0023 with A/R 0.81; 'Turbo Technology: Free Floating'. The page is for dash number 5002, not 5004S: the cartridge and so the wheels are the same by the shared CHRA number, the turbine housing differs (A/R 0.96 on 471049-5004S per turbomaster-garrett-471049-5004s). Seller data, not Garrett's. Other listings name the wheel 446340-0003 a TA31 (TA3106) compressor wheel."

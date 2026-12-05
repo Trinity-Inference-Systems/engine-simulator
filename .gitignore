@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dylib
+.pytest_cache/
+.ruff_cache/
+
+# Rust
+target/
+
+# Source database: document files and derived artifacts stay local (sources/README.md)
+sources/blobs/
+sources/text/
+sources/scratch/
+sources/catalog.sqlite

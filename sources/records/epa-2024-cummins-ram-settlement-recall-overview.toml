@@ -1,0 +1,14 @@
+id = "epa-2024-cummins-ram-settlement-recall-overview"
+title = "Cummins Settlement Nationwide Recall Program Overview"
+publisher = "U.S. Environmental Protection Agency"
+published = "2024-01-09"
+kind = "web-page"
+engines = ["cummins-b67"]
+topics = ["population", "emissions", "ecu"]
+url = "https://www.epa.gov/enforcement/cummins-settlement-nationwide-recall-program-overview"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The affected vehicles are the nearly one million model year 2013-2023 Ram 2500 and 3500 diesel vehicles sold in the United States"
+variants = ["Cummins 6.7 L in Ram 2500/3500, model years 2013-2023 (US sales)"]
+notes = "Gives the US Ram 6.7 population for MY2013-2023 (nearly one million) and the approximately 630,000 MY2013-2019 trucks with defeat-device calibrations; MY2013-2015 trucks with a two-sensor SCR controller. Useful as a population figure and as evidence that calibration content changed in the field (recall software)."

@@ -1,0 +1,208 @@
+[[fact]]
+key = "general.cylinders"
+variant = "deere-4045-hf285-t3"
+value = 4
+unit = "count"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Number of Cylinders ......................................................... 4"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.firing_order"
+variant = "deere-4045-hf285-t3"
+value = "1-3-4-2"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Firing Order............................................................. 1-3-4-2"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.arrangement"
+variant = "deere-4045-hf285-t3"
+value = "In-line, 4-Cycle"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Engine Type ................................................ In-line, 4-Cycle"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.aspiration"
+variant = "deere-4045-hf285-t3"
+value = "Turbocharged"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Aspiration ......................................................Turbocharged"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.crankcase_vent"
+variant = "deere-4045-hf285-t3"
+value = "Open"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, General Data"
+quote = "Engine Crankcase Vent System ................................ Open"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.dry_weight"
+variant = "deere-4045-hf285-t3"
+value = 491
+unit = "kg"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Weight, dry--lb (kg) ............................................1083 (491)"
+confidence = "A"
+verification = "quote"
+condition = "includes flywheel housing, flywheel and electrics"
+
+[[fact]]
+key = "general.length"
+variant = "deere-4045-hf285-t3"
+value = 860
+unit = "mm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Length--in. (mm) .................................................33.9 (860)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.width"
+variant = "deere-4045-hf285-t3"
+value = 612
+unit = "mm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Width--in. (mm) ...................................................24.1 (612)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.height"
+variant = "deere-4045-hf285-t3"
+value = 1039
+unit = "mm"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 2
+locator = "Curve 4045HF285115_2200_5_29, Sheet 2 of 2, Engine Installation Criteria, Physical Data"
+quote = "Height--in. (mm) ................................................40.9 (1039)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "deere-4045-hf285-t3"
+value = "Tier-3"
+unit = "text"
+source = "deere-4045hf285-performance-curve-86kw-2006"
+page = 1
+locator = "Curve 4045HF285115_2200_5_29, Sheet 1 of 2"
+quote = "Tier-3 Emission Certifications:"
+confidence = "A"
+verification = "quote"
+notes = "Certified by CARB, EPA, EU per the same sheet."
+
+[[fact]]
+key = "general.rotation"
+variant = "deere-4045-hf285-t3"
+value = "clockwise viewed from front"
+unit = "text"
+source = "deere-omrg37407-powertech-e-operators-manual-2018"
+page = 116
+locator = "p. 40-7, Check and Adjust Valve Clearance"
+quote = "rotate engine flywheel in running direction (clockwise viewed from front)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.dry_weight"
+variant = "deere-4045-tf285-t3"
+value = 491
+unit = "kg"
+source = "deere-4045tf285-performance-curve-2016"
+page = 2
+locator = "Performance Curve 4045TF285_H, Sheet 2, Physical Data"
+quote = "491 kg 1082 lb"
+confidence = "A"
+verification = "quote"
+condition = "with oil, no coolant; includes engine, flywheel housing, flywheel and electrics"
+
+[[fact]]
+key = "general.model_code"
+variant = "deere-4045-it4-below-130kw"
+value = "92................................. PWX (Single Wastegate Turbocharger)"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 27
+locator = "p. 01-001-1, Engine Model Number"
+quote = "92................................. PWX (Single Wastegate Turbocharger)"
+confidence = "A"
+verification = "quote"
+notes = "Application code 92 = PWX, 93 = PVX (single VGT)."
+
+[[fact]]
+key = "general.model_code"
+variant = "deere-4045-it4-pvx"
+value = "93......................................... PVX (Single VGT Turbocharger)"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 27
+locator = "p. 01-001-1, Engine Model Number"
+quote = "93......................................... PVX (Single VGT Turbocharger)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.cylinders"
+variant = "deere-4045-it4-below-130kw"
+value = 4
+unit = "count"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 2
+locator = "Performance Curve 4045HFC92_C, Sheet 2, General Data"
+quote = "Number of Cylinders 4"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.firing_order"
+variant = "deere-4045-it4-below-130kw"
+value = "1-3-4-2"
+unit = "text"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 2
+locator = "Performance Curve 4045HFC92_C, Sheet 2, General Data"
+quote = "Firing Order 1-3-4-2"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.dry_weight"
+variant = "deere-4045-it4-below-130kw"
+value = 552
+unit = "kg"
+source = "deere-4045hfc92-performance-curve-c-2016"
+page = 2
+locator = "Performance Curve 4045HFC92_C, Sheet 2, Physical Data"
+quote = "Weight, with oil &no coolant (Includes engine, flywheel 552 kg"
+confidence = "A"
+verification = "quote"
+notes = "With oil and without coolant; the spec sheet prints the same 552 kg as dry weight."

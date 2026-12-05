@@ -1,0 +1,721 @@
+[[fact]]
+key = "sensor.coolant_temp.type"
+variant = "deere-4045-hf285-t3"
+value = "thermisters"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 162
+locator = "p. 03-140-24, Measuring Temperature"
+quote = "Temperature sensors are generally thermisters"
+confidence = "A"
+verification = "quote"
+notes = "Resistance decreases as temperature increases (negative temperature coefficient), same paragraph. Applies to all ECU temperature sensors (coolant, fuel, MAT). No resistance-temperature table is printed in CTM502; the IT4 tables are not borrowed."
+
+[[fact]]
+key = "sensor.ecu_temp.location"
+variant = "deere-4045-hf285-t3"
+value = "located internal to the ECU"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 163
+locator = "p. 03-140-25, ECU Temperature Sensor"
+quote = "The ECU temperature sensor is located internal to the ECU."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.fuel_temp.function"
+variant = "deere-4045-hf285-t3"
+value = "calculate fuel density"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 163
+locator = "p. 03-140-25, Fuel Temperature Sensor"
+quote = "The ECU uses this sensor input to calculate fuel density"
+confidence = "A"
+verification = "quote"
+notes = "Also used for engine protection and to drive the intake air heater (same paragraph)."
+
+[[fact]]
+key = "sensor.intake_manifold_temp.location"
+variant = "deere-4045-hf285-t3"
+value = "air intake manifold"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 163
+locator = "p. 03-140-25, Intake Manifold Air Temperature (MAT)"
+quote = "The MAT sensor is located on the air intake manifold."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.type"
+variant = "deere-4045-hf285-t3"
+value = "3-wire devices"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 165
+locator = "p. 03-140-27, Measuring Pressure"
+quote = "All engine pressure sensors (A) are 3-wire devices."
+confidence = "A"
+verification = "quote"
+notes = "All engine pressure sensors: ECU reference voltage, ground and signal output."
+
+[[fact]]
+key = "sensor.barometric_pressure.location"
+variant = "deere-4045-hf285-t3"
+value = "internal to the ECU"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 165
+locator = "p. 03-140-27, Barometric Air Pressure (BAP) Sensor"
+quote = "The BAP sensor is located internal to the ECU."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.optional"
+variant = "deere-4045-hf285-t3"
+value = true
+unit = "bool"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 162
+locator = "p. 03-140-24, Monitoring Engine Parameters"
+quote = "Manifold Air Pressure (MAP–optional)"
+confidence = "A"
+verification = "quote"
+notes = "MAP is optional on Level 16; the 4.5L wiring diagrams 1-7 do not show it."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.fault_model"
+variant = "deere-4045-hf285-t3"
+value = "default to a MAP model and set DTC 000102.02"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 166
+locator = "p. 03-140-28, Manifold Air Pressure (MAP) Sensor"
+quote = "of MAP from the sensor is significantly different for the current operating conditions the ECU will default to a MAP model and set DTC 000102.02."
+confidence = "A"
+verification = "quote"
+notes = "The ECU computes expected MAP from operating conditions and turbo speed."
+
+[[fact]]
+key = "sensor.crank_position.type"
+variant = "deere-4045-hf285-t3"
+value = "inductive type pickup sensor"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 168
+locator = "p. 03-140-30, Crank Position Sensor"
+quote = "It is an inductive type pickup sensor that detects teeth on the crankshaft timing gear."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.crank_position.teeth"
+variant = "deere-4045-hf285-t3"
+value = 45
+unit = "count"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 168
+locator = "p. 03-140-30, Crank Position Sensor"
+quote = "crankshaft timing gear is composed of 45 evenly-spaced teeth. There is a 3-tooth section with no notches."
+confidence = "A"
+verification = "quote"
+notes = "45 evenly spaced teeth with a 3-tooth section without notches marking cylinder 1 TDC."
+
+[[fact]]
+key = "sensor.cam_position.teeth"
+variant = "deere-4045-hf285-t3"
+value = 12
+unit = "count"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 168
+locator = "p. 03-140-30, Pump Position Sensor"
+quote = "of 12 evenly-spaced notches with one additional notch offset to tell the ECU that cylinder #1 is approaching"
+confidence = "A"
+verification = "quote"
+notes = "Pump position sensor on the upper idler gear: 12 notches plus one offset notch. Inductive pickup."
+
+[[fact]]
+key = "sensor.water_in_fuel.type"
+variant = "deere-4045-hf285-t3"
+value = "water is a better conductor then fuel"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 180
+locator = "p. 03-140-42, Water in Fuel (WIF) Sensor"
+quote = "the principle that water is a better conductor then fuel."
+confidence = "A"
+verification = "quote"
+notes = "Conductivity sensor in the final fuel filter bowl; voltage lower when water is present."
+
+[[fact]]
+key = "sensor.supply_voltage"
+variant = "deere-4045-hf285-t3"
+value = 5
+unit = "V"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 180
+locator = "p. 03-140-42, Power Supply #1"
+quote = "John Deere engine active sensors must have 5 volts"
+confidence = "A"
+verification = "quote"
+notes = "Three 5 V supplies; #1 feeds the fuel rail pressure sensor, #2 (fused output 2) the oil pressure, fuel pressure and MAP sensors, #3 the primary analog throttle."
+
+[[fact]]
+key = "sensor.rail_pressure.supply"
+variant = "deere-4045-hf285-t3"
+value = "Power Supply #1"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 180
+locator = "p. 03-140-42, Power Supply #1"
+quote = "The following sensors use Power Supply #1: • Fuel Rail Pressure Sensor"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_pressure.supply"
+variant = "deere-4045-hf285-t3"
+value = "Fused Output 2"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 180
+locator = "p. 03-140-42, Power Supply #2"
+quote = "Fused Output 2 • Oil Pressure Sensor"
+confidence = "A"
+verification = "quote"
+notes = "Power Supply #2, fused output 2."
+
+[[fact]]
+key = "sensor.cam_position.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-A4"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 859
+locator = "p. 06-210-7, 4.5L 12V ECU Wiring Diagram 1 legend"
+quote = "J1-A4—[5445 Dark Green] Pump Position Pulse"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Pump position sensor X02 signal, wire 5445; return J1-E4 (wire 5443)."
+
+[[fact]]
+key = "sensor.cam_position.return_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-E4"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 859
+locator = "p. 06-210-7, 4.5L 12V ECU Wiring Diagram 1 legend"
+quote = "J1-E4—[5443 Orange] Pump Position Return"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+
+[[fact]]
+key = "sensor.crank_position.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-B4"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 859
+locator = "p. 06-210-7, 4.5L 12V ECU Wiring Diagram 1 legend"
+quote = "J1-B4—[5447 Purple] Crank Position Pulse"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Crank position sensor X01, wire 5447."
+
+[[fact]]
+key = "sensor.crank_position.return_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-D4"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 859
+locator = "p. 06-210-7, 4.5L 12V ECU Wiring Diagram 1 legend"
+quote = "J1-D4—[5448 Gray] Crank Position Return"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+
+[[fact]]
+key = "sensor.coolant_temp.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-C4"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-C4—[5461 Brown] Coolant"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Coolant temperature sensor T04 signal, wire 5461 brown."
+
+[[fact]]
+key = "sensor.fuel_temp.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-F4"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-F4— [5428 Gray] Fuel"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Fuel temperature sensor T05 signal, wire 5428 gray."
+
+[[fact]]
+key = "sensor.intake_manifold_temp.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-C2"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-C2—[5463 Orange] Intake"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Intake manifold air temperature sensor T02 signal, wire 5463 orange."
+
+[[fact]]
+key = "sensor.oil_pressure.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-A3"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-A3—[5467 Purple] Engine Oil"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Engine oil pressure sensor P04 signal, wire 5467 purple."
+
+[[fact]]
+key = "sensor.rail_pressure.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-E3"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-E3—[5475 Dark Green] Fuel"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Fuel rail pressure sensor P05 signal, wire 5475 dark green."
+
+[[fact]]
+key = "sensor.fuel_pressure.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-B3"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-B3—[5469 White] Fuel"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Low pressure fuel sensor P03 (if equipped) signal, wire 5469 white."
+
+[[fact]]
+key = "sensor.water_in_fuel.ecu_pin"
+variant = "deere-4045-hf285-t3"
+value = "J1-B2"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 861
+locator = "p. 06-210-9, 4.5L 12V ECU Wiring Diagram 2 legend"
+quote = "J1-B2—[5453 Orange] Water In"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "Water-in-fuel sensor D01 signal, wire 5453 orange."
+
+[[fact]]
+key = "sensor.dpf_delta_pressure.function"
+variant = "deere-4045-it4-below-130kw"
+value = "Differential pressure across the DPF is an indication of accumulated soot quantity."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 517
+locator = "p. 03-140-9, B5109 DPF Differential Pressure Sensor"
+quote = "Differential pressure across the DPF is an indication of accumulated soot quantity."
+confidence = "A"
+verification = "quote"
+notes = "3-pin: 1 supply 5 V (wire 5437), 2 return (5474), 3 signal (5785)."
+
+[[fact]]
+key = "sensor.dpf_delta_pressure.supply_voltage"
+variant = "deere-4045-it4-below-130kw"
+value = 5
+unit = "V"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 517
+locator = "p. 03-140-9, B5109 DPF Differential Pressure Sensor"
+quote = "B5109 — DPF Differential Pressure Sensor Description Circuit Number Wire Color 1 Supply (5 V)"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.doc_inlet_temp.interface"
+variant = "deere-4045-it4-below-130kw"
+value = "LIN (Local Interconnect Network) bus"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 517
+locator = "p. 03-140-9, B5204 Exhaust Filter Temperature Module"
+quote = "The ECU communicates with the exhaust filter temperature module over the LIN (Local Interconnect Network) bus."
+confidence = "A"
+verification = "quote"
+notes = "Module with three sensors: DOC inlet, DOC outlet, DPF outlet temperature; 4-pin connector with 5 V supply and 10 V LIN voltage."
+
+[[fact]]
+key = "sensor.intake_air_temp.type"
+variant = "deere-4045-it4-below-130kw"
+value = "The intake air sensor measures temperature, pressure, and humidity of the turbocharger compressor inlet air."
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 527
+locator = "p. 03-140-19, B5500 Intake Air Sensor"
+quote = "The intake air sensor measures temperature, pressure, and humidity of the turbocharger compressor inlet air."
+confidence = "A"
+verification = "quote"
+notes = "Communicates over engine CAN; 10 V supply."
+
+[[fact]]
+key = "sensor.egr_position.connector"
+variant = "deere-4045-it4-below-130kw"
+value = "6-Pin Connector"
+unit = "text"
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 550
+locator = "p. 03-140-42, Y5400 EGR Valve"
+quote = "6-Pin Connector"
+confidence = "A"
+verification = "quote"
+notes = "Pin 1 supply 5 V (wire 5466), 2 return (5444), 3 EGR valve position signal (5425), 4 PWM drive #2 (5423), 6 PWM drive #1 (5421), 5 unused."
+
+[[fact]]
+key = "sensor.egr_temp.resistance_table"
+variant = "deere-4045-it4-below-130kw"
+columns = ["temperature_c", "temperature_f", "resistance"]
+units = ["degC", "degF", "ohm"]
+value = [[40, 104, 26065], [45, 113, 21358], [50, 122, 17599], [55, 131, 14579], [60, 140, 12140], [65, 149, 10159], [70, 158, 8541], [75, 167, 7214], [80, 176, 6120], [85, 185, 5213], [90, 194, 4459], [95, 203, 3829], [100, 212, 3300], [105, 221, 2854], [110, 230, 2478], [115, 239, 2158], [120, 248, 1886], [125, 257, 1653], [130, 266, 1453], [135, 275, 1281], [140, 284, 1133], [145, 293, 1004], [150, 302, 892.8]]
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1981
+locator = "p. 06-210-31, EGR Temperature Sensor Characteristics"
+quote = "40 104 26065"
+confidence = "A"
+verification = "quote"
+notes = "Checked against the rendered page. Interim Tier 4 sensors; not documented for the Tier 3 4045HF285 and not to be borrowed for it. CTM114619 covers PWX (wastegate) and PVX (VGT) builds without separating this value; recorded under the PWX variant only."
+
+[[fact]]
+key = "sensor.coolant_temp.resistance_table"
+variant = "deere-4045-it4-below-130kw"
+columns = ["temperature_c", "temperature_f", "resistance"]
+units = ["degC", "degF", "ohm"]
+value = [[0, 32, 9399], [5, 41, 7263], [10, 50, 5658], [15, 59, 4441], [20, 68, 3511], [25, 77, 2795], [30, 86, 2240], [35, 95, 1806], [40, 104, 1465], [45, 113, 1195], [50, 122, 980.3], [55, 131, 808.8], [60, 140, 670.9], [65, 149, 559.4], [70, 158, 468.7], [75, 167, 394.6], [80, 176, 333.8], [85, 185, 283.5], [90, 194, 241.8], [95, 203, 207.1], [100, 212, 178.0]]
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1982
+locator = "p. 06-210-32, Engine Coolant Temperature and Fuel Temperature Sensor Characteristics"
+quote = "25 77 2795"
+confidence = "A"
+verification = "quote"
+notes = "Checked against the rendered page. Interim Tier 4 sensors; not documented for the Tier 3 4045HF285 and not to be borrowed for it. CTM114619 covers PWX (wastegate) and PVX (VGT) builds without separating this value; recorded under the PWX variant only. Same table for the fuel temperature sensor."
+
+[[fact]]
+key = "sensor.fuel_temp.resistance_table"
+variant = "deere-4045-it4-below-130kw"
+columns = ["temperature_c", "temperature_f", "resistance"]
+units = ["degC", "degF", "ohm"]
+value = [[0, 32, 9399], [5, 41, 7263], [10, 50, 5658], [15, 59, 4441], [20, 68, 3511], [25, 77, 2795], [30, 86, 2240], [35, 95, 1806], [40, 104, 1465], [45, 113, 1195], [50, 122, 980.3], [55, 131, 808.8], [60, 140, 670.9], [65, 149, 559.4], [70, 158, 468.7], [75, 167, 394.6], [80, 176, 333.8], [85, 185, 283.5], [90, 194, 241.8], [95, 203, 207.1], [100, 212, 178.0]]
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1982
+locator = "p. 06-210-32, Engine Coolant Temperature and Fuel Temperature Sensor Characteristics"
+quote = "25 77 2795"
+confidence = "A"
+verification = "quote"
+notes = "Checked against the rendered page. Interim Tier 4 sensors; not documented for the Tier 3 4045HF285 and not to be borrowed for it. CTM114619 covers PWX (wastegate) and PVX (VGT) builds without separating this value; recorded under the PWX variant only. Shared table with engine coolant temperature."
+
+[[fact]]
+key = "sensor.intake_manifold_temp.resistance_table"
+variant = "deere-4045-it4-below-130kw"
+columns = ["temperature_c", "temperature_f", "resistance"]
+units = ["degC", "degF", "ohm"]
+value = [[0, 32, 9795], [5, 41, 7616], [10, 50, 5970], [15, 59, 4712], [20, 68, 3747], [25, 77, 3000], [30, 86, 2417], [35, 95, 1959], [40, 104, 1598], [45, 113, 1311], [50, 122, 1081], [55, 131, 895.9], [60, 140, 746.4], [65, 149, 624.9], [70, 158, 525.6], [75, 167, 444.4], [80, 176, 377.4], [85, 185, 321.7], [90, 194, 275.3], [95, 203, 236.6], [100, 212, 204.0]]
+source = "deere-ctm114619-4045-it4-below-130kw-2015"
+page = 1983
+locator = "p. 06-210-33, Manifold Air Temperature Sensor and Charge Air Cooler Outlet Air Temperature Sensor Characteristics"
+quote = "25 77 3000"
+confidence = "A"
+verification = "quote"
+notes = "Checked against the rendered page. Interim Tier 4 sensors; not documented for the Tier 3 4045HF285 and not to be borrowed for it. CTM114619 covers PWX (wastegate) and PVX (VGT) builds without separating this value; recorded under the PWX variant only. Same table for the charge air cooler outlet air temperature sensor."
+
+[[fact]]
+key = "sensor.accelerator_pedal.signal_range.min"
+variant = "deere-4045-hf285-t3"
+value = 20
+unit = "percent"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 174
+locator = "Analog throttle self-calibration"
+quote = "The Self-Calibration feature can adjust the 0% throttle setpoint from 20% to 5% of the Analog Throttle Input Range."
+confidence = "A"
+verification = "quote"
+condition = "default 0% throttle setpoint before self-calibration"
+notes = "20 is the default 0% setpoint of the analog throttle; self-calibration moves it toward 5% (off in the simulator, assumption Q30)."
+
+[[fact]]
+key = "sensor.accelerator_pedal.signal_range.max"
+variant = "deere-4045-hf285-t3"
+value = 80
+unit = "percent"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 174
+locator = "Analog throttle self-calibration"
+quote = "the 100% throttle setpoint can be adjusted between 80% and 95% of the Analog Throttle Input Range."
+confidence = "A"
+verification = "quote"
+condition = "default 100% throttle setpoint before self-calibration"
+notes = "80 is the default 100% setpoint; self-calibration moves it toward 95% (off in the simulator, assumption Q30)."
+
+[[fact]]
+key = "sensor.parts_list"
+variant = "deere-4045-hf285-t3"
+value = [["1", "AIR TEMPERATURE"], ["3", "COOLANT TEMPERATURE"], ["4", "OIL PRESSURE"], ["5", "ENGINE SPEED SENSOR"], ["11", "FUEL PRESSURE"]]
+columns = ["item", "description"]
+units = ["text", "text"]
+source = "777parts-deere-4045hf285-engine-sensors"
+page = 1
+locator = "parts table of option group 6733 Engine Sensors"
+quote = "| 3 | RE\\*\\*\\*22 | Sensor (B: COOLANT TEMPERATURE) ALSO ORDER 51M7041 | 1 |"
+confidence = "D"
+verification = "quote"
+notes = "Masked part numbers as shown by the listing: item 1 RE***16, item 3 RE***22, item 4 RE***07, item 5 RE***44 (quantity 2: crank and pump position), item 7 timing wheel R5***71, item 11 RE***94. Full numbers seen in seller listings and on the Deere parts shop that end alike: RE167207 (pressure sensor), RE519144 (magnetic pickup sensor), RE522794 (fuel pressure sensor); the match to this engine was not confirmed in Deere's own catalogue. Third-party listing, for cross-referencing only."
+
+[[fact]]
+key = "sensor.parts_list"
+variant = "deere-4045-it4-below-130kw"
+value = [["1", "Temperature Sensor"], ["2", "Temperature Sensor"], ["3", "Manifold Air Press."], ["4", "Coolant Temperature"], ["5", "Sensor"], ["6", "Engine Oil Press. Se"], ["8", "Pressure Sensor"]]
+columns = ["item", "description"]
+units = ["text", "text"]
+source = "777parts-deere-4045hfc92-engine-sensors"
+page = 1
+locator = "parts table of option group 6761 Engine Sensors"
+quote = "| 4 | RE\\*\\*\\*37 | Coolant Temperature | 1 |"
+confidence = "D"
+verification = "quote"
+notes = "Masked part numbers as shown by the listing: item 1 RE***36, item 2 RE***35 (quantity 2), item 3 RE***39 (quantity 2), item 4 RE***37, item 5 RE***34 (quantity 2), item 6 RE***98, item 7 timing wheel R5***71, item 8 RE***03. The temperature, pressure and speed sensor numbers all end differently from those of the Tier 3 4045HF285 (fact sensor.parts_list of deere-4045-hf285-t3), so the two engines do not share these sensors by part number; the timing wheel number ends alike. Third-party listing, for cross-referencing only."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.supply"
+variant = "deere-4045-hf285-t3"
+value = "Sensor Supply #2"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 814
+locator = "DTC 003510.03 procedure, Sensors Using Sensor Supply #2"
+quote = "Sensors Using Sensor Supply #2 Voltage from ECU connector J1: Manifold Air Pressure (optional)."
+confidence = "A"
+verification = "quote"
+notes = "Pages 180 (Power Supply #2, fused output 2), 814 and 818 agree; page 807 alone lists the manifold air pressure sensor under Sensor Supply #1, where pages 180 and 810 list the fuel rail pressure sensor."
+
+[[fact]]
+key = "sensor.accelerator_pedal.supply"
+variant = "deere-4045-hf285-t3"
+value = "Sensor Supply #3"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 822
+locator = "DTC 003511.03 procedure, Sensors Using Sensor Supply #3"
+quote = "Sensors Using Sensor Supply #3 Voltage: Primary Analog Throttle."
+confidence = "A"
+verification = "quote"
+notes = "Primary analog throttle. Pages 181 and 826 agree. The secondary analog throttle and the multi-state throttle use Sensor Supply #2 from connector J2 (pages 180, 814)."
+
+[[fact]]
+key = "sensor.coolant_temp.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE52722"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6733-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6733 Engine Sensors, item 8"
+quote = "Temperature Sensor Part Number RE52722 Qty Req 1 Remarks Coolant Temperature Sensor ALSO ORDER 51M7041"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE525016"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6733-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6733 Engine Sensors, item 1"
+quote = "Air Temperature Sensor Part Number RE525016 Qty Req 1 Remarks Air Temperature Sensor"
+confidence = "A"
+verification = "quote"
+notes = "Listed as air temperature sensor; the only air temperature sensor of the group. The Interim Tier 4 engine lists other temperature sensor numbers (source 777parts-deere-4045hfc92-engine-sensors, masked)."
+
+[[fact]]
+key = "sensor.oil_pressure.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE167207"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6730-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6730 Engine Sensors, item 4"
+quote = "Pressure Sensor Part Number RE167207 Qty Req 1 Remarks Engine Oil Pressure Sensor"
+confidence = "A"
+verification = "quote"
+notes = "Seller listings describe RE167207 as replacing RE56009; no maker and no pressure range found."
+
+[[fact]]
+key = "sensor.crank_position.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE519144"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6733-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6733 Engine Sensors, item 11"
+quote = "Magnetic Pickup Sensor Part Number RE519144 Qty Req 1 Remarks Crankshaft Position"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.cam_position.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE519144"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6733-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6733 Engine Sensors, item 14"
+quote = "Magnetic Pickup Sensor Part Number RE519144 Qty Req 1 Remarks Camshaft Speed"
+confidence = "A"
+verification = "quote"
+notes = "The same magnetic pickup part as the crankshaft position sensor; the catalogue calls this position camshaft speed (the pump position sensor of CTM502)."
+
+[[fact]]
+key = "sensor.fuel_pressure.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE522794"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6733-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6733 Engine Sensors, item 4"
+quote = "Fuel Pressure Sensor Part Number RE522794 Qty Req 1 Remarks Fuel Pressure"
+confidence = "A"
+verification = "quote"
+notes = "Low-pressure (transfer pump) fuel pressure sensor, present in option group 6733 only."
+
+[[fact]]
+key = "sensor.crank_position.timing_wheel_part_number"
+variant = "deere-4045-hf285-t3"
+value = "R517471"
+unit = "text"
+source = "deere-parts-catalog-pc9574-6733-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC9574, 6733 Engine Sensors, item 10"
+quote = "Crankshaft Timing Wheel Part Number R517471 Qty Req 1 Remarks Crankshaft Timing Wheel"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.fuel_temp.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE516336"
+unit = "text"
+source = "deere-parts-catalog-pc9574-16b3-fuel-injection-system"
+page = 1
+locator = "Maker's parts catalogue PC9574, 16B3 Fuel Injection System, item 3"
+quote = "Fuel Temperature Sensor Part Number RE516336 Qty Req 1 Remarks Fuel Temperature"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.rail_pressure.part_number"
+variant = "deere-4045-hf285-t3"
+value = "DZ128626"
+unit = "text"
+source = "deere-parts-catalog-pc9574-16b3-fuel-injection-system"
+page = 1
+locator = "Maker's parts catalogue PC9574, 16B3 Fuel Injection System, item 7"
+quote = "Fuel Injection Rail Pressure Sensor Part Number DZ128626 Qty Req 1 Remarks Fuel Rail Pressure SUB FOR RE520930"
+confidence = "A"
+verification = "quote"
+notes = "Current number; the catalogue remark says it substitutes for RE520930."
+
+[[fact]]
+key = "sensor.water_in_fuel.part_number"
+variant = "deere-4045-hf285-t3"
+value = "RE519696"
+unit = "text"
+source = "deere-parts-catalog-pc9574-8170-primary-fuel-filter"
+page = 1
+locator = "Maker's parts catalogue PC9574, 8170 Primary Fuel Filter, item 7"
+quote = "Water In Fuel Sensor Part Number RE519696 Qty Req 1 Remarks Water in Fuel"
+confidence = "A"
+verification = "quote"
+notes = "On the primary fuel filter assembly RE529641 (with water-in-fuel sensor); CTM502 describes the sensor at the water separator bowl."
+
+[[fact]]
+key = "sensor.coolant_temp.part_number"
+variant = "deere-4045-level11-t2"
+value = "RE52722"
+unit = "text"
+source = "deere-parts-catalog-pc8684-6711-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC8684 (4045HF475), 6711 Engine Sensors, item 1"
+quote = "Temperature Sensor Part Number RE52722 Qty Req 1 Remarks Coolant Temperature Sensor ALSO ORDER 51M7041"
+confidence = "A"
+verification = "quote"
+notes = "Same part number as on the Tier 3 4045HF285 (catalogue PC9574)."
+
+[[fact]]
+key = "sensor.crank_position.part_number"
+variant = "deere-4045-level11-t2"
+value = "RE519144"
+unit = "text"
+source = "deere-parts-catalog-pc8684-6711-engine-sensors"
+page = 1
+locator = "Maker's parts catalogue PC8684 (4045HF475), 6711 Engine Sensors, item 3"
+quote = "Magnetic Pickup Sensor Part Number RE519144 Qty Req 2 Remarks Magnetic Pick Up Sensor"
+confidence = "A"
+verification = "quote"
+notes = "Same part number as on the Tier 3 4045HF285 (catalogue PC9574). Quantity 2."
+
+[[fact]]
+key = "sensor.rail_pressure.part_number"
+variant = "deere-4045-level11-t2"
+value = "DZ128626"
+unit = "text"
+source = "deere-parts-catalog-pc8684-166k-fuel-injection-system"
+page = 1
+locator = "Maker's parts catalogue PC8684 (4045HF475), 166K Fuel Injection System, item 24"
+quote = "Fuel Injection Rail Pressure Sensor Part Number DZ128626 Qty Req 1 Remarks SUB FOR RE515635 OR RE520930"
+confidence = "A"
+verification = "quote"
+notes = "Same part number as on the Tier 3 4045HF285 (catalogue PC9574). The remark names RE515635 and RE520930 as the numbers it replaces."
+
+[[fact]]
+key = "sensor.fuel_temp.part_number"
+variant = "deere-4045-level11-t2"
+value = "RE516336"
+unit = "text"
+source = "deere-parts-catalog-pc8684-166k-fuel-injection-system"
+page = 1
+locator = "Maker's parts catalogue PC8684 (4045HF475), 166K Fuel Injection System, item 29"
+quote = "Fuel Temperature Sensor Part Number RE516336 Qty Req 1"
+confidence = "A"
+verification = "quote"
+notes = "Same part number as on the Tier 3 4045HF285 (catalogue PC9574)."

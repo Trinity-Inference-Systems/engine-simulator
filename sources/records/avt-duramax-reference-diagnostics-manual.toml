@@ -1,0 +1,13 @@
+id = "avt-duramax-reference-diagnostics-manual"
+title = "6.6L Duramax Diesel Reference and Diagnostics Manual"
+publisher = "Automotive Video"
+kind = "training-material"
+engines = ["gm-duramax66"]
+topics = ["fuel-system", "air-system", "turbocharger", "sensors", "diagnostics"]
+url = "https://aviondemand.com/wp-content/uploads/2022/04/Duramax_refanddiag_finalV2-1-1.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The L5P uses a new Borg Warner single stage variable geometry turbocharger (VGT). This turbocharger is water cooled and is capable of producing 220 kPa (31.9 psi) boost pressure."
+variants = ["LB7", "LLY", "LBZ", "LMM", "LML", "LGH", "L5P"]
+notes = "Publisher-hosted third-party manual; per-variant overviews, fuel system tests, glow plug voltages, GM bulletins excerpts. Secondary source."

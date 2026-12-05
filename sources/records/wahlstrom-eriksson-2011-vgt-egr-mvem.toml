@@ -1,0 +1,19 @@
+id = "wahlstrom-eriksson-2011-vgt-egr-mvem"
+title = "Modelling diesel engines with a variable-geometry turbocharger and exhaust gas recirculation by optimization of model parameters for capturing non-linear system dynamics"
+publisher = "Proceedings of the Institution of Mechanical Engineers, Part D: Journal of Automobile Engineering"
+authors = ["Johan Wahlström", "Lars Eriksson"]
+published = "2011-07"
+kind = "paper"
+engines = []
+topics = ["modeling", "air-system", "turbocharger"]
+url = "https://www.diva-portal.org/smash/get/diva2:430022/FULLTEXT02"
+landing_url = "https://liu.diva-portal.org/smash/record.jsf?pid=diva2:430022"
+doi = "10.1177/0954407011398177"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "A mean-value model of a diesel engine with a variable-geometry turbocharger (VGT) and exhaust gas recirculation (EGR) is developed, parameterized, and validated."
+blob = "sha256:16e874a89a738047443171b60ae6614d4e2011dc75b8b955c56e9674b6c2eb9b"
+blob_ext = "pdf"
+pages = 28
+notes = "Vol. 225(7), 960-986. Linköping University post-print (28 pages; page 1 is the DiVA cover). Eight-state MVEM: VGT turbine flow and efficiency (BSR-based, VGT-position dependent), EGR, actuator dynamics, turbocharger shaft. Publisher copy is paywalled."

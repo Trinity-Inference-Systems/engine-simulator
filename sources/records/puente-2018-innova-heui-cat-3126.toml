@@ -1,0 +1,16 @@
+id = "puente-2018-innova-heui-cat-3126"
+title = "Análisis y diagnóstico del sistema de control electrónico de inyección de combustible diésel HEUI CAT-3126"
+publisher = "INNOVA Research Journal, Universidad Internacional del Ecuador"
+authors = ["Edwin Giovanny Puente Moromenacho"]
+published = "2018-01"
+kind = "paper"
+engines = ["cat-c7"]
+topics = ["fuel-system", "diagnostics"]
+url = "https://redalyc.org/pdf/7378/737880618014.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Los motores Diésel 3126 HEUI para camiones utilizan un sistema de combustible de inyectores unitarios electrónicos activados hidráulicamente."
+doi = "10.33890/innova.v3.n1.2018.607"
+variants = ["3126 HEUI truck engine (generation not stated)"]
+notes = "Descriptive diagnostic study in Spanish: HEUI components, actuation oil 800-3300 psi, 105 V injector drive. No model parameters or measured engine data."

@@ -1,0 +1,15 @@
+id = "dtna-excelerator-dde-23522188"
+title = "RT2: R23522188 | DDE 23522188 | Excelerator Parts - DTNA"
+publisher = "Daimler Truck North America"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://www.excelerator.com/truck-parts/en/p/DDE+23522188"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "DDE 23522188"
+blob = "sha256:0173c7c700856dd2b77eea57fbe1b4bab11d5616a503c5eec05bfcb01f9fc180"
+blob_ext = "md"
+variants = ["Detroit Diesel turbocharger 23522188 (the M915A3 number), replaced by R23528065"]
+notes = "The manufacturer's parts site, category Turbocharger: the page of part DDE 23522188 names DDE R23528065 as its replacement. No maker, model or data of the turbocharger is printed."

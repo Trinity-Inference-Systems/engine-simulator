@@ -1,0 +1,16 @@
+id = "kharazian-2025-scania-component-x-paper"
+title = "SCANIA Component X dataset: a real-world multivariate time series dataset for predictive maintenance"
+publisher = "Scientific Data"
+authors = ["Zahra Kharazian", "Tony Lindgren", "Sindri Magnússon", "Olof Steinert", "Oskar Andersson Reyna"]
+published = "2025"
+kind = "paper"
+engines = []
+topics = ["reliability", "degradation", "validation-data"]
+url = "https://arxiv.org/html/2401.15199"
+doi = "10.1038/s41597-025-04802-6"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "In summary, it consists of 1122452 observations or instances from 23550 unique vehicles and 107 columns, including vehicle_id and time_step."
+license = "CC BY 4.0"
+notes = "arXiv v2 of the Scientific Data descriptor. 14 anonymised variables (6 histograms with 10-36 bins, 8 counters); train_tte 23550 rows, 2272 repairs; validation 5046 and test 5045 vehicles with 5 time-window classes; cost matrix for misclassification; values scaled/perturbed for anonymisation."

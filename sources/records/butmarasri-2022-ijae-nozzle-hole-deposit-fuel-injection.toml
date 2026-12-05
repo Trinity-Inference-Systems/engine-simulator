@@ -1,0 +1,17 @@
+id = "butmarasri-2022-ijae-nozzle-hole-deposit-fuel-injection"
+title = "Effects of Diesel Injector Nozzle Hole Deposit on Fuel Injection and Spray Characteristics"
+publisher = "International Journal of Automotive Engineering (Society of Automotive Engineers of Japan)"
+authors = ["Athiwat Butmarasri", "Tsuyoshi Nagasawa", "Hidenori Kosaka"]
+published = "2022"
+kind = "paper"
+engines = []
+topics = ["fuel-system", "degradation"]
+url = "https://www.jstage.jst.go.jp/article/jsaeijae/13/4/13_20224632/_pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Effects of Diesel Injector Nozzle Hole Deposit on Fuel Injection"
+pages = 11
+blob = "sha256:827da63c97c324c54c6aa4f1de024dc31f58e22e49b34b522a6576095a8ca52b"
+blob_ext = "pdf"
+notes = "Peer-reviewed bench study, Vol. 13 No. 4, paper 20224632. A common-rail injector fed with zinc-doped fuel on a heated rig at 700 and 1400 rpm for 10 to 20 hours: injection rate fell 10-19 % and the discharge coefficient 14-19 % after 210,000 injections, fast in the first 5 hours and then levelling. Accelerated deposit test; no field rate, no engine power or combustion efficiency."

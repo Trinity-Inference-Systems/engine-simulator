@@ -1,0 +1,15 @@
+id = "turbomaster-garrett-702015-5001s"
+title = "702015-5001S \u00b7 Garrett GT4294JNS turbocharger (702015-0001)"
+publisher = "TurboMaster"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://www.turbomaster.com/en/turbo/garrett/702015-5001s/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Garrett GT4294JNS turbocharger"
+blob = "sha256:c98f4bbd21862e10ed8dbb9935346fcdaf5ec9fa0b8c7cc764dce3fee5a2784a"
+blob_ext = "md"
+variants = ["Garrett 702015-5001S (GT4294JNS), OEM number Detroit Diesel 23522188"]
+notes = "Catalogue page of a distributor that calls itself the official distributor in Spain for Garrett and BorgWarner; not a seller's free text but a structured cross-reference. Garrett 702015-5001S (also 702015-0001, 702015-1), model GT4294JNS, CHRA 451638-5007S, OEM number 23522188 Detroit Diesel, superseded and replaced by 714788-5001S. The CHRA number agrees with Garrett part 451638-7 listed under 23522188 in the M915A3 parts manual. No wheel dimensions, no map."

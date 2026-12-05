@@ -1,0 +1,16 @@
+id = "deere-cf-wear-metals-contaminants-reference-guidelines-2010"
+title = "John Deere Construction and Forestry Reference Guidelines For Wear Metals, Contaminants, Lubricants, Coolant and Fuel, Version 12 January 2010"
+publisher = "Deere & Company"
+published = "2010-01"
+kind = "training-material"
+engines = []
+topics = ["lube", "fluids", "cooling", "maintenance", "diagnostics", "wear-limits"]
+url = "https://www.scribd.com/document/71644585/Oil-Sample-Guide"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "ALS Staveley lab has complete and detailed guidelines by component and model that sometimes may trigger alarms at different levels than indicated on tables within this document."
+pages = 1
+blob = "sha256:e606ac8eba582940ba0f6107c4ce9095f23bcfbe0b64cbbc1c5876741bb9219a"
+blob_ext = "md"
+notes = "Earlier version of deere-cf-wear-metals-contaminants-reference-guidelines-2012, uploaded as 'Oil Sample Guide' (16 pages). The stored file is the text of the reader page as a browser renders it without an account, saved as one Markdown file (one page), table cells in reading order; all 16 pages are in the text. One engine table (500 h readings): fuel below 1 %, 1-1.5 %, 1.6-2 %, above 2 %; soot below 1.5 %, 1.5-2.9 %, 3-4.9 %, above 5 %. Physical properties: TBN of engines normal above 5, abnormal 2.6-4.9, critical below 2.5 (the 2012 version changed these). Approximate engine oil viscosity in engine use at 100 degC: 15W-40 new 15.1-15.7, 125 h 12.5-13.5, 250 h 13.5-14.5, 350 h 14.5-15.5, 500 h 15.5-16.0, with fuel of 2-4 % at about 250 h 8.0-9.1, with soot of 2-4 % at about 500 h 16.1-17.5. Coolant: Cool-Gard nitrite minimum 300 ppm. Element notes: allowable fuel below 2 % of volume. Engines are not named by model."

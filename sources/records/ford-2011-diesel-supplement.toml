@@ -1,0 +1,14 @@
+id = "ford-2011-diesel-supplement"
+title = "2011 Diesel Supplement"
+publisher = "Ford Motor Company"
+published = "2010"
+kind = "operators-manual"
+engines = ["ford-psd67"]
+topics = ["maintenance", "fluids", "duty-cycle"]
+url = "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/1160l6d5e.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "If you operate your vehicle primarily in one of the conditions listed below, you will need to have some items serviced more frequently."
+variants = ["2011 F-Series Super Duty 6.7L Power Stroke"]
+notes = "Owner supplement with Scheduled Maintenance Guide: normal schedule to 150,000 mi, coolant replacement and test intervals, fuel filter intervals, and special operating conditions (extended idle, stationary/PTO, dust, towing) with modified intervals; fluid specifications."

@@ -1,0 +1,13 @@
+id = "man-me-engines-new-generation"
+title = "ME Engines - the New Generation of Diesel Engines"
+publisher = "MAN B&W Diesel A/S"
+kind = "report"
+engines = ["manbw-2stroke"]
+topics = ["ecu", "fuel-system", "sensors", "air-system"]
+url = "https://ingmarz.com/El%20contr%20engine.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This paper will outline how MAN B&W takes advantage of this new technology in its ME-range of engines by combining traditional, proven technologies with enhanced electronic control"
+variants = ["ME/ME-C first generation (camshaft-less, hydraulic cylinder units with ELFI/ELVA valves, electronic Engine Control System)"]
+notes = "MAN technical paper describing the ME concept: hydraulic cylinder units, ELFI fuel and ELVA exhaust-valve actuation, Engine Control System units and redundancy. Publication year not printed in the opened text (early 2000s)."

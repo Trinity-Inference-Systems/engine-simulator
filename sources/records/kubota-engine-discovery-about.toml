@@ -1,0 +1,13 @@
+id = "kubota-engine-discovery-about"
+title = "About | Kubota Engine Discovery"
+publisher = "Kubota Corporation"
+kind = "web-page"
+engines = ["kubota-v-series"]
+topics = ["population"]
+url = "https://discovery.engine.kubota.com/about/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Kubota has manufactured more than 30 million engines mounted on machines of various kinds"
+variants = ["All Kubota engines since 1922 (not V-series specific)"]
+notes = "Company-wide cumulative engine production only; no V2403/V3307/V3800 figure."

@@ -1,0 +1,15 @@
+id = "deere-ctm320-level14-hpcr-2015"
+title = "PowerTech Plus 4.5 L and 6.8 L Diesel Engines—Level 14 Electronic Fuel System with Denso HPCR"
+publisher = "John Deere Power Systems"
+doc_number = "CTM320"
+published = "2015-12-03"
+kind = "troubleshooting-manual"
+engines = ["deere-4045"]
+topics = ["fuel-system", "air-system", "turbocharger", "ecu", "sensors", "wiring", "dtc", "diagnostics", "datalink"]
+url = "http://partslookup.frontierpower.com/vendorcd/deereoemcd/Acrobat/publications/ctm/CTM320.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "An Exhaust Gas Recirculation (EGR) system directs exhaust gasses from an exhaust manifold to an intake manifold. When EGR flow is required, the EGR valve is opened and the variable geometry turbocharger (VGT) vane position is adjusted to achieve the desired flow."
+variants = ["4045HF/HL PowerTech Plus Tier 3/Stage IIIA (e.g. 4045HF485), 4-valve, Level 14 ECU, Denso HPCR, cooled EGR + VGT, no aftertreatment"]
+notes = "About 1240 pages: EGR/VGT theory, sensor list and locations, harness diagnostics with ECU connector pin references, DTC procedures, application wiring diagrams in Section 06 Group 210. Temperature sensor theory given but no resistance-temperature table found. Distributor-hosted DVD copy."

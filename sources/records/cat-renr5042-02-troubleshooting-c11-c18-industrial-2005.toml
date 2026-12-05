@@ -1,0 +1,16 @@
+id = "cat-renr5042-02-troubleshooting-c11-c18-industrial-2005"
+title = "Troubleshooting C11, C13, C15 and C18 Industrial Engines"
+publisher = "Caterpillar Inc."
+doc_number = "RENR5042-02"
+published = "2005-02"
+kind = "troubleshooting-manual"
+engines = ["cat-c15"]
+topics = ["sensors", "wiring", "ecu", "datalink", "dtc", "diagnostics"]
+url = "https://www.downloadboatmanuals.com/files/Motors/Caterpillar/Caterpillar%20C11%2C%20C13%2C%20C15%20and%20C18%20Industrial%20Engines%20Troubleshooting%20Manual%20PDF%20%5BPDF%2C%20ENG%2C%20%202%20MB%5D.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Illustration 10 indicates the signal range for a typical analog sensor. Diagnostic codes will be generated if the sensor’s output signal is below 0.2 VDC or above"
+pages = 190
+variants = ["C15 industrial JRE1-up (C15 ACERT, MEUI)", "siblings C11 GLS, C13 LGK, C18 WJH"]
+notes = "Full industrial troubleshooting manual from a boat-manual file host. Diagnostic code procedures with trigger thresholds (e.g. oil pressure sensor >4.95 VDC for 8 s), analog sensor valid band 0.2-4.8 VDC, ECM P1/P2 terminal assignments for 5 V and 8 V supplies, passive two-wire temperature sensors, solenoid resistance checks."

@@ -1,0 +1,15 @@
+id = "cummins-4022264-qsb67-cm2250-owners-manual"
+title = "Owners Manual QSB6.7 CM2250 (174 HP and Above)"
+publisher = "Cummins Inc."
+doc_number = "4022264"
+published = "2014-05"
+kind = "operators-manual"
+engines = ["cummins-b67"]
+topics = ["maintenance", "fluids", "lube", "cooling", "aftertreatment"]
+url = "https://dealers.doosanportablepower.com/emea/documents/Service/01_Portable%20Compressors/Engine%20Manuals/25_Cummins/4022264%20-%20QSB6.7%20CM2250%20(174%20HP%20and%20Above).pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Copyright© 2014 Bulletin 4022264 Cummins Inc. Printed 23-MAY-2014 All rights reserved"
+variants = ["QSB6.7 CM2250 industrial, 174 hp and above, with aftertreatment diesel particulate filter (per manual text)"]
+notes = "Complete Cummins owners manual hosted on an equipment manufacturer's (Doosan Portable Power) public dealer document site, not by Cummins. Section 2 maintenance schedule at 250 h/3 months, 500 h/6 months, 1000 h/1 year, 2000 h/2 years, 5000 h/4 years; oil drain interval table by pan capacity (14.2 L pan: 500 h); oil to CES 20081 / API CJ-4; Section V maintenance specifications including coolant capacity. No overhaul data."

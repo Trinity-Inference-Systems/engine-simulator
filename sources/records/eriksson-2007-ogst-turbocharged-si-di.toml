@@ -1,0 +1,16 @@
+id = "eriksson-2007-ogst-turbocharged-si-di"
+title = "Modeling and Control of Turbocharged SI and DI Engines"
+publisher = "Oil & Gas Science and Technology - Rev. IFP"
+authors = ["Lars Eriksson"]
+published = "2007"
+kind = "paper"
+engines = []
+topics = ["modeling", "air-system", "turbocharger"]
+url = "https://doi.org/10.2516/ogst:2007042"
+landing_url = "https://ogst.ifpenergiesnouvelles.fr/articles/ogst/abs/2007/04/ogst06101/ogst06101.html"
+doi = "10.2516/ogst:2007042"
+retrieved = 2026-12-05
+access = "open"
+fetched = false
+evidence = ""
+notes = "Vol. 62(4), 523-538, open access. Only the abstract page was read (component-based modeling; new compressor efficiency, compressor flow and turbine flow models; DI engine with VGT and EGR application). The publisher PDF returned HTTP 403."

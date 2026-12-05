@@ -1,0 +1,17 @@
+id = "deere-4045hf285-performance-curve-93kw-2006"
+title = "Engine Performance Curve 4045HF285 125 hp @ 2400 rpm (Curve 4045HF285125_2400_0_30)"
+publisher = "John Deere Power Systems"
+published = "2006-10"
+kind = "performance-data"
+engines = ["deere-4045"]
+topics = ["performance", "energy-balance", "air-system", "cooling", "fuel-system", "lube", "turbocharger"]
+url = "https://silniki.info.pl/upload/pdf/4045HF285_93kW_2400_Stage%20IIIA.pdf"
+retrieved = 2026-12-07
+access = "unofficial-mirror"
+fetched = true
+evidence = "Curve: 4045HF285125_2400_0_30"
+blob = "sha256:95f84a5b7f3cb6a0185bde21af3837722a300499bb525de16e5411767092a34c"
+blob_ext = "pdf"
+pages = 2
+variants = ["4045HF285 PowerTech E Tier 3/Stage IIIA, 93 kW at 2400 rpm, Industrial Heavy Duty, L16 controller, Denso HP3, turbocharged air-to-air aftercooled"]
+notes = "Two sheets: full-load power/torque/BSFC table 1000-2400 rpm (identical torque curve to the 86 kW/2200 rpm sheet from 1000-2000 rpm), installation criteria including Friction Power @ Rated Speed 30 hp (22 kW) at 2400 rpm, exhaust temperature 448 C, air flow 9.68 m3/min."

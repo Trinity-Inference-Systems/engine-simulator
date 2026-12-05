@@ -1,0 +1,16 @@
+id = "chen-flynn-1965-sae-650733"
+title = "Development of a Single Cylinder Compression Ignition Research Engine"
+publisher = "SAE International"
+authors = ["S. K. Chen", "P. F. Flynn"]
+doc_number = "SAE 650733"
+published = "1965"
+kind = "paper"
+engines = []
+topics = ["modeling", "lube"]
+url = "https://saemobilus.sae.org/papers/development-a-single-cylinder-compression-ignition-research-engine-650733"
+doi = "10.4271/650733"
+retrieved = 2026-12-05
+access = "paywalled"
+fetched = false
+evidence = ""
+notes = "Origin of the Chen-Flynn friction correlation (FMEP linear in peak cylinder pressure and quadratic in mean piston speed). Seen only as a catalogue entry; the form used is the restatement in tadros-2025-chen-flynn-friction-marine-df."

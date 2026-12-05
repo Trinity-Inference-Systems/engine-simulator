@@ -1,0 +1,17 @@
+id = "dsg-series-60-parts-catalog-2025"
+title = "Parts Catalog Detroit Diesel Series 60"
+publisher = "DSG (Diesel Sales Group)"
+published = "2025"
+kind = "parts-catalog"
+engines = ["ddc-s60"]
+topics = ["geometry", "maintenance"]
+url = "https://dsg-usa.com/wp-content/uploads/2025/05/series-60-1.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Cylinder kit CR: 16.5:1 (Replaces 23532562 in sets of 6)"
+pages = 20
+blob = "sha256:67b65e82bf3bccc29b989d7e885b5d13e0a70c1e3832adb6e49ae3a33cb77c2b"
+blob_ext = "pdf"
+variants = ["Series 60 11.1, 12.7 and 14.0 L by piston design: cross-head (DDEC II and III), articulated (DDEC IV), one-piece (DDEC V)"]
+notes = "Aftermarket parts maker's catalogue, keyed to Detroit Diesel part numbers. Gives the compression ratio of each cylinder kit: cross-head kit 23532555 15.0:1; articulated 12.7 L kits 23532554 16.5:1 and 23533204 15.0:1; 14.0 L kit 23530665 16.1:1. Its heading 'DDEC-IV' for the cross-head design on page 4 contradicts its own page 5 (DDEC-II and III). Not a Detroit Diesel statement."

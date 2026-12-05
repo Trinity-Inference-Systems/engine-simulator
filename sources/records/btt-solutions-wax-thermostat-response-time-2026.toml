@@ -1,0 +1,17 @@
+id = "btt-solutions-wax-thermostat-response-time-2026"
+title = "What is the response time of a wax element thermostat?"
+publisher = "BTT Solutions"
+published = "2026-01-24"
+authors = ["Merlin Müller"]
+kind = "web-page"
+engines = []
+topics = ["cooling"]
+url = "https://btt-solutions.com/blogs/what-is-the-response-time-of-a-wax-element-thermostat/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Automotive cooling systems typically require faster thermal response times, often achieving full opening within 60–90 seconds."
+pages = 1
+blob = "sha256:c18401b428844da68c69f68b0a5f3993e387eebc338de394cab721152fd2cdbd"
+blob_ext = "md"
+notes = "Vendor blog page of a thermostat maker, reader-mode text of its opening sections. Unreferenced marketing text, graded low: a lead only. Claims response times of 30 s to 3 min in general, first response within 15-30 s, full opening within 60-90 s for automotive cooling thermostats. No test conditions, no part numbers, no time constant."

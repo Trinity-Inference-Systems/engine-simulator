@@ -1,0 +1,16 @@
+id = "mamba-billet-compressor-wheel-garrett-t300-08"
+title = "MAMBA Turbo Billet Compressor Wheel Fits Garrett T300-08 (41.8/63.0/6+6)"
+publisher = "Mamba Turbo (Mambatek)"
+doc_number = "P/N 010-T304"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://www.mambatek.com/en/products/mamba-turbo-billet-compressor-wheel-fits-garrett-t300-08-41863066"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Inducer Dia. B: 41.8 mm"
+blob = "sha256:d8a3b5a201ebbef0c67f58e54f35535c3032bfcea9164b493d0459d60aaa65c3"
+blob_ext = "html"
+variants = ["Replacement compressor wheel for the Garrett T300-08"]
+notes = "Wheel maker's catalogue page with measured dimensions of its replacement for the T300-08 compressor wheel: nose 15.1 mm, inducer 41.8 mm, exducer 63.0 mm, tip height 5.5 mm, overall height 37.6 mm, bore 6.4 mm, 6+6 blades. A second, independent parts maker agreeing with the 41.75 / 63 mm of turboturbos-garrett-t300-08-471049-5002. A replacement part, 'Sample Geometry', not the Garrett drawing."

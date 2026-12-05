@@ -1,0 +1,15 @@
+id = "777parts-deere-4045hf285-65wh-turbocharger"
+title = "John Deere 4045HF285 - ENGINE, POWERTECH: 65WH Turbocharger"
+publisher = "777parts.net"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://777parts.net/johndeere/4045HF285+-+ENGINE%2C+POWERTECH/s1718028.html"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "Turbocharger And Oil Lines 4045HF285"
+blob = "sha256:4ba66188d727028359d254bcee36aa3f751feea29f6ee0592f280356eea064ac"
+blob_ext = "md"
+variants = ["4045HF285 turbocharger option 65WH"]
+notes = "Third-party copy of the Deere parts catalogue page of option 65WH, stored as page text. Part numbers are shown masked (prefix and last two digits): turbocharger RE***71 and remanufactured turbocharger SE***18, which fit RE528771 and SE502218. The page also lists the turbocharger options of the 4045HF285 in this catalogue: 65WH, 65WG, 65VF, 65VE, 65VD, 65RY, 65RX, 65RW, 65RV, 65RU, 65RQ, 65RK, 65QQ. No actuator or wastegate part is listed, which proves little because an actuator is part of the turbocharger assembly. A lead for cross-referencing only."

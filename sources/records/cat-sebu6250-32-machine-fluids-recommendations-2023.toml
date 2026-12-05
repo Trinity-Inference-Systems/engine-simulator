@@ -1,0 +1,17 @@
+id = "cat-sebu6250-32-machine-fluids-recommendations-2023"
+title = "Caterpillar Machine Fluids Recommendations"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU6250-32"
+published = "2023-02"
+kind = "application-guide"
+engines = []
+topics = ["lube", "fluids", "maintenance", "cooling"]
+url = "https://caterpillar.scene7.com/is/content/Caterpillar/CM20230927-c35a3-20e85"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Caterpillar Machine Fluids Recommendations"
+pages = 160
+blob = "sha256:bd3efefc60a77b9e042f6d6da406485127df9251ae10c62c17df6ff5f8d639ad"
+blob_ext = "pdf"
+notes = "Oil, fuel, coolant and grease recommendations for Cat machines. Requires S.O.S Services oil analysis for extended drains and high-sulfur fuel, but publishes no numeric used-oil condemning limits (those are held by Cat dealers' S.O.S program). Gives fuel-sulfur sampling rules and coolant glycol tables."

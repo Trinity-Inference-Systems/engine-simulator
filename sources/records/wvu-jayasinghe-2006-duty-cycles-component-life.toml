@@ -1,0 +1,19 @@
+id = "wvu-jayasinghe-2006-duty-cycles-component-life"
+title = "Effects of duty cycles on diesel engine component life estimation"
+publisher = "West Virginia University"
+authors = ["Dave Jayasinghe"]
+published = "2006"
+kind = "thesis"
+engines = []
+topics = ["reliability", "duty-cycle", "degradation", "maintenance"]
+url = "https://researchrepository.wvu.edu/cgi/viewcontent.cgi?article=2736&context=etd"
+landing_url = "https://researchrepository.wvu.edu/etd/1733/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "The overhauling information was obtained from Cummins authorized service centers"
+pages = 103
+blob = "sha256:d86b5f5be7a2bf88d1c8419641baf6217abf7e3137553946dfdeedd5f55a7e33"
+blob_ext = "pdf"
+variants = ["Cummins ISM 370, 10.9 L, 2004 EPA, cooled EGR (heavy hauler, concrete mixer, transit bus, dump truck duty cycles)"]
+notes = "Master's thesis. Cummins ISM, not a registry engine: logged in-use duty cycles of four vocational vehicles, in-cylinder pressure on a test cell, and a piston life model fitted to supplier bench data (600,000-800,000 miles by cycle). Section 4.6 gives overhaul intervals reported by Cummins service centres (short haul 500,000-600,000 miles, long haul 700,000-800,000 miles) and the parts replaced at an in-frame overhaul. No wear rates, oil data or costs."

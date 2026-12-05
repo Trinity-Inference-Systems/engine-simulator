@@ -1,0 +1,18 @@
+id = "purdue-ramesh-2018-vva-dissertation"
+title = "Utilization of Variable Valve Actuation to Improve Fuel Efficiency and Aftertreatment Thermal Management in Diesel Engines"
+publisher = "Purdue University"
+authors = ["Aswin Karthik Ramesh"]
+published = "2018-08"
+kind = "thesis"
+engines = ["cummins-b67"]
+topics = ["modeling", "validation-data", "aftertreatment", "air-system", "combustion"]
+url = "https://docs.lib.purdue.edu/cgi/viewcontent.cgi?params=%2Fcontext%2Fopen_access_dissertations%2Farticle%2F3271%2F&path_info=RameshAswinKarthikAcc.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The Cummins ISB engine is a 6.7 liter, 350 horsepower, 6-cylinder direct-injection diesel engine with a 17.3:1 geometric compression ratio."
+variants = ["2010 Cummins ISB 6.7 test bed converted to camless electro-hydraulic variable valve actuation, with VGT, high-pressure cooled EGR, Bosch HPCR and 2010 Cummins DOC/DPF/SCR"]
+notes = "PhD dissertation (Shaver group, Herrick Labs). Test-cell setup and nominal engine parameters (Table 1.3), experimental steady-state results normalised (BSFC, efficiencies, exhaust flow, AFR vs turbine outlet temperature) for VVA strategies, GT-Power model calibrated with experimental data for the SuperTruck 1 LIVC study. The valvetrain is modified, so it is not a stock-engine data set; some data are labelled Cummins confidential and shown normalised."
+pages = 212
+blob = "sha256:a535015707357c82627e09ae5d51feeb7d53f5499c329dfbd6b2da1f4c69c471"
+blob_ext = "pdf"

@@ -1,0 +1,345 @@
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["1", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [[1132, 330, 2100, 180.8, 126.3, 1250, 1200, 235.6, 94.0], [1133, 350, 2100, 184.2, 128.6, 1250, 1200, 236.0, 94.2], [1135, 330, 2100, 175.3, 122.4, 1350, 1200, 251.0, 100.2], [1136, 350, 2100, 192.3, 134.3, 1350, 1200, 255.2, 101.9], [1164, 430, 1800, 226.0, 135.3, 1450, 1200, 259.1, 103.4], [1165, 400, 1800, 209.7, 125.5, 1450, 1200, 259.1, 103.4], [1166, 370, 1800, 193.3, 115.7, 1450, 1200, 259.1, 103.4], [1167, 430, 2100, 209.4, 146.2, 1450, 1200, 259.1, 103.4], [1168, 400, 2100, 194.0, 135.5, 1450, 1200, 259.1, 103.4], [1169, 370, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], [1170, 360, 1800, 187.9, 112.5, 1450, 1200, 259.1, 103.4], [1171, 400, 1800, 209.7, 125.5, 1550, 1200, 277.6, 110.8], [1172, 360, 1800, 187.9, 112.5, 1550, 1200, 277.6, 110.8], [1173, 430, 1800, 226.0, 135.3, 1550, 1200, 277.6, 110.8], [1174, 370, 1800, 193.3, 115.7, 1550, 1200, 277.6, 110.8], [1175, 430, 2100, 210.6, 147.1, 1550, 1200, 277.6, 110.8], [1176, 400, 2100, 194.0, 135.5, 1550, 1200, 277.6, 110.8], [1177, 370, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8], [1178, 470, 2100, 229.6, 160.3, 1550, 1200, 277.6, 110.8], [1179, 470, 1800, 248.2, 148.6, 1550, 1200, 277.6, 110.8], [1190, 360, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], [1191, 360, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8]]
+source = "carb-eo-a-290-82-ddc-series-60-12-7l-2000"
+page = 3
+locator = "p. 3 (Large Engine Model Summary, 11/18/99), low and standard power engine codes"
+quote = "1167 430@2100 209.4 146.2 1450@1200 259.1 103.4"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year engine family YDDXH12.7EGL; power and torque SAE gross; fuel rates at peak power and at peak torque"
+notes = "Certification summary filed by DDC with CARB. Torque unit not printed; lb-ft assumed from DDC practice. Engine code 1164 fuel rate at peak torque printed 259,1 in the text layer and 259.1 on the page image."
+
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-ddec4-premium"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["1", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [[1157, 500, 2100, 250.6, 175.0, 1650, 1200, 302.2, 120.6], [1158, 470, 2100, 232.2, 162.2, 1650, 1200, 302.2, 120.6], [1159, 430, 2100, 211.8, 147.9, 1650, 1200, 302.2, 120.6], [1161, 500, 2100, 250.6, 175.0, 1550, 1200, 283.9, 113.3], [1160, 470, 2100, 232.2, 162.2, 1550, 1200, 283.9, 113.3], [1152, 500, 2100, 250.6, 175.0, 1450, 1200, 261.6, 104.4]]
+source = "carb-eo-a-290-82-ddc-series-60-12-7l-2000"
+page = 4
+locator = "p. 4 (Large Engine Model Summary, 11/2/99), premium engine codes"
+quote = "1159 430@2100 211.8 147.9 1650@1200 302.2 120.6"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year engine family YDDXH12.7EGL premium ratings; power and torque SAE gross; fuel rates at peak power and at peak torque"
+notes = "Certification summary filed by DDC with CARB. Torque unit not printed; lb-ft assumed. Engine codes 1162, 1163 (multi-torque) carry no fuel rates and are omitted."
+
+[[fact]]
+key = "rating.power"
+variant = "ddc-s60-12.7-ddec4"
+value = 430
+unit = "hp"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 41
+locator = "p. 0002 00-11, Equipment Data, Engine - Continued"
+quote = "Maximum 430 430 430 430 430 Horsepower @ (320.6 kW) (320.6 kW) (320.6 kW) (320.6 kW) (320.6 kW) 2100 rpm"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+notes = "Same value printed for M915A3 old and new model, M916A3 and M917A2. Gross or net basis not stated."
+
+[[fact]]
+key = "rating.rated_speed"
+variant = "ddc-s60-12.7-ddec4"
+value = 2100
+unit = "rpm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 41
+locator = "p. 0002 00-11, Equipment Data"
+quote = "Maximum 2,100 rpm 2,100 rpm 2,100 rpm 2,100 rpm 2,100 rpm Governed Speed"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+notes = "Printed as maximum governed speed; maximum horsepower is also stated at 2100 rpm."
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "ddc-s60-12.7-ddec4"
+value = 1450
+unit = "lbf_ft"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 40
+locator = "p. 0002 00-10, Equipment Data (Change 1, 2011)"
+quote = "Torque @ 1200 1,450 lb-ft 1,450 lb-ft 1,450 lb-ft 1,450 lb-ft 1,450 lb-ft rpm (1,966 Nm)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+canonical = true
+notes = "Agrees with CARB A-290-82 engine codes 1167/1169-class 430@2100 ratings at 1450 lb-ft (also 1550 and 1650 lb-ft variants exist). The 2001 TM 9-2320-302-20 prints 1400 lb-ft; this later revised value is canonical because it matches a 430 hp at 2100 rpm certified rating."
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "ddc-s60-12.7-ddec4"
+value = 1400
+unit = "lbf_ft"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 32
+locator = "p. 0002 00-6, Equipment Data"
+quote = "Torque @ 1200 rpm . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1400 lb-ft (1898 Nm)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+canonical = false
+notes = "2001 unit maintenance manual; superseded by 1,450 lb-ft in TM 9-2320-302-34 Change 1. No 430 hp at 2100 rpm rating with 1400 lb-ft appears in CARB A-290-82 for 2000 MY."
+
+[[fact]]
+key = "rating.peak_torque_speed"
+variant = "ddc-s60-12.7-ddec4"
+value = 1200
+unit = "rpm"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 40
+locator = "p. 0002 00-10, Equipment Data"
+quote = "Torque @ 1200 1,450 lb-ft 1,450 lb-ft 1,450 lb-ft 1,450 lb-ft 1,450 lb-ft rpm (1,966 Nm)"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+
+[[fact]]
+key = "rating.low_idle_speed"
+variant = "ddc-s60-12.7-ddec4"
+value = 600
+unit = "rpm"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 10
+locator = "TM 9-2320-302-20 warning summary, hearing protection"
+quote = "Hearing protection is also required when personnel are within 1 meter (3.1 ft) of vehicle when operating at low engine idle (600 rpm) and within 3.5 meters (11 ft) of vehicle when operating at high idle (1600 rpm)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+notes = "Stated in a noise warning, not a specification table."
+
+[[fact]]
+key = "rating.fast_idle_speed"
+variant = "ddc-s60-12.7-ddec4"
+value = 1600
+unit = "rpm"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 10
+locator = "TM 9-2320-302-20 warning summary, hearing protection"
+quote = "Hearing protection is also required when personnel are within 1 meter (3.1 ft) of vehicle when operating at low engine idle (600 rpm) and within 3.5 meters (11 ft) of vehicle when operating at high idle (1600 rpm)."
+confidence = "C"
+verification = "quote"
+condition = "M915A3 rating, 430 hp at 2100 rpm"
+notes = "\"High idle\" in a noise warning; most likely the vehicle fast-idle setting, not the governor high-idle (no-load) speed. Not a specification."
+
+[[fact]]
+key = "rating.part_load_bsfc"
+variant = "ddc-s60-14.0-genset-6063hv35"
+columns = ["percent_load", "power", "fuel_consumption"]
+units = ["percent", "hp", "lb_per_hp_h"]
+value = [[10, 49, 0.541], [25, 123, 0.415], [50, 245, 0.39], [75, 368, 0.384], [100, 490, 0.362]]
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 1
+locator = "6063HV35 performance data 06N04M8144 p. 1, Standby Power table"
+quote = "Standby Power 60 Hz - 330 kWe ... 100 490 0.362"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995; load sweep at constant 1800 r/min"
+notes = "Constant-speed part-load table, not a full-load curve against speed. Tolerance +2/-0 % on power; fuel tolerance not specified. Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "rating.part_load_bsfc"
+variant = "ddc-s60-14.0-genset-6063hv35"
+columns = ["percent_load", "power", "fuel_consumption"]
+units = ["percent", "hp", "lb_per_hp_h"]
+value = [[25, 106, 0.429], [50, 212, 0.383], [75, 318, 0.381], [100, 424, 0.374], [110, 466, 0.369]]
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 1
+locator = "6063HV35 performance data 06N04M8144 p. 1, Prime Power table"
+quote = "Prime Power 60 Hz - 280 kWe ... 100 424 0.374 110 466 0.369"
+confidence = "C"
+verification = "visual"
+condition = "prime power 60 Hz 280 kWe, 424 bhp at 1800 r/min, SAE J1995"
+notes = "Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "rating.bmep"
+variant = "ddc-s60-14.0-genset-6063hv35"
+value = 252
+unit = "psi"
+pressure_ref = "gauge"
+source = "ddc-6063hv35-series-60-14l-genset-performance-data-2007"
+page = 3
+locator = "6063HV35 performance data 06N04M8144 p. 3, Additional Information"
+quote = "Brake Mean Effective Pressure (BMEP) 252"
+confidence = "C"
+verification = "visual"
+condition = "standby power 60 Hz 330 kWe, 490 bhp at 1800 r/min, SAE J1995"
+notes = "BMEP is a mean effective pressure; gauge chosen as the schema requires a reference. Scanned-font sheet without a usable text layer; value read from the rendered page; quote is a transcription."
+
+[[fact]]
+key = "rating.part_load_map.torque"
+variant = "ddc-s60-14.0-egr-2005"
+columns = ["point", "ecm_speed", "lab_torque", "ecm_fuel_rate", "lab_torque_of_peak"]
+units = ["1", "rpm", "N_m", "percent", "percent"]
+value = [[1, 2152, 541, 34, 25], [2, 2148, 632, 39, 29], [3, 2142, 764, 46, 35], [4, 2131, 1074, 60, 49], [5, 2095, 1599, 97, 73], [6, 2095, 1336, 81, 61], [7, 2095, 1074, 66, 49], [8, 2095, 811, 53, 37], [9, 2095, 658, 44, 30], [10, 2094, 548, 38, 25], [11, 1866, 548, 33, 25], [12, 1866, 658, 38, 30], [13, 1867, 811, 46, 37], [14, 1867, 1074, 58, 49], [15, 1867, 1336, 73, 61], [16, 1867, 1599, 87, 73], [17, 1867, 1735, 95, 79], [18, 1867, 1858, 100, 85], [19, 1636, 2052, 94, 93], [20, 1636, 1599, 72, 73], [21, 1636, 1336, 60, 61], [22, 1636, 1074, 49, 49], [23, 1636, 811, 38, 37], [24, 1636, 658, 32, 30], [25, 1636, 548, 28, 25], [26, 1407, 548, 23, 25], [27, 1407, 750, 30, 34], [28, 1407, 811, 32, 37], [29, 1407, 1074, 42, 49], [30, 1407, 1336, 51, 61], [31, 1407, 1599, 60, 73], [32, 1407, 1878, 71, 86], [33, 1407, 2136, 84, 97], [34, 1179, 2058, 68, 94], [35, 1179, 1599, 53, 73], [36, 1179, 1336, 44, 61], [37, 1178, 1074, 36, 49], [38, 1178, 896, 30, 41], [39, 1178, 811, 27, 37], [40, 1179, 548, 20, 25]]
+source = "epa-420-r-08-005-pems-measurement-allowance-2008"
+page = 469
+locator = "Appendix E, p. E-1, 40-point torque table, DDC Series 60"
+quote = "5 2095 1599 97% 97% 73%"
+confidence = "B"
+verification = "quote"
+condition = "2005 model year 14 L Series 60 with EGR, serial 06R0767368, steady-state 10-minute modes inside the NTE zone, diesel particulate filters fitted; fuel rate as a percentage of the largest ECM fuel rate of the map, torque also as a percentage of the 2195 N-m peak"
+notes = "Speed is the ECM-broadcast speed, torque the laboratory in-line torque meter, fuel rate the ECM-broadcast rate. The report gives the largest fuel rate of this engine as 98 L/h (rating.max_fuel_rate) and the fuel density as 851 g/L. The printed normalized-speed column (nlo 1014 rpm = 0 %, nhi 2129 rpm = 100 %) is left out."
+
+[[fact]]
+key = "rating.part_load_map.bsfc"
+variant = "ddc-s60-14.0-egr-2005"
+columns = ["point", "ecm_speed", "ecm_fuel_rate", "bsfc_of_max"]
+units = ["1", "rpm", "percent", "percent"]
+value = [[1, 2152, 34, 100], [2, 2148, 39, 96], [3, 2142, 46, 92], [4, 2131, 60, 85], [5, 2095, 97, 81], [6, 2095, 81, 82], [7, 2095, 66, 85], [8, 2095, 53, 90], [9, 2095, 44, 96], [10, 2094, 38, 106], [11, 1866, 33, 95], [12, 1866, 38, 91], [13, 1867, 46, 88], [14, 1867, 58, 84], [15, 1867, 73, 83], [16, 1867, 87, 82], [17, 1867, 95, 81], [18, 1867, 100, 81], [19, 1636, 94, 79], [20, 1636, 72, 81], [21, 1636, 60, 77], [22, 1636, 49, 79], [23, 1636, 38, 82], [24, 1636, 32, 86], [25, 1636, 28, 89], [26, 1407, 23, 85], [27, 1407, 30, 81], [28, 1407, 32, 80], [29, 1407, 42, 77], [30, 1407, 51, 80], [31, 1407, 60, 75], [32, 1407, 71, 76], [33, 1407, 84, 77], [34, 1179, 68, 77], [35, 1179, 53, 77], [36, 1179, 44, 78], [37, 1178, 36, 78], [38, 1178, 30, 79], [39, 1178, 27, 80], [40, 1179, 20, 86]]
+source = "epa-420-r-08-005-pems-measurement-allowance-2008"
+page = 470
+locator = "Appendix E, p. E-2, 40-point BSFC table, DDC Series 60"
+quote = "19 1636 56% 94% 79"
+confidence = "B"
+verification = "quote"
+condition = "2005 model year 14 L Series 60 with EGR, serial 06R0767368, same 40 modes as rating.part_load_map.torque; BSFC normalized by the report (point 1 = 100, point 10 = 106), absolute values withheld at the manufacturers' request"
+notes = "Only the shape of the part-load consumption map is given. An absolute scale can be estimated from rating.part_load_map.torque with the 98 L/h maximum fuel rate and 851 g/L, within the 1 % rounding of the fuel-rate column."
+
+[[fact]]
+key = "rating.max_fuel_rate"
+variant = "ddc-s60-14.0-egr-2005"
+value = 98
+unit = "L_per_h"
+source = "epa-420-r-08-005-pems-measurement-allowance-2008"
+page = 174
+locator = "SwRI report p. 133, section 4.5 (dynamic fuel rate error surface)"
+quote = "The Detroit Diesel Series 60 recorded a maximum fuel rate of 98 L/h"
+confidence = "B"
+verification = "quote"
+condition = "largest ECM fuel rate recorded, the 100 % of the normalized fuel-rate columns"
+
+[[fact]]
+key = "rating.peak_torque"
+variant = "ddc-s60-14.0-egr-2005"
+value = 2195
+unit = "N_m"
+source = "epa-420-r-08-005-pems-measurement-allowance-2008"
+page = 469
+locator = "Appendix E, p. E-1, table header"
+quote = "2195 [N-m]"
+confidence = "B"
+verification = "quote"
+condition = "peak torque of the mapped lug curve"
+
+[[fact]]
+key = "rating.test_air_temp"
+variant = "ddc-s60-12.7-industrial-6063mk33"
+value = 25
+unit = "degC"
+source = "mtu-ddc-series-60-industrial-spec-sheets-2005"
+page = 6
+locator = "12.7 lit. sheet, Technical Data, Reference conditions"
+quote = "Intake air temperature: 25°C (77° F)"
+confidence = "C"
+verification = "quote"
+condition = "reference conditions of the rated power; the sheet adds 'Power definition according to ISO 3046 (ratings also correspond to SAE J 1995 standard conditions)'"
+
+[[fact]]
+key = "rating.test_barometer"
+variant = "ddc-s60-12.7-industrial-6063mk33"
+value = 1000
+unit = "mbar"
+pressure_ref = "absolute"
+source = "mtu-ddc-series-60-industrial-spec-sheets-2005"
+page = 6
+locator = "12.7 lit. sheet, Technical Data, Reference conditions"
+quote = "Ambient air pressure 1000 mbar"
+confidence = "C"
+verification = "quote"
+condition = "reference conditions of the rated power, total barometric pressure; altitude 100 m"
+
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["1", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [[1132, 330, 2100, 180.8, 126.3, 1250, 1200, 235.6, 94.0], [1133, 350, 2100, 184.2, 128.6, 1250, 1200, 236.0, 94.2], [1135, 330, 2100, 175.3, 122.4, 1350, 1200, 251.0, 100.2], [1136, 350, 2100, 192.3, 134.3, 1350, 1200, 255.2, 101.9], [1164, 430, 1800, 226.0, 135.3, 1450, 1200, 259.1, 103.4], [1165, 400, 1800, 209.7, 125.5, 1450, 1200, 259.1, 103.4], [1166, 370, 1800, 193.3, 115.7, 1450, 1200, 259.1, 103.4], [1167, 430, 2100, 209.4, 146.2, 1450, 1200, 259.1, 103.4], [1168, 400, 2100, 194.0, 135.5, 1450, 1200, 259.1, 103.4], [1169, 370, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], [1170, 360, 1800, 187.9, 112.5, 1450, 1200, 259.1, 103.4], [1171, 400, 1800, 209.7, 125.5, 1550, 1200, 277.6, 110.8], [1172, 360, 1800, 187.9, 112.5, 1550, 1200, 277.6, 110.8], [1173, 430, 1800, 226.0, 135.3, 1550, 1200, 277.6, 110.8], [1174, 370, 1800, 193.3, 115.7, 1550, 1200, 277.6, 110.8], [1175, 430, 2100, 210.6, 147.1, 1550, 1200, 277.6, 110.8], [1176, 400, 2100, 194.0, 135.5, 1550, 1200, 277.6, 110.8], [1177, 370, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8], [1178, 470, 2100, 229.6, 160.3, 1550, 1200, 277.6, 110.8], [1179, 470, 1800, 248.2, 148.6, 1550, 1200, 277.6, 110.8], [1190, 360, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], [1191, 360, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8], [1145, 350, 1800, 196.0, 117.3, 1350, 1200, 259.0, 103.4], [1144, 330, 1800, 181.9, 108.9, 1350, 1200, 241.9, 96.5]]
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 122333-122380"
+quote = "Models Info;122340;2000;YDDXH12.7EGL;1167;|;430@2100;209.4;146.2;1450@1200;259.1;103.4"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, low-power and standard-power engine codes; fuel rates at peak power and at peak torque"
+notes = "EPA certification data. The 22 codes that the CARB summary also lists (carb-eo-a-290-82-ddc-series-60-12-7l-2000) agree with it in every figure; codes 1144 and 1145 (330 and 350 hp at 1800 rpm) are in the EPA data only. Torque unit not printed; lb-ft assumed. Multi-rating codes without fuel rates (1134, 1137, 1146, 1180-1189, 1192-1195) are omitted."
+
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-ddec4-premium"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["1", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [[1157, 500, 2100, 250.6, 175.0, 1650, 1200, 302.2, 120.6], [1158, 470, 2100, 232.2, 162.2, 1650, 1200, 302.2, 120.6], [1159, 430, 2100, 211.8, 147.9, 1650, 1200, 302.2, 120.6], [1161, 500, 2100, 250.6, 175.0, 1550, 1200, 283.9, 113.3], [1160, 470, 2100, 232.2, 162.2, 1550, 1200, 283.9, 113.3], [1152, 500, 2100, 250.6, 175.0, 1450, 1200, 261.6, 104.4]]
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 122371-122376"
+quote = "Models Info;122373;2000;Yddxh12.7egl;1159;;430@2100;211.8;147.9;1650@1200;302.2;120.6"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, premium engine codes; fuel rates at peak power and at peak torque"
+notes = "EPA certification data; every figure agrees with the CARB summary. Codes 1162 and 1163 carry no fuel rates."
+
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["1", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [[1090, 360, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], [1091, 360, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8]]
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 133678-133679"
+quote = "Models Info;133678;1999;XDDXH12.7EGL;1090;standard;360@2100;179.1;125.1;1450@1200;259.1;103.4;ECM"
+confidence = "B"
+verification = "quote"
+condition = "1999 model year EPA engine family XDDXH12.7EGL, the two standard-power engine codes filed with fuel rates"
+notes = "The other 1999 codes of the family are listed with power and torque only (360/400, 360/430 and premium 430 to 500 hp at 2100 rpm). The standard-power codes 1049-1064 of the 1999 line-haul ratings are filed under the 1998 family (see variant ddc-s60-12.7-1998)."
+
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-1998"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["text", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [["879", 430, 1800, 226.0, 135.3, 1450, 1200, 251.4, 100.3], ["881", 400, 1800, 209.7, 125.5, 1450, 1200, 251.4, 100.3], ["883", 370, 1800, 193.3, 115.7, 1450, 1200, 251.4, 100.3], ["884", 360, 1800, 187.9, 112.5, 1450, 1200, 251.4, 100.3], ["878", 430, 2100, 209.4, 146.2, 1450, 1200, 251.4, 100.3], ["880", 400, 2100, 194.0, 135.5, 1450, 1200, 251.4, 100.3], ["882", 370, 2100, 179.1, 125.1, 1450, 1200, 251.4, 100.3], ["870", 470, 1800, 248.2, 148.6, 1550, 1200, 268.2, 107.0], ["872", 430, 1800, 226.0, 135.3, 1550, 1200, 268.2, 107.0], ["874", 400, 1800, 209.7, 125.5, 1550, 1200, 268.2, 107.0], ["876", 370, 1800, 193.3, 115.7, 1550, 1200, 268.2, 107.0], ["877", 360, 1800, 187.9, 112.5, 1550, 1200, 268.2, 107.0], ["868", 470, 2100, 229.6, 160.3, 1550, 1200, 268.2, 107.0], ["871", 430, 2100, 209.4, 146.2, 1550, 1200, 268.2, 107.0], ["873", 400, 2100, 194.0, 135.5, 1550, 1200, 268.2, 107.0], ["875", 370, 2100, 179.1, 125.1, 1550, 1200, 268.2, 107.0], ["922TL", 430, 2100, 209.4, 146.2, 1450, 1200, 251.4, 100.3], ["923TL", 430, 2100, 209.4, 146.2, 1450, 1200, 251.4, 100.3], ["1063", 470, 2100, 229.6, 160.3, 1550, 1200, 277.6, 110.8], ["1060", 430, 2100, 210.6, 147.1, 1550, 1200, 277.6, 110.8], ["1061", 400, 2100, 194.0, 135.5, 1550, 1200, 277.6, 110.8], ["1062", 370, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8], ["1058", 430, 1800, 226.0, 135.3, 1550, 1200, 277.6, 110.8], ["1056", 400, 1800, 209.7, 125.5, 1550, 1200, 277.6, 110.8], ["1059", 370, 1800, 193.3, 115.7, 1550, 1200, 277.6, 110.8], ["1057", 360, 1800, 187.9, 112.5, 1550, 1200, 277.6, 110.8], ["1064", 470, 1800, 248.2, 148.6, 1550, 1200, 277.6, 110.8], ["1052", 430, 2100, 209.4, 146.2, 1450, 1200, 259.1, 103.4], ["1053", 400, 2100, 194.0, 135.5, 1450, 1200, 259.1, 103.4], ["1054", 370, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], ["1049", 430, 1800, 226.0, 135.3, 1450, 1200, 259.1, 103.4], ["1050", 400, 1800, 209.7, 125.5, 1450, 1200, 259.1, 103.4], ["1051", 370, 1800, 193.3, 115.7, 1450, 1200, 259.1, 103.4], ["1055", 360, 1800, 187.9, 112.5, 1450, 1200, 259.1, 103.4], ["1090", 360, 2100, 179.1, 125.1, 1450, 1200, 259.1, 103.4], ["1091", 360, 2100, 179.1, 125.1, 1550, 1200, 277.6, 110.8]]
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 147919-148106"
+quote = "Models Info;148098;1998;WDDXH12.7EGD;1052;;430@2100;209.4;146.2;1450@1200;259.1;103.4"
+confidence = "B"
+verification = "quote"
+condition = "1998 model year EPA engine family WDDXH12.7EGD, standard-power engine codes: the original codes 868-884 and 922TL, 923TL, and the codes 1049-1091 added by running change; fuel rates at peak power and at peak torque"
+notes = "Engine codes are text because of 922TL and 923TL. Code 1052 (430 hp at 2100 rpm, 1450 lb-ft) carries the same fuel rates as code 1167 of 2000; the original 1998 code 878 has the same fuel at rated speed and 251.4 mm3/stroke (100.3 lb/h) at peak torque instead of 259.1 (103.4). Code 868 is also filed as a premium code with other fuel rates."
+
+[[fact]]
+key = "rating.full_load_points"
+variant = "ddc-s60-12.7-1998"
+columns = ["engine_code", "power", "power_speed", "fuel_volume_at_peak_power", "fuel_mass_rate_at_peak_power", "peak_torque", "peak_torque_speed", "fuel_volume_at_peak_torque", "fuel_mass_rate_at_peak_torque"]
+units = ["text", "hp", "rpm", "mm3_per_stroke", "lb_per_h", "lbf_ft", "rpm", "mm3_per_stroke", "lb_per_h"]
+value = [["863", 500, 2100, 242.7, 169.5, 1650, 1200, 291.0, 116.1], ["864", 470, 2100, 226.8, 158.4, 1650, 1200, 291.0, 116.1], ["865", 430, 2100, 205.6, 143.6, 1650, 1200, 291.0, 116.1], ["866", 430, 1800, 227.0, 135.9, 1650, 1200, 291.0, 116.1], ["868", 470, 2100, 226.8, 158.4, 1550, 1200, 273.2, 109.0], ["867", 500, 2100, 242.7, 169.5, 1550, 1200, 273.2, 109.0]]
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Models Info, spreadsheet rows 147970-147975"
+quote = "Models Info;147970;1998;WDDXH12.7EGD;863;;500@2100;242.7;169.5;1650@1200;291.0;116.1"
+confidence = "B"
+verification = "quote"
+condition = "1998 model year EPA engine family WDDXH12.7EGD, premium engine codes 863-868; fuel rates at peak power and at peak torque"
+notes = "Premium ratings of the 1998 family, listed under the heading 'PREMIUM RATINGS'."
+
+[[fact]]
+key = "rating.basic_engine.excluded_accessories"
+variant = "ddc-s60-12.7-ddec4"
+value = "fan and battery-charging alternator"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1688
+locator = "section 11.8.1, The Basic Engine"
+quote = "The fan and battery-charging alternator typify accessories not considered on the basic engine."
+confidence = "A"
+verification = "quote"
+condition = "dynamometer run-in check of the basic engine, whose brake horsepower the manual's run-in table states"
+notes = "The basic engine includes only the components necessary to run it; any engine-driven accessory lowers the brake horsepower below the run-in figures."

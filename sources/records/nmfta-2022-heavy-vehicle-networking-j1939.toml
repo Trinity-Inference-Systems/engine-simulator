@@ -1,0 +1,17 @@
+id = "nmfta-2022-heavy-vehicle-networking-j1939"
+title = "Heavy Vehicle Networking using SAE J1939"
+publisher = "National Motor Freight Traffic Association, Inc."
+authors = ["Jeremy Daily"]
+published = "2022"
+kind = "training-material"
+engines = []
+topics = ["datalink", "dtc", "diagnostics"]
+url = "https://nmfta.org/wp-content/uploads/2026/04/Heavy-Vehicle-Networking-Using-SAE-J1939.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "PGN 59904 (0xEA00) is for a Request"
+blob = "sha256:b7083d221757890aae6473f1d06b8687c4cd3271be28bb19e224539bcd84e13a"
+blob_ext = "pdf"
+pages = 103
+notes = "103-slide course. J1708/J1587 frames with decoded example (MID 128, PIDs 84, 190, 91, 92) and checksum, 29-bit identifier, TP.CM/TP.DT with a captured VIN BAM, request PGN, DM1 layout with lamp and flash bits, SPN/FMI/CM/OC bit packing with two decoded DTCs, address claim and NAME with captured claims (Cat C15 ADEM4, DDC CPC3Evo, Allison). Slide 63 describes the TP.CM size field as \"Big Endian or reverse byte order\" although its own example (12 00 = 18 bytes) is least significant byte first; slide 14 labels PID 92 as \"PID 9C\"."

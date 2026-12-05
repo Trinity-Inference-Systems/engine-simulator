@@ -1,0 +1,17 @@
+id = "styles-2010-deer-egr-cooler-fouling-factors"
+title = "Factors Impacting EGR Cooler Fouling – Main Effects and Interactions"
+publisher = "U.S. Department of Energy (16th Directions in Engine-Efficiency and Emissions Research Conference)"
+authors = ["Dan Styles", "Eric Curtis", "Nitia Ramesh", "John Hoard", "Dennis Assanis", "Mehdi Abarham", "Scott Sluder", "John Storey", "Michael Lance"]
+published = "2010-09"
+kind = "report"
+engines = []
+topics = ["degradation", "air-system", "cooling"]
+url = "https://www.energy.gov/sites/prod/files/2014/03/f8/deer10_styles.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Factors Impacting EGR Cooler Fouling"
+blob = "sha256:4db40c9dd5f8aa2efae6bef50d4c42ef4f0afdd61688a91fa9d4f7b453df7d18"
+blob_ext = "pdf"
+pages = 25
+notes = "Conference slides. Surrogate-tube factorial experiment (gas velocity, inlet temperature, PM, HC, coolant temperature) with effectiveness loss and deposit mass as responses; effectiveness defined as (Tgas,in - Tgas,out)/(Tgas,in - Tcoolant); thermophoresis as the dominant deposition mechanism; deposit growth observed to stabilise in long exposures, mechanism unverified. Mean effectiveness loss in the short tests is a few percent to about ten percent."

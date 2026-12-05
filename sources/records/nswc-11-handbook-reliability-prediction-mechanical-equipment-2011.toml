@@ -1,0 +1,18 @@
+id = "nswc-11-handbook-reliability-prediction-mechanical-equipment-2011"
+title = "Handbook of Reliability Prediction Procedures for Mechanical Equipment"
+publisher = "Naval Surface Warfare Center, Carderock Division"
+doc_number = "NSWC-11"
+published = "2011-05"
+kind = "standard"
+engines = []
+topics = ["reliability", "modeling"]
+url = "https://reliabilityanalyticstoolkit.appspot.com/static/Handbook_of_Reliability_Prediction_Procedures_for_Mechanical_Equipment_NSWC-11.pdf"
+landing_url = "https://everyspec.com/USN/NSWC/NSWC-11_RELIABILITY_HDBK_MAY2011_55322/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Handbook of Reliability Prediction Procedures for Mechanical Equipment"
+pages = 522
+blob = "sha256:2bd0f975456bbab93cc2bc83255dddff16fd97eff4af0ba82c7c527e42414a24"
+blob_ext = "pdf"
+notes = "Component failure-rate models lambda = lambda_base x product of correction factors for seals, springs, valves, bearings (L10-based), gears, pumps, filters, belts, sensors and others. US Navy public-release handbook hosted by a third-party reliability tool site."

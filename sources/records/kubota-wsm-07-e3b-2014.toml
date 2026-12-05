@@ -1,0 +1,15 @@
+id = "kubota-wsm-07-e3b-2014"
+title = "Workshop Manual Diesel Engine 07-E3B Series"
+publisher = "Kubota Corporation"
+doc_number = "9Y111-01036"
+published = "2014-04"
+kind = "service-manual"
+engines = ["kubota-v-series"]
+topics = ["geometry", "fuel-system", "air-system", "performance", "maintenance", "fluids", "wear-limits"]
+url = "https://curbmachines.com/wp-content/uploads/2020/03/Kubota-07-series.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This Workshop Manual has been prepared to provide servicing personnel with information on the mechanism, service and maintenance of 07-E3B series."
+variants = ["V3307-DI-T-E3B (94 x 120 mm, 3331 cm3, Bosch PFR4KZ mini pump, mechanical governor, external cooled EGR, turbo)", "siblings V2607-DI-E3B, V2607-DI-T-E3B, V3007-DI-T-E3B"]
+notes = "Specifications, performance curves (torque, power, BSFC; as images), maintenance, servicing specifications with allowable limits. Hosted by an equipment maker. Same manual also listed on a Kubota-manual mirror directory (07DI-E3B.pdf)."

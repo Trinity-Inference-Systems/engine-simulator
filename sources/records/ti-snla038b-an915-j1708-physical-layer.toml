@@ -1,0 +1,17 @@
+id = "ti-snla038b-an915-j1708-physical-layer"
+title = "AN-915 Automotive Physical Layer SAE J1708 and the DS36277"
+publisher = "Texas Instruments"
+doc_number = "SNLA038B"
+published = "2013-04"
+kind = "application-guide"
+engines = []
+topics = ["datalink", "wiring"]
+url = "https://www.ti.com/lit/an/snla038b/snla038b.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The total message length should not exceed 21 characters."
+blob = "sha256:49ba4897397b4f1f020170dd269eed7d7b64ffe9ec9b469de3f527562a9332ca"
+blob_ext = "pdf"
+pages = 7
+notes = "J1708 physical layer: 18-gauge twisted pair, one twist per inch, 40 m, 20 nodes, priority 1-8 arbitration by bus access time, 10-bit characters at 9600 baud, dominant/recessive drive, node load circuit (4.7 kohm bias, 47 ohm, 2.2 nF), no end termination. Revised April 2013 of the 1993 note."

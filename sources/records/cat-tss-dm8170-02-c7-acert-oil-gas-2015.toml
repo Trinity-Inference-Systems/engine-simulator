@@ -1,0 +1,16 @@
+id = "cat-tss-dm8170-02-c7-acert-oil-gas-2015"
+title = "Oil and Gas Technical Spec Sheet: C7 ACERT 168 bkW (225 bhp) @ 2200 rpm, Land Production / Well Servicing"
+publisher = "Caterpillar Inc."
+doc_number = "DM8170-02"
+published = "2015"
+kind = "performance-data"
+engines = ["cat-c7"]
+topics = ["performance", "energy-balance", "air-system"]
+url = "https://emc.cat.com/n/api/pubdirect?media_string_id=TSS-DM8170-02-VS-PET-8604266.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Performance measured using a standard fuel with fuel gravity of 35 degrees API having a lower heating value of 42,780 kJ/kg (18,390 BTU/lb) when used at 29°C (84.2°F) where the density is 839.9 g/L (7.001 lb/gal)."
+pages = 3
+variants = ["C7 ACERT industrial/petroleum, HEUI, Tier 3 equivalent, B-rating 168 bkW @ 2200 rpm, arrangement 4447132"]
+notes = "Rated-point air flow, inlet manifold pressure and temperature, exhaust stack temperature and flow; heat rejection to jacket water, atmosphere, exhaust and aftercooler for 1300-2200 rpm at full load; altitude/ambient derate table. Torque/BSFC curves are image-only."

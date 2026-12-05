@@ -1,0 +1,13 @@
+id = "pyo3-user-guide-0-23"
+title = "The PyO3 user guide (version 0.23.0)"
+publisher = "PyO3 project"
+kind = "software"
+engines = []
+topics = ["numerics"]
+url = "https://pyo3.rs/v0.23.0/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "bindings for Python, including tools for creating native Python extension modules"
+license = "Apache-2.0 OR MIT"
+notes = "Rust bindings for Python; native extension modules built with maturin; tool list names rust-numpy for the NumPy C-API."

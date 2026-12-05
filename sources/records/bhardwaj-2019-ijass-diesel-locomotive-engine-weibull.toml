@@ -1,0 +1,17 @@
+id = "bhardwaj-2019-ijass-diesel-locomotive-engine-weibull"
+title = "The study of reliability of diesel locomotive engine using Weibull distribution"
+publisher = "International Journal of Agricultural and Statistical Sciences"
+authors = ["Sunil Bhardwaj", "Nitin Bhardwaj", "Vijay Kumar"]
+published = "2019"
+kind = "paper"
+engines = []
+topics = ["reliability"]
+url = "https://connectjournals.com/file_full_text/3053902H_549-554.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "THE STUDY OF RELIABILITY OF DIESEL LOCOMOTIVE ENGINE USING WEIBULL DISTRIBUTION"
+pages = 6
+blob = "sha256:066e393f26b38061b5c4dfaf33e9f5c68ca41bdfbfb9cd892782ecec6c52c965"
+blob_ext = "pdf"
+notes = "Vol. 15, No. 2, pp. 549-554. Two-parameter Weibull fitted by regression to failure data of an Indian Railways diesel locomotive shed (beta about 2.39, eta about 1973 h). Small sample, statistics journal; low weight."

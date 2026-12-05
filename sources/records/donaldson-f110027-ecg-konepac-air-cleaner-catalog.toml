@@ -1,0 +1,17 @@
+id = "donaldson-f110027-ecg-konepac-air-cleaner-catalog"
+title = "ECG Konepac Air Cleaner Catalog Pages, Light Dust Air Cleaners"
+publisher = "Donaldson Company, Inc."
+doc_number = "F110027"
+kind = "parts-catalog"
+engines = ["ddc-s60"]
+topics = ["air-system", "maintenance"]
+url = "https://www.donaldson.com/content/dam/donaldson/engine-hydraulics-bulk/catalogs/air-intake/north-america/F110027-ENG/light-dust/Air-ECG.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Airflow range 775 to 1600"
+pages = 6
+blob = "sha256:c6e49c9a9cdd29e63082756bbdf9016256f17ee2f0de9244f7bd36c5e77545d8"
+blob_ext = "pdf"
+variants = ["Donaldson ECG Konepac air cleaners with 9, 11 and 13 inch bodies; the M915A3 parts manual lists air cleaner ECG11-2530 with primary element P15-3551"]
+notes = "Maker's catalogue pages of the air cleaner family fitted to the M915A3 truck (Series 60). Initial restriction by model (11 inch latched models: 1200 cfm at 6 inH2O, 1400 at 8, 1600 at 10, laboratory test to ISO 5011), dimensions, service parts (primary element P153551 for the 11 inch latched models). The model ECG11-2530 itself is not listed. No media area, dust capacity or efficiency figure."

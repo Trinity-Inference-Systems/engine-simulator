@@ -1,0 +1,16 @@
+id = "cat-renr2307-02-sota-c15-c16-c18-onhighway-sample"
+title = "Systems Operation Testing and Adjusting C-15, C-16 and C-18 On-highway Engines (sample pages)"
+publisher = "Caterpillar Inc."
+doc_number = "RENR2307-02"
+published = "2002-09"
+kind = "service-manual"
+engines = ["cat-c15"]
+topics = ["geometry", "ecu", "fuel-system"]
+url = "https://manualplace.com/lib/caterpillar-operation-and-testing-sample.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Bore ....................................... 137.0 mm (5.39 inch)"
+pages = 10
+variants = ["C-15 on-highway pre-ACERT (6NZ, 9NZ era), 137.0 x 165.0 mm", "siblings C-16 (140 x 171 mm) and C-18 (145 x 183 mm)"]
+notes = "Seller's cut-page sample (10 of 104 pages): engine design data (bore, stroke, valve lash 0.38/0.76 mm), electronic control glossary. Full manual is sold."

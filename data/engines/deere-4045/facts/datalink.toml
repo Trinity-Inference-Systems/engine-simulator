@@ -1,0 +1,290 @@
+[[fact]]
+key = "datalink.diagnostic_connector"
+variant = "deere-4045-hf285-t3"
+value = "round Deutsch 9-pin connector"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 161
+locator = "p. 03-140-23, Controller Area Network (CAN)"
+quote = "A round Deutsch 9-pin connector is provided"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1939.max_nodes"
+variant = "deere-4045-hf285-t3"
+value = 30
+unit = "count"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 161
+locator = "p. 03-140-23, Controller Area Network (CAN)"
+quote = "Up to 30 Electronic Control Units or modules can be connected"
+confidence = "A"
+verification = "quote"
+notes = "Per CAN network segment."
+
+[[fact]]
+key = "datalink.j1939.terminator_resistance.min"
+variant = "deere-4045-hf285-t3"
+value = 110
+unit = "ohm"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 253
+locator = "p. 04-150-63, CAN diagnostic procedure, step 21 Check Terminator"
+quote = "Is the resistance of each terminator between 110 and 130 ohms?"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.j1939.terminator_resistance.max"
+variant = "deere-4045-hf285-t3"
+value = 130
+unit = "ohm"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 253
+locator = "p. 04-150-63, CAN diagnostic procedure, step 21 Check Terminator"
+quote = "Is the resistance of each terminator between 110 and 130 ohms?"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "datalink.diagnostic_connector.pins"
+variant = "deere-4045-hf285-t3"
+value = "voltage supply (C11-B) to ground (C11-A)"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 250
+locator = "p. 04-150-60, CAN diagnostic procedure"
+quote = "voltage supply (C11-B) to ground (C11-A)."
+confidence = "A"
+verification = "quote"
+notes = "CAN High at C11-C and CAN Low at C11-D per the same procedure (p. 04-150-62 and 04-150-63)."
+
+[[fact]]
+key = "datalink.j1939.ecu_pins"
+variant = "deere-4045-hf285-t3"
+value = "J2-A1—[5904A Yellow] CAN High"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 863
+locator = "p. 06-210-11, 4.5L 12V ECU Wiring Diagram 3 legend"
+quote = "J2-A1—[5904A Yellow] CAN High"
+confidence = "A"
+verification = "quote"
+notes = "CAN Low J2-B1 (wire 5905A Dark Green), CAN shield J2-K2 (wire 5020A Black), same legend."
+
+[[fact]]
+key = "datalink.j1939.can_low_pin"
+variant = "deere-4045-hf285-t3"
+value = "J2-B1"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 863
+locator = "p. 06-210-11, 4.5L 12V ECU Wiring Diagram 3 legend"
+quote = "J2-B1—[5905A Dark Green] CAN"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+notes = "CAN Low, wire 5905A."
+
+[[fact]]
+key = "datalink.j1939.can_shield_pin"
+variant = "deere-4045-hf285-t3"
+value = "J2-K2"
+unit = "text"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 863
+locator = "p. 06-210-11, 4.5L 12V ECU Wiring Diagram 3 legend"
+quote = "J2-K2—[5020A Black] CAN Shield"
+confidence = "A"
+verification = "quote"
+condition = "4.5L 12 V ECU, typical John Deere OEM harness"
+
+[[fact]]
+key = "datalink.j1939.bit_rate"
+variant = "deere-4045-hf285-t3"
+value = 250
+unit = "kbit_per_s"
+source = "deif-agc150-engine-communication"
+page = 7
+locator = "section 1.1, General default values"
+quote = "The baud rate is 250 kb/s."
+confidence = "C"
+verification = "quote"
+notes = "General default of every engine protocol in the document \"unless otherwise mentioned\"; the John Deere section (page 82) mentions no other rate. Stated by a generator-set controller maker for its interface to John Deere JDEC on PowerTech M, E and Plus engines; it does not separate the Level 16 controller from other JDEC levels, and it is not Deere's own datalink document."
+
+[[fact]]
+key = "datalink.j1939.engine_source_address"
+variant = "deere-4045-hf285-t3"
+value = 0
+unit = "1"
+source = "deif-agc150-engine-communication"
+page = 25
+locator = "section 2, engine ECU source address"
+quote = "By default, the engine is expected to use source address 0 (the most commonly used setting on ECUs)."
+confidence = "C"
+verification = "quote"
+notes = "A general default of the controller, not a statement about the Deere ECU alone; the John Deere section (page 82) names no other engine address. Stated by a generator-set controller maker for its interface to John Deere JDEC on PowerTech M, E and Plus engines; it does not separate the Level 16 controller from other JDEC levels, and it is not Deere's own datalink document."
+
+[[fact]]
+key = "datalink.j1939.tsc1.controller_source_address"
+variant = "deere-4045-hf285-t3"
+value = 3
+unit = "1"
+source = "deif-agc150-engine-communication"
+page = 82
+locator = "section 3.13.1 John Deere PowerTech M, E and Plus, EIC control"
+quote = "Default speed control source address 3 J1939 message TSC1, CM1"
+confidence = "C"
+verification = "quote"
+notes = "Source address from which the generator-set controller sends its TSC1 speed command to the engine ECU. Stated by a generator-set controller maker for its interface to John Deere JDEC on PowerTech M, E and Plus engines; it does not separate the Level 16 controller from other JDEC levels, and it is not Deere's own datalink document."
+
+[[fact]]
+key = "datalink.j1939.diagnostic_messages"
+variant = "deere-4045-hf285-t3"
+value = ["DM1", "DM2"]
+unit = "text"
+source = "deif-agc150-engine-communication"
+page = 82
+locator = "section 3.13.1 John Deere PowerTech M, E and Plus, Diagnostic messages"
+quote = "DM1 Yellow lamp ● DM1 Red lamp ● DM1 Protect ● DM1 Malfunction ● DM2 ●"
+confidence = "C"
+verification = "quote"
+notes = "A bullet marks a function the controller supports with this ECU. Stated by a generator-set controller maker for its interface to John Deere JDEC on PowerTech M, E and Plus engines; it does not separate the Level 16 controller from other JDEC levels, and it is not Deere's own datalink document."
+
+[[fact]]
+key = "datalink.j1939.broadcast_values"
+variant = "deere-4045-hf285-t3"
+value = ["Engine speed", "Inlet temperature", "Percent load", "Oil pressure", "Fuel pressure", "Fuel temperature", "Coolant pressure"]
+unit = "text"
+source = "deif-agc150-engine-communication"
+page = 82
+locator = "section 3.13.1 John Deere PowerTech M, E and Plus, Analogue readings"
+quote = "Engine speed ● Inlet temperature ● Percent load ● Exhaust temperature - Oil pressure ● Fuel pressure ● Oil temperature - Fuel temperature ● Coolant pressure ● Water in fuel -"
+confidence = "C"
+verification = "quote"
+notes = "Values the controller reads from the ECU (bullet) in the order of the extracted text; a dash marks values it does not read: exhaust temperature, oil temperature, water in fuel. The table continues with coolant temperature, turbo pressure, atmospheric pressure, engine hours, fuel rate, fuel used and battery voltage, all with a bullet. Coolant pressure and fuel pressure are optional sensors on the 4045HF285. Stated by a generator-set controller maker for its interface to John Deere JDEC on PowerTech M, E and Plus engines; it does not separate the Level 16 controller from other JDEC levels, and it is not Deere's own datalink document."
+
+[[fact]]
+key = "datalink.j1939.name.manufacturer_code_assignments"
+variant = "deere-4045-hf285-t3"
+value = [[33, "John Deere"], [66, "John Deere Construction Equipment Division"], [75, "Deere & Co, Agricultural Division"], [77, "Deere Power Systems Group"]]
+columns = ["code", "manufacturer"]
+units = ["1", "text"]
+source = "isobus-net-manufacturer-codes"
+page = 1
+locator = "Manufacturer ID Codes, values 0 to 99"
+quote = "77 Deere Power Systems Group"
+confidence = "C"
+verification = "quote"
+notes = "Manufacturer codes assigned to Deere organisations for the NAME field. The list does not say which code the Level 16 engine controller claims with; Deere Power Systems Group is the organisation that issues the engine and its controller manuals. Code 12 (Deere & Company, Precision Farming) is also listed."
+
+[[fact]]
+key = "datalink.j1939.physical_layer_reference"
+variant = "deere-4045-level12-de10-t2"
+value = "SAE J1939/11"
+unit = "text"
+source = "deere-ag11-de10-engine-application-guidelines-2002"
+page = 12
+locator = "p. AG11-DE10 - 12, Controller Area Network (CAN)"
+quote = "For details to use this system, refer to SAE J1939/11"
+confidence = "A"
+verification = "visual"
+notes = "Scanned page read from the image; the text is clear, no reading uncertainty. The same page says standard CAN bus messages are listed in the Component Technical Manual and that special messages are required for electronically controlled Allison transmissions. Sibling controller (Level 12); SAE J1939/11 is the 250 kbit/s shielded twisted pair physical layer, the bit rate itself is not printed on the page."
+
+[[fact]]
+key = "datalink.j1939.engine_source_address"
+variant = "deere-4045-hf285-t3"
+value = 0
+unit = "1"
+source = "deere-ctm502-level16-hpcr-2015"
+page = 307
+locator = "Diagnostic Trouble Codes list, SPN 2000 to 2071"
+quote = "002000.13 Incorrect ECU for Application 002023.09 No CAN Message From Source Address 23 002071.09 No CAN Message From Source Address 71"
+confidence = "C"
+verification = "quote"
+derived = true
+derivation = "The manual names SPN 2023 and SPN 2071 as faults about source addresses 23 and 71, so SPN 2000 + n stands for source address n; the code the controller raises about itself (incorrect ECU for the application) uses SPN 2000, which is source address 0."
+notes = "Indirect: the manual never states the address the controller claims. Agrees with the default engine address 0 expected by a generator-set controller for John Deere JDEC (fact from deif-agc150-engine-communication)."
+
+[[fact]]
+key = "datalink.j1939.engine_reference_torque"
+variant = "deere-4045-hg485-t3-unl"
+value = 700
+unit = "N_m"
+source = "rohrer-2018-asabe-can-engine-torque-accuracy"
+page = 5
+locator = "p. 1549, Table 2, PGN 65251 EC1 messages"
+quote = "EngReferenceTorque 544 N·m 700"
+confidence = "B"
+verification = "quote"
+notes = "Read from the J1939 bus of the engine on the dynamometer. PowerTech Plus sibling with another controller level; not printed for the 4045HF285 and not to be borrowed for it."
+
+[[fact]]
+key = "datalink.j1939.engine_configuration.torque_map"
+variant = "deere-4045-hg485-t3-unl"
+value = [["Point 1", 800, 77], ["Point 2", 2470, 77], ["Point 3", 500, 77], ["Point 4", 1156.625, 90], ["Point 5", 1813.25, 89], ["High Idle Point 6", 2470, 0]]
+columns = ["point", "speed", "torque"]
+units = ["text", "rpm", "percent"]
+source = "rohrer-2018-asabe-can-engine-torque-accuracy"
+page = 5
+locator = "p. 1549, Table 3, stationary engine torque map as described in PGN 65251 EC1"
+quote = "Point 1 800 77 539 Point 2 2470 77 539 Point 3 500 77 539 Point 4 1156.625 90 630 Point 5 1813.25 89 623 High Idle Point 6 2470 0 0"
+confidence = "B"
+verification = "quote"
+notes = "Percent of the 700 N m reference torque; the last number of each row in the quote is the torque in N m. The paper adds that the friction map message (PGN 64743) and the advertised torque curve (PGN 64912) were not reported by this engine. Read from the J1939 bus of the engine on the dynamometer. PowerTech Plus sibling with another controller level; not printed for the 4045HF285 and not to be borrowed for it."
+
+[[fact]]
+key = "datalink.j1939.torque_mode.observed"
+variant = "deere-4045-hg485-t3-unl"
+value = [["0", "Low-idle governor/no request", "800 (low idle)"], ["1", "Accelerator pedal/operator selection", ">800 and <2470"], ["9", "High-speed governor", "2470 (high idle)"]]
+columns = ["mode", "description", "engine_speed"]
+units = ["text", "text", "text"]
+source = "rohrer-2018-asabe-can-engine-torque-accuracy"
+page = 9
+locator = "p. 1553, Table 7, reported engine torque modes (SPN 899) for no-load speed sweep"
+quote = "9 High-speed governor 2470 (high idle)"
+confidence = "B"
+verification = "quote"
+condition = "No-load speed sweep on the dynamometer"
+notes = "Read from the J1939 bus of the engine on the dynamometer. PowerTech Plus sibling with another controller level; not printed for the 4045HF285 and not to be borrowed for it."
+
+[[fact]]
+key = "datalink.j1939.actual_percent_torque.definition"
+variant = "deere-4045-hg485-t3-unl"
+value = "indicated torque as a percentage of the reference engine torque"
+unit = "text"
+source = "rohrer-2018-asabe-can-engine-torque-accuracy"
+page = 6
+locator = "p. 1550, definitions quoted from SAE J1939DA, SPN 513"
+quote = "The data are transmitted in indicated torque as a percentage of the reference engine torque. The engine percent torque value will not be not less than zero, and it includes the torque developed in the cylinders required to overcome friction."
+confidence = "B"
+verification = "quote"
+notes = "Definition of the standard as quoted by the paper, which then confirms it on this engine: actual minus nominal friction percent torque times the reference torque matched the dynamometer."
+
+[[fact]]
+key = "datalink.j1939.nominal_friction_percent_torque.definition"
+variant = "deere-4045-hg485-t3-unl"
+value = "the frictional and thermodynamic losses of the engine, pumping torque loss, and the torque losses of the fuel, oil, and cooling pumps"
+unit = "text"
+source = "rohrer-2018-asabe-can-engine-torque-accuracy"
+page = 6
+locator = "p. 1550, definitions quoted from SAE J1939DA, SPN 514"
+quote = "SPN 514 includes the frictional and thermodynamic losses of the engine, pumping torque loss, and the torque losses of the fuel, oil, and cooling pumps"
+confidence = "B"
+verification = "quote"
+notes = "Definition of the standard as quoted by the paper. On this engine the fan was not included and the parasitic-loss value (SPN 2978) and the fractional torque (SPN 4154) were sent as not available."
+
+[[fact]]
+key = "datalink.j1939.net_torque_from_can.error_mean"
+variant = "deere-4045-hg485-t3-unl"
+value = 15.3
+unit = "N_m"
+source = "rohrer-2018-asabe-can-engine-torque-accuracy"
+page = 10
+locator = "p. 1554, Results and Discussion"
+quote = "calculated net engine torque was 15.3 N·m higher than dynamometer torque"
+confidence = "B"
+verification = "quote"
+condition = "All load points; standard deviation 12.0 N m, range 44.7 N m; resolution of the percent torques 7 N m"
+notes = "Read from the J1939 bus of the engine on the dynamometer. PowerTech Plus sibling with another controller level; not printed for the 4045HF285 and not to be borrowed for it."

@@ -1,0 +1,12 @@
+id = "epa-mriut-hd-diesel-2013"
+title = "Manufacturer-Run In-Use Testing Program Data for Heavy-Duty Diesel Engines - Test Order Year 2013"
+publisher = "U.S. Environmental Protection Agency"
+kind = "dataset"
+engines = []
+topics = ["emissions", "validation-data", "duty-cycle"]
+url = "https://www.epa.gov/compliance-and-fuel-economy-data/manufacturer-run-use-testing-program-data-heavy-duty-diesel-1"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The data have been redacted for Confidential Business Information (CBI) but otherwise are as provided to EPA by the manufacturers."
+notes = "40 CFR 86 Subpart T in-use (PEMS) test data by manufacturer; other test-order years on sibling pages (-2, -5 suffixes seen in search). The rendered page did not list the data files, so engine families covered are not verified."

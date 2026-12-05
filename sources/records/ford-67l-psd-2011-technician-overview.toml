@@ -1,0 +1,15 @@
+id = "ford-67l-psd-2011-technician-overview"
+title = "6.7L Power Stroke Diesel Engine (2011 F-Series Super Duty technician overview)"
+publisher = "Ford Motor Company"
+published = "2010"
+kind = "training-material"
+engines = ["ford-psd67"]
+topics = ["geometry", "performance", "sensors", "wiring", "air-system", "turbocharger", "fuel-system", "lube", "cooling", "aftertreatment", "ecu"]
+url = "http://dpefuel.com/wp-content/uploads/2018/06/6.7L-Power-Stroke-Diesel-Engine.pdf"
+landing_url = "https://manualplace.com/lib/ford-6-7l-power-stroke-diesel-2011-service-manual-sample.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This publication is intended to provide technicians and service personnel with an overview of technical advancements in the 6.7L POWER STROKE"
+variants = ["2011 6.7L pickup 390 bhp / 735 lb-ft", "2011 6.7L chassis cab 300 bhp / 660 lb-ft"]
+notes = "Full-load torque and power curves vs speed for pickup and chassis cab ratings (plots only, no fuel consumption); specification table (bore x stroke, CR, capacities, firing order); component locations; cooling, lube, air, fuel systems; sensor transfer plots (voltage vs pressure/temperature) for BARO, MAP, EP, FRP, DPF pressure, MAF frequency, EOT, ECT, ECT2, IAT, CAC, FRT, EGRT, EGT, EGRVP, APP; CKP 60-2 / CMP timing diagram; PCM power wiring. 94 pages per the commercial sample listing. Not a repair manual: no clearances or torques."

@@ -1,0 +1,14 @@
+id = "avt-lbt149-duramax-diesel-engine"
+title = "Duramax Diesel Engine (LBT149)"
+publisher = "Automotive Video"
+doc_number = "LBT149"
+kind = "training-material"
+engines = ["gm-duramax66"]
+topics = ["fuel-system", "sensors", "ecu", "diagnostics", "fluids"]
+url = "https://thegrouptrainingacademy.com/wp-content/uploads/sites/2/2019/06/4736c8ac06fb24392e41e5c728e51cd8e7f9b525_LBT149-DuramaxDiesel.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The 2001-2004 RPO (regular production option code) LB7 developed 300 hp @ 3000 rpm and 520 lb-ft of torque @ 1600 rpm."
+variants = ["LB7 2001-2004", "LLY 2004.5-2006", "LBZ 2006-2007", "LMM 2007.5-2010"]
+notes = "Third-party training book: variant comparison table, FICM injector driver (LB7/LLY), rail pressure sensor operation, APP sensor voltage ranges, scan-data examples. Secondary source."

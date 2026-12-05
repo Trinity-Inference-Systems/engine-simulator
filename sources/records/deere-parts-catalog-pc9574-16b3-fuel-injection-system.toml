@@ -1,0 +1,17 @@
+id = "deere-parts-catalog-pc9574-16b3-fuel-injection-system"
+title = "PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285 - PC9574, 160 Fuel Injection System: 16B3 Fuel Injection System - ST58132"
+publisher = "Deere & Company (John Deere Parts Catalog)"
+doc_number = "PC9574"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["sensors", "fuel-system"]
+url = "https://partscatalog.deere.com/jdrc/sidebyside/equipment/1691/referrer/navigation/pgId/6218063"
+landing_url = "https://partscatalog.deere.com/jdrc/navigation/equipment/1691"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+blob = "sha256:de565c95b180c8516416e92875b42ca53cefc0bc88dcda3ebeb48003f051298f"
+blob_ext = "txt"
+evidence = "16B3 Fuel Injection System - ST58132"
+variants = ["PowerTech 4.5L OEM (4045 Tier 3 Engine) 4045HF285, parts catalogue PC9574"]
+notes = "Maker's online parts catalogue page, stored as the page text. Lists the fuel temperature sensor, the common rail, the rail pressure sensor, the pressure relief valve, the suction control valve and the high-pressure lines. Option group 16A5 lists the same sensors. The air intake manifold groups (1783, 1784, 17DL) list no manifold pressure sensor."

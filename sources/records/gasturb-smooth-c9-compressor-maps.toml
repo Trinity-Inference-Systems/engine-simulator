@@ -1,0 +1,17 @@
+id = "gasturb-smooth-c9-compressor-maps"
+title = "Smooth C 9: Preparing Compressor Maps for Gas Turbine Performance Modeling"
+publisher = "GasTurb GmbH"
+authors = ["Joachim Kurzke"]
+published = "2023"
+kind = "software"
+engines = []
+topics = ["modeling", "turbocharger"]
+url = "https://www.gasturb.com/Downloads/Manuals/SmoothC9.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The ß-lines are crossing the speed lines at unique cross-points and avoid thus ambiguity in map reading."
+blob = "sha256:1fdb59a255a990d799e6f1c639f4cc18bdbd971f05a28a4bafdc303dfa1b8b2d"
+blob_ext = "pdf"
+pages = 90
+notes = "User manual of the Smooth C map preparation program. Beta-line grid and why it is needed (file p. 36), behaviour at pressure ratio 1 and the speed line zero (file p. 38), work and flow coefficient correlations and map extension towards low speed by interpolating to speed line zero (file pp. 39-40), speed-work relationship and torque-flow correlation (file p. 52)."

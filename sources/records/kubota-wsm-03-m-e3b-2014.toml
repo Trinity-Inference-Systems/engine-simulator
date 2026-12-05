@@ -1,0 +1,15 @@
+id = "kubota-wsm-03-m-e3b-2014"
+title = "Workshop Manual Diesel Engine 03-M-E3B Series, 03-M-DI-E3B Series, 03-M-E3BG Series"
+publisher = "Kubota Corporation"
+doc_number = "9Y111-02574"
+published = "2014-07"
+kind = "service-manual"
+engines = ["kubota-v-series"]
+topics = ["geometry", "fuel-system", "maintenance", "fluids", "wear-limits", "wiring"]
+url = "https://merequipment.com/wp-content/uploads/KUBOTA_V2403_Workshop_Manual.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This Workshop Manual tells the servicing personnel about the mechanism, servicing and maintenance of the 03-M-E3B, the 03-M-DI-E3B and the 03-M-E3BG series."
+variants = ["V2403-M-E3B (IDI E-TVCS, NA, Denso PFR mini pump, mechanical governor)", "V2403-M-T-E3B", "V2403-M-DI-E3B / -DI-T-E3B", "V2403-M-BG", "sibling D1503/D1703/D1803/V2003/V2203"]
+notes = "Full WSM: specifications, dimensions, wiring diagram, maintenance check list, troubleshooting, servicing specifications with factory specification and allowable limit, torques. Electronic governor option covered (rev. 2014). Hosted by an equipment dealer."

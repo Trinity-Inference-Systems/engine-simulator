@@ -1,0 +1,17 @@
+id = "deere-4045hf285-genset-spec-sheet-2016"
+title = "PowerTech E 4045HF285 Diesel Engine — Generator Drive Engine Specifications"
+publisher = "John Deere Power Systems"
+published = "2016-06"
+kind = "spec-sheet"
+engines = ["deere-4045"]
+topics = ["geometry", "performance"]
+url = "https://www.deere.com/assets/pdfs/common/industries/engines-and-drivetrain/specsheets/4045HF285_H.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Model 4045HF285 ... Number of cylinders 4 ... Displacement - L (cu in) 4.5 (275) ... Bore and Stroke-- mm (in) 106 x 127 (4.17 x 5.00) ... Compression Ratio 19.0:1"
+blob = "sha256:b67af33b11217635f2474a034a13337a9aa7c442a80897bb8facba73d2b20ed5"
+blob_ext = "pdf"
+pages = 2
+variants = ["4045HF285 Tier 3 generator drive, 1800 rpm, prime 86-134 kW"]
+notes = "Rated values only (prime/standby power range at 1800 rpm), dimensions, features (HPCR up to 1600 bar, fixed-geometry turbo, air-to-air aftercooled). No curves."

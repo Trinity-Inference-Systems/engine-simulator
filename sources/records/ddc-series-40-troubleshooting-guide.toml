@@ -1,0 +1,14 @@
+id = "ddc-series-40-troubleshooting-guide"
+title = "Engine Series 40 Troubleshooting"
+publisher = "Detroit Diesel Corporation"
+kind = "troubleshooting-manual"
+engines = ["navistar-dt466"]
+topics = ["sensors", "dtc", "diagnostics", "fuel-system"]
+url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2040/truckmanualshub.com_Detroit%20Diesel%20Series%2040%20Troubleshooting.pdf"
+landing_url = "http://generator-info.com/Secure%20Files/Detroit%20Diesel/Detroit%20Diesel%20Series%2040/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Engine Coolant Temperature above WARN level 228°F (109°C)."
+variants = ["Detroit Diesel Series 40E (International DT 466E / DT 530E HEUI based), late 1990s-2004"]
+notes = "Operational signal check tables (voltage, temperature, resistance at ECM pins 13-19 for ECT), flash code descriptions with set conditions (e.g. 331 ICP above 3675 psi, 333 ICP deviation > 362 psi for 7 s, 335 no ICP build during cranking), hard-start and performance diagnostics. Copy watermarked by a manual-sales site."

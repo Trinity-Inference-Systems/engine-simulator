@@ -1,0 +1,15 @@
+id = "dtna-excelerator-dde-23532562"
+title = "Sup to: DDE R23532554 | DDE 23532562 | Excelerator Parts - DTNA"
+publisher = "Daimler Truck North America"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["geometry", "maintenance"]
+url = "https://www.excelerator.com/truck-parts/en/p/DDE+23532562"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Sup to: DDE R23532554"
+blob = "sha256:47bb3194a999b3bb9226bfda63aacf2b57bc5289507452780f54dc191bea1c32"
+blob_ext = "md"
+variants = ["Detroit Diesel cylinder kit 23532562, superseded to R23532554"]
+notes = "The manufacturer's parts site: the page of cylinder kit DDE 23532562 is titled 'Sup to: DDE R23532554'. No compression ratio is printed on this page, on the page of R23532554 ('KIT - CYLINDER, BUSHLESS, 3MM RING, LINER S60') or on those of 23532554, 23533204, 23529171 and 23532555 (read 2026-12-06)."

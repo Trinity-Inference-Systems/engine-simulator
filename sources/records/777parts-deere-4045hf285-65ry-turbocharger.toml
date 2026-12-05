@@ -1,0 +1,15 @@
+id = "777parts-deere-4045hf285-65ry-turbocharger"
+title = "John Deere 4045HF285 - ENGINE, POWERTECH: 65RY Turbocharger"
+publisher = "777parts.net"
+kind = "parts-catalog"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://777parts.net/johndeere/4045HF285+-+ENGINE%2C+POWERTECH/s1718033.html"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "Turbocharger And Oil Lines 4045HF285"
+blob = "sha256:1228aa36f0de6677e5e9f633b200a28a622dba74960af19351fb1d251995b7df"
+blob_ext = "md"
+variants = ["4045HF285 turbocharger option 65RY"]
+notes = "Third-party copy of the Deere parts catalogue page of option 65RY, stored as page text. Part numbers are shown masked (prefix and last two digits): turbocharger RE***75, which fits RE531075. The small catalogue illustration shown on the page (not stored) draws the turbocharger with its oil lines and no actuator. A lead for cross-referencing only."

@@ -1,0 +1,15 @@
+id = "cummins-4021271-service-manual-isbe-isb-qsb-vol2"
+title = "Service Manual ISBe, ISB, and QSB (Common Rail Fuel System) Series Engines Volume 2"
+publisher = "Cummins Inc."
+doc_number = "4021271"
+kind = "service-manual"
+engines = ["cummins-b67"]
+topics = ["fuel-system", "lube", "cooling", "air-system", "wear-limits"]
+url = "https://marine-diesel-engine-manuals.com/minxyzpdf/cu/cupdf128.pdf"
+landing_url = "https://marine-diesel-engine-manuals.com/preview/preview_1.php?url=cupdf128"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "Service Manual ISBe, ISB, and QSB (Common Rail Fuel System) Series Engines Volume 2"
+variants = ["ISBe, ISB and QSB common-rail engines (3.9 L and 5.9 L named in the preview; 6.7 L coverage not confirmed)"]
+notes = "Preview only: table of contents for groups 06-11 (injectors and fuel lines, lubricating oil, cooling, drive units, air intake, exhaust) and the first fuel-system test procedures (fuel inlet restriction, gear pump pressure). Full manual requires a donation-based download code on this site."

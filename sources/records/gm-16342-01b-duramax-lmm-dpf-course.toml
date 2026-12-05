@@ -1,0 +1,15 @@
+id = "gm-16342-01b-duramax-lmm-dpf-course"
+title = "Duramax 6600 (LMM) Diesel Particulate Filter Operation and Diagnosis"
+publisher = "General Motors Corporation, Service Operations"
+doc_number = "16342.01B"
+published = "2006"
+kind = "training-material"
+engines = ["gm-duramax66"]
+topics = ["aftertreatment", "sensors", "diagnostics", "dtc", "fluids"]
+url = "https://img1.wsimg.com/blobby/go/4f2cd2a3-b310-4bb3-905e-23f6d560e757/downloads/LMM%20Duramax%20Update%20Book%20from%20GM.pdf?ver=1793382040295"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The 2007 Duramax LMM model year updates, as covered in this course, are aimed specifically at reducing exhaust emissions so that the engine complies with EPA regulations set forth in the agency's 2007 Highway Rule."
+variants = ["2007.5-2010 6.6L LMM"]
+notes = "GM dealer training book: LMM specification table, DPF/EGT/DPS operation, regeneration conditions, DTC list for EGT and DPS circuits, DPS bench test (0.4-4.9 V). Hosted on a third-party file host."

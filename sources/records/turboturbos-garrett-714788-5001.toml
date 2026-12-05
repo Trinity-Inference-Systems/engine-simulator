@@ -1,0 +1,15 @@
+id = "turboturbos-garrett-714788-5001"
+title = "NEW Garrett GTA4294BNS Turbo Detroit Diesel 714788-5001"
+publisher = "TurboTurbos"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://turboturbos.com/products/714788-5001"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "CHRA: 712402-0007 (712402-5007S, 23528070)"
+blob = "sha256:605c76bebcebd8d11ff0e3305c10b1b77a002b286f6a26be68ecfa9bba1fb5ae"
+blob_ext = "md"
+variants = ["Garrett 714788-5001S (GTA4294BNS), OEM numbers 23522188, 23522189, 23528065"]
+notes = "Aftermarket seller's listing with a component breakdown of Garrett 714788: CHRA 712402-0007, compressor cover 447844-0013, turbine housing with actuator 451911-0027, turbine wheel 82 mm inducer and 75.15 mm exducer. A seller's claim, not a Garrett or Detroit Diesel statement; it prints 'Power: 430 kW/500 HP', a mix-up of the 430 hp rating. Used to cross-reference part numbers only. The M915A3 parts manual lists 451911-27 for the Garrett version of 23522188, which agrees."

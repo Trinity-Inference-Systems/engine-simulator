@@ -1,0 +1,12 @@
+id = "openwam-cmt-upv-github"
+title = "OpenWAM: 1D gas dynamic code"
+publisher = "CMT-Motores Térmicos, Universitat Politècnica de València"
+kind = "software"
+engines = []
+topics = ["modeling", "air-system", "turbocharger", "numerics"]
+url = "https://github.com/CMT-UPV/OpenWAM"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "1D gas dynamic code."
+notes = "C++ source: 1D pipes (TTubo), boundary conditions incl. cylinder, compressor, turbine stator/rotor, wastegate, valves, concentric DPF pipe, PID controllers and sensors. Repository page lists no licence in the part read. The project documentation site openwam.webs.upv.es returned HTTP 403."

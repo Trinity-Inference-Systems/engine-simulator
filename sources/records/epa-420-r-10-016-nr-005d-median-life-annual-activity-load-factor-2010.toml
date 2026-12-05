@@ -1,0 +1,19 @@
+id = "epa-420-r-10-016-nr-005d-median-life-annual-activity-load-factor-2010"
+title = "Median Life, Annual Activity, and Load Factor Values for Nonroad Engine Emissions Modeling"
+publisher = "U.S. Environmental Protection Agency"
+doc_number = "EPA-420-R-10-016, NR-005d"
+published = "2010-07"
+kind = "report"
+engines = []
+topics = ["duty-cycle", "reliability", "population"]
+url = "https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P10081RV.pdf"
+landing_url = "https://www.epa.gov/moves/moves-nonroad-technical-reports"
+archive_url = "https://web.archive.org/web/20250920000156id_/https://nepis.epa.gov/Exe/ZyPDF.cgi?Dockey=P10081RV.pdf"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "Median Life, Annual Activity, and Load Factor Values for Nonroad Engine Emissions Modeling"
+pages = 47
+blob = "sha256:47684d7f8ba4b5dddd3496b82f8e2cabd02e53280044f34ecacc26705958352b"
+blob_ext = "pdf"
+notes = "Government report behind the NONROAD2008a model. The publisher's document server refused connections on the day; the stored file is the archived copy at archive_url. Table 1 (file p.5): expected diesel engine life in hours at full load, 2500 below 50 hp, 4667 for 51-300 hp, 7000 above 300 hp; the 7000 hours come from highway heavy-duty engine makers, the 4667 hours are two thirds of it. Appendix tables (file p.26-29): load factor and annual activity by equipment type, for example diesel agricultural tractors 0.59 and 475 hours per year, light commercial generator sets 0.43 and 338, irrigation sets 0.43 and 749, excavators 0.59 and 1092, forklifts 0.59 and 1700. Activity from a 1998 owner survey database; default model inputs, not measurements of one engine."

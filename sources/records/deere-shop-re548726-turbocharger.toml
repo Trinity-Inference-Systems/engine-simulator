@@ -1,0 +1,15 @@
+id = "deere-shop-re548726-turbocharger"
+title = "RE548726: Turbocharger"
+publisher = "Deere & Company"
+kind = "web-page"
+engines = ["deere-4045"]
+topics = ["turbocharger"]
+url = "https://shop.deere.com/us/product/RE548726%3A+Turbocharger/p/RE548726"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "RE548726: Turbocharger"
+blob = "sha256:90ee7a85a9164c0ff4b6dddf640bb449b9ec887932a72c0eddc0fe8df4361a77"
+blob_ext = "html"
+variants = ["Turbocharger fitted to 4045HF285, 4045HF485, 4045TF252/254 and tractor 6330/6430 among others"]
+notes = "Deere online parts store product page. Compatible-equipment list includes 4045HF285; dimensions and port sizes only, no make or model of the turbocharger, no wastegate statement."

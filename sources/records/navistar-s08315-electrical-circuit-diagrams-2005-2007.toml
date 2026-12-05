@@ -1,0 +1,18 @@
+id = "navistar-s08315-electrical-circuit-diagrams-2005-2007"
+title = "Service Manual Section: 3200, 4100, 4200, 4300, 4400, 7300, 7400, 7500, 7600, 7700, 8500, 8600, MXT, RXT Models Built Oct. 1, 2005 to Feb. 28, 2007, Electrical Circuit Diagrams"
+publisher = "Navistar, Inc."
+doc_number = "S08315"
+published = "2009-05-01"
+kind = "wiring-diagram"
+engines = ["navistar-dt466"]
+topics = ["wiring", "ecu", "datalink"]
+url = "https://www.international.com/-/media/project/tratongroup/international/international/vehicles/resources/tem-body-builder/body-resources-media/circuit-diagrams-documents/s08315.pdf?rev=a51166265ced400e9de62905e0a30f27"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "6.1. ELECTRONIC ENGINE CONTROLS, I6–EGR ENGINES, P. 1"
+blob = "sha256:2dd7d7ae71dadb2bf77f3fed083de71e78cdce89b8e29ce6f177d9c7dc8a86a4"
+blob_ext = "pdf"
+pages = 289
+variants = ["International trucks built Oct 2005 - Feb 2007 with I6 EGR engines (DT 466 2004+, DT 570) and I6 HEUI engines (DT 466E)"]
+notes = "Chassis-side circuits: ECM connector pin identification for I6 engines, J1708 and J1939 data link wiring, I6 EGR and I6 HEUI engine control circuits, gauges and warning lights. Engine-harness internals are in the engine diagnostic manuals."

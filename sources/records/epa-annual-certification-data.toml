@@ -1,0 +1,12 @@
+id = "epa-annual-certification-data"
+title = "Annual Certification Data for Vehicles, Engines, and Equipment"
+publisher = "U.S. Environmental Protection Agency"
+kind = "web-page"
+engines = []
+topics = ["emissions", "performance", "population"]
+url = "https://www.epa.gov/compliance-and-fuel-economy-data/annual-certification-data-vehicles-engines-and-equipment"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "As part of the certification process, data used to demonstrate compliance with federal regulations is generated."
+notes = "Links quarterly xlsx files: heavy-duty highway gasoline and diesel engines (MY2015-present, 22.83 MB; archive 1982-2016), heavy-duty vehicle GHG (MY2015-present), nonroad CI engines (MY2011-present, archive 1996-2011), marine CI engines (MY2000-present), locomotive. Spreadsheets not downloaded in this pass."

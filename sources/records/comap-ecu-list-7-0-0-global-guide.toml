@@ -1,0 +1,16 @@
+id = "comap-ecu-list-7-0-0-global-guide"
+title = "Electronic Engines Support 7.0.0 Global Guide (ECU list reference guide)"
+publisher = "ComAp a.s."
+kind = "application-guide"
+engines = ["deere-4045"]
+topics = ["datalink", "ecu"]
+url = "http://www.generator-info.com/ComAp/Control%20Panels/ECU-list-7-0-0-Global-Guide_r3.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+blob = "sha256:d231d54b01cd372511a4f020322b086fb950dfd362f22ea3974db4439d734f67"
+blob_ext = "pdf"
+pages = 419
+evidence = "Important JDEC settings for speed control via CAN are: Torque speed control - Enable TSC1 Source 1; Source Address 1 set to 3"
+variants = ["John Deere diesel engines with the JDEC engine control unit, as read by a generator-set controller"]
+notes = "Generator-set controller maker's reference of the J1939 values it exchanges with engine controllers, per make. Section 3.15.3 JDEC (printed pages 128-132) lists the SPNs read from Deere controllers of all generations (lamps, engine speed, actual and demand torque, percent load, friction torque, desired speed, temperatures, pressures, fuel rate, battery potential), marks fuel rail pressure and manifold air pressure as proprietary parameters, and gives the JDEC settings for speed control over CAN (TSC1 from source address 3, all throttles disabled). It does not separate the Level 16 controller and prints no periods, priorities or bit rate for Deere. Hosted on a generator documentation mirror."

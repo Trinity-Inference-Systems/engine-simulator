@@ -1,0 +1,16 @@
+id = "borgwarner-airwerks-s300sx-e-super-core-sheet"
+title = "S300SX-E Super-Core frame dimensions"
+publisher = "BorgWarner Turbo Systems"
+kind = "datasheet"
+engines = ["navistar-dt466"]
+topics = ["turbocharger"]
+url = "https://www.borgwarner.com/docs/default-source/iam/boosting-technologies/s300sx-e.pdf?sfvrsn=c29f8f3c_2"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "S300SX-E"
+blob = "sha256:dc87c21aee94381a8d2ac72941a61890786cea38b290f25b1fb3a4a6a4b3a003"
+blob_ext = "pdf"
+pages = 1
+variants = ["BorgWarner AirWerks S300SX-E fixed-geometry aftermarket turbocharger of the S300 frame; not the S300V fitted to the DT 466"]
+notes = "One catalogue page (printed p. 46) for the fixed-geometry S300SX-E of the same S300 frame as the S300V: frame dimensions, compressor wheel diameters (83.47-91.44 mm), turbine wheel diameters (76.20-79.76 mm) and turbine housing A/R options. No compressor or turbine map. Recorded as the nearest published S300-frame document; it is not data for the S300V110/S300V111 variable-geometry units."

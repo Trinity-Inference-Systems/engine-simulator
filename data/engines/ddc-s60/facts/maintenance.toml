@@ -1,0 +1,509 @@
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 60000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1701
+locator = "p. 12-5, Table 12-1 Measurement/Adjustment Period"
+quote = "Vehicle Engines 60,000 miles (96,000 km) or 24 months"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, initial measurement/adjustment of valve lash and injector height; or 24 months, whichever first"
+notes = "After the initial check, adjust only as required. Earlier recommendation was 120,000 miles (190,000 km)."
+
+[[fact]]
+key = "maintenance.valve_lash_adjust.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 24
+unit = "month"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1701
+locator = "p. 12-5, Table 12-1 Measurement/Adjustment Period"
+quote = "Vehicle Engines 60,000 miles (96,000 km) or 24 months"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, initial measurement/adjustment of valve lash and injector height; or 60,000 miles, whichever first"
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-7se270-lubricating-oil-fuel-filters-2007"
+page = 21
+locator = "7SE270 p. 4-3, Table 4-3 Maximum Oil Drain and Filter Change Intervals (pre-2007 on-highway)"
+quote = "50, 55, 60*, 71, 92 15,000 miles (24,000 km)"
+confidence = "A"
+verification = "quote"
+condition = "highway truck and motor coach, pre-2007 Series 60, ULSD fuel with API CJ-4 or CI-4 Plus oil"
+notes = "Footnote: engines with EGR may use 22,500 miles with DDC-approved oil; not applicable to this non-EGR variant."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 6000
+unit = "mi"
+source = "ddc-7se270-lubricating-oil-fuel-filters-2007"
+page = 21
+locator = "7SE270 p. 4-3, Table 4-3 Maximum Oil Drain and Filter Change Intervals (pre-2007 on-highway)"
+quote = "50†, 55, 60, 71, 92 6,000 miles (9,600 km)"
+confidence = "A"
+verification = "quote"
+condition = "city transit coach, pre-2007 Series 60"
+
+[[fact]]
+key = "maintenance.oil_filter.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-7se270-lubricating-oil-fuel-filters-2007"
+page = 21
+locator = "7SE270 p. 4-3, Table 4-3 Maximum Oil Drain and Filter Change Intervals (pre-2007 on-highway)"
+quote = "50, 55, 60*, 71, 92 15,000 miles (24,000 km)"
+confidence = "A"
+verification = "quote"
+condition = "highway truck and motor coach; filters changed with the oil"
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1333
+locator = "6SE483 p. 5-15, Table 5-5 Maximum Oil Drain Intervals"
+quote = "Highway Truck and Motor Coach† 15,000 miles (24,000 km)"
+confidence = "A"
+verification = "quote"
+condition = "highway truck and motor coach"
+notes = "Footnote: these drain intervals apply to pre-1998 model year engines; 1998 and newer engines may require modification based on used oil analysis (refer to 7SE270)."
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 300
+unit = "h"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1333
+locator = "6SE483 p. 5-15, Table 5-5 Maximum Oil Drain Intervals"
+quote = "Fire Fighting, Crash/Rescue, and Emergency Vehicle 6,000 Miles (9,600 km), 300 hours, or 1 year*"
+confidence = "A"
+verification = "quote"
+condition = "fire fighting, crash/rescue and emergency vehicles; or 6,000 miles or 1 year, whichever first"
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 3
+unit = "month"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1333
+locator = "6SE483 p. 5-15, Table 5-5 Maximum Oil Drain Intervals"
+quote = "City Transit Coach, Pick-up and Delivery, 6,000 Miles (9,600 km), 300 hours, or 3 months*"
+confidence = "A"
+verification = "quote"
+condition = "city transit, pick-up and delivery, stop-and-go, short trip; or 6,000 miles or 300 hours, whichever first"
+
+[[fact]]
+key = "maintenance.oil_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 88
+locator = "DDC-SVC-MAN-0039 p. 77, Table 15 Maximum Oil Drain and Filter Change Interval"
+quote = "Highway Truck & Motor Coach 15,000 Miles (24,000 km)"
+confidence = "A"
+verification = "quote"
+condition = "highway truck and motor coach, fuel sulfur 0.05 weight percent or less"
+
+[[fact]]
+key = "maintenance.fuel_filter.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1737
+locator = "p. 13-11, 6SE483 section 13.5 Maintenance of Vehicle Engines, 13.5.2"
+quote = "Every 15,000 miles (24,000 km) or 6 months, the following components must be inspected, serviced, corrected or replaced as necessary. Air cleaner, refer to section 13.13.12 Likewise, the following components must be replaced every 15,000 miles (24,000 km) or 6 months. Lubricating oil, refer to section 13.13.1 Lubricating oil filter, refer to section 13.13.13 Fuel filter"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, replace; or 6 months"
+
+[[fact]]
+key = "maintenance.coolant_filter.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1737
+locator = "p. 13-11, 6SE483 section 13.5 Maintenance of Vehicle Engines, 13.5.2"
+quote = "replaced every 15,000 miles (24,000 km) or 6 months. Lubricating oil, refer to section 13.13.1 Lubricating oil filter, refer to section 13.13.13 Fuel filter, refer to section 13.13.14 Coolant filter and inhibitor"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, replace coolant filter and inhibitor; or 6 months"
+
+[[fact]]
+key = "maintenance.air_filter.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 15000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1737
+locator = "p. 13-11, 6SE483 section 13.5 Maintenance of Vehicle Engines, 13.5.2"
+quote = "Every 15,000 miles (24,000 km) or 6 months, the following components must be inspected, serviced, corrected or replaced as necessary. Air cleaner"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, inspect/service air cleaner; or 6 months"
+
+[[fact]]
+key = "maintenance.belt_inspect.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 7500
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1737
+locator = "p. 13-11, 6SE483 section 13.5 Maintenance of Vehicle Engines, 13.5.1"
+quote = "Every 7,500 miles (12,000 km), the following components must be inspected, serviced, corrected or replaced as necessary. Battery, refer to section 13.13.9 Drive belts"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines, inspect drive belts"
+
+[[fact]]
+key = "maintenance.engine_tuneup.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 60000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1738
+locator = "p. 13-12, 6SE483 section 13.5 Maintenance of Vehicle Engines, 13.5.5 (60,000 miles or 24 months)"
+quote = "Every 60,000 miles (97,000 km) or 24 months, the following components must be inspected, serviced, corrected or replaced as necessary."
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines; listed under the 60,000 miles (97,000 km) or 24 month interval"
+notes = "Engine tune-up (valve lash, injector height) is in the 13.5.5 list on the same page; it reappears in the 120,000 mile list."
+
+[[fact]]
+key = "maintenance.crankcase_vent.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 200000
+unit = "mi"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1741
+locator = "p. 13-15, 6SE483 section 13.5 Maintenance of Vehicle Engines, 13.5.12"
+quote = "Every 200,000 miles (321,000 km) or 4000 hours, the following component must be replaced: Rocker cover-mounted breather assembly and seal for closed crankcase breather system"
+confidence = "A"
+verification = "quote"
+condition = "vehicle engines with closed crankcase breather; replace breather assembly; or 4000 hours"
+
+[[fact]]
+key = "maintenance.coolant_test.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 20000
+unit = "mi"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 108
+locator = "DDC-SVC-MAN-0039 p. 97, Table 20 Required Coolant Inhibitor Test Intervals"
+quote = "On-Highway Trucks and Motor Coaches 20,000 Miles (32,000 Kilometers)"
+confidence = "A"
+verification = "quote"
+condition = "on-highway trucks and motor coaches, coolant inhibitor (nitrite) test"
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 300000
+unit = "mi"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 110
+locator = "DDC-SVC-MAN-0039 p. 99, Table 21 Coolant Maintenance Intervals"
+quote = "Propylene Glycol 300,000 Miles Drain and clean system. / Water + SCA (480,000 km) Refill with new coolant."
+confidence = "A"
+verification = "quote"
+condition = "ethylene or propylene glycol / water + SCA inhibitor, drain and refill"
+
+[[fact]]
+key = "maintenance.coolant_change.interval"
+variant = "ddc-s60-12.7-ddec4"
+value = 600000
+unit = "mi"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 110
+locator = "DDC-SVC-MAN-0039 p. 99, Table 21 Coolant Maintenance Intervals"
+quote = "Propylene Glycol 600,000 Miles Drain and clean system. / Water + OAT (960,000 km) Replace with new coolant."
+confidence = "A"
+verification = "quote"
+condition = "ethylene or propylene glycol / water + OAT inhibitor, drain and refill"
+
+[[fact]]
+key = "maintenance.coolant_test.nitrite.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 900
+unit = "ppm"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 111
+locator = "DDC-SVC-MAN-0039 p. 100, SCA test"
+quote = "Additional SCA must be added to the coolant when it becomes depleted, as indicated by a nitrite concentration of 900 PPM or less."
+confidence = "A"
+verification = "quote"
+condition = "non-OAT coolant; add SCA at or below this nitrite level"
+
+[[fact]]
+key = "maintenance.coolant_test.nitrite.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 3200
+unit = "ppm"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 111
+locator = "DDC-SVC-MAN-0039 p. 100, SCA test"
+quote = "If the nitrite concentration is above 3200 PPM, the system is over-inhibited and should be partially drained"
+confidence = "A"
+verification = "quote"
+condition = "non-OAT coolant; above this the system is over-inhibited"
+
+[[fact]]
+key = "maintenance.oil_specification"
+variant = "ddc-s60-12.7-ddec4"
+value = "API CI-4 or CH-4"
+unit = "text"
+source = "ddc-svc-man-0039-series-60-on-highway-operators-guide-2006"
+page = 86
+locator = "DDC-SVC-MAN-0039 p. 75, Lubricant Requirements"
+quote = "Non-EGR Engines — API CI-4 or CH-4 oils are recommended for use in all non-EGR engines."
+confidence = "A"
+verification = "quote"
+condition = "non-EGR Series 60 engines"
+notes = "EGR engines (October 2002 and later build) require CI-4. 6SE483 (2004) states CH-4 may be used in all Series 60 engines."
+
+[[fact]]
+key = "maintenance.oil_analysis.soot.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.5
+unit = "percent_mass"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Carbon (Soot) Content, E-1131 or LEMSM* Engine Combustion 1.5"
+confidence = "A"
+verification = "quote"
+condition = "used oil, immediate change limit"
+
+[[fact]]
+key = "maintenance.oil_analysis.fuel_dilution.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 2.5
+unit = "percent_vol"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Fuel Vol., % Maximum D 3524 Engine 2.5"
+confidence = "A"
+verification = "quote"
+condition = "used oil, immediate change limit"
+
+[[fact]]
+key = "maintenance.oil_analysis.water.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.3
+unit = "percent_vol"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Water Content (Dilution), D 1744 Engine 0.30"
+confidence = "A"
+verification = "quote"
+condition = "used oil, immediate change limit"
+
+[[fact]]
+key = "maintenance.oil_analysis.iron.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 150
+unit = "ppm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Iron Content, Maximum D 5185 Engine Wear 150"
+confidence = "A"
+verification = "quote"
+condition = "used oil, immediate change limit"
+
+[[fact]]
+key = "maintenance.oil_analysis.copper.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 30
+unit = "ppm"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Copper Content, Maximum D 5185 Engine Wear 30"
+confidence = "A"
+verification = "quote"
+condition = "used oil, immediate change limit"
+
+[[fact]]
+key = "maintenance.oil_analysis.tbn.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 1.0
+unit = "mg_KOH_per_g"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Total Base Number (TBN) D 4739D 2896 Oil 1.0"
+confidence = "A"
+verification = "quote"
+condition = "used oil, immediate change limit, ASTM D 4739"
+notes = "Rendered table prints 1.0 and 2.0 in the limit column against \"D 4739D 2896\": 1.0 for ASTM D 4739 and 2.0 for ASTM D 2896 by row order."
+
+[[fact]]
+key = "maintenance.oil_analysis.viscosity_increase.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 40.0
+unit = "percent"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Viscosity at 40 C cS D-445 Engine & Oil 40.0"
+confidence = "A"
+verification = "quote"
+condition = "used oil, maximum increase at 40 C"
+
+[[fact]]
+key = "maintenance.oil_analysis.viscosity_decrease.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 15.0
+unit = "percent"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1336
+locator = "6SE483 p. 5-18, Table 5-7 Used Lubricating Oil Analysis Guidelines for Immediate Oil Change"
+quote = "Maximum Increase-% 15.0"
+confidence = "A"
+verification = "quote"
+condition = "used oil, maximum decrease at 40 C"
+notes = "Text layer splits the label rows; the rendered table shows 40.0 for maximum increase and 15.0 for maximum decrease."
+
+[[fact]]
+key = "maintenance.work_time.engine_service"
+variant = "ddc-s60-12.7-ddec4"
+value = 2.0
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1841
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Service 2.0 102,120"
+confidence = "B"
+verification = "quote"
+condition = "Engine Assembly, Service, unit (organizational) level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.engine_overhaul"
+variant = "ddc-s60-12.7-ddec4"
+value = 30.0
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1841
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Overhaul 30.0 100,101,120"
+confidence = "B"
+verification = "quote"
+condition = "Engine Assembly, Overhaul, depot level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.engine_replace"
+variant = "ddc-s60-12.7-ddec4"
+value = 17.0
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1841
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Replace 17.0 100,100,120"
+confidence = "B"
+verification = "quote"
+condition = "Engine Assembly, Replace, direct support level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.oil_filter_replace"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.8
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1842
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Oil Filter Replace 0.8 102"
+confidence = "B"
+verification = "quote"
+condition = "Oil Filter, Replace, unit level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.air_cleaner_replace"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.3
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1842
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Air Cleaner Assembly Replace 0.3 120"
+confidence = "B"
+verification = "quote"
+condition = "Air Cleaner Assembly, Replace, unit level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.piston_rod_replace"
+variant = "ddc-s60-12.7-ddec4"
+value = 18.0
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1841
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Replace 18.0 25,31,34,35,"
+confidence = "B"
+verification = "quote"
+condition = "Rod, Piston and Pin, Replace, general support level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.cylinder_head_repair"
+variant = "ddc-s60-12.7-ddec4"
+value = 10.4
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1841
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Repair 10.4 3,13,23,26,27,"
+confidence = "B"
+verification = "quote"
+condition = "Cylinder Head Assembly, Repair, general support level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.turbocharger_replace"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.8
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1842
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Turbocharger Replace 0.8 5,99,100,120"
+confidence = "B"
+verification = "quote"
+condition = "Turbocharger, Replace, direct support level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."
+
+[[fact]]
+key = "maintenance.work_time.injector_replace"
+variant = "ddc-s60-12.7-ddec4"
+value = 2.0
+unit = "h"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 1842
+locator = "WP 0234 00, Table 1, MAC for the M915A3 Tractor Truck, group 01 Engine and 03 Fuel System"
+quote = "Fuel Injector Assembly Replace 2.0 100,120"
+confidence = "B"
+verification = "quote"
+condition = "Fuel Injector Assembly, Replace, direct support level"
+notes = "Work time figure of the maintenance allocation chart: man-hours for the function on the M915A3 truck, engine in the vehicle; not downtime."

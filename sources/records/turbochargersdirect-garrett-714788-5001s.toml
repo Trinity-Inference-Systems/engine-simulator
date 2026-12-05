@@ -1,0 +1,15 @@
+id = "turbochargersdirect-garrett-714788-5001s"
+title = "New Genuine OEM Garrett GTA4294BNS Turbocharger For Detroit Diesel Series 60 12.7L 430HP TUR-100041-GTN"
+publisher = "Turbochargers Direct"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://turbochargersdirect.com/new-genuine-oem-garrett-gta4294bns-turbocharger-for-detroit-diesel-series-60-12-7l-430hp-tur-100041-gtn/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "This turbo has a 82mm x 75mm turbine wheel inside of a 1.28 AR exhaust housing."
+blob = "sha256:b6c7b0b7cb607488a9c843c169ccf9cc2bae2bdd72f69cf175c35d6bed013c4c"
+blob_ext = "md"
+variants = ["Garrett 714788-5001S (GTA4294BNS), interchange list including 23522188"]
+notes = "Aftermarket seller's listing: turbine wheel 82 x 75 mm in a 1.28 A/R housing, compressor wheel 71 mm inducer and 94 mm overall. A seller's claim, not a Garrett or Detroit Diesel statement."

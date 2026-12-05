@@ -1,0 +1,14 @@
+id = "python-can-j1939-software"
+title = "can-j1939: SAE J1939 for Python"
+publisher = "juergenH87 (GitHub)"
+kind = "software"
+engines = []
+topics = ["datalink", "dtc"]
+url = "https://github.com/juergenH87/python-can-j1939/tree/01aba95cca43847bc272ec7ddb12048f587e6554"
+landing_url = "https://github.com/juergenH87/python-can-j1939"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "full support of transport protocol (up to 1785 bytes) according SAE J1939/21 for sending and receiving"
+license = "MIT"
+notes = "Python stack on python-can: NAME, address claiming, TP (CMDT and BAM), J1939-22 FD transport, requests, DM1 tool and ECU, DM11 tool, DM22. j1939_21.py sets Tr 0.200 s, Th 0.500 s, T1 0.750 s, T2 1.250 s, T3 1.250 s, T4 1.050 s and a 0.050 s BAM packet interval, control bytes RTS 16, CTS 17, EOM_ACK 19, BAM 32, abort 255, abort reasons 1-3. Rejects DTCs with the deprecated SPN conversion methods. File not stored."

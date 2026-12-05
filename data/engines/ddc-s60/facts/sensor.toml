@@ -1,0 +1,880 @@
+[[fact]]
+key = "sensor.coolant_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 295
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 14.1"
+quote = "Flash Code 14 indicates that the engine Coolant Temperature Sensor (CTS) or Oil Temperature Sensor (OTS), See Figure 14-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 14 (PID 110 FMI 3 / PID 175 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.oil_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 295
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 14.1"
+quote = "Flash Code 14 indicates that the engine Coolant Temperature Sensor (CTS) or Oil Temperature Sensor (OTS), See Figure 14-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 14 (PID 110 FMI 3 / PID 175 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.coolant_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 307
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 15.1"
+quote = "Flash Code 15 indicates that the Coolant Temperature Sensor (CTS), or Oil Temperature Sensor (OTS), see Figure 15-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 15 (PID 110 FMI 4 / PID 175 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.oil_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 307
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 15.1"
+quote = "Flash Code 15 indicates that the Coolant Temperature Sensor (CTS), or Oil Temperature Sensor (OTS), see Figure 15-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 15 (PID 110 FMI 4 / PID 175 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.fuel_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 375
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 23.1"
+quote = "Flash Code 23 indicates that the engine Fuel Temperature Sensor (FTS), see Figure 23-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 23 (PID 174 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.fuel_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 385
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 24.1"
+quote = "Flash Code 24 indicates that the engine Fuel Temperature Sensor (FTS), see Figure 24-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 24 (PID 174 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.intake_air_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 403
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 27.1"
+quote = "Flash Code 27 indicates that the engine Air Temperature Sensor (ATS), see Figure 27-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 27 (PID 172 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.coolant_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 295
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 14.1"
+quote = "Flash Code 14 indicates that the engine Coolant Temperature Sensor (CTS) or Oil Temperature Sensor (OTS), See Figure 14-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 14 (PID 110 FMI 3 / PID 175 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.oil_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 295
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 14.1"
+quote = "Flash Code 14 indicates that the engine Coolant Temperature Sensor (CTS) or Oil Temperature Sensor (OTS), See Figure 14-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 14 (PID 110 FMI 3 / PID 175 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.coolant_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 307
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 15.1"
+quote = "Flash Code 15 indicates that the Coolant Temperature Sensor (CTS), or Oil Temperature Sensor (OTS), see Figure 15-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 15 (PID 110 FMI 4 / PID 175 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.oil_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 307
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 15.1"
+quote = "Flash Code 15 indicates that the Coolant Temperature Sensor (CTS), or Oil Temperature Sensor (OTS), see Figure 15-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 15 (PID 110 FMI 4 / PID 175 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.fuel_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 375
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 23.1"
+quote = "Flash Code 23 indicates that the engine Fuel Temperature Sensor (FTS), see Figure 23-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 23 (PID 174 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.fuel_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 385
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 24.1"
+quote = "Flash Code 24 indicates that the engine Fuel Temperature Sensor (FTS), see Figure 24-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 24 (PID 174 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.intake_air_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 403
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 27.1"
+quote = "Flash Code 27 indicates that the engine Air Temperature Sensor (ATS), see Figure 27-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 27 (PID 172 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "Logged only during warm engine operation. The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.intake_air_temp.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 413
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 28.1"
+quote = "Flash Code 28 indicates that the engine Air Temperature Sensor (ATS), see Figure 28-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 28 (PID 172 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 443
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 33.1"
+quote = "Flash Code 33 indicates that the engine Turbo Boost Sensor (TBS), see Figure 33-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 33 (PID 102 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 455
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 34.1"
+quote = "Flash Code 34 indicates that the engine Turbo Boost Sensor (TBS), see Figure 34-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 34 (PID 102 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.oil_pressure.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 467
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 35.1"
+quote = "Flash Code 35 indicates that the engine Oil Pressure Sensor (OPS), see Figure 35-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 35 (PID 100 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.oil_pressure.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 477
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 36.1"
+quote = "Flash Code 36 indicates that the engine Oil Pressure Sensor (OPS), see Figure 36-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 36 (PID 100 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.fuel_pressure.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 487
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 37.1"
+quote = "Flash Code 37 indicates that the engine Fuel Pressure Sensor (FPS), see Figure 37-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 37 (PID 94 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.fuel_pressure.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 497
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 38.1"
+quote = "Flash Code 38 indicates that the engine Fuel Pressure Sensor (FPS), see Figure 38-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 38 (PID 94 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.coolant_level.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 287
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 13.1"
+quote = "Flash Code 13 indicates that the Coolant Level Sensor (CLS) input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 13 (PID 111 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.coolant_level.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 319
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 16.1"
+quote = "Flash Code 16 indicates that the engine Coolant Level Sensor (CLS), see Figure 16-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 16 (PID 111 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.accelerator_pedal.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 351
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 21.1"
+quote = "Flash Code 21 indicates that the Throttle Position Sensor (TPS), see Figure 21-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 21 (PID 91 FMI 3); signal > 95% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.accelerator_pedal.fault_low_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.25
+unit = "V"
+source = "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001"
+page = 361
+locator = "TM 9-2320-302-20 WP 0007 00, embedded DDC 6SE497 9709 section 22.1"
+quote = "Flash Code 22 indicates that the Throttle Position Sensor (TPS), see Figure 22-1, input to the ECM has dropped below 5% (normally < 0.25 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 22 (PID 91 FMI 4); signal < 5% of the 5 V sensor supply"
+notes = "The percentage is the defined threshold; the voltage is printed as the normal equivalent. Maturation time is not stated."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "mounted to the intake manifold"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 990
+locator = "6SE483 p. 2-214, section 2.25 Turbo Boost Pressure Sensor"
+quote = "The Series 60 Diesel Turbo Boost Sensor (TBS) is mounted to the intake manifold with two bolts."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_pressure.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "main engine oil gallery"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 995
+locator = "6SE483 p. 2-219, section 2.27 Oil Pressure Sensor"
+quote = "The Oil Pressure Sensor (OPS) is installed into the main engine oil gallery. A typical location is the left rear corner of the cylinder block."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_pressure.fault_delay"
+variant = "ddc-s60-12.7-ddec4"
+value = 7
+unit = "s"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 995
+locator = "6SE483 p. 2-219, section 2.27"
+quote = "A low oil pressure signal exceeding seven seconds is used by the ECM to begin the stop engine or warning function."
+confidence = "A"
+verification = "quote"
+condition = "low oil pressure, before stop engine/warning function"
+derived = true
+derivation = "\"seven seconds\" written out in the quote"
+
+[[fact]]
+key = "sensor.oil_temp.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "main engine oil gallery"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 997
+locator = "6SE483 p. 2-221, section 2.28 Oil Temperature Sensor"
+quote = "The Oil Temperature Sensor (OTS) is installed into the main engine oil gallery. A typical location is the left rear corner of the cylinder block."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_temp.fault_delay"
+variant = "ddc-s60-12.7-ddec4"
+value = 2
+unit = "s"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 997
+locator = "6SE483 p. 2-221, section 2.28"
+quote = "Oil temperatures exceeding specification for two seconds or more will begin the stop engine or warning function."
+confidence = "A"
+verification = "quote"
+condition = "high oil temperature, before stop engine/warning function"
+derived = true
+derivation = "\"two seconds\" written out in the quote"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "bottom of the intake manifold"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 999
+locator = "6SE483 p. 2-223, section 2.29 Air Temperature Sensor"
+quote = "On DDEC III/IV engines there is an Air Temperature Sensor (ATS) mounted to the bottom of the intake manifold."
+confidence = "A"
+verification = "quote"
+notes = "DDEC calls it the Air Temperature Sensor; it measures intake manifold air temperature after the charge air cooler."
+
+[[fact]]
+key = "sensor.coolant_temp.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "right rear corner of the cylinder head, behind the turbocharger"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1005
+locator = "6SE483 p. 2-229, section 2.31 Coolant Temperature Sensor"
+quote = "The Coolant Temperature Sensor (CTS) is mounted on the right rear corner of the cylinder head, behind the turbocharger."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.cam_position.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "rear of the gear case"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1007
+locator = "6SE483 p. 2-231, section 2.32 Synchronous Reference Sensor"
+quote = "The Synchronous Reference Sensor (SRS) is an electronic component that is mounted to the rear of the gear case."
+confidence = "A"
+verification = "quote"
+notes = "DDEC name: Synchronous Reference Sensor (SRS)."
+
+[[fact]]
+key = "sensor.cam_position.signal_position"
+variant = "ddc-s60-12.7-ddec4"
+value = 45
+unit = "deg_crank"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1008
+locator = "6SE483 p. 2-232, section 2.32"
+quote = "The bull gear pin passes by the SRS as the number one piston reaches approximately 45 degrees before Top-Dead-Center (TDC)."
+confidence = "A"
+verification = "quote"
+condition = "one pulse per bull-gear revolution, cylinder 1 approximately 45 degrees before TDC"
+notes = "Before TDC; sign convention left to the model."
+
+[[fact]]
+key = "sensor.crank_position.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "left side of the gear case, near the crankshaft centerline"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1010
+locator = "6SE483 p. 2-234, section 2.33 Timing Reference Sensor"
+quote = "The Timing Reference Sensor (TRS) is an electronic component that is mounted to the left side of the gear case, near the crankshaft centerline."
+confidence = "A"
+verification = "quote"
+notes = "Tooth count of the timing wheel not found in the stored documents."
+
+[[fact]]
+key = "sensor.fuel_temp.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "secondary fuel filter"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1019
+locator = "6SE483 p. 2-243, section 2.36 Fuel Temperature Sensor"
+quote = "The Series 60 diesel engine Fuel Temperature Sensor (FTS) is installed into the secondary fuel filter."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.fuel_pressure.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "secondary fuel filter"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1016
+locator = "6SE483 p. 2-240, section 2.35 Fuel Pressure Sensor"
+quote = "The Fuel Pressure Sensor (FPS) is installed into the secondary fuel filter. The FPS is not used in all applications."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.coolant_level.location"
+variant = "ddc-s60-12.7-ddec4"
+value = "top tank or overfill tank"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 1012
+locator = "6SE483 p. 2-236, section 2.34 Coolant Level Sensor"
+quote = "The sensor probe (supplied by the vehicle, vessel or equipment manufacturer) is mounted in the top tank or overfill tank."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.coolant_temp.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "thermistor"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 155
+locator = "7SA742 p. 3-113, section 3.14.5"
+quote = "The CTS is a thermistor type sensor that has a variable resistance, when exposed to different temperatures."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_temp.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "thermistor"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 161
+locator = "7SA742 p. 3-119, section 3.14.12"
+quote = "The OTS is a thermistor type sensor that has a variable resistance, when exposed to different temperatures."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.fuel_temp.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "thermistor"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 159
+locator = "7SA742 p. 3-117, section 3.14.9"
+quote = "The FTS (see Figure 3-80) is a thermistor type sensor that has a variable resistance, when exposed to different temperatures."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.intake_manifold_temp.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "thermistor"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 153
+locator = "7SA742 p. 3-111, section 3.14.2"
+quote = "The ATS (see Figure 3-69) is a thermistor type sensor that has a variable resistance, when exposed to different temperatures."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.oil_pressure.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "variable capacitance"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 160
+locator = "7SA742 p. 3-118, section 3.14.11"
+quote = "The OPS is a variable capacitance sensor that produces a linear analog signal, indicating engine oil pressure"
+confidence = "A"
+verification = "quote"
+notes = "Same section shows the Series 2000/4000 sensor figure; Table 3-44 lists variable capacitance for oil gallery pressure generally."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "Variable Capacitance"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 147
+locator = "7SA742 p. 3-105, Table 3-44 Sensor Types"
+quote = "Used to monitor barometric air, manifold, oil gallery and optional pump pressures."
+confidence = "A"
+verification = "quote"
+derived = true
+derivation = "Table 3-44 row: sensor type \"Variable Capacitance\" in the left column against this description; the text layer separates the two cells."
+
+[[fact]]
+key = "sensor.crank_position.type"
+variant = "ddc-s60-12.7-ddec4"
+value = "variable reluctance"
+unit = "text"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 162
+locator = "7SA742 p. 3-120, section 3.14.13"
+quote = "The Timing Reference Sensor (TRS) is a variable reluctance type sensor that indicates crank position of every cylinder."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "sensor.accelerator_pedal.signal_range.min"
+variant = "ddc-s60-12.7-ddec4"
+value = 0.5
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 147
+locator = "7SA742 p. 3-105, Table 3-44 Sensor Types"
+quote = "Used to sense throttle position. The output should between .5"
+confidence = "A"
+verification = "quote"
+condition = "variable resistance (potentiometer) throttle position sensor"
+
+[[fact]]
+key = "sensor.accelerator_pedal.signal_range.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.5
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 147
+locator = "7SA742 p. 3-105, Table 3-44 Sensor Types"
+quote = "Variable Resistance (Potentiometer) and 4.5 V."
+confidence = "A"
+verification = "quote"
+condition = "variable resistance (potentiometer) throttle position sensor"
+
+[[fact]]
+key = "sensor.supply_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 5
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 107
+locator = "7SA742 p. 3-65, Table 3-30 Typical On-highway ESH-to-ECM Connector Pin Definitions"
+quote = "W-1 416 SENSOR SUPPLY (5VDC)"
+confidence = "A"
+verification = "quote"
+condition = "ECM sensor supply, circuit 416, cavity W-1"
+
+[[fact]]
+key = "sensor.oil_pressure.signal_range.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 65
+unit = "psi"
+pressure_ref = "gauge"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 539
+locator = "7SA742 p. 6-17, PID 100"
+quote = "PID 100 - Engine Oil Pressure update rate: 1 time/s resolution: 0.5 psi/Bit (Uns/SI) source: Oil pressure sensor sensor range: 0 to 65 psi"
+confidence = "A"
+verification = "quote"
+condition = "J1587 PID 100 sensor range"
+notes = "PID 19 (extended range) lists 0 to 145 psi for the oil pressure sensor; which applies to the Series 60 OPS is not stated."
+
+[[fact]]
+key = "sensor.coolant_temp.signal_range.max"
+variant = "ddc-s60-12.7-ddec4"
+value = 300
+unit = "degF"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 541
+locator = "7SA742 p. 6-19, PID 110"
+quote = "PID 110 - Coolant Temperature update rate: 1 time/s resolution: 1 F/Bit (Uns/SI) source: Coolant Temperature Sensor sensor range: 0 to 300 F"
+confidence = "A"
+verification = "quote"
+condition = "J1587 PID 110 sensor range"
+
+[[fact]]
+key = "sensor.coolant_temp.fault_high_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 4.75
+unit = "V"
+source = "ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000"
+page = 252
+locator = "6SE497 (2000 revision) p. 14-3, section 14.1"
+quote = "Flash Code 14 indicates that the engine Coolant Temperature Sensor (CTS) or Oil Temperature Sensor (OTS), See Figure 14-1, input to the ECM has exceeded 95% (normally >4.75 volts) of the sensor supply voltage."
+confidence = "A"
+verification = "quote"
+condition = "Flash Code 14 (PID 110 FMI 3 / PID 175 FMI 3); signal > 95% of the 5 V sensor supply; 6SE497 2000 revision"
+notes = "Same threshold as the 1997 (9709) edition reproduced in TM 9-2320-302-20. Logged only during warm engine operation."
+
+[[fact]]
+key = "sensor.crank_position.pulses_per_revolution"
+variant = "ddc-s60-12.7-ddec4"
+value = 36
+unit = "count"
+source = "ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000"
+page = 30
+locator = "section 2.3.6, The Synchronous Reference Sensor and Timing Reference Sensor"
+quote = "The SRS sensor provides a \"once per cam revolution\" signal and the TRS sensor provides a \"36 per crankshaft revolution\" signal."
+confidence = "A"
+verification = "quote"
+condition = "DDEC III/IV timing reference sensor on the crankshaft timing wheel"
+notes = "Thirty-six pulses per crankshaft revolution; the text does not say whether the wheel has a gap, and the once-per-cam SRS pulse provides the reference."
+
+[[fact]]
+key = "sensor.cam_position.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "8929387"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128955, Sensor Assemblies"
+quote = "timing synch;8929387"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings ('timing synch', the synchronous reference sensor)"
+notes = "Listed under Sensor Assemblies for every rating group of the 2000 family and, with the same number, for the 1998 and 1999 families. The M915A3 parts manual has the same number as 'SENSOR,SYNCHRONIZE'."
+
+[[fact]]
+key = "sensor.crank_position.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "8929388"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128956, Sensor Assemblies"
+quote = "timing refer;8929388"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings ('timing refer', the timing reference sensor)"
+notes = "Listed under Sensor Assemblies for every rating group of the 2000 family and, with the same number, for the 1998 and 1999 families. The M915A3 parts manual has the same number as 'SENSOR,TIMING'."
+
+[[fact]]
+key = "sensor.oil_temp.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23518092"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128957, Sensor Assemblies"
+quote = "oil temp;23518092"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings"
+notes = "Listed under Sensor Assemblies for every rating group of the 2000 family and, with the same number, for the 1998 and 1999 families. The same part serves as the fuel temperature sensor; the M915A3 parts manual lists two of 23518092."
+
+[[fact]]
+key = "sensor.fuel_temp.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23518092"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128958, Sensor Assemblies"
+quote = "fuel temp;23518092"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings"
+notes = "Listed under Sensor Assemblies for every rating group of the 2000 family and, with the same number, for the 1998 and 1999 families."
+
+[[fact]]
+key = "sensor.coolant_temp.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23515251"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128960, Sensor Assemblies"
+quote = "coolant temp;23515251"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings"
+notes = "The 1998 and 1999 families list two coolant temperature sensors, 23514708 and 23515251; the 2000 family only 23515251. The M915A3 parts manual lists 23514708."
+
+[[fact]]
+key = "sensor.coolant_temp.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23514708"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 141843, Sensor Assemblies"
+quote = "coolant temp;23514708"
+confidence = "B"
+verification = "quote"
+condition = "1999 model year EPA engine family XDDXH12.7EGL, all ratings; listed beside 23515251"
+notes = "Also in the 1998 family and in the M915A3 parts manual."
+
+[[fact]]
+key = "sensor.intake_manifold_temp.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23515250"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128961, Sensor Assemblies"
+quote = "intake mnf tmp;23515250"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings"
+notes = "Listed under Sensor Assemblies for every rating group of the 2000 family and, with the same number, for the 1998 and 1999 families. The M915A3 parts manual lists 23515250 as well."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23522322"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 128959, Sensor Assemblies"
+quote = "comp pres;23522322"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year EPA engine family YDDXH12.7EGL, all ratings ('comp pres', the turbo boost sensor)"
+notes = "Also in the 1998 family, where one filing of the standard-power codes lists 16070629 instead (row 149498). The M915A3 parts manual lists 16070629 as 'SENSOR,MANIFOLD ABS': two part numbers for the boost sensor of these engines. The 1999 family lists no pressure sensor."
+
+[[fact]]
+key = "sensor.intake_manifold_pressure.part_number"
+variant = "ddc-s60-12.7-1998"
+value = "16070629"
+unit = "text"
+source = "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 149498, Sensor Assemblies"
+quote = "Parts Info;149498;1998;WDDXH12.7EGD;870;;;;;;;;comp pres;16070629"
+confidence = "B"
+verification = "quote"
+condition = "1998 model year EPA engine family WDDXH12.7EGD, standard-power codes, one of the filings; the others list 23522322"
+
+[[fact]]
+key = "sensor.part_numbers"
+variant = "ddc-s60-12.7-ddec4"
+columns = ["description", "part_number", "quantity"]
+units = ["text", "text", "count"]
+value = [["SENSOR,MANIFOLD ABS", "16070629", 1], ["SENSOR,ENGINE COOLA", "23514708", 1], ["TRANSMITTER,PRESSUR", "23511176", 1], ["SENSOR,ENGINE COOLA", "23518092", 2], ["SENSOR,TIMING", "8929388", 1], ["SENSOR,SYNCHRONIZE", "8929387", 1], ["SENSOR,ENGINE COOLA", "23515250", 1]]
+source = "army-tm-9-2320-302-24p-m915a3-repair-parts"
+page = 205
+locator = "p. 84-1, Figure 84 Electronic Control Module Sensors"
+quote = "1 PAOZZ 2990013189754 72582 16070629 SENSOR,MANIFOLD ABS................. 1"
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine (CAGE 72582 = Detroit Diesel)"
+notes = "The parts manual uses one stock description for all three temperature sensor numbers. By the EPA certification data 23518092 is the oil and fuel temperature sensor, 23514708 a coolant temperature sensor, 23515250 the intake manifold temperature sensor; 23511176, a pressure transmitter, is then the oil pressure sensor, which the certification data do not list."
+
+[[fact]]
+key = "sensor.oil_pressure.replacement_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23532797"
+unit = "text"
+source = "allprodiesel-pai-650657e-oil-pressure-sensor-23532797"
+page = 1
+locator = "product description"
+quote = "direct replacement for Detroit Diesel 23532797 (also 23511176)"
+confidence = "D"
+verification = "quote"
+condition = "oil pressure sensor 23511176 of the M915A3 parts manual"
+notes = "Seller's cross-reference, a lead only: 23511176 and 23532797 are treated as one sensor (1/4-18 NPT, 3-pin connector) for non-EGR Series 60 engines. A second seller files 23532797 under the brand Delphi (xzr8-delphi-23532797-oil-pressure-sensor). Neither gives a pressure range or an output characteristic."
+
+[[fact]]
+key = "sensor.oil_pressure.replacement_part_number"
+variant = "ddc-s60-12.7-ddec4"
+value = "23532797"
+unit = "text"
+source = "dtna-excelerator-dde-23511176"
+page = 1
+locator = "part page of DDE 23511176, title"
+quote = "Sup to: DDE 23532797"
+confidence = "B"
+verification = "quote"
+condition = "oil pressure sensor 23511176 of the M915A3 parts manual"
+notes = "The manufacturer's supersession; confirms the sellers' cross-reference recorded under the same key."
+
+[[fact]]
+key = "sensor.oil_pressure.supply_voltage"
+variant = "ddc-s60-12.7-ddec4"
+value = 5
+unit = "V"
+source = "dtna-excelerator-dde-23532797"
+page = 1
+locator = "part page of DDE 23532797, Electrical"
+quote = "Voltage: 5 V"
+confidence = "B"
+verification = "quote"
+condition = "oil pressure sensor 23532797, the successor of 23511176; 3-pin sensor"
+notes = "The page gives pin count 3, thread 1/4-18 NPTF and a working temperature range of -40 to +125 degC, but no pressure range and no output characteristic."

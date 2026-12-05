@@ -1,0 +1,16 @@
+id = "llamas-eriksson-2016-marine-two-stroke-egr-mvem"
+title = "A Model of a Marine Two-Stroke Diesel Engine with EGR for Low Load Simulation"
+publisher = "Linköping Electronic Conference Proceedings (EUROSIM 2016 & SIMS 2016)"
+authors = ["Xavier Llamas", "Lars Eriksson"]
+published = "2016"
+kind = "paper"
+engines = ["manbw-2stroke"]
+topics = ["modeling", "air-system", "turbocharger", "emissions", "validation-data"]
+url = "https://ep.liu.se/ecp/142/040/ecp17142040.pdf"
+doi = "10.3384/ecp17142280"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "The developed model is, as in (Alegret et al., 2015), based on the 4T50ME-X test engine from MAN Diesel & Turbo."
+variants = ["MAN 4T50ME-X research engine, 7080 kW at 123 rpm, with EGR blowers, cylinder bypass valve and auxiliary blower; two turbocharger layouts"]
+notes = "13-state MVEM (pressures, turbo speed, O2/CO2/H2O/SO2 mass fractions in scavenge and exhaust receivers), 9 control inputs. Compressor flow: Leufvén-Eriksson super-ellipse model with low-speed extrapolation (15 parameters); efficiency per Martin et al. 2009 (4 parameters). 30 stationary points for parameterisation, 24 for validation. Measurement data not published."

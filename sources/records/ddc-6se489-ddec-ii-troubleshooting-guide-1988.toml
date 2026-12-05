@@ -1,0 +1,17 @@
+id = "ddc-6se489-ddec-ii-troubleshooting-guide-1988"
+title = "DDEC II Diagnostic Troubleshooting Guide"
+publisher = "Detroit Diesel Corporation"
+doc_number = "6SE489"
+published = "1988"
+kind = "troubleshooting-manual"
+engines = ["ddc-s60"]
+topics = ["ecu", "diagnostics", "dtc", "sensors", "wiring"]
+url = "https://archive.org/stream/detroitdieselddeciidiagnostictroubleshootingguide6se4891986ocr442pages/Detroit%20Diesel%20-%20DDEC%20II%20Diagnostic%20Troubleshooting%20Guide%20-%206SE489%20-%201986%20-%20OCR%20-%20442%20pages_djvu.txt"
+landing_url = "https://archive.org/details/detroitdieselddeciidiagnostictroubleshootingguide6se4891986ocr442pages"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "All information contained in this publication is based on the latest data available at the time of publication approval."
+pages = 442
+variants = ["DDEC II controlled DDC engines including Series 60 (DDEC II used on Series 60 model years 1988-1993 per DDC bulletin 04 TS-43Rev4)"]
+notes = "OCR text of the scanned guide. Flash-code charts with go/no-go resistance and voltage checks (5 ohm, 200 ohm, 10,000 ohm limits); no sensor transfer tables found in the text. Generic to all DDEC II engines, not Series 60 specific."

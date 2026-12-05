@@ -1,0 +1,15 @@
+id = "kvaser-j1939-introduction"
+title = "SAE J1939 Introduction"
+publisher = "Kvaser AB"
+published = "2013-12-12"
+kind = "web-page"
+engines = []
+topics = ["datalink"]
+url = "https://kvaser.com/about-can/higher-layer-protocols/j1939-introduction/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "If the PF is between 0 and 239, the message is addressable (PDU1) and the PS field contains the destination address."
+blob = "sha256:5ebd8c4bfdd3ab8df7f66d567eeaf116c85500a3923355d7dd34b21d81f2aea4"
+blob_ext = "html"
+notes = "Vendor primer: identifier fields and widths, PDU1/PDU2, PGN, NAME field layout by byte, address claim and request for address claim, TP BAM and RTS/CTS/EOM sequence, 250 kbit/s, termination, worked EEC1 decode (SPN 513 and 190 scaling). No timing values for TP."

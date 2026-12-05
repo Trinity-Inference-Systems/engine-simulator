@@ -1,0 +1,167 @@
+[[fact]]
+key = "general.cylinders"
+variant = "ddc-s60-12.7-ddec4"
+value = 6
+unit = "count"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Number of Cylinders 6 6 6"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.cycle"
+variant = "ddc-s60-12.7-ddec4"
+value = "4-cycle"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Table 1 Specifications for the Series 60 Engine, 12.7L Family column"
+quote = "Type 4-cycle 4-cycle 4-cycle"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.firing_order"
+variant = "ddc-s60-12.7-ddec4"
+value = "1 5 3 6 2 4"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 29
+locator = "p. 13, Figure 7 Cylinder Designation and Firing Order"
+quote = "FIRING ORDER 1 5 3 6 2 4"
+confidence = "A"
+verification = "visual"
+notes = "Read from the rendered figure; cylinder 1 is at the front (arrow labelled FRONT)."
+
+[[fact]]
+key = "general.arrangement"
+variant = "ddc-s60-12.7-ddec4"
+value = "inline"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "It uses an inline cast iron block and has a cast iron cylinder head that contains a single overhead camshaft."
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.camshaft"
+variant = "ddc-s60-12.7-ddec4"
+value = "single overhead camshaft"
+unit = "text"
+source = "ddc-6se483-series-60-service-manual-2004"
+page = 24
+locator = "p. 8, General Description"
+quote = "cast iron cylinder head that contains a single overhead camshaft"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "general.emission_certification"
+variant = "ddc-s60-12.7-ddec4"
+value = "YDDXH12.7EGL"
+unit = "text"
+source = "carb-eo-a-290-82-ddc-series-60-12-7l-2000"
+page = 1
+locator = "p. 1, Executive Order A-290-82"
+quote = "YDDXH12.7EGL 12.7 775 Turbocharger"
+confidence = "B"
+verification = "quote"
+condition = "2000 model year"
+notes = "CARB/EPA engine family; FTP standards 4.0 g/bhp-h NOx, 0.10 PM."
+
+[[fact]]
+key = "general.aspiration"
+variant = "ddc-s60-12.7-ddec4"
+value = "Turbocharger Charge Air Cooler"
+unit = "text"
+source = "carb-eo-a-290-82-ddc-series-60-12-7l-2000"
+page = 1
+locator = "p. 1, Executive Order A-290-82"
+quote = "Turbocharger Charge Air Cooler Electronic Control Module"
+confidence = "B"
+verification = "quote"
+
+[[fact]]
+key = "general.crankshaft_mass"
+variant = "ddc-s60-12.7-ddec4"
+value = 408
+unit = "lb"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 296
+locator = "TM 9-2320-302-34 p. 0035 00-4, warning"
+quote = "Crankshaft weighs 408 lb (185.23 kg)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine"
+
+[[fact]]
+key = "general.dry_weight"
+variant = "ddc-s60-12.7-ddec4"
+value = 2850
+unit = "lb"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 108
+locator = "TM 9-2320-302-34 p. 0012 00, engine replacement, warning"
+quote = "Engine weighs 2850 lb (1294 kg)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine as lifted out of the vehicle"
+notes = "A lifting weight of the engine removed from the power pack; whether fluids are included is not stated."
+
+[[fact]]
+key = "general.exhaust_manifold_mass"
+variant = "ddc-s60-12.7-ddec4"
+value = 60
+unit = "lb"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 127
+locator = "TM 9-2320-302-34 exhaust manifold replacement, warning"
+quote = "Exhaust manifold weighs 60 lb (27 kg)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine"
+
+[[fact]]
+key = "general.cylinder_head_mass"
+variant = "ddc-s60-12.7-ddec4"
+value = 421
+unit = "lb"
+source = "army-tm-9-2320-302-34-m915a3"
+page = 142
+locator = "TM 9-2320-302-34 p. 0019 00, cylinder head replacement, warning"
+quote = "Cylinder head weighs 421 lb (191 kg)."
+confidence = "B"
+verification = "quote"
+condition = "M915A3 engine"
+
+[[fact]]
+key = "general.dimensions"
+variant = "ddc-s60-12.7-industrial-6063mk33"
+value = [1455, 1000, 1280]
+unit = "mm"
+source = "mtu-ddc-series-60-industrial-spec-sheets-2005"
+page = 6
+locator = "12.7 lit. sheet, Technical Data, Dimensions (L x W x H)"
+quote = "1455 x 1000 x 1280 (57 x 36 x 54) 1290 (2635)"
+confidence = "C"
+verification = "quote"
+condition = "length, width, height; 'All dimensions are approximate'"
+notes = "The 14.0 L sheets of the same set print the same three dimensions. The inch figures do not all agree with the millimetres (36 in for 1000 mm)."
+
+[[fact]]
+key = "general.dry_mass"
+variant = "ddc-s60-12.7-industrial-6063mk33"
+value = 1290
+unit = "kg"
+source = "mtu-ddc-series-60-industrial-spec-sheets-2005"
+page = 6
+locator = "12.7 lit. sheet, Technical Data, Mass, dry"
+quote = "1455 x 1000 x 1280 (57 x 36 x 54) 1290 (2635)"
+confidence = "C"
+verification = "quote"
+condition = "dry"
+notes = "Printed with 2635 lb, which is 1195 kg; the two figures disagree."

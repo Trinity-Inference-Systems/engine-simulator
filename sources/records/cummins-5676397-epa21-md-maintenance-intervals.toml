@@ -1,0 +1,16 @@
+id = "cummins-5676397-epa21-md-maintenance-intervals"
+title = "2021 B6.7 Maintenance Intervals / 2021 L9 Maintenance Intervals (EPA21 Medium-Duty Sell Sheet)"
+publisher = "Cummins Inc."
+doc_number = "5676397"
+published = "2021-05"
+kind = "spec-sheet"
+engines = ["cummins-b67"]
+topics = ["maintenance"]
+url = "https://mart.cummins.com/imagelibrary/data/assetfiles/0064235.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Bulletin 5676397 Produced in U.S.A. Rev. 5/21 ©2021 Cummins Inc."
+pages = 2
+variants = ["B6.7 EPA 2017 and EPA 2021 truck"]
+notes = "Side-by-side EPA 2017 vs EPA 2021 B6.7 intervals: oil (20K mi/550 h/12 mo vs 30K mi/1000 h/18 mo), fuel filter, crankcase ventilation filter, valve lash 150K mi/5000 h, DPF clean 200K mi/6500 h, DEF filter. Page 2 is the L9 (not this engine)."

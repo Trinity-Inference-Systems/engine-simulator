@@ -1,0 +1,15 @@
+id = "gm-2009-md-c-series-electrical-body-builder"
+title = "Electrical Manual – 2009 Medium Duty – C-Series – Conventional Cab"
+publisher = "General Motors Upfitter Integration"
+published = "2009"
+kind = "wiring-diagram"
+engines = ["gm-duramax66"]
+topics = ["wiring", "ecu", "sensors"]
+url = "https://www.gmupfitter.com/wp-content/uploads/2021/07/2009_MD_ElectricalMediumDuty-.pdf"
+landing_url = "https://www.gmupfitter.com/medium-heavy-duty-vehicles/medium-duty-2009/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "6.6L (LMM) Engine Control Module (ECM) – Connector C-1"
+variants = ["2009 MY 6.6L LMM in Chevrolet Kodiak / GMC TopKick C-series medium duty"]
+notes = "Body builder electrical manual: LMM ECM location and full pin tables for connectors C-1 (96-way) and C-2 (58-way) with wire colour, circuit number and function; PTO / fast-idle wiring and programmable parameters; exhaust surface temperatures. Medium-duty LMM calibration differs from pickup LMM."

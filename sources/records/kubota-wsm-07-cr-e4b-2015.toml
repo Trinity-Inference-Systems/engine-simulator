@@ -1,0 +1,15 @@
+id = "kubota-wsm-07-cr-e4b-2015"
+title = "Workshop Manual Diesel Engine V2607-CR-E4B, V2607-CR-TE4B, V2607-CR-TIE4B (DOC only), V3307-CR-TE4B, V3307-CR-TIE4B (DOC only)"
+publisher = "Kubota Corporation"
+doc_number = "9Y111-06744"
+published = "2015-01"
+kind = "service-manual"
+engines = ["kubota-v-series"]
+topics = ["geometry", "fuel-system", "air-system", "aftertreatment", "performance", "maintenance", "fluids", "wear-limits", "wiring"]
+url = "http://hd.buyaftermarketparts.com/all-7-urls_data/url_data_2/eng/parts/sm/ENGINE/Fork%20Lift/KUBOTA%20V3307-WSM.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This Workshop Manual tells the servicing personnel about the mechanism, servicing and maintenance of the V2607-CR-E4B, V2607-CR-TE4B and V3307-CR-TE4B."
+variants = ["V3307-CR-TE4B (Interim Tier 4/Stage IIIB, Denso common rail, external cooled EGR with electric EGR valve, turbo, DOC+DPF, CR 17.5)", "V3307-CR-TIE4B (DOC only)", "siblings V2607-CR-E4B/TE4B/TIE4B"]
+notes = "Specifications, performance curves (torque, BSFC, power; image only), wiring diagram, maintenance check list, DPF handling, servicing specifications with factory specification and allowable limit, torques. Hosted on a parts-reseller file server."

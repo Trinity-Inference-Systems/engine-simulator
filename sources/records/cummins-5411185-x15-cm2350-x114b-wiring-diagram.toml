@@ -1,0 +1,15 @@
+id = "cummins-5411185-x15-cm2350-x114b-wiring-diagram"
+title = "X15 CM2350 X114B Efficiency Series Wiring Diagram (EPA 2017)"
+publisher = "Cummins Inc."
+doc_number = "5411185"
+kind = "wiring-diagram"
+engines = ["cummins-x15"]
+topics = ["wiring", "ecu", "sensors", "aftertreatment"]
+url = "https://www.thetruckersreport.com/truckingindustryforum/attachments/x15_cm2350_x114b_epa_2017-efficiency-series_5411185-pdf.309771/"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "THE EQUIPMENT MANUFACTURER´S LITERATURE TO DETERMINE WHICH CIRCUITS ARE USED."
+pages = 1
+variants = ["X15 CM2350 X114B, EPA 2017 Efficiency Series"]
+notes = "Cummins one-sheet engine wiring diagram posted as a forum attachment. ECM connector pin assignments for engine sensors and actuators, aftertreatment sensors (intake/outlet NOx, DPF and SCR temperature modules, DEF tank level/temperature/quality, soot sensor), DEF dosing unit and line heaters, J1939 links with 120 ohm terminators, lamps. The text layer uses a substituted font encoding; read pin numbers from the rendered page. Bulletin number decoded from the file name."

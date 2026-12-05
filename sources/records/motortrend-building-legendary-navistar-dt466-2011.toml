@@ -1,0 +1,15 @@
+id = "motortrend-building-legendary-navistar-dt466-2011"
+title = "Building The Legendary Navistar DT466"
+publisher = "MotorTrend (Diesel Power)"
+authors = ["Mike McGlothlin"]
+published = "2011-03-01"
+kind = "web-page"
+engines = ["navistar-dt466"]
+topics = ["population", "reliability"]
+url = "https://www.motortrend.com/reviews/1103dp-building-the-legendary-navistar-dt466"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "B50 Life: 550,000 miles"
+variants = ["MaxxForce DT / DT466 family as built at Melrose Park in 2010-2011"]
+notes = "Plant visit article with a facts box, presumably supplied by Navistar: B50 life 550,000 miles, 2 million engines built, production periods by fuel system (mechanical 1971-1993, HEUI 1994-2003, G2 2004 on, MaxxForce DT 2006 on). Secondary source."

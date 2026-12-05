@@ -1,0 +1,698 @@
+[[fact]]
+key = "fuel.system"
+variant = "navistar-dt466-epa04"
+value = "International® electro-hydraulic generation 2 injection"
+unit = "text"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 13
+locator = "p. 9, Table 1 International DT 466 and DT 570 Features and Specifications"
+quote = "Fuel system International® electro-hydraulic generation 2 injection"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "fuel.system"
+variant = "navistar-dt466-epa04"
+value = "International® electro-hydraulic generation 2 injection"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 13
+locator = "p. 9, Engine Description, Features and Specifications table"
+quote = "Fuel system International® electro-hydraulic generation 2 injection"
+confidence = "A"
+verification = "quote"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04"
+value = "1842576C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp @ 2300 rpm (12NPL)"
+quote = "Injector part number, original equipment 1842576C91"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04"
+value = "1842576C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 603
+locator = "p. 599, Appendix A, DT 466 220 hp @ 2300 rpm (12NPM)"
+quote = "Injector part number, original equipment 1842576C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPM, 220 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04"
+value = "1842576C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 605
+locator = "p. 601, Appendix A, DT 466 225 hp @ 2300 rpm (12NPN)"
+quote = "Injector part number, original equipment 1842576C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPN, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842577C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp @ 2300 rpm (12NPP)"
+quote = "Injector part number, original equipment 1842577C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04"
+value = "1842576C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 609
+locator = "p. 605, Appendix A, DT 466 225 hp @ 2300 rpm (12NPR)"
+quote = "Injector part number, original equipment 1842576C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPR, 225 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842577C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 611
+locator = "p. 607, Appendix A, DT 466 245 hp @ 2300 rpm (12NPS)"
+quote = "Injector part number, original equipment 1842577C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPS, 245 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842577C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 613
+locator = "p. 609, Appendix A, DT 466 255 hp @ 2300 rpm (12NPT)"
+quote = "Injector part number, original equipment 1842577C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPT, 255 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842577C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 615
+locator = "p. 611, Appendix A, DT 466 260 hp @ 2300 rpm (12NPU)"
+quote = "Injector part number, original equipment 1842577C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPU, 260 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842577C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 617
+locator = "p. 613, Appendix A, DT 466 285 hp @ 2300 rpm (12NPV)"
+quote = "Injector part number, original equipment 1842577C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPV, 285 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injector_part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842577C91"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 619
+locator = "p. 615, Appendix A, DT 466 300 hp @ 2300 rpm (12NPX)"
+quote = "Injector part number, original equipment 1842577C91"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPX, 300 bhp, 2004 MY calibration"
+
+[[fact]]
+key = "fuel.injection_control_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Minimum ICP pressure/voltage 5 MPa (725 psi) / 1.0 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, engine cranking"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 138
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 601
+locator = "p. 597, Appendix A, DT 466 210 hp (12NPL)"
+quote = "138 kPa (20 psi) / 0.9 V after 10 second Minimum fuel pressure/voltage crank"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, engine cranking, after 10 second crank"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "fuel.injection_control_pressure"
+variant = "navistar-dt466-epa04"
+value = 4.5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, low idle, no load, stabilized operating temperature"
+notes = "Tolerance ± 0.5 MPa."
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 345
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, low idle, no load"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "fuel.injection_control_pressure"
+variant = "navistar-dt466-epa04"
+value = 15
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Data taken at high idle, no load, stabilized operating temperature Air cleaner restriction, maximum 3.1 kPa (12.5 in H2O) Injection Control Pressure/voltage 15 ± 2 MPa (2175 ± 300 psi) / 2.5 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 480 kPa (70 psi) / 4.1 V"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, high idle, no load, stabilized operating temperature"
+notes = "Tolerance ± 2 MPa; sensor 2.5 V."
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "navistar-dt466-epa04"
+value = 152
+unit = "mmHg"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 602
+locator = "p. 598, Appendix A, DT 466 210 hp (12NPL)"
+quote = "Fuel inlet restriction, maximum 152 mm Hg (6 in Hg)"
+confidence = "A"
+verification = "quote"
+condition = "base rating 210 bhp, unit code 12NPL, 2004 MY calibration, full load, rated speed"
+notes = "The same value is printed on every DT 466 rating page of Appendix A. Restriction is a vacuum below atmospheric; recorded as printed."
+
+[[fact]]
+key = "fuel.injection_control_pressure.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Minimum ICP pressure/voltage 5 MPa (725 psi) / 1.0 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, engine cranking"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 138
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 607
+locator = "p. 603, Appendix A, DT 466 245 hp (12NPP)"
+quote = "138 kPa (20 psi) / 0.9 V after 10 second Minimum fuel pressure/voltage crank"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, engine cranking, after 10 second crank"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "fuel.injection_control_pressure"
+variant = "navistar-dt466-epa04-245hp"
+value = 4.5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, low idle, no load, stabilized operating temperature"
+notes = "Tolerance ± 0.5 MPa."
+
+[[fact]]
+key = "fuel.supply_pressure.min"
+variant = "navistar-dt466-epa04-245hp"
+value = 345
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at low idle, no load, stabilized operating temperature Injection Control Pressure/voltage 4.5 ± 0.5 MPa (650 ± 70 psi) / 0.925 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 205 kPa (30 psi) / 1.4 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, low idle, no load"
+notes = "The same value is printed on every DT 466 rating page of Appendix A."
+
+[[fact]]
+key = "fuel.injection_control_pressure"
+variant = "navistar-dt466-epa04-245hp"
+value = 15
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Data taken at high idle, no load, stabilized operating temperature Air cleaner restriction, maximum 3.1 kPa (12.5 in H2O) Injection Control Pressure/voltage 15 ± 2 MPa (2175 ± 300 psi) / 2.5 V Fuel pressure/voltage, minimum 345 kPa (50 psi) / 2.4 V Oil pressure/voltage, minimum 480 kPa (70 psi) / 4.1 V"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, high idle, no load, stabilized operating temperature"
+notes = "Tolerance ± 2 MPa; sensor 2.5 V."
+
+[[fact]]
+key = "fuel.inlet_restriction.max"
+variant = "navistar-dt466-epa04-245hp"
+value = 152
+unit = "mmHg"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 608
+locator = "p. 604, Appendix A, DT 466 245 hp (12NPP)"
+quote = "Fuel inlet restriction, maximum 152 mm Hg (6 in Hg)"
+confidence = "A"
+verification = "quote"
+condition = "rating 12NPP, 245 bhp, 2004 MY calibration, full load, rated speed"
+notes = "The same value is printed on every DT 466 rating page of Appendix A. Restriction is a vacuum below atmospheric; recorded as printed."
+
+[[fact]]
+key = "fuel.sulfur.max"
+variant = "navistar-dt466-epa04"
+value = 0.05
+unit = "percent"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Diesel fuel (maximum sulfur content of 0.05%) Minimum fuel requirements 42 cetane"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings"
+
+[[fact]]
+key = "fuel.cetane.min"
+variant = "navistar-dt466-epa04"
+value = 42
+unit = "1"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Diesel fuel (maximum sulfur content of 0.05%) Minimum fuel requirements 42 cetane"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings"
+notes = "Cetane number, dimensionless."
+
+[[fact]]
+key = "fuel.specification"
+variant = "navistar-dt466-epa04"
+value = "Grade 2-D above -1 °C (30 °F); Grade 1-D below -17 °C (0 °F)"
+unit = "text"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 599
+locator = "p. 595, Appendix A, DT 466 (Standard and High Torque – all ratings), Temperature, Fuel, and Lubrication"
+quote = "Above -1 °C (30 °F) Grade 2-D Below -17 °C (0 °F) Grade 1-D"
+confidence = "A"
+verification = "quote"
+condition = "all 2004 MY DT 466 ratings"
+derived = true
+derivation = "Joined from the expected-temperature rows of the fuel grade table; the page also allows a 1-D/2-D blend between -1 and -17 °C."
+
+[[fact]]
+key = "fuel.heater.on_temp"
+variant = "navistar-dt466-epa04"
+value = 2
+unit = "degC"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "Fuel heater switching points On: 2 °C (36 °F) Off: 24 °C (75 °F)"
+confidence = "A"
+verification = "quote"
+condition = "optional fuel heater, switch on"
+
+[[fact]]
+key = "fuel.heater.off_temp"
+variant = "navistar-dt466-epa04"
+value = 24
+unit = "degC"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "Fuel heater switching points On: 2 °C (36 °F) Off: 24 °C (75 °F)"
+confidence = "A"
+verification = "quote"
+condition = "optional fuel heater, switch off"
+
+[[fact]]
+key = "fuel.regulator.opening_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 448
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "Fuel pressure regulator assembly opening pressure 448 - 517 kPa (65-75 psi)"
+confidence = "A"
+verification = "quote"
+condition = "fuel pressure regulator assembly opening"
+canonical = true
+notes = "Table 73 prints 448 - 517 kPa (65-75 psi); the engine systems text of EGES-270-1 (p. 36) prints about 414 - 482 kPa (60 - 70 psi). The specification table of the later printing (2009) is taken as canonical; the difference may reflect a regulator change [INFERENCE]."
+
+[[fact]]
+key = "fuel.regulator.opening_pressure.max"
+variant = "navistar-dt466-epa04"
+value = 517
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "Fuel pressure regulator assembly opening pressure 448 - 517 kPa (65-75 psi)"
+confidence = "A"
+verification = "quote"
+condition = "fuel pressure regulator assembly opening"
+canonical = true
+notes = "Table 73 prints 448 - 517 kPa (65-75 psi); the engine systems text of EGES-270-1 (p. 36) prints about 414 - 482 kPa (60 - 70 psi). The specification table of the later printing (2009) is taken as canonical; the difference may reflect a regulator change [INFERENCE]."
+
+[[fact]]
+key = "fuel.strainer.mesh"
+variant = "navistar-dt466-epa04"
+value = 150
+unit = "um"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "Fuel strainer 150 micron"
+confidence = "A"
+verification = "quote"
+notes = "Printed \"150 micron\"."
+
+[[fact]]
+key = "fuel.injection_control_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "High-pressure oil manifold, range 5 - 28 MPa (725 - 4,075 psi)"
+confidence = "A"
+verification = "quote"
+condition = "high-pressure oil manifold operating range"
+
+[[fact]]
+key = "fuel.injection_control_pressure.max"
+variant = "navistar-dt466-epa04"
+value = 28
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-265-2-dt466-dt570-ht570-service-manual"
+page = 445
+locator = "p. 441, Appendix A, Table 73 Fuel System Specifications"
+quote = "High-pressure oil manifold, range 5 - 28 MPa (725 - 4,075 psi)"
+confidence = "A"
+verification = "quote"
+condition = "high-pressure oil manifold operating range"
+
+[[fact]]
+key = "fuel.regulator.opening_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 414
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 40
+locator = "p. 36, Engine Systems, Fuel Supply System"
+quote = "A built-in fuel regulator valve, calibrated to open at about 414 - 482 kPa (60 - 70 psi), regulates and relieves excessive pressure"
+confidence = "A"
+verification = "quote"
+condition = "fuel pressure regulator assembly opening"
+canonical = false
+notes = "Printed \"calibrated to open at about 414 - 482 kPa (60 - 70 psi)\"; EGES-265-2 Table 73 prints 448 - 517 kPa (65-75 psi), taken as canonical."
+
+[[fact]]
+key = "fuel.regulator.opening_pressure.max"
+variant = "navistar-dt466-epa04"
+value = 482
+unit = "kPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 40
+locator = "p. 36, Engine Systems, Fuel Supply System"
+quote = "A built-in fuel regulator valve, calibrated to open at about 414 - 482 kPa (60 - 70 psi), regulates and relieves excessive pressure"
+confidence = "A"
+verification = "quote"
+condition = "fuel pressure regulator assembly opening"
+canonical = false
+notes = "Printed \"calibrated to open at about 414 - 482 kPa (60 - 70 psi)\"; EGES-265-2 Table 73 prints 448 - 517 kPa (65-75 psi), taken as canonical."
+
+[[fact]]
+key = "fuel.strainer.mesh"
+variant = "navistar-dt466-epa04"
+value = 150
+unit = "um"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 40
+locator = "p. 36, Engine Systems, Fuel Supply System"
+quote = "The low-pressure fuel supply pump draws fuel from the fuel tank through a 150 micron strainer"
+confidence = "A"
+verification = "quote"
+notes = "Printed \"150 micron\"."
+
+[[fact]]
+key = "fuel.injection_control_pressure.min"
+variant = "navistar-dt466-epa04"
+value = 5
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 31
+locator = "p. 27, Engine Systems, ICP System Control"
+quote = "The pulse is calibrated to control ICP pressure in a range from 5 MPa (725 psi) up to 28 MPa (4,075 psi). Maximum pressure relief occurs at about 32 MPa (4,600 psi)"
+confidence = "A"
+verification = "quote"
+condition = "IPR control range"
+
+[[fact]]
+key = "fuel.injection_control_pressure.max"
+variant = "navistar-dt466-epa04"
+value = 28
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 31
+locator = "p. 27, Engine Systems, ICP System Control"
+quote = "The pulse is calibrated to control ICP pressure in a range from 5 MPa (725 psi) up to 28 MPa (4,075 psi). Maximum pressure relief occurs at about 32 MPa (4,600 psi)"
+confidence = "A"
+verification = "quote"
+condition = "IPR control range"
+
+[[fact]]
+key = "fuel.icp_relief_pressure"
+variant = "navistar-dt466-epa04"
+value = 32
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 31
+locator = "p. 27, Engine Systems, ICP System Control"
+quote = "Maximum pressure relief occurs at about 32 MPa (4,600 psi)"
+confidence = "A"
+verification = "quote"
+condition = "maximum pressure relief, about"
+
+[[fact]]
+key = "fuel.injector.intensification_ratio"
+variant = "navistar-dt466-epa04"
+value = 7.1
+unit = "ratio"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 34
+locator = "p. 30, Engine Systems, Fuel Injector Features"
+quote = "Since the intensifier piston is 7.1 times greater in surface area than the plunger, the injection pressure is also 7.1 times greater than ICP pressure on the plunger"
+confidence = "A"
+verification = "quote"
+notes = "Intensifier piston area 7.1 times the plunger area; injection pressure 7.1 times ICP."
+
+[[fact]]
+key = "fuel.injector.valve_opening_pressure"
+variant = "navistar-dt466-epa04"
+value = 28
+unit = "MPa"
+pressure_ref = "gauge"
+source = "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual"
+page = 34
+locator = "p. 30, Engine Systems, Fuel Injector Features"
+quote = "Valve Opening Pressure (VOP) of 28 mPa (4,075 psi)"
+confidence = "A"
+verification = "quote"
+notes = "Printed \"28 mPa (4,075 psi)\"; page 31 prints \"about 28 MPa (4,075 psi)\"."
+
+[[fact]]
+key = "fuel.specification"
+variant = "navistar-dt466-epa04"
+value = "ASTM D975 Grade No. 1-D or No. 2-D, 500 ppm (0.05 %) sulfur or less; biodiesel up to B5 meeting ASTM D6751 or EN14214; Jet A and JP8 allowed"
+unit = "text"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 60-62, Section 6, Fuel Requirements"
+confidence = "C"
+verification = "none"
+notes = "Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+[[fact]]
+key = "fuel.cetane.min"
+variant = "navistar-dt466-epa04"
+value = 42
+unit = "1"
+source = "navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005"
+locator = "printed p. 60-62, Section 6, Fuel Requirements"
+confidence = "C"
+verification = "none"
+notes = "Printed \"Use diesel fuel with a minimum 42 cetane number.\" Read from the Scribd text of the manual; no stored file, so the value is unverified."
+
+
+[[fact]]
+key = "fuel.high_pressure_pump.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842425C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94522"
+quote = "IPR valve;1842428C91;HP Pump;1842425C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, model D300"
+notes = "The 300 hp model has its own high-pressure oil pump; models D285 and below share 1842423C91. 2005 and 2006: 1842426C1 (D300CFF) and 1842424C1."
+
+[[fact]]
+key = "fuel.high_pressure_pump.part_number"
+variant = "navistar-dt466-epa04-245hp"
+value = "1842423C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94531"
+quote = "Parts Info;94531;2004;4NVXH0466AEA;D285;D285;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;1842423C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, models D285, D260, D255, DH245 and D245 (the last four refer to D285)"
+canonical = false
+notes = "Last cell of the row is the HP Pump column. Marked non-canonical only because the variant also holds the D300 pump number."
+
+[[fact]]
+key = "fuel.high_pressure_pump.part_number"
+variant = "navistar-dt466-epa04"
+value = "1842423C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet rows 94531 and 94546"
+quote = "Parts Info;94531;2004;4NVXH0466AEA;D285;D285;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;1842423C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, models DH225, D225, D220 and D210, whose HP Pump cell reads 'See D285'"
+notes = "Row 94546 (DH225) ends 'See D285' in the HP Pump column and D225, D220 and D210 refer to DH225 and D285."
+
+[[fact]]
+key = "fuel.ipr_valve.part_number"
+variant = "navistar-dt466-epa04"
+value = "1842428C91"
+unit = "text"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Parts Info, spreadsheet row 94522"
+quote = "IPR valve;1842428C91;HP Pump;1842425C91"
+confidence = "B"
+verification = "quote"
+condition = "2004 model year engine family 4NVXH0466AEA, all models (the other rows refer to D300)"
+notes = "A later running change of the same family lists 1842428C94 (row 94602)."
+
+[[fact]]
+key = "fuel.high_pressure_pump.displacement"
+variant = "navistar-dt466-epa04"
+value = "12cc"
+unit = "text"
+source = "oregon-fuel-injection-ap63692-hpop-dt466-2004-2006"
+page = 1
+locator = "product description"
+quote = "12cc Re-manufactured High Pressure Oil Pump AP63692, includes AP63512 Injection Pressure Regulator (IPR) Valve and Fuel Supply Pump. Fits 2004, 2005, 2006 DT466 ESN 2,000,001 to 2,999,999"
+confidence = "D"
+verification = "quote"
+condition = "remanufactured pump Alliant Power AP63692, cross-referenced by the listing to OEM numbers 1842423C97 and 1842424C2 among others"
+notes = "Seller listing, low grade: a lead for the pump's displacement (12 cm3, presumably per pump revolution; the listing does not say). The certification parts list gives 1842423C91 and 1842424C1 as the pump of the models up to 285 hp and a different pump for 300 hp. No drive ratio is printed anywhere."
+
+[[fact]]
+key = "fuel.certification_density"
+variant = "navistar-dt466-epa04"
+value = 844
+unit = "kg_per_m3"
+source = "epa-hd-highway-engine-certification-archive-1996-2011"
+page = 1
+locator = "sheet Models Info, spreadsheet row 88500"
+quote = "Models Info;88500;2004;4NVXH0466AEA;D210;D210;210 @  2300;107.7;83.0;520 @ 1400;110.9;52.0"
+confidence = "B"
+verification = "quote"
+derived = true
+derivation = "83.0 lb/h is 37.65 kg/h; 107.7 mm3 per stroke x 3 injections per revolution x 2300 rpm x 60 min/h is 0.04459 m3/h; the ratio is 844 kg/m3. The peak-torque pair of the same row (52.0 lb/h, 110.9 mm3 at 1400 rpm) gives 844.0 and the D300 row (118.6 lb/h, 153.9 mm3 at 2300 rpm) gives 844.3."
+condition = "density at which the manufacturer's declared mass and volume fuel rates agree; temperature not stated"
+notes = "Not a measured fuel property: the conversion factor implied by the certification table. Certification fuel is printed as 'Diesel (Part 86.1313-94(b)-Table N94-2)' in sheet Family Info, row 7112."

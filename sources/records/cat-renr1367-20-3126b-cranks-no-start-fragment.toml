@@ -1,0 +1,16 @@
+id = "cat-renr1367-20-3126b-cranks-no-start-fragment"
+title = "Troubleshooting 3126B and 3126E On-highway Engines: Engine Cranks but Will Not Start (SIS print)"
+publisher = "Caterpillar Inc."
+doc_number = "RENR1367-20"
+published = "2010-07"
+kind = "troubleshooting-manual"
+engines = ["cat-c7"]
+topics = ["diagnostics", "fuel-system"]
+url = "https://www.irv2.com/attachments/3126b-no-start-pdf.2346967"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "The high pressure oil system is operating properly if the pressure output is a minimum of 6 MPa (875 psi)."
+pages = 5
+variants = ["3126B truck 7AS13353-up"]
+notes = "Forum attachment, one procedure (5 pages). Gives the cranking injection actuation pressure criterion and the 164-11 IAP system event code."

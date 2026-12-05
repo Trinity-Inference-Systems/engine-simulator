@@ -1,0 +1,15 @@
+id = "turbomaster-borgwarner-172743"
+title = "172743 \u00b7 BorgWarner K31 turbocharger"
+publisher = "TurboMaster"
+kind = "web-page"
+engines = ["ddc-s60"]
+topics = ["turbocharger"]
+url = "https://www.turbomaster.com/en/turbo/borgwarner/172743/"
+retrieved = 2026-12-06
+access = "open"
+fetched = true
+evidence = "BorgWarner K31 turbocharger"
+blob = "sha256:b38cb50208e23df7ff1192cd7e1ec583a3f967d1061636f51f232a2d84286bbf"
+blob_ext = "md"
+variants = ["BorgWarner K31 172743, successor of 5331-988-7101; OEM numbers Detroit Diesel 23522781, 23525462, 23525463, 23526016, 23526017, 23526272, 23526680"]
+notes = "Distributor's catalogue page (official BorgWarner distributor): BorgWarner K31, part 172743, CHRA 173029, turbine wheel 172254, compressor wheel 172248. Its OEM list holds three of the alternative turbocharger numbers certified for the standard-power group of the 2000 family (23522781, 23526017, 23526272) and the low-power number 23526680, so those certified alternatives are BorgWarner units. The catalogue's search also returns 172743 for OEM number 23528065. No map."

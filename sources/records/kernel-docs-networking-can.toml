@@ -1,0 +1,14 @@
+id = "kernel-docs-networking-can"
+title = "SocketCAN - Controller Area Network"
+publisher = "The Linux Kernel documentation (kernel.org)"
+kind = "web-page"
+engines = []
+topics = ["datalink"]
+url = "https://docs.kernel.org/networking/can.html"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Similar to the network loopback devices, vcan offers a virtual local CAN interface."
+blob = "sha256:c9fae6734e2b88e2f7f65e08b7dfb8dacfc99e753727994493d3d2687296b394"
+blob_ext = "html"
+notes = "Linux SocketCAN: CAN_RAW sockets, filters, local loopback of sent frames (enabled by default; own frames only with CAN_RAW_RECV_OWN_MSGS), the virtual CAN driver vcan and its creation with ip(8)."

@@ -1,0 +1,15 @@
+id = "cat-sebu7186-13-omm-3406e-c15-truck-preview"
+title = "Operation and Maintenance Manual 3406E, C-10, C-12, C-15, C-16 Truck Engines (publisher preview)"
+publisher = "Caterpillar Inc."
+doc_number = "SEBU7186-13"
+published = "2020-12"
+kind = "operators-manual"
+engines = ["cat-c15"]
+topics = ["maintenance"]
+url = "https://catpublications.com/previews/SEBU7186.pdf"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "2KS 1-UP (Engine) 8YF 1-UP (Engine) 3CS 1-UP (Engine) 2WS 1-UP (Engine) 1MM 1-UP (Engine) 6NZ 1-UP (Engine) 9NZ 1-UP (Engine) 7CZ 1-UP (Engine) CPD 1-UP (Engine) W1A 1-UP (Engine) EGH 1-UP (Engine)"
+variants = ["3406E and C-15 (pre-ACERT) truck engines and siblings"]
+notes = "Publisher preview with cover text only. Full manual sold. Used only for the serial-prefix list."

@@ -1,0 +1,17 @@
+id = "froelund-swri-oil-consumption-diesel-emissions-nrel-workshop"
+title = "Impact of Engine Oil Consumption on Diesel Engine Emissions"
+publisher = "Southwest Research Institute"
+authors = ["Kent Froelund"]
+kind = "report"
+engines = []
+topics = ["lube", "emissions", "degradation"]
+url = "https://www.fischer-tropsch.org/DOE/DOE_reports/NREL/SR-570/SR-570-28521/sr_570_28521_attch21.pdf"
+retrieved = 2026-12-06
+access = "unofficial-mirror"
+fetched = true
+evidence = "Good Diesel Engine As of Today Less Than 0.10%"
+evidence_verification = "visual"
+pages = 11
+blob = "sha256:53f50ec661dc21de25d21cebb89c46e7f3303946cad4ee2112ac17b3d0fb79df"
+blob_ext = "pdf"
+notes = "Slides of a US DOE/NREL workshop (attachment 21 of NREL/SR-570-28521, about 2000), scanned, hosted on an archive of DOE reports; the text layer is recognised text with errors, so the evidence was read from the page image (file p.4). Oil consumption maps of production engines against speed and load: a model year 1994 heavy-duty diesel of about 7 L in g/h, and a model year 1997 2 L four-cylinder diesel as a percentage of fuel flow (bars up to about 0.2 %), with the statement that a good diesel engine stays below 0.10 % relative oil consumption at every operating condition. Engines are not named."

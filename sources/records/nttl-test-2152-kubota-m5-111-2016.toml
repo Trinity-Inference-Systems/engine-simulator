@@ -1,0 +1,15 @@
+id = "nttl-test-2152-kubota-m5-111-2016"
+title = "Test 2152: Kubota M5-111"
+publisher = "Nebraska Tractor Test Laboratory, University of Nebraska-Lincoln"
+published = "2016"
+kind = "report"
+engines = ["kubota-v-series"]
+topics = ["performance", "validation-data"]
+url = "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=3619&context=tractormuseumlit"
+landing_url = "https://digitalcommons.unl.edu/tractormuseumlit/2613/"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Maximum torque - 242 lb.-ft. (328 Nm) at 1549 rpm Maximum torque rise - 23.3%"
+variants = ["Kubota M5-111 tractor engine: 4-cylinder 3769 mL, 100.0 x 120.0 mm, compression ratio 17.0, turbo + air-to-air intercooler, DEF exhaust treatment, rated 2600 rpm (V3800 family, exact engine code not printed)"]
+notes = "PTO power and fuel consumption at rated, standard PTO speed, part loads; torque rise; drawbar runs. PTO power, not flywheel power."

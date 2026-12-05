@@ -1,0 +1,15 @@
+id = "kubota-wsm-v3-e3b-2010"
+title = "Workshop Manual Diesel Engine V3-E3B Series, V3-E3CB Series, V3-E3BG Series"
+publisher = "Kubota Corporation"
+doc_number = "9Y111-01043"
+published = "2010-12"
+kind = "service-manual"
+engines = ["kubota-v-series"]
+topics = ["geometry", "fuel-system", "maintenance", "fluids", "wear-limits"]
+url = "https://merequipment.com/wp-content/uploads/2018/05/KUBOTA_V3300_Workshop_Manual.pdf"
+retrieved = 2026-12-05
+access = "unofficial-mirror"
+fetched = true
+evidence = "This Workshop Manual has been prepared to provide servicing personnel with information on the mechanism, service and maintenance of V3600-E3B, V3600-T-E3B, V3800DI-T-E3B,"
+variants = ["V3800DI-T-E3B / -E3CB / -E3BG (100 x 120 mm, mechanical injection, Tier 3)", "siblings V3300, V3600"]
+notes = "Mechanical-injection V3800 Tier 3 workshop manual; opened front matter and specification table only. Hosted by an equipment dealer."

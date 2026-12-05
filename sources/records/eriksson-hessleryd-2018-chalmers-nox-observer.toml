@@ -1,0 +1,16 @@
+id = "eriksson-hessleryd-2018-chalmers-nox-observer"
+title = "Engine Out NOx Observer: Fusion of Models and Sensor Data for Estimation of NOx Flow"
+publisher = "Chalmers University of Technology"
+authors = ["Johan Eriksson", "Albin Hessleryd"]
+doc_number = "Master's thesis EX023/2018"
+published = "2018"
+kind = "thesis"
+engines = []
+topics = ["modeling", "emissions", "sensors", "diagnostics"]
+url = "https://odr.chalmers.se/server/api/core/bitstreams/9230df55-b8bb-40cf-859c-1c9eaa63b396/content"
+retrieved = 2026-12-05
+access = "open"
+fetched = true
+evidence = "Five different observers have been developed, a fraction estimator, a delayed Kalman filter, an unknown input observer, an steady state unknown input observer, and an extended state vector observer."
+variants = ["Volvo truck diesel engines (unspecified); not a registry engine"]
+notes = "Semi-physical and radial-basis engine-out NOx models fused with the slow NOx sensor; supervised at Volvo GTT. Useful for NOx sensor dynamics and sensor-vs-engine fault separation."
