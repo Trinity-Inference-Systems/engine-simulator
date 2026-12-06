@@ -1,0 +1,241 @@
+# Engine controller (source address 0) values in the published capture start1.csv of a
+# John Deere 5055E tractor (source record tractorhacking-can-data-5055e-start1, MIT
+# licence): power-up, start, about 6 s at low idle, stop.
+#
+# Method: EEC1 (PGN 61444) decoded as torque mode = low 4 bits of byte 1, driver's demand
+# = byte 2, actual percent torque = byte 3 - 125, speed = bytes 4-5 x 0.125 rpm; EEC3
+# (65247) nominal friction = byte 1 - 125; EEC2 (61443) percent load = byte 3; EFL/P1
+# (65263) oil pressure = byte 4 x 4 kPa. Scalings as printed in
+# ddc-7sa742-ddec-iv-application-installation-manual-2002 p.566-574. Every 60th EEC1
+# sample is listed with the nearest values of the slower groups.
+#
+# Uncertainty: none beyond the raw resolution (1 %, 0.125 rpm, 4 kPa); the decode assumes
+# the standard layouts. Not a 4045 and not a Level 16 controller.
+
+torque_mode_counts = { mode_0 = 1287, mode_1 = 14, mode_8 = 30, mode_14 = 129 }
+driver_demand_byte_values = [255]   # 255 = not available, in every EEC1 frame
+
+[[sample]]
+time_ms = 37
+torque_mode = 0
+actual_percent_torque = -125
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 1016   # raw byte 0xFE, the error indicator, not a pressure
+
+[[sample]]
+time_ms = 1237
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 2436
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 3636
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 157
+nominal_friction_percent_torque = 3
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 4837
+torque_mode = 0
+actual_percent_torque = 24
+speed_rpm = 924
+nominal_friction_percent_torque = 14
+percent_load = 75
+oil_pressure_kpa = 4
+
+[[sample]]
+time_ms = 6036
+torque_mode = 0
+actual_percent_torque = 34
+speed_rpm = 899.5
+nominal_friction_percent_torque = 13
+percent_load = 38
+oil_pressure_kpa = 388
+
+[[sample]]
+time_ms = 7236
+torque_mode = 0
+actual_percent_torque = 35
+speed_rpm = 900.25
+nominal_friction_percent_torque = 13
+percent_load = 39
+oil_pressure_kpa = 412
+
+[[sample]]
+time_ms = 8436
+torque_mode = 0
+actual_percent_torque = 35
+speed_rpm = 900.75
+nominal_friction_percent_torque = 14
+percent_load = 39
+oil_pressure_kpa = 412
+
+[[sample]]
+time_ms = 9636
+torque_mode = 0
+actual_percent_torque = 35
+speed_rpm = 900.25
+nominal_friction_percent_torque = 13
+percent_load = 39
+oil_pressure_kpa = 408
+
+[[sample]]
+time_ms = 10836
+torque_mode = 14
+actual_percent_torque = 62
+speed_rpm = 433.5
+nominal_friction_percent_torque = 9
+percent_load = 100
+oil_pressure_kpa = 392
+
+[[sample]]
+time_ms = 12036
+torque_mode = 14
+actual_percent_torque = 56
+speed_rpm = 135.25
+nominal_friction_percent_torque = 2
+percent_load = 100
+oil_pressure_kpa = 52
+
+[[sample]]
+time_ms = 13236
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 8
+
+[[sample]]
+time_ms = 14436
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 15636
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 16835
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 18035
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 19235
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 20435
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 21635
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 22835
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 24035
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 25235
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 26435
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 27635
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0
+
+[[sample]]
+time_ms = 28835
+torque_mode = 0
+actual_percent_torque = 0
+speed_rpm = 0
+nominal_friction_percent_torque = 0
+percent_load = 0
+oil_pressure_kpa = 0

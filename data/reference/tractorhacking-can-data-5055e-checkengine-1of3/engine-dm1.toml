@@ -1,0 +1,42 @@
+# Active fault message DM1 of the engine controller in the published oscilloscope decode
+# LeftSensorUnplugged-CheckEngine-1of3.csv of a John Deere 5055E tractor (source record
+# tractorhacking-can-data-5055e-checkengine-1of3, MIT licence).
+#
+# Method: rows with identifier 1CFECA00 (priority 7, PGN 65226, source address 0) copied
+# with their time, DLC and data. Decode of the data: byte 1 lamp status 0x04 = amber
+# warning lamp on, byte 2 0xFF, bytes 3-6 SPN 100, FMI 4, occurrence count 0, conversion
+# method 0. The frame has 6 data bytes, not 8.
+#
+# Uncertainty: scope time stamps as printed (0.1 ms to 1 ms resolution); a segmented
+# capture of about 5 s, so nothing can be said about a transmission at the moment the
+# fault appeared. Not a 4045 and not a Level 16 controller.
+
+[[dm1]]
+time = "-18.08ms"
+identifier = "1CFECA00"
+dlc = 6
+data = "04 FF 64 00 04 00"
+
+[[dm1]]
+time = "781.9ms"
+identifier = "1CFECA00"
+dlc = 6
+data = "04 FF 64 00 04 00"
+
+[[dm1]]
+time = "1.782s"
+identifier = "1CFECA00"
+dlc = 6
+data = "04 FF 64 00 04 00"
+
+[[dm1]]
+time = "2.782s"
+identifier = "1CFECA00"
+dlc = 6
+data = "04 FF 64 00 04 00"
+
+[[dm1]]
+time = "3.782s"
+identifier = "1CFECA00"
+dlc = 6
+data = "04 FF 64 00 04 00"

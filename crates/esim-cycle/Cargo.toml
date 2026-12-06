@@ -1,0 +1,19 @@
+[package]
+name = "esim-cycle"
+description = "Crank-angle level of the plant: single-zone cylinders with valve flows, Wiebe heat release and Woschni wall heat, the multi-cylinder crankshaft, per-cylinder faults and steady cycles at fixed boundaries"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-flow.workspace = true
+esim-plant.workspace = true
+esim-thermo.workspace = true
+libm.workspace = true
+
+[dev-dependencies]
+esim-rng = { path = "../esim-rng" }
+
+[lints]
+workspace = true

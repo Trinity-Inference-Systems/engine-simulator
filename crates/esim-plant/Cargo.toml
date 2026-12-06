@@ -1,0 +1,23 @@
+[package]
+name = "esim-plant"
+description = "Control volumes with conservative states for the mean-value plant"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-flow.workspace = true
+esim-solve.workspace = true
+esim-thermo.workspace = true
+libm.workspace = true
+
+[dev-dependencies]
+esim-liu = { path = "../esim-liu" }
+
+[lints]
+workspace = true
+
+[[bench]]
+name = "components"
+harness = false

@@ -1,0 +1,140 @@
+# Transfer of the catalogue maps in maps.toml (Garrett GT4294, turbocharger 731376-1,
+# CHRA 712402-7) to the turbocharger of the Series 60 12.7 L DDEC IV rating 430 hp at
+# 2100 rpm (variant ddc-s60-12.7-ddec4, CARB engine code 1167, the M915A3 engine).
+#
+# It is a part-level transfer: the maps belong to the same rotating assembly in the
+# catalogue housings, not to the fitted turbocharger. This file states what is
+# established, what is inferred, how the fitted unit differs, and the range to put on each
+# factor the model applies to the maps so that both ends can be run. A factor of 1 means
+# "the stored map as read". Sources are named by source record and page.
+
+[target]
+variant = "ddc-s60-12.7-ddec4"
+rating = "430 hp at 2100 rpm, engine code 1167"
+detroit_diesel_part = "23522188"
+
+# ---------------------------------------------------------------------------- identity
+
+[[established]]
+statement = "The M915A3 engine carries Detroit Diesel turbocharger 23522188. The parts manual lists that one number twice: a 'Garrett model' with Garrett parts 451638-7, 451911-27 and 447844-17 and actuator 23523120, and a 'Warner type' with actuator 23523811."
+evidence = ["army-tm-9-2320-302-24p-m915a3-repair-parts p.91", "army-tm-9-2320-302-24p-m915a3-repair-parts p.92"]
+grade = "B"
+
+[[established]]
+statement = "23522188 is a Detroit Diesel number filled by two makers: Garrett 702015 (GT4294JNS, CHRA 451638) and BorgWarner K31 5331-988-7101. The Garrett CHRA number is the one in the M915A3 parts manual, so that manual documents the GT42 version."
+evidence = ["turbomaster-garrett-702015-5001s p.1", "turbomaster-borgwarner-5331-988-7101 p.1", "army-tm-9-2320-302-24p-m915a3-repair-parts p.91"]
+grade = "C"
+
+[[established]]
+statement = "From April 2000 the GT42 was replaced by the GTA42, whose CHRA has a boreless compressor wheel. Detroit Diesel's parts site replaces 23522188 by R23528065; the distributor's catalogue gives 23528065 as Garrett 714788 (GTA4294, CHRA 712402, superseding 702015) and as BorgWarner K31 172743."
+evidence = ["ddc-6se483-series-60-service-manual-2004 p.1453", "dtna-excelerator-dde-23522188 p.1", "turbomaster-garrett-714788-5001s p.1", "turbomaster-borgwarner-172743 p.1"]
+grade = "B for the change and the replacement number, C for the Garrett and BorgWarner numbers"
+
+[[established]]
+statement = "The catalogue turbocharger 731376-1 and the Garrett GTA4294 714788 share the rotating assembly: Garrett prints CHRA 712402-7 for 731376-1; the distributor's catalogue lists CHRA 712402-5007S, compressor wheel 712340-0002 and turbine wheel 714470-0001 for both 731376-5001S and 714788-5001S."
+evidence = ["garrett-gt4294-731376-1-catalog-sheet-2005 p.1", "garrett-performance-products-catalog-2002 p.32", "turbomaster-garrett-731376-5001s p.1", "turbomaster-garrett-714788-5001s p.1"]
+grade = "C (maker's sheet for the catalogue unit, an official distributor's catalogue for the Detroit Diesel unit; no Garrett or Detroit Diesel document ties 714788 to the CHRA)"
+
+[[established]]
+statement = "The certification data list 23522188 for the standard-power rating group of the 1998, 1999 and 2000 families among eight alternative numbers (three of them BorgWarner K31 units by the distributor's catalogue) and add 23528065 by running change in 2000. They tie no number to one rating."
+evidence = ["epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 p.1", "turbomaster-borgwarner-172743 p.1"]
+grade = "B"
+
+[[inference]]
+statement = "Which maker's unit a given engine of the 430 hp rating received is not documented. A model year 2000 engine carries one of three units: Garrett GT4294JNS 702015 (built before April 2000), Garrett GTA4294 714788 (from April 2000, and every Garrett service replacement), or a BorgWarner K31."
+basis = "the three statements above; no build record, service bulletin or parts book found says more"
+
+[[inference]]
+statement = "The maps apply through identical wheels only to the Garrett GTA4294 714788. For the GT4294JNS 702015 (CHRA 451638) no wheel dimension or trim is printed; that it is aerodynamically the same stage is inferred from the model name (42 frame, 94 mm compressor wheel), from the service manual naming only the boreless compressor wheel as the change, and from the turbine housing number 451911-27 appearing for both (parts manual for 702015, a seller's breakdown for 714788). For the BorgWarner K31 the maps do not apply; no K31 map was found."
+basis = "ddc-6se483-series-60-service-manual-2004 p.1453; army-tm-9-2320-302-24p-m915a3-repair-parts p.91; turboturbos-garrett-714788-5001 p.1 (seller, grade D)"
+
+# ------------------------------------------------------------------------- differences
+
+[[difference]]
+part = "compressor housing"
+catalogue = "0.60 A/R cover with ported shroud"
+fitted = "Garrett 447844-17 (parts manual, GT42) or 447844-0013 (a seller's breakdown of 714788); A/R and shroud type not printed anywhere found"
+effect = "The wheel sets the speed lines; the cover moves the efficiency level and the map edges. A ported shroud moves the surge line to lower flow and costs a little efficiency (garrett-turbo-tech-103-compressor-mapping p.4), so a plain cover would surge at higher flow than the stored surge line and be equal or slightly better in efficiency. Size of either effect: not printed."
+
+[[difference]]
+part = "turbine housing"
+catalogue = "free-float, divided T4 inlet, 1.01, 1.15, 1.28 or 1.44 A/R"
+fitted = "Garrett 451911-27, wastegated, with actuator 23523120; 1.28 A/R by one seller's statement only (turbochargersdirect-garrett-714788-5001s p.1, grade D)"
+effect = "The A/R sets the flow curve: against the 1.28 curve the stored 1.15 curve flows 0.95 and the 1.44 curve 1.04 to 1.06 over expansion ratios 1.3 to 2.8 (1.01 A/R: 0.83 to 0.87). The wastegate adds a bypass in parallel, which the model carries separately (assumption E14); with the gate shut the port and valve can only lower efficiency, by an amount no source found gives."
+
+[[difference]]
+part = "peak turbine efficiency"
+catalogue = "74 % on the 2005 sheet, 69 % in the 2002 catalogue for the same turbocharger with the 1.15 A/R housing"
+fitted = "not printed"
+effect = "The maker's own two figures span 69 to 74 %."
+
+# ---------------------------------------------------------------- reference conditions
+
+[reference_conditions]
+compressor = "corrected flow = flow x sqrt(T_inlet / 545 degR) / (p_inlet / 13.95 psi): 302.6 K, 96.18 kPa"
+turbine = "corrected flow = flow x sqrt(T_inlet / 519 degR) / (p_inlet / 14.7 psi): 288.2 K, 101.35 kPa; expansion ratio total-to-static"
+evidence = ["garrett-performance-products-catalog-2002 p.42", "garrett-performance-products-catalog-2002 p.41"]
+note = "Printed in the maker's 2002 catalogue, which shows the same turbocharger 731376-1; the 2005 sheet prints the same axis titles and no formula, so that the convention still holds there is an inference. No formula for corrected speed is printed; the compressor reference temperature is assumed for the speed lines. Reading the compressor map at 288.15 K and 101.325 kPa instead would understate flow by 7.9 % and overstate speed by 2.5 %."
+
+# -------------------------------------------------------------- factors and their range
+# value: what to apply for the nominal case (Garrett GTA4294 714788 on the 1.28 A/R curve).
+# range: the two ends to run. kind: "derived" from a cited source or the stored curves,
+# "uncited" where no source gives a magnitude and the bound is a judgement.
+
+[[factor]]
+name = "compressor speed factor (s_N)"
+value = 1.0
+range = [1.0, 1.0]
+kind = "derived"
+basis = "same compressor wheel part number (712340-0002); holds for 714788 only"
+
+[[factor]]
+name = "compressor flow factor (s_W)"
+value = 1.0
+range = [0.97, 1.03]
+kind = "uncited"
+basis = "same wheel; a different cover shifts the flow at a given speed and pressure ratio only near surge and choke. Reading uncertainty of the stored points is +/-0.3 lb/min (0.5 % at 60 lb/min)."
+
+[[factor]]
+name = "compressor pressure-ratio factor (s_Pi, on pressure ratio minus 1)"
+value = 1.0
+range = [0.98, 1.02]
+kind = "uncited"
+basis = "same wheel and speed; cover losses change the delivered pressure ratio slightly. Reading uncertainty +/-0.01 pressure ratio."
+
+[[factor]]
+name = "compressor efficiency factor (s_eta)"
+value = 1.0
+range = [0.96, 1.02]
+kind = "uncited"
+basis = "direction from garrett-turbo-tech-103-compressor-mapping p.4 (a ported shroud costs a little efficiency, so a plain cover can be slightly better); a cover of other A/R can be worse. Efficiency islands are identified by nesting, 65 to 78 %."
+
+[[factor]]
+name = "turbine flow factor (s_W,t) on the 1.28 A/R curve"
+value = 1.0
+range = [0.95, 1.06]
+kind = "derived"
+basis = "ratio of the stored 1.15 and 1.44 A/R curves to the 1.28 curve, the neighbouring catalogue housings; the 1.28 A/R of the fitted housing rests on a seller's statement. If the fitted housing were the smallest catalogue size the factor would be 0.83 to 0.87."
+
+[[factor]]
+name = "turbine efficiency factor (s_eta,t) on the 74 % peak"
+value = 1.0
+range = [0.93, 1.0]
+kind = "derived"
+basis = "the maker's 2002 catalogue prints 69 % for the same turbocharger where the 2005 sheet prints 74 % (69/74 = 0.93). The loss of a wastegated housing with the gate shut is not quantified by any source found and is not included."
+
+[[factor]]
+name = "turbine pressure-ratio factor (s_Pi,t)"
+value = 1.0
+range = [1.0, 1.0]
+kind = "uncited"
+basis = "no source gives a reason to rescale the expansion-ratio axis; the housing difference is carried by the flow factor"
+
+[open]
+items = [
+  "Garrett GT4294JNS 702015 (CHRA 451638-7): wheel dimensions and trim not printed; the maps apply by family only",
+  "BorgWarner K31 (5331-988-7101, 172743): no map found; the transfer does not cover an engine fitted with it",
+  "compressor cover 447844-17 / 447844-0013: A/R and shroud type not printed",
+  "turbine housing 451911-27: A/R not printed by Garrett or Detroit Diesel; wastegate port size not printed",
+  "rotor inertia: not printed",
+]

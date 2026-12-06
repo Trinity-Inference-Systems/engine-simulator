@@ -1,0 +1,1049 @@
+# Rows of HD_Gas_and_Diesel_Archive(1996-2011).xlsx (US EPA, heavy-duty highway gas and diesel engine certification data archive) for engine families containing NVXH0466 or NVXH0570, model years 2002-2009.
+# One line per spreadsheet row: sheet name; spreadsheet row number; then the row's cells in column order, separated by semicolons (empty cells kept empty). The three header rows of each sheet come first. Cell contents are unchanged except that line breaks inside a cell are written as ' / '.
+# Work of the United States Government, public domain.
+Family Info;1;EPA;;;;;;;;;;;;;;;;;;;;The cert. levels include the first test.  Sometimes a manufacturer will perform more than one test;;;;Certification Levels;;;;;;;;;;;;Deterioration Factors;;;;;;;;;Family Emission Limits (FEL)
+Family Info;2;Model Year;Manufacturer;Engine Family;Process Code;Certificate #;Category;Engine Cycle;Displacement;Fuel Type;Fuel System Type;Method of Aspiration;Useful Life;Equipment Type;Service Class;Carry over?;Carry over EF;Manufacturers Name;Emission Control System;Configuration;NCP?;Date Issued;Units;OMHCE;OMNMHCE;NOx;CO;NOx;PM;FORM;ACC;LUG;Peak;Idle CO;CO2;OMHCE;OMNMHCE;NOx;CO;Nox;PM;FORM;ACC;LUG;Peak;Idle CO;Units;NOx;PM;NHHC+Nox;Gas Exh;Smoke;Code;Model;Displacement;ID;HP;Rated RPM;Torque;RPM;CO;PM;Smoke;Idle CO;Cold Start;Fuel;Test Device;Procedure
+Family Info;3;2011;AB Volvo Penta;BVPXL09.4BAA;New Submission;VPX-NRCI-11-05;Stationary-Nonroad CI;Diesel;9.4;Diesel ;Electronic Direct Injection;Single Stage Turbo;108000;Pump / Crane / Loaders;NR 7 (225-450);Yes;AVPXL09.4BAA;TAD 95X VE;Electronic control / Smoke puff limiter / EGR;I-6;None;2010-10-07 00:00:00;g/kW-hr;0.18;0.2;3.76;1.2;3.6;0.15;;9;0;15;;;0.002;0.002;0.002;0.006;0;0;;0;0;2.2;;;;;;Additive;Additive;1;TAD 952VE;9.4 liters;10153591139;327.2;2100;1282;1300;No;No;No;No;Yes;Diesel (Part 89,Sub D,Appdx A,Table 4);No;Nonroad, 8 Mode & Smoke
+Family Info;2379;2009;Navistar, Inc.;9NVXH0466AGA;New Submission;NVX-ONHWY-09-04;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0466AGA;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-12-02 00:00:00;g/bHp-hr;0;;1.39;0.14;1.38;0.001;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;1.4;0;1.4;Additive;NA;GDT300;GDT300;466 CID;5269;300;2300;860;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;2380;2009;Navistar, Inc.;9NVXH0466AGB;New Submission;NVX-ONHWY-09-05;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0466AGB;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-12-02 00:00:00;g/bHp-hr;0.06;;1.08;0.74;0.99;0.001;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;1.1;0;1.1;Additive;NA;GDT230;GDT230;466 CID;5269;230;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;2381;2009;Navistar, Inc.;9NVXH0466AGC;New Submission;NVX-ONHWY-09-06;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0466AGC;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-12-03 00:00:00;g/bHp-hr;0.012;;0.85;0.2;0.84;0.003;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;0.85;0;0.9;Additive;NA;GDT230S;GDT230S;466 CID;5660;230;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;2382;2009;Navistar, Inc.;9NVXH0466AGD;New Submission;NVX-ONHWY-09-16;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Two Stage Turbo;10185000;NA;MHDD;No;;Navistar, Inc.;Electronic control / Active DPF / EGR / DOC;I-6;None;2009-12-02 00:00:00;g/bHp-hr;0.048;;0.48;1.61;0.42;0.002;;;;;;;0.0149;;;0;0;0.0012;;;;;;g/bHp-hr;0.5;;0.64;Additive;NA;GDT300S;GDT300S;466 CID;6178;300;2200;860;1300;No;No;Yes;NA;No;Diesel (Part 86.1313-2007(b)-(2)TableN07-2;No;On-Hwy Diesel
+Family Info;2383;2009;Navistar, Inc.;9NVXH0570AGA;New Submission;NVX-ONHWY-09-07;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0570AGA;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2008-12-03 00:00:00;g/bHp-hr;0;;;0.51;1.615;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.9;0;1.9;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;2384;2009;Navistar, Inc.;9NVXH0570AGA;FEL Change;NVX-ONHWY-09-07.1;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0570AGA;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2009-07-01 00:00:00;g/bHp-hr;0;;1.6;0.51;1.615;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.65;0;1.6;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;2385;2009;Navistar, Inc.;9NVXH0570AGB;New Submission;NVX-ONHWY-09-08;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0570AGB;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2008-12-03 00:00:00;g/bHp-hr;0;;;0.52;1.5859999999999999;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.7;0;1.7;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;2386;2009;Navistar, Inc.;9NVXH0570AGB;FEL Change;NVX-ONHWY-09-08.1;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;8NVXH0570AGB;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2009-07-01 00:00:00;g/bHp-hr;0;;1.6;0.52;1.5859999999999999;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.65;0;1.6;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3015;2008;International Truck and Engine Corporation;8NVXH0466AGA;New Submission;NVX-ONHWY-08-11.1;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;7NVXH0466AGA;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-01-07 00:00:00;g/bHp-hr;0;;1.39;0.14;1.38;0.001;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;1.4;0;1.4;Additive;NA;GDT300;GDT300;466 CID;5269;300;2300;860;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3016;2008;International Truck and Engine Corporation;8NVXH0466AGA;Correction;NVX-ONHWY-08-11.4;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;;;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-08-07 00:00:00;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bhp-hr;1.4;;1.4;Additive;NA;GDT300;GDT300;466 CID;;300;2300;860;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3017;2008;International Truck and Engine Corporation;8NVXH0466AGB;New Submission;NVX-ONHWY-08-12.1;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;7NVXH0466AGB;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-01-07 00:00:00;g/bHp-hr;0.06;;1.08;0.74;0.99;0.001;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;1.1;0;1.1;Additive;NA;GDT230;GDT230;466 CID;5269;230;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3018;2008;International Truck and Engine Corporation;8NVXH0466AGB;Correction;NVX-ONHWY-08-12.4;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;;;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2008-08-06 00:00:00;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bhp-hr;1.1;;1.1;Additive;NA;;;;;;;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3019;2008;International Truck and Engine Corporation;8NVXH0570AGA;New Submission;NVX-ONHWY-08-04;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2007-12-27 00:00:00;g/bHp-hr;0;;;0.51;1.615;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.9;0;1.9;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3020;2008;International Truck and Engine Corporation;8NVXH0570AGA;Correction;NVX-ONHWY-08-04.1;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;;g/bHp-hr;0;;;0.51;1.615;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.9;0;1.9;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3021;2008;International Truck and Engine Corporation;8NVXH0570AGA;Correction;NVX-ONHWY-08-04.4;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2008-08-11 00:00:00;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bHp-hr;1.9;0;1.9;Additive;NA;GDT350;GDT350;570 cid;;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3022;2008;International Truck and Engine Corporation;8NVXH0570AGA;Correction;NVX-ONHWY-08-04.3;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2008-06-30 00:00:00;g/bHp-hr;0;;;0.51;1.615;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.9;0;1.9;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3023;2008;International Truck and Engine Corporation;8NVXH0570AGB;New Submission;NVX-ONHWY-08-03;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2007-12-27 00:00:00;g/bHp-hr;0;;;0.52;1.5859999999999999;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.7;0;1.7;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3024;2008;International Truck and Engine Corporation;8NVXH0570AGB;Correction;NVX-ONHWY-08-03.1;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;;g/bHp-hr;0;;;0.52;1.5859999999999999;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.7;0;1.7;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3025;2008;International Truck and Engine Corporation;8NVXH0570AGB;Correction;NVX-ONHWY-08-03.4;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2008-08-08 00:00:00;g/bHp-hr;;;;;;;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.7;0;1.7;Additive;NA;GDT310;GDT310;570 cid;;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3026;2008;International Truck and Engine Corporation;8NVXH0570AGB;Correction;NVX-ONHWY-08-03.3;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;Yes;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;;g/bHp-hr;0;;;0.52;1.5859999999999999;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.7;0;1.7;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;3395;2008;Navistar, Inc.;8NVXH0466AGC;New Submission;NVX-ONHWY-08-13;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;;;MAXXFORCE DT;Catalyst / EGR / Engine Modification / DOC / Active DPF / Electronic control;I-6;None;2008-07-25 00:00:00;g/bHp-hr;0.012;;0.85;0.2;0.84;0.003;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;0.85;0;0.9;Additive;NA;GDT230S;GDT230S;466 CID;5660;230;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4021;2007;International Truck and Engine Corporation;7NVXH0466AGA;New Submission;NVX-ONHWY-07-07.2;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2007-03-15 00:00:00;g/bHp-hr;0;;1.39;0.34;1.3940000000000001;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.4;0;1.4;Additive;NA;GDT300;GDT300;466 CID;5269;300;2300;860;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4022;2007;International Truck and Engine Corporation;7NVXH0466AGA;Running Change;NVX-ONHWY-07-07.2;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bHp-hr;;0;;Additive;NA;GDT300;GDT300;466 CID;5269;300;2300;860;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4023;2007;International Truck and Engine Corporation;7NVXH0466AGB;New Submission;NVX-ONHWY-07-08.2;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;2007-03-15 00:00:00;g/bHp-hr;0.06;;1.08;0.94;1.018;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.1;0;1.1;Additive;NA;GDT230;GDT230;466 CID;5269;230;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4024;2007;International Truck and Engine Corporation;7NVXH0466AGB;Running Change;NVX-ONHWY-07-08.2;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE DT;Catalyst / EGR / Electronic Control / Engine Modification / DOC / Active DPF;I-6;None;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bHp-hr;;0;;Additive;NA;GDT230;GDT230;466 CID;5269;230;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4025;2007;International Truck and Engine Corporation;7NVXH0570AGA;New Submission;NVX-ONHWY-07-05;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2007-01-31 00:00:00;g/bHp-hr;0;;1.63;0.51;1.626;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.9;0;1.9;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4026;2007;International Truck and Engine Corporation;7NVXH0570AGA;Running Change;NVX-ONHWY-07-05;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bHp-hr;;0;;Additive;NA;GDT350;GDT350;570 cid;5280;350;2000;1150;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4027;2007;International Truck and Engine Corporation;7NVXH0570AGB;New Submission;NVX-ONHWY-07-06;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;2007-01-31 00:00:00;g/bHp-hr;0;;1.6;0.52;1.596;0.001;;;;;;;0;;;0.2;0;0;;;;;;g/bHp-hr;1.7;0;1.7;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4028;2007;International Truck and Engine Corporation;7NVXH0570AGB;Running Change;NVX-ONHWY-07-06;On-highway HDDE;Diesel;570;Diesel ;Electronic Direct Injection;Single Stage Turbo;10185000;NA;MHDD;NO;;MAXXFORCE 9 & 10;Catalyst / EGR / Electronic Control / DOC / Active DPF;I-6;None;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;g/bHp-hr;;0;;Additive;NA;GDT310;GDT310;570 cid;5280;310;2000;1050;1200;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4988;2006;International Truck and Engine Corporation;6NVXH0466AEA;New Submission;NVX-ONHWY-06-04;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;5NVXH0466AEA;DT 466;Catalyst EGR Electronic Control Engine Modification;Inline 6 cylinder;None;2005-11-21 00:00:00;g/bHp-hr;0;;2.4;0.6;2.4;0.09;;2;2;4;;;1.0;;;1.0;1.0;1.0;;0;0;0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D300;D300;466 cubic inches;RD 4470;300;2300;860;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4989;2006;International Truck and Engine Corporation;6NVXH0570AEA;New Submission;NVX-ONHWY-06-05;On-highway HDDE;Diesel;570 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;5NVXH0570AEA;DT 570;Catalyst EGR Electronic Control;Inline 6 cylinder;None;2005-11-29 00:00:00;g/bHp-hr;0.04;;2.3;0.7;2.3;0.08;;;;;;;2.0256;;;1.520;1.0;1.0;;0.0;0.4367;0.0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D340;D340;570 cubic inches;R/D 4229;340;2000;1150;1200;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;4990;2006;International Truck and Engine Corporation;6NVXH0466AGA;New Submission;NVX-ONHWY-06-06;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;5NVXH0466AGA;DT 466;EGR Electronic Control Continuous trap oxidizer;Inline 6 cylinder;None;2005-11-29 00:00:00;g/bHp-hr;0;;2.3;0.0;2.3;0.002;;0;0;0;;;1;;;1;1;1;;0;0;0;;g/bHp-hr;None;.01;None;Multiplicative;Additive;DG285;DG285;466 cubic inches;S/N 2020606;285;2300;800;1400;No;No;No;NA;No;Diesel (Part 86.1313-2007 Table N07-2);No;On-Hwy Diesel
+Family Info;4992;2006;International Truck and Engine Corporation;6NVXH0466AEA;Running Change 0601;NVX-ONHWY-06-04;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;4993;2006;International Truck and Engine Corporation;6NVXH0466AEA;Running Change 0604 & 0605;NVX-ONHWY-06-04;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;4994;2006;International Truck and Engine Corporation;6NVXH0466AGA;Running Change 0604 & 0605;NVX-ONHWY-06-06;On-highway HDDE
+Family Info;4995;2006;International Truck and Engine Corporation;6NVXH0570AEA;Running Change 0604 & 0605;NVX-ONHWY-06-05;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr
+Family Info;6026;2005;International Truck and Engine Corporation;5NVXH0466AEA;New Submission;NVX-CFF-LEV-05-04;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;4NVXH0466AEA;DT 466;Catalyst EGR Electronic Control Engine Modification;Inline 6 cylinder;None;2004-12-17 00:00:00;g/bHp-hr;0;;2.4;;2.4;0.09;;2;2;4;;;1.0;;;1.0;1.0;1.0;;0;0;0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D300;D300;466 cubic inches;RD 4470;300;2300;860;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;6027;2005;International Truck and Engine Corporation;5NVXH0570AEA;New Submission;NVX-CFF-LEV-05-05;On-highway HDDE;Diesel;570 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;4NVXH0570AEA;DT 570;Catalyst EGR Electronic Control;Inline 6 cylinder;None;2004-12-20 00:00:00;g/bHp-hr;0.04;;2.3;0.7;2.3;0.08;;;;;;;2.0256;;;1.520;1.0;1.0;;0.0;0.4367;0.0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D340;D340;570 cubic inches;R/D 4229;340;2000;1150;1200;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;6029;2005;International Truck and Engine Corporation;5NVXH0466AGA;New Submission;NVX-MHDD-05-07;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;No;;DT 466;EGR Electronic Control Continuous trap oxidizer;Inline 6 cylinder;None;2005-04-14 00:00:00;g/bHp-hr;0;;2.3;0.0;2.3;0.002;;0;0;0;;;1;;;1;1;1;;0;0;0;;g/bHp-hr;None;.01;None;Multiplicative;Additive;DG285;DG285;466 cubic inches;S/N 2020606;285;2300;800;1400;No;No;No;NA;No;Diesel (Part 86.1313-2007 Table N07-2);No;On-Hwy Diesel
+Family Info;7097;2004;International Truck and Engine Corp.;4NVXH0466ANA;New Submission;NVX-MHDD-04-04;On-highway HDDE;Diesel;466 CID;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;3NVXH0466ANA;DT 466 ;Electronic Control;Inline 6 Cylinder;None;2004-01-05 00:00:00;g/bHp-hr;0.1;;3.9;1.2;3.8;0.10;;;;;;;0.000;;;0.000;0.000;0.000;;;;;;g/bHp-hr;NA;NA;4.2;Additive;Additive;CH215;CH215;466 cid;1347311;215;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;7098;2004;International Truck and Engine Corp.;4NVXH0466ANB;New Submission;NVX-MHDD-04-05;On-highway HDDE;Diesel;466 CID;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;Yes;3NVXH0466ANB;DT 466 ;Electronic Control;Inline 6 Cylinder;None;2004-01-05 00:00:00;g/bHp-hr;0.2;;3.8;1.6;3.7;0.10;;8;2;42;;;0.000;;;0.000;0.000;0.000;;1.2;0.0;24.6;;g/bHp-hr;NA;NA;4.1;Additive;Additive;CH250;CH250;466 cid;1152640;250;2300;800;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;7112;2004;International Truck and Engine Corporation;4NVXH0466AEA;New Submission;NVX-MHDD-04-04;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;No;;DT 466;Catalyst EGR Electronic Control;Inline 6 cylinder;None;2004-01-14 00:00:00;g/bHp-hr;0;;2.4;.9;2.4;.1;;3;2;4;;;1.0;;1.0;1.0;1.0;1.0;;0;0;0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D300;D300;466 cubic inches;S/N 1406383;300;2300;860;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;7113;2004;International Truck and Engine Corporation;4NVXH0466AEA;Running Change  0344;;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;No
+Family Info;7114;2004;International Truck and Engine Corporation;4NVXH0466AEA;Running Change 0413;;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;7115;2004;International Truck and Engine Corporation;4NVXH0466AEA;Running Change 0414;;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;7116;2004;International Truck and Engine Corporation;4NVXH0466AEA;Running Change 0446;;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;7117;2004;International Truck and Engine Corporation;4NVXH0466AEA;Running Change 0464;NVX-MHDD-04-04;On-highway HDDE;;;;;;;;;;;;;;;2004-01-14 00:00:00;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;7118;2004;International Truck and Engine Corporation;4NVXH0466AGA;New Submission;NVX-MHDD-04-11;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;No;;DT 466;Catalyst EGR Electronic Control;Inline 6 cylinder;None;2004-12-10 00:00:00;g/bHp-hr;0;;2.2;0.2;2.22;0.002;;0;0;0;;;1;;;1;1;1;;0;0;0;;g/bHp-hr;None;.01;None;Multiplicative;Additive;DG285;DG285;466 cubic inches;S/N 1452033;285;2300;800;1400;No;No;No;NA;No;Diesel (Part 86.1313-2007 Table N07-2);No;On-Hwy Diesel
+Family Info;7119;2004;International Truck and Engine Corporation;4NVXH0466FEB;New Submission;NVX-CFF-LEV-04-10;On-highway HDDE;Diesel;466 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;No;;DT 466;Catalyst EGR Electronic Control;Inline 6 cylinder;None;2004-07-21 00:00:00;g/bHp-hr;0;;2.4;.9;2.4;.1;;3;2;4;;;1.0;;1.0;1.0;1.0;1.0;;0;0;0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D300CFF;D300CFF;466 cubic inches;S/N 1406383;300;2300;860;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;7120;2004;International Truck and Engine Corporation;4NVXH0466FEB;Running Change 0464;NVX-CFF-LEV-04-10;On-highway HDDE;;;;;;;;;;;;;;;2004-07-21 00:00:00;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;7121;2004;International Truck and Engine Corporation;4NVXH0570AEA;New Submission;NVX-MHDD-04-10;On-highway HDDE;Diesel;570 cubic inches;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8 years / 185,000 miles;NA;MHDD;No;;DT 570;Catalyst EGR Electronic Control;Inline 6 cylinder;None;2004-06-10 00:00:00;g/bHp-hr;0.087;;2.5;0.9;2.4;0.09;;;;;;;2.0256;;;1.520;1.0;1.0;;0.0;0.4367;0.0;;g/bHp-hr;None;None;None;Multiplicative;Additive;D340;D340;570 cubic inches;S/N  1442055;340;2000;1150;1200;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;7122;2004;International Truck and Engine Corporation;4NVXH0570AEA;Running Change 0446;;On-highway HDDE;;;;;;;;;;;;;;;;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;7123;2004;International Truck and Engine Corporation;4NVXH0570AEA;Running Change 0464;NVX-MHDD-04-10;On-highway HDDE;;;;;;;;;;;;;;;2004-06-10 00:00:00;g/bHp-hr;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;On-Hwy Diesel
+Family Info;8286;2003;International Truck and Engine Corporation;3NVXH0466ANA;New Submission;NVX-MHDD-03-12;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8185000;NA;MHDD;;;;;;;;g/bHp-hr;0.1;;;1.2;3.8;0.1;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;3.9;0;NA
+Family Info;8287;2003;International Truck and Engine Corporation;3NVXH0466ANB;New Submission;NVX-MHDD-03-13;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8185000;NA;MHDD;;;;;;;;g/bHp-hr;0.2;;;1.6;3.7;0.1;;8;2;42;;;0;;;0;0;0;;1.2;0;24.6;;g/bHp-hr;3.8;0;NA
+Family Info;9584;2002;International Truck and Engine Corporation;2NVXH0466ANA;New Submission;NVX-MHDD-02-12;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8185000;NA;MHDD;Yes;1NVXH0466ANA;DT 466 ;Electronic Control;Inline 6 Cylinder;None;2001-11-29 00:00:00;g/bHp-hr;0.18;;;1.7;4;0.1;;7;2;35;;;0;;;0;0;0;;1.2;0;24.6;;;0;0;0;Additive;Additive;CH215;CH215;466 cid;1152643;215;2300;620;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;9585;2002;International Truck and Engine Corporation;2NVXH0466ANA;FEL Change;NVX-MHDD-02-12.1;On-highway HDDE;;;;;;;;MHDD;;;;;;;2002-10-29 00:00:00;g/bHp-hr;0.123;;;1.2;3.8;0.1;;;;;;;0;;;0;0;0;;;;;;g/bHp-hr;3.9;;;;;CH215;CH215;466 cid;1347311;215;2300;620;1400;No;No;Yes;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Family Info;9586;2002;International Truck and Engine Corporation;2NVXH0466ANB;New Submission;NVX-MHDD-02-13;On-highway HDDE;Diesel;466;Diesel ;Electronic Direct Injection;Turbo Air to Air (TAA);8185000;NA;MHDD;Yes;1NVXH0466ANB;DT 466 ;Electronic Control;Inline 6 Cylinder;None;2001-11-29 00:00:00;g/bHp-hr;0.15;;;1.6;3.7;0.1;;8;2;42;;;0;;;0;0;0;;1.2;0;24.6;;g/bHp-hr;3.8;0;0;Additive;Additive;CH250;CH250;466 cid;1152640;250;2300;800;1400;No;No;No;NA;No;Diesel (Part 86.1313-94(b)-Table N94-2);No;On-Hwy Diesel
+Models Info;1;;;;;;Fuel Rate;Fuel Rate
+Models Info;2;;;;;;MM/stroke@peak HP;(lbs/hr@peak HP);;Fuel Rate;Fuel Rate
+Models Info;3;Model Year;Engine Family;Engine Code;Engine Model;BHP@RPM;(for diesel only);(for diesel only);Torque@RPM;mm/stroke@peak torq;(lbs/hr@peak torq);Emission control Device
+Models Info;38172;2008;8NVXH0466AGA;GDT300;GDT300;300 @  2300;161.0;124.0;860 @ 1400;179.9;84.4;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38173;2008;8NVXH0466AGA;GDT285;GDT285;285 @  2300;149.6;115.3;800 @ 1400;170.6;80.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38174;2008;8NVXH0466AGA;GDT260;GDT260;260 @  2300;142.9;110.1;800 @ 1400;171.8;80.6;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38175;2008;8NVXH0466AGA;GDT255;GDT255;255 @  2300;138.9;107.0;660 @ 1400;136.2;63.9;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38176;2008;8NVXH0466AGA;GDT245;GDT245;245 @  2300;129.8;100.0;620 @ 1400;130.9;61.4;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38177;2008;8NVXH0466AGB;GDT230;GDT230;230 @  2300;121.3;93.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38178;2008;8NVXH0466AGB;GDT225;GDT225;225 @  2300;118.8;91.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38179;2008;8NVXH0466AGB;GDT225;GDT225;225 @  2300;118.8;91.5;560 @ 1400;113;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38180;2008;8NVXH0466AGB;GDT210;GDT210;210 @  2300;110.3;85.0;560 @ 1400;113.0;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38181;2008;8NVXH0466AGB;GDT230;GDT230;230 @  2300;125;96.5;620 @ 1400;127;59.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38182;2008;8NVXH0466AGB;GDT225;GDT225;225 @  2300;105;95;620 @ 1400;127;59.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38183;2008;8NVXH0466AGB;GDT225;GDT225;225 @  2300;105;95;560 @ 1400;100;54;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38184;2008;8NVXH0466AGB;GDT210;GD T210;210 @  2300;98;89;560 @ 1400;100;54;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38185;2008;8NVXH0466AGC;GDT230H;GDT230H;230 @  2300;121.3;93.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38186;2008;8NVXH0466AGC;GDT225H;GDT225H;225 @  2300;118.8;91.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38187;2008;8NVXH0466AGC;GDT225H;GDT225H;225 @  2300;118.8;91.5;560 @ 1400;113;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38188;2008;8NVXH0466AGC;GDT210H;GDT210H;210 @  2300;110.3;85.0;560 @ 1400;113.0;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38189;2008;8NVXH0466AGC;GDT230S;GDT230S;230 @  2300;125;96.5;620 @ 1400;127;59.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38190;2008;8NVXH0466AGC;GDT225S;GDT225S;225 @  2300;105;95;620 @ 1400;127;59.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38191;2008;8NVXH0466AGC;GDT225S;GDT225S;225 @  2300;105;95;560 @ 1400;100;54;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38192;2008;8NVXH0466AGC;GDT210S;GDT210S;210 @  2300;98;89;560 @ 1400;100;54;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38193;2008;8NVXH0466AGC;GDT230S;GDT230S;230 @  2300;125;96.5;620 @ 1400;127;59.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38194;2008;8NVXH0466AGC;GDT225S;GDT225S;225 @  2300;105;95;620 @ 1400;127;59.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38195;2008;8NVXH0466AGC;GDT225S;GDT225S;225 @  2300;105;95;560 @ 1400;100;54;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38196;2008;8NVXH0466AGC;GDT210S;GDT210S;210 @  2300;98;89;560 @ 1400;100;54;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38197;2008;8NVXH0570AGA;GDT350;GDT350;350 @  2000;331.26;133.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38198;2008;8NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38199;2008;8NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38200;2008;8NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;1050 @ 1200;210.82;84.75;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38201;2008;8NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;38202;2008;8NVXH0570AGB;GDT300;GDT300;300@  2000;271.88;109.3;800 @ 1200;159.40;64.08;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67615;2007;7NVXH0466AGA;GDT300;GDT300;300 @  2300;161.0;124.0;860 @ 1400;179.9;84.4;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67616;2007;7NVXH0466AGA;GDT285;GDT285;285 @  2300;149.6;115.3;800 @ 1400;170.6;80.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67617;2007;7NVXH0466AGA;GDT260;GDT260;260 @  2300;142.9;110.1;800 @ 1400;171.8;80.6;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67618;2007;7NVXH0466AGA;GDT255;GDT255;255 @  2300;138.9;107.0;660 @ 1400;136.2;63.9;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67619;2007;7NVXH0466AGA;GDT245;GDT245;245 @  2300;129.8;100.0;620 @ 1400;130.9;61.4;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67620;2007;7NVXH0466AGB;GDT230;GDT230;225 @  2300;121.3;93.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67621;2007;7NVXH0466AGB;GDT225;GDT225;225 @  2300;118.8;91.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67622;2007;7NVXH0466AGB;GDT225;GDT225;225 @  2300;118.8;91.5;560 @ 1400;113;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67623;2007;7NVXH0466AGB;GDT210;GDT225;210 @  2300;110.3;85.0;520 @ 1400;113.0;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67624;2007;7NVXH0570AGA;GDT350;GDT350;350 @  2000;331.26;133.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67625;2007;7NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67626;2007;7NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67627;2007;7NVXH0570AGA;GDT350;GDT350;350 @  2000;331.26;133.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67628;2007;7NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67629;2007;7NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67630;2007;7NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;1050 @ 1200;210.82;84.75;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67631;2007;7NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67632;2007;7NVXH0570AGB;GDT300;GDT300;300@  2000;271.88;109.3;800 @ 1200;159.40;64.08;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67633;2007;7NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;1050 @ 1200;210.82;84.75;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67634;2007;7NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;67635;2007;7NVXH0570AGB;GDT300;GDT300;300@  2000;271.88;109.3;800 @ 1200;159.40;64.08;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;72862;2006;6NVXH0466AEA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;72863;2006;6NVXH0466AEA;D300CFF;D300CFF;300 @  2300;153.9;118.6;860 @ 1400;177.0;83.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;72864;2006;6NVXH0466AEA;D285CFF;D285CFF;285 @  2300;142.1;109.5;800 @ 1400;161.0;75.5;TC, CAC, EGR, ECM, OC, DI
+Models Info;72865;2006;6NVXH0466AEA;D260CFF;D260CFF;260 @  2300;131.6;101.4;800 @ 1400;160.3;75.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;72866;2006;6NVXH0466AEA;D255CFF;D255CFF;255 @  2300;128.5;99.0;660 @ 1400;136.5;64.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;72867;2006;6NVXH0466AEA;DH245CFF;DH245CFF;245 @  2300;128.5;99.0;660 @ 1400;138.6;65.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;72868;2006;6NVXH0466AEA;D245CFF;D245CFF;245 @  2300;124.7;96.1;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;72869;2006;6NVXH0466AEA;DH225CFF;DH225CFF;225 @  2300;116.0;89.4;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;72870;2006;6NVXH0466AEA;D225CFF;D22CFF5;225 @  2300;111.1;85.6;560 @ 1400;111.7;52.4;TC, CAC, EGR, ECM, OC, DI
+Models Info;72871;2006;6NVXH0466AEA;D220CFF;D220CFF;220 @  2200;107.7;83.0;540 @ 1400;111.1;52.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;72872;2006;6NVXH0466AEA;D210CFF;D210CFF;210 @  2300;107.7;83.0;520 @ 1400;110.9;52.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;73233;2006;6NVXH0570AEA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;73234;2006;6NVXH0570AEA;D340CFF;D340CFF;340 @  2000;184.7;123.8;1150 @ 1200;219.1;88.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;73235;2006;6NVXH0570AEA;DH330CFF;DH330CFF;330 @  2000;179.0;120.0;1150 @ 1200;218.5;87.8;TC, CAC, EGR, ECM, OC, DI
+Models Info;73236;2006;6NVXH0570AEA;D330CFF;D330CFF;330 @  2000;178.5;119.6;950 @ 1200;180.8;72.7;TC, CAC, EGR, ECM, OC, DI
+Models Info;73237;2006;6NVXH0570AEA;DH310CFF;DH310CFF;310 @  2000;166.1;111.4;1050 @ 1200;199.6;80.3;TC, CAC, EGR, ECM, OC, DI
+Models Info;73238;2006;6NVXH0570AEA;D310CFF;D310CFF;310 @  2000;166.9;111.8;950 @ 1200;183.8;73.9;TC, CAC, EGR, ECM, OC, DI
+Models Info;73239;2006;6NVXH0570AEA;D295CFF;D295CFF;295 @  2000;159.2;106.7;950 @ 1200;183.3;73.7;TC, CAC, EGR, ECM, OC, DI
+Models Info;73240;2006;6NVXH0570AEA;D285CFF;D285CFF;285 @  2000;156.2;104.6;800 @ 1200;154.8;62.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;74015;2006;6NVXH0466AGA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;74016;2006;6NVXH0466AGA;DG285;DG285;285 @  2300;138.8;107.0;800 @ 1400;159.0 ;74.6;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;74017;2006;6NVXH0466AGA;DG225;DG225;225 @  2300;112.2;86.4;560 @ 1400;109.6;51.4;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;74018;2006;6NVXH0466AGA;DG220;DG220;220 @  2200;106.1;81.8;540 @ 1400;108.3;50.8;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;76418;2006;6NVXH0570AGA;GDT350;GDT350;350 @  2000;331.26;133.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76419;2006;6NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76420;2006;6NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76421;2006;6NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;1050 @ 1200;210.82;84.75;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76422;2006;6NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76423;2006;6NVXH0570AGB;GDT300;GDT300;300@  2000;271.88;109.3;800 @ 1200;159.40;64.08;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76503;2006;6NVXH0570AGA;GDT350;GDT350;350 @  2000;331.26;133.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76504;2006;6NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;1150 @ 1200;222.31;89.37;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76505;2006;6NVXH0570AGA;GDT330;GDT330;330 @  2000;303.90;122.17;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76506;2006;6NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;1050 @ 1200;210.82;84.75;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76507;2006;6NVXH0570AGB;GDT310;GDT310;310 @  2000;286.76;115.28;950 @ 1200;189.42;76.15;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76508;2006;6NVXH0570AGB;GDT300;GDT300;300@  2000;271.88;109.3;800 @ 1200;159.40;64.08;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76516;2006;6NVXH0466AGA;GDT300;GDT300;300 @  2300;161.0;124.0;860 @ 1400;179.9;84.4;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76517;2006;6NVXH0466AGA;GDT285;GDT285;285 @  2300;149.6;115.3;800 @ 1400;170.6;80.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76518;2006;6NVXH0466AGA;GDT260;GDT260;260 @  2300;142.9;110.1;800 @ 1400;171.8;80.6;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76519;2006;6NVXH0466AGA;GDT255;GDT255;255 @  2300;138.9;107.0;660 @ 1400;136.2;63.9;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76520;2006;6NVXH0466AGA;GDT245;GDT245;245 @  2300;129.8;100.0;620 @ 1400;130.9;61.4;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76521;2006;6NVXH0466AGB;GDT230;GDT230;225 @  2300;121.3;93.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76522;2006;6NVXH0466AGB;GDT225;GDT225;225 @  2300;118.8;91.5;620 @ 1400;124.7;58.5;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76523;2006;6NVXH0466AGB;GDT225;GDT225;225 @  2300;118.8;91.5;560 @ 1400;113;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;76524;2006;6NVXH0466AGB;GDT210;GDT225;210 @  2300;110.3;85.0;520 @ 1400;113.0;53.0;TC, CAC, EGR, ECM, OC, DI, PTOX
+Models Info;81157;2005;5NVXH0570AEA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;81158;2005;5NVXH0570AEA;D340CFF;D340CFF;340 @  2000;184.7;123.8;1150 @ 1200;219.1;88.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;81159;2005;5NVXH0570AEA;DH330CFF;DH330CFF;330 @  2000;179.0;120.0;1150 @ 1200;218.5;87.8;TC, CAC, EGR, ECM, OC, DI
+Models Info;81160;2005;5NVXH0570AEA;D330CFF;D330CFF;330 @  2000;178.5;119.6;950 @ 1200;180.8;72.7;TC, CAC, EGR, ECM, OC, DI
+Models Info;81161;2005;5NVXH0570AEA;DH310CFF;DH310CFF;310 @  2000;166.1;111.4;1050 @ 1200;199.6;80.3;TC, CAC, EGR, ECM, OC, DI
+Models Info;81162;2005;5NVXH0570AEA;D310CFF;D310CFF;310 @  2000;166.9;111.8;950 @ 1200;183.8;73.9;TC, CAC, EGR, ECM, OC, DI
+Models Info;81163;2005;5NVXH0570AEA;D295CFF;D295CFF;295 @  2000;159.2;106.7;950 @ 1200;183.3;73.7;TC, CAC, EGR, ECM, OC, DI
+Models Info;81164;2005;5NVXH0570AEA;D285CFF;D285CFF;285 @  2000;156.2;104.6;800 @ 1200;154.8;62.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;81165;2005;5NVXH0466AEA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;81166;2005;5NVXH0466AEA;D300CFF;D300CFF;300 @  2300;153.9;118.6;860 @ 1400;177.0;83.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;81167;2005;5NVXH0466AEA;D285CFF;D285CFF;285 @  2300;142.1;109.5;800 @ 1400;161.0;75.5;TC, CAC, EGR, ECM, OC, DI
+Models Info;81168;2005;5NVXH0466AEA;D260CFF;D260CFF;260 @  2300;131.6;101.4;800 @ 1400;160.3;75.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;81169;2005;5NVXH0466AEA;D255CFF;D255CFF;255 @  2300;128.5;99.0;660 @ 1400;136.5;64.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;81170;2005;5NVXH0466AEA;DH245CFF;DH245CFF;245 @  2300;128.5;99.0;660 @ 1400;138.6;65.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;81171;2005;5NVXH0466AEA;D245CFF;D245CFF;245 @  2300;124.7;96.1;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;81172;2005;5NVXH0466AEA;DH225CFF;DH225CFF;225 @  2300;116.0;89.4;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;81173;2005;5NVXH0466AEA;D225CFF;D22CFF5;225 @  2300;111.1;85.6;560 @ 1400;111.7;52.4;TC, CAC, EGR, ECM, OC, DI
+Models Info;81174;2005;5NVXH0466AEA;D220CFF;D220CFF;220 @  2200;107.7;83.0;540 @ 1400;111.1;52.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;81175;2005;5NVXH0466AEA;D210CFF;D210CFF;210 @  2300;107.7;83.0;520 @ 1400;110.9;52.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;81929;2005;5NVXH0466AGA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;81930;2005;5NVXH0466AGA;DG285;DG285;285 @  2300;138.8;107.0;800 @ 1400;159.0 ;74.6;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;81931;2005;5NVXH0466AGA;DG225;DG225;225 @  2300;112.2;86.4;560 @ 1400;109.6;51.4;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;81932;2005;5NVXH0466AGA;DG220;DG220;220 @  2200;106.1;81.8;540 @ 1400;108.3;50.8;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88490;2004;4NVXH0466AEA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88491;2004;4NVXH0466AEA;D300;D300;300 @  2300;153.9;118.6;860 @ 1400;177.0;83.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88492;2004;4NVXH0466AEA;D285;D285;285 @  2300;142.1;109.5;800 @ 1400;161.0;75.5;TC, CAC, EGR, ECM, OC, DI
+Models Info;88493;2004;4NVXH0466AEA;D260;D260;260 @  2300;131.6;101.4;800 @ 1400;160.3;75.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;88494;2004;4NVXH0466AEA;D255;D255;255 @  2300;128.5;99.0;660 @ 1400;136.5;64.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88495;2004;4NVXH0466AEA;DH245;DH245;245 @  2300;128.5;99.0;660 @ 1400;138.6;65.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88496;2004;4NVXH0466AEA;D245;D245;245 @  2300;124.7;96.1;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88497;2004;4NVXH0466AEA;DH225;DH225;225 @  2300;116.0;89.4;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88498;2004;4NVXH0466AEA;D225;D225;225 @  2300;111.1;85.6;560 @ 1400;111.7;52.4;TC, CAC, EGR, ECM, OC, DI
+Models Info;88499;2004;4NVXH0466AEA;D220;D220;220 @  2300;107.7;83.0;540 @ 1400;111.1;52.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;88500;2004;4NVXH0466AEA;D210;D210;210 @  2300;107.7;83.0;520 @ 1400;110.9;52.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88501;2004;4NVXH0466AGA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88502;2004;4NVXH0466AGA;DG285;DG285;285 @  2300;140.2;108.0;800 @ 1400;161.0;75.5;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88503;2004;4NVXH0466AGA;DG225;DG225;225 @  2300;115.2;88.7;560 @ 1400;112.8;52.9;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88504;2004;4NVXH0466AGA;DG220;DG220;220 @  2200;117.5;86.6;540 @ 1400;111.5;52.3;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88505;2004;4NVXH0466AGA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88506;2004;4NVXH0466AGA;DG285;DG285;285 @  2300;140.2;108.0;800 @ 1400;161.0;75.5;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88507;2004;4NVXH0466AGA;DG225;DG225;225 @  2300;115.2;88.7;560 @ 1400;112.8;52.9;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88508;2004;4NVXH0466AGA;DG220;DG220;220 @  2200;117.5;86.6;540 @ 1400;111.5;52.3;TC, CAC, EGR, ECM, CTOX, DFI
+Models Info;88509;2004;4NVXH0466ANA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88510;2004;4NVXH0466ANA;C175;C175;175 @ 2300;86.9;67.0;460 @ 1400;91.0;42.7;DI, ECM, TC, CAC
+Models Info;88511;2004;4NVXH0466ANA;C195;C195;195 @ 2300;93.4;72.0;520 @ 1400;100.6;47.2;DI, ECM, TC, CAC
+Models Info;88512;2004;4NVXH0466ANA;CH195;CH195;195 @ 2300;98.0;75.5;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;88513;2004;4NVXH0466ANA;CL215;CL215;215 @ 2300;106.9;82.4;540 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;88514;2004;4NVXH0466ANA;C215;C215;215 @ 2300;106.9;82.4;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;88515;2004;4NVXH0466ANA;CH215;CH215;215 @ 2300;108.0;83.3;620 @ 1400;117.1;54.9;DI, ECM, TC, CAC
+Models Info;88516;2004;4NVXH0466ANB;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88517;2004;4NVXH0466ANB;C230;C230;230 @ 2300;125.8;96.9;620 @ 1400;121.7;57.1;DI, ECM, TC, CAC
+Models Info;88518;2004;4NVXH0466ANB;CH230;CH230;230 @ 2300;119.4;92.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;88519;2004;4NVXH0466ANB;C250;C250;250 @ 2300;129.8;100.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;88520;2004;4NVXH0466ANB;CH250;CH250;250 @ 2300;134.0;103.2;800 @ 1400;158.8;74.5;DI, ECM, TC, CAC
+Models Info;88521;2004;4NVXH0466FEB;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88522;2004;4NVXH0466FEB;D300CFF;D300CFF;300 @  2300;153.9;118.6;860 @ 1400;177.0;83.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88523;2004;4NVXH0466FEB;D285CFF;D285CFF;285 @  2300;142.1;109.5;800 @ 1400;161.0;75.5;TC, CAC, EGR, ECM, OC, DI
+Models Info;88524;2004;4NVXH0466FEB;D260CFF;D260CFF;260 @  2300;131.6;101.4;800 @ 1400;160.3;75.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;88525;2004;4NVXH0466FEB;D255CFF;D255CFF;255 @  2300;128.5;99.0;660 @ 1400;136.5;64.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88526;2004;4NVXH0466FEB;DH245CFF;DH245CFF;245 @  2300;128.5;99.0;660 @ 1400;138.6;65.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88527;2004;4NVXH0466FEB;D245CFF;D245CFF;245 @  2300;124.7;96.1;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88528;2004;4NVXH0466FEB;DH225CFF;DH225CFF;225 @  2300;116.0;89.4;620 @ 1400;130.1;61.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88529;2004;4NVXH0466FEB;D225CFF;D225CFF;225 @  2300;111.1;85.6;560 @ 1400;111.7;52.4;TC, CAC, EGR, ECM, OC, DI
+Models Info;88530;2004;4NVXH0466FEB;D220CFF;D220CFF;220 @  2300;107.7;83.0;540 @ 1400;111.1;52.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;88531;2004;4NVXH0466FEB;D210CFF;D210CFF;210 @  2300;107.7;83.0;520 @ 1400;110.9;52.0;TC, CAC, EGR, ECM, OC, DI
+Models Info;88547;2004;4NVXH0570AEA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;88548;2004;4NVXH0570AEA;D340;D340;340 @  2000;184.7;123.8;1150 @ 1200;219.1;88.1;TC, CAC, EGR, ECM, OC, DI
+Models Info;88549;2004;4NVXH0570AEA;DH330;DH330;330 @  2000;179.0;120.0;1150 @ 1200;218.5;87.8;TC, CAC, EGR, ECM, OC, DI
+Models Info;88550;2004;4NVXH0570AEA;D330;D330;330 @  2000;178.5;119.6;950 @ 1200;180.8;72.7;TC, CAC, EGR, ECM, OC, DI
+Models Info;88551;2004;4NVXH0570AEA;DH310;DH310;310 @  2000;166.1;111.4;1050 @ 1200;199.6;80.3;TC, CAC, EGR, ECM, OC, DI
+Models Info;88552;2004;4NVXH0570AEA;D310;D310;310 @  2000;166.9;111.8;950 @ 1200;183.8;73.9;TC, CAC, EGR, ECM, OC, DI
+Models Info;88553;2004;4NVXH0570AEA;D295;D295;295 @  2000;159.2;106.7;950 @ 1200;183.3;73.7;TC, CAC, EGR, ECM, OC, DI
+Models Info;88554;2004;4NVXH0570AEA;D285;D285;285 @  2000;156.2;104.6;800 @ 1200;154.8;62.2;TC, CAC, EGR, ECM, OC, DI
+Models Info;93395;2003;3NVXH0466ANA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;93396;2003;3NVXH0466ANA;C175;C175;175 @ 2300;86.9;67.0;460 @ 1400;91.0;42.7;DI, ECM, TC, CAC
+Models Info;93397;2003;3NVXH0466ANA;C195;C195;195 @ 2300;93.4;72.0;520 @ 1400;100.6;47.2;DI, ECM, TC, CAC
+Models Info;93398;2003;3NVXH0466ANA;CH195;CH195;195 @ 2300;98.0;75.5;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;93399;2003;3NVXH0466ANA;CL215;CL215;215 @ 2300;106.9;82.4;540 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;93400;2003;3NVXH0466ANA;C215;C215;215 @ 2300;106.9;82.4;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;93401;2003;3NVXH0466ANA;CH215;CH215;215 @ 2300;108.0;83.3;620 @ 1400;117.1;54.9;DI, ECM, TC, CAC
+Models Info;93402;2003;3NVXH0466ANA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;93403;2003;3NVXH0466ANA;C175;C175;175 @ 2300;86.9;67.0;460 @ 1400;91.0;42.7;DI, ECM, TC, CAC
+Models Info;93404;2003;3NVXH0466ANA;C195;C195;195 @ 2300;93.4;72.0;520 @ 1400;100.6;47.2;DI, ECM, TC, CAC
+Models Info;93405;2003;3NVXH0466ANA;CH195;CH195;195 @ 2300;98.0;75.5;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;93406;2003;3NVXH0466ANA;CL215;CL215;215 @ 2300;106.9;82.4;540 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;93407;2003;3NVXH0466ANA;C215;C215;215 @ 2300;106.9;82.4;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;93408;2003;3NVXH0466ANA;CH215;CH215;215 @ 2300;108.0;83.3;620 @ 1400;117.1;54.9;DI, ECM, TC, CAC
+Models Info;93409;2003;3NVXH0466ANB;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;93410;2003;3NVXH0466ANB;C230;C230;230 @ 2300;125.8;96.9;620 @ 1400;121.7;57.1;DI, ECM, TC, CAC
+Models Info;93411;2003;3NVXH0466ANB;CH230;CH230;230 @ 2300;119.4;92.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;93412;2003;3NVXH0466ANB;C250;C250;250 @ 2300;129.8;100.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;93413;2003;3NVXH0466ANB;CH250;CH250;250 @ 2300;134.0;103.2;800 @ 1400;158.8;74.5;DI, ECM, TC, CAC
+Models Info;93414;2003;3NVXH0466ANB;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;93415;2003;3NVXH0466ANB;C230;C230;230 @ 2300;125.8;96.9;620 @ 1400;121.7;57.1;DI, ECM, TC, CAC
+Models Info;93416;2003;3NVXH0466ANB;CH230;CH230;230 @ 2300;119.4;92.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;93417;2003;3NVXH0466ANB;C250;C250;250 @ 2300;129.8;100.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;93418;2003;3NVXH0466ANB;CH250;CH250;250 @ 2300;134.0;103.2;800 @ 1400;158.8;74.5;DI, ECM, TC, CAC
+Models Info;100849;2002;2NVXH0466ANA;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;100850;2002;2NVXH0466ANA;C175;C175;175 @ 2300;86.9;67.0;460 @ 1400;91.0;42.7;DI, ECM, TC, CAC
+Models Info;100851;2002;2NVXH0466ANA;C195;C195;195 @ 2300;93.4;72.0;520 @ 1400;100.6;47.2;DI, ECM, TC, CAC
+Models Info;100852;2002;2NVXH0466ANA;CH195;CH195;195 @ 2300;98.0;75.5;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;100853;2002;2NVXH0466ANA;CL215;CL215;215 @ 2300;106.9;82.4;540 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;100854;2002;2NVXH0466ANA;C215;C215;215 @ 2300;106.9;82.4;560 @ 1400;108.4;50.8;DI, ECM, TC, CAC
+Models Info;100855;2002;2NVXH0466ANA;CH215;CH215;215 @ 2300;108.0;83.3;620 @ 1400;117.1;54.9;DI, ECM, TC, CAC
+Models Info;100856;2002;2NVXH0466ANB;;;Advertised;Average;Average;Advertised;Average;Average
+Models Info;100857;2002;2NVXH0466ANB;C230;C230;230 @ 2300;125.8;96.9;620 @ 1400;121.7;57.1;DI, ECM, TC, CAC
+Models Info;100858;2002;2NVXH0466ANB;CH230;CH230;230 @ 2300;119.4;92.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;100859;2002;2NVXH0466ANB;C250;C250;250 @ 2300;129.8;100.0;660 @ 1400;130.0;61.0;DI, ECM, TC, CAC
+Models Info;100860;2002;2NVXH0466ANB;CH250;CH250;250 @ 2300;134.0;103.2;800 @ 1400;158.8;74.5;DI, ECM, TC, CAC
+Parts Info;1;;;;;;;;;;;;;Additional Parts--->
+Parts Info;2;;;;;;;;;After;Smoke Puff;Sensor Assemblies
+Parts Info;3;Model Year;Engine Family;Engine Code;Engine Model;Injection Pump;Injector;Turbo;ECM;Treatment;Limiter;Description;Part #;Part ;Part #;Part ;Part #;Part ;Part #;Part ;Part #;Part ;Part #;Part ;Part #;Part ;Part #;Part ;Part #
+Parts Info;40212;2008;8NVXH0466AGA;2151;GDT300;;1848719C2;1881105C91;1881710C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1878616C1;Breather;1875875C91;HP Pump;1832095C2;IPR valve;1832234C1
+Parts Info;40213;2008;8NVXH0466AGA;2141;;;;1881106C91;PAG2RRR1;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;40214;2008;8NVXH0466AGA;2131;;;;;PBG2RRR1;&;;Int. man. press.;1854209C2
+Parts Info;40215;2008;8NVXH0466AGA;2121;;;;;PMG2RRR1;PTOX;;Rail oil press;1875786C1
+Parts Info;40216;2008;8NVXH0466AGA;2111;;;;;PTG2RRR1;1832340C1;;Oil temp.;1838782C1
+Parts Info;40217;2008;8NVXH0466AGA;;GDT285;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;1832093C2;;seeGDT300
+Parts Info;40218;2008;8NVXH0466AGA;;GDT260;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40219;2008;8NVXH0466AGA;;GDT255;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40220;2008;8NVXH0466AGA;;GDT245;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40221;2008;8NVXH0466AGB;1141;GDT230;;seeGDT300;1881102C91;1873846C91;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40222;2008;8NVXH0466AGB;1131;;;;1881103C91;PAG1RRR1
+Parts Info;40223;2008;8NVXH0466AGB;1121;;;;;PBG1RRR1
+Parts Info;40224;2008;8NVXH0466AGB;1111;;;;;PMG1RRR1
+Parts Info;40225;2008;8NVXH0466AGB;;;;;;PTG1RRR1
+Parts Info;40226;2008;8NVXH0466AGB;;GDT225;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40227;2008;8NVXH0466AGB;;GDT225;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40228;2008;8NVXH0466AGB;;GDT210;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;40229;2008;8NVXH0466AGB;1151;GDT230;;1884058C1;1881102C92;1883034C91;;;;;;;;;;;HP Pump;1879744C1;IPR valve;1832234C2
+Parts Info;40230;2008;8NVXH0466AGB;1141;;;;1881104C92;PAK1SBR0
+Parts Info;40231;2008;8NVXH0466AGB;1131;;;;;PBK1SBR0 / 
+Parts Info;40232;2008;8NVXH0466AGB;1121;;;;;PMK1SBR0
+Parts Info;40233;2008;8NVXH0466AGB;;GDT225;;seeGDT230;seeGDT230;seeGDT230;;;;;;;;;;;;seeGDT230;;seeGDT230
+Parts Info;40234;2008;8NVXH0466AGB;;GDT225;;seeGDT230;seeGDT230;seeGDT230;;;;;;;;;;;;seeGDT230;;seeGDT230
+Parts Info;40235;2008;8NVXH0466AGB;;GDT210;;seeGDT230;seeGDT230;seeGDT230;;;;;;;;;;;;seeGDT230;;seeGDT230
+Parts Info;40236;2008;8NVXH0466AGC;1141;GDT230H;;1848719C2;1881102C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1878616C1;Breather;1875875C91;HP Pump;1832093C2;IPR valve;1832234C2
+Parts Info;40237;2008;8NVXH0466AGC;1131;;;;1881103C91;PAG1SBR0;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;40238;2008;8NVXH0466AGC;1121;;;;;PBG1SBR0;&;;Int. man. press.;1854209C2
+Parts Info;40239;2008;8NVXH0466AGC;1111;;;;;PMG1SBR0;PTOX;;Rail oil press;1875786C1
+Parts Info;40240;2008;8NVXH0466AGC;;;;;;PTG1SBR0;1832340C1;;Oil temp.;1838782C1
+Parts Info;40241;2008;8NVXH0466AGC;;GDT225H;;seeGDT230H;seeGDT230H;seeGDT230H;seeGDT230H;;seeGDT230H;seeGDT230H;;seeGDT230H / ;;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H
+Parts Info;40242;2008;8NVXH0466AGC;;GDT225H;;seeGDT230H;seeGDT230H;seeGDT230H;seeGDT230H;;seeGDT230H;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H
+Parts Info;40243;2008;8NVXH0466AGC;;GDT210H;;seeGDT230H;seeGDT230H;seeGDT230H;seeGDT230H;;seeGDT230H;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H;;seeGDT230H
+Parts Info;40244;2008;8NVXH0466AGC;1141;GDT230S;;1848719C2;1881102C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1878616C1;Breather;1875875C91;HP Pump;1832093C2;IPR valve;1832234C2
+Parts Info;40245;2008;8NVXH0466AGC;1131;;;;1881103C91;PAG1SBR0;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;40246;2008;8NVXH0466AGC;1121;;;;;PBG1SBR0;&;;Int. man. press.;1854209C2
+Parts Info;40247;2008;8NVXH0466AGC;1111;;;;;PMG1SBR0;PTOX;;Rail oil press;1875786C1
+Parts Info;40248;2008;8NVXH0466AGC;;;;;;PTG1SBR0;1832340C1;;Oil temp.;1838782C1
+Parts Info;40249;2008;8NVXH0466AGC;;GDT225S;;seeGDT230S;seeGDT230S;seeGDT230S;seeGDT230S;;seeGDT230S;seeGDT230S;;seeGDT203S / ;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S
+Parts Info;40250;2008;8NVXH0466AGC;;GDT225S;;seeGDT230S;seeGDT230S;seeGDT230S;seeGDT230S;;seeGDT230S;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S
+Parts Info;40251;2008;8NVXH0466AGC;;GDT210S;;seeGDT230S;seeGDT230S;seeGDT230S;seeGDT230S;;seeGDT230S;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S
+Parts Info;40252;2008;8NVXH0466AGC;1151;GDT230S;;1884058C1;1881102C91;1883034C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1878616C1;Breather;1875875C91;HP Pump;1832093C2;IPR valve;1832234C2
+Parts Info;40253;2008;8NVXH0466AGC;1141;;;;1881103C91;PAK1SDR0;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;40254;2008;8NVXH0466AGC;1131;;;;;PBK1SDR0;&;;Int. man. press.;1854209C2
+Parts Info;40255;2008;8NVXH0466AGC;1121;;;;;PMK1SDR0;PTOX;;Rail oil press;1875786C1
+Parts Info;40256;2008;8NVXH0466AGC;;GDT225S;;seeGDT230S;seeGDT230S;seeGDT230S;seeGDT230S;;seeGDT230S;seeGDT230S;;seeGDT203S / ;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S
+Parts Info;40257;2008;8NVXH0466AGC;;GDT225S;;seeGDT230S;seeGDT230S;seeGDT230S;seeGDT230S;;seeGDT230S;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S
+Parts Info;40258;2008;8NVXH0466AGC;;GDT210S;;seeGDT230S;seeGDT230S;seeGDT230S;seeGDT230S;;seeGDT230S;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S;;seeGDT230S
+Parts Info;40259;2008;8NVXH0570AGA;6151;GDT350;;1848722C2;1881107C91;1881710C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1878616C1;Breather;1875875C91;HP Pump;1832095C2;IPR valve;1832234C1
+Parts Info;40260;2008;8NVXH0570AGA;6141;;;;;PBG6RRR0;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;40261;2008;8NVXH0570AGA;6131;;;;;PMG6RRR0;&;;Int. man. press.;1854209C2
+Parts Info;40262;2008;8NVXH0570AGA;6121;;;;;PTG6RRR0;PTOX;;Rail oil press;1875786C1
+Parts Info;40263;2008;8NVXH0570AGA;6111;;;;;;1847791C1;;Oil temp.;1838782C1
+Parts Info;40264;2008;8NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;40265;2008;8NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;40266;2008;8NVXH0570AGB;5141;GDT310;;seeGDT350;seeGDT350;1881710C91;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;40267;2008;8NVXH0570AGB;5131;;;;;PBG5RRR0;;;;;;;;;;;;  
+Parts Info;40268;2008;8NVXH0570AGB;5121;;;;;PMG5RRR0
+Parts Info;40269;2008;8NVXH0570AGB;5111;;;;;PTG5RRR0
+Parts Info;40270;2008;8NVXH0570AGB;;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; / 
+Parts Info;40271;2008;8NVXH0570AGB;;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; / 
+Parts Info;67552;2007;7NVXH0466AGA;2151;GDT300;;1848719C1;1850495C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1872758C1;Breather;1875875C91;HP Pump;1832095C1;IPR valve;1832234C1
+Parts Info;67553;2007;7NVXH0466AGA;2141;;;;1872258C91;PAG2RR00;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;67554;2007;7NVXH0466AGA;2131;;;;;PBG2RR00;&;;Int. man. press.;1854209C2
+Parts Info;67555;2007;7NVXH0466AGA;2121;;;;;PMG2RR00;PTOX;;Rail oil press;1875786C1
+Parts Info;67556;2007;7NVXH0466AGA;2111;;;;;PTG2RR00;1832340C1;;Oil temp.;1838782C1
+Parts Info;67557;2007;7NVXH0466AGA;;GDT285;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;1832093C1;;seeGDT300
+Parts Info;67558;2007;7NVXH0466AGA;;GDT260;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67559;2007;7NVXH0466AGA;;GDT255;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67560;2007;7NVXH0466AGA;;GDT245;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67561;2007;7NVXH0466AGA;2151;GDT300;;1848719C1;1850495C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1872758C1;Breather;1875875C91;HP Pump;1832095C1;IPR valve;1832234C1
+Parts Info;67562;2007;7NVXH0466AGA;2141;;;;1872258C91;PAG2RR00;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;67563;2007;7NVXH0466AGA;2131;;;;;PBG2RR00;&;;Int. man. press.;1854209C2
+Parts Info;67564;2007;7NVXH0466AGA;2121;;;;;PMG2RR00;PTOX;;Rail oil press;1875786C1
+Parts Info;67565;2007;7NVXH0466AGA;2111;;;;;PTG2RR00;1832340C1;;Oil temp.;1838782C1
+Parts Info;67566;2007;7NVXH0466AGA;;GDT285;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;1832093C1;;seeGDT300
+Parts Info;67567;2007;7NVXH0466AGA;;GDT260;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67568;2007;7NVXH0466AGA;;GDT255;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67569;2007;7NVXH0466AGA;;GDT245;;seeGDT300;seeGDT300;seeGDT300;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67570;2007;7NVXH0466AGA;2151;GDT300;;1848719C2;;1873846C91;;;;;EGR Valve;;EGR Cooler 1;1878616C1;Breather;;HP Pump;1832095C2;IPR valve
+Parts Info;67571;2007;7NVXH0466AGA;2141;;;;;PAG2RFR0;;;;;;;EGR Cooler 2
+Parts Info;67572;2007;7NVXH0466AGA;2131;;;;;PBG2RFR0
+Parts Info;67573;2007;7NVXH0466AGA;2121;;;;;PMG2RFR0
+Parts Info;67574;2007;7NVXH0466AGA;2111;;;;;PTG2RFR0
+Parts Info;67575;2007;7NVXH0466AGA;;GDT285;;seeGDT300;;seeGDT300;;;;;;;;seeGDT300;;;;1832093C2
+Parts Info;67576;2007;7NVXH0466AGA;;GDT260;;seeGDT300;;seeGDT300;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67577;2007;7NVXH0466AGA;;GDT255;;seeGDT300;;seeGDT300;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67578;2007;7NVXH0466AGA;;GDT245;;seeGDT300;;seeGDT300;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67579;2007;7NVXH0466AGB;1141;GDT230;;seeGDT300;1850493C91;1873846C91;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67580;2007;7NVXH0466AGB;1131;;;;1832666C91;PAG1RR00
+Parts Info;67581;2007;7NVXH0466AGB;1121;;;;;PBG1RR00
+Parts Info;67582;2007;7NVXH0466AGB;1111;;;;;PMG1RR00
+Parts Info;67583;2007;7NVXH0466AGB;;;;;;PTG1RR00
+Parts Info;67584;2007;7NVXH0466AGB;;GDT225;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67585;2007;7NVXH0466AGB;;GDT225;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67586;2007;7NVXH0466AGB;;GDT225;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67587;2007;7NVXH0466AGB;;GDT210;;seeGDT300;seeGDT230;seeGDT230;seeGDT300;;seeGDT300;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT300;;seeGDT285;;seeGDT300
+Parts Info;67588;2007;7NVXH0466AGB;1141;GDT230;;seeGDT300;;1873846C91;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67589;2007;7NVXH0466AGB;1131;;;;;PAG1RFR0
+Parts Info;67590;2007;7NVXH0466AGB;1121;;;;;PBG1RFR0
+Parts Info;67591;2007;7NVXH0466AGB;1111;;;;;PMG1RFR0
+Parts Info;67592;2007;7NVXH0466AGB;;;;;;PTG1RFR0
+Parts Info;67593;2007;7NVXH0466AGB;;GDT225;;seeGDT300;;seeGDT230;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67594;2007;7NVXH0466AGB;;GDT225;;seeGDT300;;seeGDT230;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67595;2007;7NVXH0466AGB;;GDT225;;seeGDT300;;seeGDT230;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67596;2007;7NVXH0466AGB;;GDT210;;seeGDT300;;seeGDT230;;;;;;;;seeGDT300;;;;seeGDT285
+Parts Info;67597;2007;7NVXH0570AGA;1838776C1;GDT350;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;67598;2007;7NVXH0570AGA;1838775C2;;;;;;Need NEW;1832332C1;;Cam position;;;;;;;;ANZNHA04
+Parts Info;67599;2007;7NVXH0570AGA;1854209C2;;;;;;Need NEW;&;;Int. man. press.
+Parts Info;67600;2007;7NVXH0570AGA;1875786C1;;;;;;Need NEW;PTOX;;Rail oil press
+Parts Info;67601;2007;7NVXH0570AGA;1838782C1;;;;;;EFRC 6132;1847791C1;;Oil temp.
+Parts Info;67602;2007;7NVXH0570AGA;1838782C1;;;;;;;;;Coolant temp.
+Parts Info;67603;2007;7NVXH0570AGA;1875840C1;;;;;;;;;Int. man. temp.
+Parts Info;67604;2007;7NVXH0570AGA;1846480C2;;;;;;;;;Exhaust press.
+Parts Info;67605;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67606;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67607;2007;7NVXH0570AGA;6151;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1872758C1;Breather;1875875C91;HP Pump;1832095C1;IPR valve;1832234C1
+Parts Info;67608;2007;7NVXH0570AGA;6141;;;;;PBG6RR00;1832332C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;67609;2007;7NVXH0570AGA;6131;;;;;PMG6RR00;&;;Int. man. press.;1854209C2
+Parts Info;67610;2007;7NVXH0570AGA;6121;;;;;PTG6RR00;PTOX;;Rail oil press;1875786C1
+Parts Info;67611;2007;7NVXH0570AGA;6111;;;;;;1847791C1;;Oil temp.;1838782C1
+Parts Info;67612;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67613;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67614;2007;7NVXH0570AGA;1838776C1;GDT350;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;67615;2007;7NVXH0570AGA;1838775C2;;;;;;Need NEW;1832332C1;;Cam position;;;;;;;;ANZNHA04
+Parts Info;67616;2007;7NVXH0570AGA;1854209C2;;;;;;Need NEW;&;;Int. man. press.
+Parts Info;67617;2007;7NVXH0570AGA;1875786C1;;;;;;Need NEW;PTOX;;Rail oil press
+Parts Info;67618;2007;7NVXH0570AGA;1838782C1;;;;;;EFRC 6132;1847791C1;;Oil temp.
+Parts Info;67619;2007;7NVXH0570AGA;1838782C1;;;;;;;;;Coolant temp.
+Parts Info;67620;2007;7NVXH0570AGA;1875840C1;;;;;;;;;Int. man. temp.
+Parts Info;67621;2007;7NVXH0570AGA;1846480C2;;;;;;;;;Exhaust press.
+Parts Info;67622;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67623;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67624;2007;7NVXH0570AGA;6151;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1872758C1;Breather;1875875C91;HP Pump;1832095C1;IPR valve;1832234C1
+Parts Info;67625;2007;7NVXH0570AGA;6141;;;;;PBG6RR00;1832332C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;67626;2007;7NVXH0570AGA;6131;;;;;PMG6RR00;&;;Int. man. press.;1854209C2
+Parts Info;67627;2007;7NVXH0570AGA;6121;;;;;PTG6RR00;PTOX;;Rail oil press;1875786C1
+Parts Info;67628;2007;7NVXH0570AGA;6111;;;;;;1847791C1;;Oil temp.;1838782C1
+Parts Info;67629;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67630;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67631;2007;7NVXH0570AGA;1838776C1;GDT350;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;67632;2007;7NVXH0570AGA;1838775C2;;;;;;Need NEW;1832332C1;;Cam position;;;;;;;;ANZNHA04
+Parts Info;67633;2007;7NVXH0570AGA;1854209C2;;;;;;Need NEW;&;;Int. man. press.
+Parts Info;67634;2007;7NVXH0570AGA;1875786C1;;;;;;Need NEW;PTOX;;Rail oil press
+Parts Info;67635;2007;7NVXH0570AGA;1838782C1;;;;;;EFRC 6132;1847791C1;;Oil temp.
+Parts Info;67636;2007;7NVXH0570AGA;1838782C1;;;;;;;;;Coolant temp.
+Parts Info;67637;2007;7NVXH0570AGA;1875840C1;;;;;;;;;Int. man. temp.
+Parts Info;67638;2007;7NVXH0570AGA;1846480C2;;;;;;;;;Exhaust press.
+Parts Info;67639;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67640;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67641;2007;7NVXH0570AGA;6151;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1872758C1;Breather;1875875C91;HP Pump;1832095C1;IPR valve;1832234C1
+Parts Info;67642;2007;7NVXH0570AGA;6141;;;;;PBG6RR00;1871099C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;67643;2007;7NVXH0570AGA;6131;;;;;PMG6RR00;&;;Int. man. press.;1854209C2
+Parts Info;67644;2007;7NVXH0570AGA;6121;;;;;PTG6RR00;PTOX;;Rail oil press;1875786C1
+Parts Info;67645;2007;7NVXH0570AGA;6111;;;;;;1847791C1;;Oil temp.;1838782C1
+Parts Info;67646;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67647;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67648;2007;7NVXH0570AGA;1838776C1;GDT350;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;67649;2007;7NVXH0570AGA;1838775C2;;;;;;Need NEW;1832332C1;;Cam position;;;;;;;;ANZNHA04
+Parts Info;67650;2007;7NVXH0570AGA;1854209C2;;;;;;Need NEW;&;;Int. man. press.
+Parts Info;67651;2007;7NVXH0570AGA;1875786C1;;;;;;Need NEW;PTOX;;Rail oil press
+Parts Info;67652;2007;7NVXH0570AGA;1838782C1;;;;;;EFRC 6132;1847791C1;;Oil temp.
+Parts Info;67653;2007;7NVXH0570AGA;1838782C1;;;;;;;;;Coolant temp.
+Parts Info;67654;2007;7NVXH0570AGA;1875840C1;;;;;;;;;Int. man. temp.
+Parts Info;67655;2007;7NVXH0570AGA;1846480C2;;;;;;;;;Exhaust press.
+Parts Info;67656;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67657;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67658;2007;7NVXH0570AGA;6151;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;1838776C1;EGR Valve;1872353C1;EGR Cooler 1;1872758C1;Breather;1875875C91;HP Pump;1832095C1;IPR valve;1832234C1
+Parts Info;67659;2007;7NVXH0570AGA;6141;;;;;PBG6RR00;1832332C1;;Cam position;1838775C2;;;EGR Cooler 2;1872759C1
+Parts Info;67660;2007;7NVXH0570AGA;6131;;;;;PMG6RR00;&;;Int. man. press.;1854209C2
+Parts Info;67661;2007;7NVXH0570AGA;6121;;;;;PTG6RR00;PTOX;;Rail oil press;1875786C1
+Parts Info;67662;2007;7NVXH0570AGA;6111;;;;;;1847791C1;;Oil temp.;1838782C1
+Parts Info;67663;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67664;2007;7NVXH0570AGA;;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67665;2007;7NVXH0570AGA;1838776C1;GDT350;GDT350;;1848722C1;1877446C91;1873846C91;DOC;;Crank position;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;67666;2007;7NVXH0570AGA;1838775C2;;;;;;Need NEW;1832332C1;;Cam position;;;;;;;;ANZNHA04
+Parts Info;67667;2007;7NVXH0570AGA;1854209C2;;;;;;Need NEW;&;;Int. man. press.
+Parts Info;67668;2007;7NVXH0570AGA;1875786C1;;;;;;Need NEW;PTOX;;Rail oil press
+Parts Info;67669;2007;7NVXH0570AGA;1838782C1;;;;;;EFRC 6132;1847791C1;;Oil temp.
+Parts Info;67670;2007;7NVXH0570AGA;1838782C1;;;;;;;;;Coolant temp.
+Parts Info;67671;2007;7NVXH0570AGA;1875840C1;;;;;;;;;Int. man. temp.
+Parts Info;67672;2007;7NVXH0570AGA;1846480C2;;;;;;;;;Exhaust press.
+Parts Info;67673;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67674;2007;7NVXH0570AGA;seeD340CFF;GDT330;GDT330;;seeGDT350;seeGDT350;seeGDT350;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;67675;2007;7NVXH0570AGA;6151;GDT350;;1848722C2;;1873846C91;;; ;;EGR Valve;;EGR Cooler 1;1878616C1;Breather;;HP Pump;1832095C2;IPR valve
+Parts Info;67676;2007;7NVXH0570AGA;6141;;;;;PBG6RFR0;;;;;;;EGR Cooler 2
+Parts Info;67677;2007;7NVXH0570AGA;6131;;;;;PMG6RFR0
+Parts Info;67678;2007;7NVXH0570AGA;6121;;;;;PTG6RFR0
+Parts Info;67679;2007;7NVXH0570AGA;6111
+Parts Info;67680;2007;7NVXH0570AGA;;GDT330;;seeGDT350;;seeGDT350;;;;;;;;seeGDT350;;;;seeGDT350
+Parts Info;67681;2007;7NVXH0570AGA;;GDT330;;seeGDT350;;seeGDT350;;;;;;;;seeGDT350;;;;seeGDT350
+Parts Info;67682;2007;7NVXH0570AGB;5141;GDT310;;seeGDT350;seeGDT350;PBG5RR00;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;67683;2007;7NVXH0570AGB;5131;;;;;PMG5RR00;;;;;;;;;;;;  
+Parts Info;67684;2007;7NVXH0570AGB;5121;;;;;PTG5RR00
+Parts Info;67685;2007;7NVXH0570AGB;5111
+Parts Info;67686;2007;7NVXH0570AGB;;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; / 
+Parts Info;67687;2007;7NVXH0570AGB;;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; / 
+Parts Info;67688;2007;7NVXH0570AGB;5141;GDT310;;seeGDT350;;PBG5RFR0;;;;;;;;seeGDT350;;;;seeGDT350
+Parts Info;67689;2007;7NVXH0570AGB;5131;;;;;PMG5RFR0;;;;;;;;;;;;  
+Parts Info;67690;2007;7NVXH0570AGB;5121;;;;;PTG5RFR0
+Parts Info;67691;2007;7NVXH0570AGB;5111
+Parts Info;67692;2007;7NVXH0570AGB;;GDT310;;seeGDT350;;seeGDT310;;;;;;;;seeGDT350;;;;seeGDT350;;;;;;; / 
+Parts Info;67693;2007;7NVXH0570AGB;;GDT300;;seeGDT350;;seeGDT310;;;;;;;;seeGDT350;;;;seeGDT350;;;;;;; / 
+Parts Info;74782;2006;6NVXH0466AEA;D300CFF;D300CFF;;1846023C3;1842337C92;1839368C1;OXY CAT;;Crank position;1828345C91;EGR Valve;1845018C1;EGR Cooler;1842837C2;Piston;1858121C1;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;74783;2006;6NVXH0466AEA;;;;;1842338C92;PRF2PP01;1845397C1;;Cam position;1835985C92;;;;;;;;ANZKHA03
+Parts Info;74784;2006;6NVXH0466AEA;;;;;1842339C92;PBF2PP01;;;Int. man. press.;1839416C91
+Parts Info;74785;2006;6NVXH0466AEA;;;;;;PTF2PP01;;;Barometric press;1807253C1
+Parts Info;74786;2006;6NVXH0466AEA;;;;;;EFRC 2172;;;Rail oil press;1845536C91
+Parts Info;74787;2006;6NVXH0466AEA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;74788;2006;6NVXH0466AEA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;74789;2006;6NVXH0466AEA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;74790;2006;6NVXH0466AEA;;;;;;;;;Exhaust press.;1855177C91
+Parts Info;74791;2006;6NVXH0466AEA;D285CFF;D285CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;1842424C1
+Parts Info;74792;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74793;2006;6NVXH0466AEA;;;;;;EFRC 2162
+Parts Info;74794;2006;6NVXH0466AEA;D260CFF;D260CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74795;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74796;2006;6NVXH0466AEA;;;;;;EFRC 2152
+Parts Info;74797;2006;6NVXH0466AEA;D255CFF;D255CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74798;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74799;2006;6NVXH0466AEA;;;;;;EFRC 2141
+Parts Info;74800;2006;6NVXH0466AEA;DH245CFF;DH245CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74801;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74802;2006;6NVXH0466AEA;;;;;;EFRC 2132
+Parts Info;74803;2006;6NVXH0466AEA;D245CFF;D245CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;1858120C1;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74804;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74805;2006;6NVXH0466AEA;;;;;;EFRC 2131
+Parts Info;74806;2006;6NVXH0466AEA;DH225CFF;DH225CFF;;seeD300CFF;1832204C91;PRF1PP01;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;1848248C1;;seeD245CFF;;1845117C4;;seeD300CFF;;seeD285CFF
+Parts Info;74807;2006;6NVXH0466AEA;;;;;1832502C91;PBF1PP01;;;;;;;;;;;;ANZKHA03
+Parts Info;74808;2006;6NVXH0466AEA;;;;;1832503C91;PTF1PP01
+Parts Info;74809;2006;6NVXH0466AEA;;;;;;EFRC 1122
+Parts Info;74810;2006;6NVXH0466AEA;D225CFF;D225CFF;;seeD300CFF;seeDH225CFF;seeDH225CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeDH225CFF;;seeD245CFF;;seeDH225CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74811;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74812;2006;6NVXH0466AEA;;;;;;EFRC 1141
+Parts Info;74813;2006;6NVXH0466AEA;D220CFF;D220CFF;;seeD300CFF;seeDH225CFF;seeDH225CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeDH225CFF;;seeD245CFF;;seeDH225CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74814;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74815;2006;6NVXH0466AEA;;;;;;EFRC 1131
+Parts Info;74816;2006;6NVXH0466AEA;D210CFF;D210CFF;;seeD300CFF;seeDH225CFF;seeDH225CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeDH225CFF;;seeD245CFF;;seeDH225CFF;;seeD300CFF;;seeD285CFF
+Parts Info;74817;2006;6NVXH0466AEA;;;;;;same but 
+Parts Info;74818;2006;6NVXH0466AEA;;;;;;EFRC 1121
+Parts Info;75171;2006;6NVXH0570AEA;D340CFF;D340CFF;;1846025C4;1842337C92;1839368C1;OXY CAT;;Crank position;1828345C91;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C5;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;75172;2006;6NVXH0570AEA;;;;;1842338C92;PRF6PP01;1841912C1;;Cam position;1835985C92;;;;;;;;ANZNHA04
+Parts Info;75173;2006;6NVXH0570AEA;;;;;1842339C92;PBF6PP01;OR;;Int. man. press.;1839416C91
+Parts Info;75174;2006;6NVXH0570AEA;;;;;;PTF6PP01;1841913C1;;Barometric press;1807253C1
+Parts Info;75175;2006;6NVXH0570AEA;;;;;;EFRC 6132;;;Rail oil press;1845536C91
+Parts Info;75176;2006;6NVXH0570AEA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;75177;2006;6NVXH0570AEA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;75178;2006;6NVXH0570AEA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;75179;2006;6NVXH0570AEA;;;;;;;;;Exhaust press.;1855177C91
+Parts Info;75180;2006;6NVXH0570AEA;DH330CFF;DH330CFF;;seeD340CFF;seeD340CFF;seeD340CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;75181;2006;6NVXH0570AEA;;;;;;same but 
+Parts Info;75182;2006;6NVXH0570AEA;;;;;;EFRC 6122
+Parts Info;75183;2006;6NVXH0570AEA;D330CFF;D330CFF;;seeD340CFF;seeD340CFF;seeD340CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;75184;2006;6NVXH0570AEA;;;;;;same but 
+Parts Info;75185;2006;6NVXH0570AEA;;;;;;EFRC 6161
+Parts Info;75186;2006;6NVXH0570AEA;DH310CFF;DH310CFF;;1846024C4;seeD340CFF;PRF5PP01;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;75187;2006;6NVXH0570AEA;;;;;;PBF5PP01;;;;;;;;;;;;same but 
+Parts Info;75188;2006;6NVXH0570AEA;;;;;;PTF5PP01;;;;;;;;;;;;ANZNLA04
+Parts Info;75189;2006;6NVXH0570AEA;;;;;;EFRC 5132 
+Parts Info;75190;2006;6NVXH0570AEA;D310CFF;D310CFF;;seeDH310CFF;seeD340CFF;seeDH310CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;75191;2006;6NVXH0570AEA;;;;;;same but ;;;;;;;;;;;;;;;;;;; 
+Parts Info;75192;2006;6NVXH0570AEA;;;;;;EFRC 5151 ;;;;;;;;;;;;;;;;;;; 
+Parts Info;75193;2006;6NVXH0570AEA;D295CFF;D295CFF;;seeDH310CFF;seeD340CFF;seeDH310CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;1842837C2;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;75194;2006;6NVXH0570AEA;;;;;;same but ;;;;;;;;;;;;;;;;;;; 
+Parts Info;75195;2006;6NVXH0570AEA;;;;;;EFRC 5122 
+Parts Info;75196;2006;6NVXH0570AEA;D285CFF;D285CFF;;seeDH310CFF;seeD340CFF;seeDH310CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD295CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF
+Parts Info;75197;2006;6NVXH0570AEA;;;;;;same but 
+Parts Info;75198;2006;6NVXH0570AEA;;;;;;EFRC 5121 
+Parts Info;75973;2006;6NVXH0466AGA;DG285;DG285;;1846023C3;1842337C92;1839368C1;CTOX;;Crank position;1828345C91;EGR Valve;1845018C2;EGR Cooler;1842837C2;Piston;1858121C1;IDM;1845117C5;IPR valve;1842719C3;HP Pump;1842424C1
+Parts Info;75974;2006;6NVXH0466AGA;;;;;1842338C92;PEF2PP01;1841242C1;;Cam position;1835985C92;;;;;;;;ANZKHA03
+Parts Info;75975;2006;6NVXH0466AGA;;;;;1842339C92;EFRC 2162;;;Int. man. press.;1839416C91
+Parts Info;75976;2006;6NVXH0466AGA;;;;;;;;;Barometric press;1807253C1
+Parts Info;75977;2006;6NVXH0466AGA;;;;;;;;;Rail oil press;1845536C91
+Parts Info;75978;2006;6NVXH0466AGA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;75979;2006;6NVXH0466AGA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;75980;2006;6NVXH0466AGA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;75981;2006;6NVXH0466AGA;;;;;;;;;Exhaust press.;1855177C91
+Parts Info;75982;2006;6NVXH0466AGA;DG225;DG225;;See DG285;1832204C91;PEF1PP01;See DG285;;See DG285;See DG285;;See DG285;;1848248C1;;1858120C1;;See DG285;;See DG285;;See DG285
+Parts Info;75983;2006;6NVXH0466AGA;;;;;1832502C91;EFRC 1141
+Parts Info;75984;2006;6NVXH0466AGA;;;;;1832503C91
+Parts Info;75985;2006;6NVXH0466AGA;DG220;DG220;;See DG285;See DG225;PEF1PP01;See DG285;;See DG285;See DG285;;See DG285;;See DG225;;See DG225;;See DG285;;See DG285;;See DG285
+Parts Info;75986;2006;6NVXH0466AGA;;;;;;EFRC 1131
+Parts Info;78531;2006;6NVXH0570AGB;seeD340CFF;GDT310;GDT310;;seeGDT350;seeGDT350;NEED NEW;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;78532;2006;6NVXH0570AGB;;;;;;;NEED NEW;;;;;;;;;;;same but 
+Parts Info;78533;2006;6NVXH0570AGB;;;;;;;NEED NEW;;;;;;;;;;;ANZNLA04
+Parts Info;78534;2006;6NVXH0570AGB;;;;;;;EFRC 5132 
+Parts Info;78535;2006;6NVXH0570AGB;seeD340CFF;GDT310;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;78536;2006;6NVXH0570AGB;;;;;;;same but ;;;;;;;;;;;;;;;;;; 
+Parts Info;78537;2006;6NVXH0570AGB;;;;;;;EFRC 5151 ;;;;;;;;;;;;;;;;;; 
+Parts Info;78538;2006;6NVXH0570AGB;seeD340CFF;GDT300;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeD340CFF;;seeD340CFF;;1842837C2;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;78539;2006;6NVXH0570AGB;;;;;;;same but ;;;;;;;;;;;;;;;;;; 
+Parts Info;78540;2006;6NVXH0570AGB;;;;;;;EFRC 5122 
+Parts Info;78541;2006;6NVXH0570AGB;;;;;;;same but 
+Parts Info;78542;2006;6NVXH0570AGB;5141;GDT310;;seeGDT350;seeGDT350;PBG5RR00;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;78543;2006;6NVXH0570AGB;5131;;;;;PMG5RR00;;;;;;;;;;;;  
+Parts Info;78544;2006;6NVXH0570AGB;5121;;;;;PTG5RR00
+Parts Info;78545;2006;6NVXH0570AGB;5111
+Parts Info;78546;2006;6NVXH0570AGB;;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; 
+Parts Info;78547;2006;6NVXH0570AGB;;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; 
+Parts Info;78548;2006;6NVXH0570AGB;seeD340CFF;GDT310;GDT310;;seeGDT350;seeGDT350;NEED NEW;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;78549;2006;6NVXH0570AGB;;;;;;;NEED NEW;;;;;;;;;;;same but 
+Parts Info;78550;2006;6NVXH0570AGB;;;;;;;NEED NEW;;;;;;;;;;;ANZNLA04
+Parts Info;78551;2006;6NVXH0570AGB;;;;;;;EFRC 5132 
+Parts Info;78552;2006;6NVXH0570AGB;seeD340CFF;GDT310;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;78553;2006;6NVXH0570AGB;;;;;;;same but ;;;;;;;;;;;;;;;;;; 
+Parts Info;78554;2006;6NVXH0570AGB;;;;;;;EFRC 5151 ;;;;;;;;;;;;;;;;;; 
+Parts Info;78555;2006;6NVXH0570AGB;seeD340CFF;GDT300;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeD340CFF;;seeD340CFF;;1842837C2;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;78556;2006;6NVXH0570AGB;;;;;;;same but ;;;;;;;;;;;;;;;;;; 
+Parts Info;78557;2006;6NVXH0570AGB;;;;;;;EFRC 5122 
+Parts Info;78558;2006;6NVXH0570AGB;;;;;;;same but 
+Parts Info;78559;2006;6NVXH0570AGB;seeD340CFF;GDT310;GDT310;;seeGDT350;seeGDT350;NEED NEW;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;78560;2006;6NVXH0570AGB;;;;;;;NEED NEW;;;;;;;;;;;same but 
+Parts Info;78561;2006;6NVXH0570AGB;;;;;;;NEED NEW;;;;;;;;;;;ANZNLA04
+Parts Info;78562;2006;6NVXH0570AGB;;;;;;;EFRC 5132 
+Parts Info;78563;2006;6NVXH0570AGB;seeD340CFF;GDT310;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;78564;2006;6NVXH0570AGB;;;;;;;same but ;;;;;;;;;;;;;;;;;; 
+Parts Info;78565;2006;6NVXH0570AGB;;;;;;;EFRC 5151 ;;;;;;;;;;;;;;;;;; 
+Parts Info;78566;2006;6NVXH0570AGB;seeD340CFF;GDT300;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeD340CFF;;seeD340CFF;;1842837C2;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;78567;2006;6NVXH0570AGB;;;;;;;same but ;;;;;;;;;;;;;;;;;; 
+Parts Info;78568;2006;6NVXH0570AGB;;;;;;;EFRC 5122 
+Parts Info;78569;2006;6NVXH0570AGB;;;;;;;same but 
+Parts Info;78570;2006;6NVXH0570AGB;5141;GDT310;;seeGDT350;seeGDT350;PBG5RR00;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350
+Parts Info;78571;2006;6NVXH0570AGB;5131;;;;;PMG5RR00;;;;;;;;;;;;  
+Parts Info;78572;2006;6NVXH0570AGB;5121;;;;;PTG5RR00
+Parts Info;78573;2006;6NVXH0570AGB;5111
+Parts Info;78574;2006;6NVXH0570AGB;;GDT310;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; 
+Parts Info;78575;2006;6NVXH0570AGB;;GDT300;;seeGDT350;seeGDT350;seeGDT310;seeGDT350;;seeGDT350;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;seeGDT350;;;;; 
+Parts Info;83967;2005;5NVXH0570AEA;D340CFF;D340CFF;;1846025C4;1842337C92;1839368C1;OXY CAT;;Crank position;1828345C91;EGR Valve;1845018C2;EGR Cooler;1842838C2;Piston;1842684C2;IDM;1845117C2;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;83968;2005;5NVXH0570AEA;;;;;1842338C92;PRF6PM00;1841912C1;;Cam position;1835985C92;;;;;;;;ANZNHA04
+Parts Info;83969;2005;5NVXH0570AEA;;;;;1842339C92;PBF6PM00;OR;;Int. man. press.;1839416C91
+Parts Info;83970;2005;5NVXH0570AEA;;;;;;PTF6PM00;1841913C1;;Barometric press;1807253C1
+Parts Info;83971;2005;5NVXH0570AEA;;;;;;EFRC 6132;;;Rail oil press;1845536C91
+Parts Info;83972;2005;5NVXH0570AEA;DH330CFF;DH330CFF;;seeD340CFF;seeD340CFF;seeD340CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;83973;2005;5NVXH0570AEA;;;;;;same but 
+Parts Info;83974;2005;5NVXH0570AEA;;;;;;EFRC 6122
+Parts Info;83975;2005;5NVXH0570AEA;D330CFF;D330CFF;;seeD340CFF;seeD340CFF;seeD340CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;83976;2005;5NVXH0570AEA;;;;;;same but 
+Parts Info;83977;2005;5NVXH0570AEA;;;;;;EFRC 6161
+Parts Info;83978;2005;5NVXH0570AEA;DH310CFF;DH310CFF;;1846024C4;seeD340CFF;PRF5PM00;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF
+Parts Info;83979;2005;5NVXH0570AEA;;;;;;PBF5PM00;;;;;;;;;;;;same but 
+Parts Info;83980;2005;5NVXH0570AEA;;;;;;PTF5PM00;;;;;;;;;;;;ANZNLA04
+Parts Info;83981;2005;5NVXH0570AEA;;;;;;EFRC 5132 
+Parts Info;83982;2005;5NVXH0570AEA;D310CFF;D310CFF;;seeDH310CFF;seeD340CFF;seeDH310CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;83983;2005;5NVXH0570AEA;;;;;;same but ;;;;;;;;;;;;;;;;;;; 
+Parts Info;83984;2005;5NVXH0570AEA;;;;;;EFRC 5151 ;;;;;;;;;;;;;;;;;;; 
+Parts Info;83985;2005;5NVXH0570AEA;D295CFF;D295CFF;;seeDH310CFF;seeD340CFF;seeDH310CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;1842837C2;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF;;; 
+Parts Info;83986;2005;5NVXH0570AEA;;;;;;same but ;;;;;;;;;;;;;;;;;;; 
+Parts Info;83987;2005;5NVXH0570AEA;;;;;;EFRC 5122 
+Parts Info;83988;2005;5NVXH0570AEA;D285CFF;D285CFF;;seeDH310CFF;seeD340CFF;seeDH310CFF;seeD340CFF;;seeD340CFF;seeD340CFF;;seeD340CFF;;seeD295CFF;;seeD340CFF;;seeDH310CFF;;seeD340CFF;;seeD340CFF
+Parts Info;83989;2005;5NVXH0570AEA;;;;;;same but 
+Parts Info;83990;2005;5NVXH0570AEA;;;;;;EFRC 5121 
+Parts Info;83991;2005;5NVXH0466AEA;D300CFF;D300CFF;;1846023C3;1842337C92;1839368C1;OXY CAT;;Crank position;1828345C91;EGR Valve;1845018C1;EGR Cooler;1842837C2;Piston;1858121C1;IDM;1837127C4;IPR valve;1842428C94;HP Pump;1842426C1
+Parts Info;83992;2005;5NVXH0466AEA;;;;;1842338C92;PRF2PM00;1841912C1;;Cam position;1835985C92;;;;;;;;ANZKHA03
+Parts Info;83993;2005;5NVXH0466AEA;;;;;1842339C92;PBF2PM00;OR;;Int. man. press.;1839416C91
+Parts Info;83994;2005;5NVXH0466AEA;;;;;;PTF2PM00;1841913C1;;Barometric press;1807253C1
+Parts Info;83995;2005;5NVXH0466AEA;;;;;;EFRC 2172;;;Rail oil press;1845536C91
+Parts Info;83996;2005;5NVXH0466AEA;D285CFF;D285CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;1842424C1
+Parts Info;83997;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;83998;2005;5NVXH0466AEA;;;;;;EFRC 2162
+Parts Info;83999;2005;5NVXH0466AEA;D260CFF;D260CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84000;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84001;2005;5NVXH0466AEA;;;;;;EFRC 2152
+Parts Info;84002;2005;5NVXH0466AEA;D255CFF;D255CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84003;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84004;2005;5NVXH0466AEA;;;;;;EFRC 2141
+Parts Info;84005;2005;5NVXH0466AEA;DH245CFF;DH245CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84006;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84007;2005;5NVXH0466AEA;;;;;;EFRC 2132
+Parts Info;84008;2005;5NVXH0466AEA;D245CFF;D245CFF;;seeD300CFF;seeD300CFF;seeD300CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeD300CFF;;1858120C1;;seeD300CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84009;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84010;2005;5NVXH0466AEA;;;;;;EFRC 2131
+Parts Info;84011;2005;5NVXH0466AEA;DH225CFF;DH225CFF;;seeD300CFF;1831833C91;PRF1PM00;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;1842839C2;;seeD245CFF;;1837127C4;;seeD300CFF;;seeD285CFF
+Parts Info;84012;2005;5NVXH0466AEA;;;;;1831834C91;PBF1PM00;;;;;;;;;;;;ANZKLA03
+Parts Info;84013;2005;5NVXH0466AEA;;;;;1831835C91;PTF1PM00
+Parts Info;84014;2005;5NVXH0466AEA;;;;;;PPF1PM00
+Parts Info;84015;2005;5NVXH0466AEA;;;;;;EFRC 1122
+Parts Info;84016;2005;5NVXH0466AEA;D225CFF;D225CFF;;seeD300CFF;seeDH225CFF;seeDH225CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeDH225CFF;;seeD245CFF;;seeDH225CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84017;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84018;2005;5NVXH0466AEA;;;;;;EFRC 1141
+Parts Info;84019;2005;5NVXH0466AEA;D220CFF;D220CFF;;seeD300CFF;seeDH225CFF;seeDH225CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeDH225CFF;;seeD245CFF;;seeDH225CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84020;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84021;2005;5NVXH0466AEA;;;;;;EFRC 1131
+Parts Info;84022;2005;5NVXH0466AEA;D210CFF;D210CFF;;seeD300CFF;seeDH225CFF;seeDH225CFF;seeD300CFF;;seeD300CFF;seeD300CFF;;seeD300CFF;;seeDH225CFF;;seeD245CFF;;seeDH225CFF;;seeD300CFF;;seeD285CFF
+Parts Info;84023;2005;5NVXH0466AEA;;;;;;same but 
+Parts Info;84024;2005;5NVXH0466AEA;;;;;;EFRC 1121
+Parts Info;86476;2005;5NVXH0466AGA;DG285;DG285;;1846023C3;1842337C92;1839368C1;CTOX;;Crank position;1828345C91;EGR Valve;1845018C2;EGR Cooler;1842837C2;Piston;1858121C1;IDM;1845117C2;IPR valve;1842719C3;HP Pump;1842424C1
+Parts Info;86477;2005;5NVXH0466AGA;;;;;1842338C92;PEF2PM00;1841242C1;;Cam position;1835985C92;;;;;;;;ANZKHA03
+Parts Info;86478;2005;5NVXH0466AGA;;;;;1842339C92;EFRC 2162;;;Int. man. press.;1839416C91
+Parts Info;86479;2005;5NVXH0466AGA;;;;;;;;;Barometric press;1807253C1
+Parts Info;86480;2005;5NVXH0466AGA;;;;;;;;;Rail oil press;1845536C91
+Parts Info;86481;2005;5NVXH0466AGA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;86482;2005;5NVXH0466AGA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;86483;2005;5NVXH0466AGA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;86484;2005;5NVXH0466AGA;;;;;;;;;Exhaust press.;1845891C1
+Parts Info;86485;2005;5NVXH0466AGA;DG225;DG225;;See DG285;1831833C91;PEF1PM00;See DG285;;See DG285;See DG285;;See DG285;;1842839C2;;1858120C1;;ANZKLA03;;See DG285;;See DG285
+Parts Info;86486;2005;5NVXH0466AGA;;;;;1831834C91;EFRC 1141
+Parts Info;86487;2005;5NVXH0466AGA;;;;;1831835C91
+Parts Info;86488;2005;5NVXH0466AGA;DG220;DG220;;See DG285;See DG225;PEF1PM00;See DG285;;See DG285;See DG285;;See DG285;;See DG225;;See DG225;;See DG225;;See DG285;;See DG285
+Parts Info;86489;2005;5NVXH0466AGA;;;;;;EFRC 1131
+Parts Info;86490;2005;5NVXH0466AGA;;;;;;;;;;;;See D300;;See D300;;1842227C1;;1837127C4;;See D300;;See D285
+Parts Info;86491;2005;5NVXH0466AGA;;;;;;;;;;;;See D300;;See D300;;See DH225;;See DH225;;See D300;;See D285
+Parts Info;86492;2005;5NVXH0466AGA;;;;;;;;;;;;See D300;;See D300;;See DH225;;See DH225;;See D300;;See D285
+Parts Info;86493;2005;5NVXH0466AGA;;;;;;;;;;;;See D300;;See D300;;See DH225;;See DH225;;See D300;;See D285
+Parts Info;94522;2004;4NVXH0466AEA;D300;D300;;1842577C91;1842337C91;1839368C1;OXY CAT;;Crank position;1828345C91;EGR Valve;1845018C1;EGR Cooler;1842353C2;Piston;1842228C1;IDM;1837127C4;IPR valve;1842428C91;HP Pump;1842425C91
+Parts Info;94523;2004;4NVXH0466AEA;;;;;1842338C91;PBE2NA00;1841912C1;;Cam position;1835985C92;;;;;;;;PRZ2NA00
+Parts Info;94524;2004;4NVXH0466AEA;;;;;1842339C91;OR;OR;;Int. man. press.;1839416C91
+Parts Info;94525;2004;4NVXH0466AEA;;;;;;PRE2NA00;1841913C1;;Barometric press;1807253C1
+Parts Info;94526;2004;4NVXH0466AEA;;;;;;EFRC 2172;;;Rail oil press;1845536C91
+Parts Info;94527;2004;4NVXH0466AEA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;94528;2004;4NVXH0466AEA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;94529;2004;4NVXH0466AEA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;94530;2004;4NVXH0466AEA;;;;;;;;;Exhaust press.;1845891C91
+Parts Info;94531;2004;4NVXH0466AEA;D285;D285;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;1842423C91
+Parts Info;94532;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94533;2004;4NVXH0466AEA;;;;;;EFRC 2162
+Parts Info;94534;2004;4NVXH0466AEA;D260;D260;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;See D285
+Parts Info;94535;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94536;2004;4NVXH0466AEA;;;;;;EFRC 2152
+Parts Info;94537;2004;4NVXH0466AEA;D255;D255;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;See D285
+Parts Info;94538;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94539;2004;4NVXH0466AEA;;;;;;EFRC 2141
+Parts Info;94540;2004;4NVXH0466AEA;DH245;DH245;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;See D285
+Parts Info;94541;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94542;2004;4NVXH0466AEA;;;;;;EFRC 2132
+Parts Info;94543;2004;4NVXH0466AEA;D245;D245;;See D300;See D300;See D300;See D300;;See D300;See D300;;See D300;;See D300;;See D300;;See D300;;See D300;;See D285
+Parts Info;94544;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94545;2004;4NVXH0466AEA;;;;;;EFRC 2131
+Parts Info;94546;2004;4NVXH0466AEA;DH225;DH225;;1842576C91;1842216C91;1839368C1;See D300;;See D300;See D300;;See D300;;See D300;;1842227C1;;1837127C4;;See D300;;See D285
+Parts Info;94547;2004;4NVXH0466AEA;;;;;1842218C91;PBE1NA00;;;;;;;;;;;;PRZ1NA00
+Parts Info;94548;2004;4NVXH0466AEA;;;;;1842219C91;OR
+Parts Info;94549;2004;4NVXH0466AEA;;;;;;PRE1NA00
+Parts Info;94550;2004;4NVXH0466AEA;;;;;;EFRC 1122
+Parts Info;94551;2004;4NVXH0466AEA;D225;D225;;See DH225;See DH225;See DH225;See D300;;See D300;See D300;;See D300;;See D300;;See DH225;;See DH225;;See D300;;See D285
+Parts Info;94552;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94553;2004;4NVXH0466AEA;;;;;;EFRC 1141
+Parts Info;94554;2004;4NVXH0466AEA;D220;D220;;See DH225;See DH225;See DH225;;;;;;See D300;;See D300;;See DH225;;See DH225;;See D300;;See D285
+Parts Info;94555;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94556;2004;4NVXH0466AEA;;;;;;EFRC 1131
+Parts Info;94557;2004;4NVXH0466AEA;D210;D210;;See DH225;See DH225;See DH225;See D300;;See D300;See D300;;See D300;;See D300;;See DH225;;See DH225;;See D300;;See D285
+Parts Info;94558;2004;4NVXH0466AEA;;;;;;same but 
+Parts Info;94559;2004;4NVXH0466AEA;;;;;;EFRC 1121
+Parts Info;94560;2004;4NVXH0466AEA;D300;D300;;;;PRE2PG00;;;;;IDM;AMZKLH01
+Parts Info;94561;2004;4NVXH0466AEA;;;;;;OR 
+Parts Info;94562;2004;4NVXH0466AEA;;;;;;PBE2PG00
+Parts Info;94563;2004;4NVXH0466AEA;D285;D285;;;;See D300;;;;;;See D300
+Parts Info;94564;2004;4NVXH0466AEA;D260;D260;;;;See D300;;;;;;See D300
+Parts Info;94565;2004;4NVXH0466AEA;D255;D255;;;;See D300;;;;;;See D300
+Parts Info;94566;2004;4NVXH0466AEA;DH245;DH245;;;;See D300;;;;;;See D300
+Parts Info;94567;2004;4NVXH0466AEA;D245;D245;;;;See D300;;;;;;See D300
+Parts Info;94568;2004;4NVXH0466AEA;DH225;DH225;;;;PRE1PG00;;;;;;AMZKLA01
+Parts Info;94569;2004;4NVXH0466AEA;;;;;;OR 
+Parts Info;94570;2004;4NVXH0466AEA;;;;;;PBE1PG00
+Parts Info;94571;2004;4NVXH0466AEA;D225;D225;;;;See DH225;;;;;;See DH225
+Parts Info;94572;2004;4NVXH0466AEA;D220;D220;;;;See DH225;;;;;;See DH225
+Parts Info;94573;2004;4NVXH0466AEA;D210;D210;;;;See DH225;;;;;;See DH225
+Parts Info;94574;2004;4NVXH0466AEA;D300;D300;;;;PBE2PJ00;;;;;EGR Valve;;EGR Cooler;;Piston;;IDM;ANZKHA02;IPR valve;;HP Pump
+Parts Info;94575;2004;4NVXH0466AEA;;;;;;OR
+Parts Info;94576;2004;4NVXH0466AEA;;;;;;PRE2PJ00
+Parts Info;94577;2004;4NVXH0466AEA;D285;D285;;;;See D300;;;;;;;;;;;;See D300
+Parts Info;94578;2004;4NVXH0466AEA;D260;D260;;;;See D300;;;;;;;;;;;;See D300
+Parts Info;94579;2004;4NVXH0466AEA;D255;D255;;;;See D300;;;;;;;;;;;;See D300
+Parts Info;94580;2004;4NVXH0466AEA;DH245;DH245;;;;See D300;;;;;;;;;;;;See D300
+Parts Info;94581;2004;4NVXH0466AEA;D245;D245;;;;See D300;;;;;;;;;;;;See D300
+Parts Info;94582;2004;4NVXH0466AEA;DH225;DH225;;;;PBE1PJ00;;;;;;;;;;;;ANZKLA02
+Parts Info;94583;2004;4NVXH0466AEA;;;;;;OR
+Parts Info;94584;2004;4NVXH0466AEA;;;;;;PRE1PJ00
+Parts Info;94585;2004;4NVXH0466AEA;D225;D225;;;;See DH225;;;;;;;;;;;;See DH225
+Parts Info;94586;2004;4NVXH0466AEA;D220;D220;;;;See DH225;;;;;;;;;;;;See DH225
+Parts Info;94587;2004;4NVXH0466AEA;D210;D210;;;;See DH225;;;;;;;;;;;;See DH225
+Parts Info;94588;2004;4NVXH0466AEA;D300;D300;;;;PBE2PJ01;;;;;EGR Valve;;EGR Cooler;;Piston;;IDM;;IPR valve;;HP Pump
+Parts Info;94589;2004;4NVXH0466AEA;;;;;;OR
+Parts Info;94590;2004;4NVXH0466AEA;;;;;;PRE2PJ01
+Parts Info;94591;2004;4NVXH0466AEA;D285;D285;;;;See D300
+Parts Info;94592;2004;4NVXH0466AEA;D260;D260;;;;See D300
+Parts Info;94593;2004;4NVXH0466AEA;D255;D255;;;;See D300
+Parts Info;94594;2004;4NVXH0466AEA;DH245;DH245;;;;See D300
+Parts Info;94595;2004;4NVXH0466AEA;D245;D245;;;;See D300
+Parts Info;94596;2004;4NVXH0466AEA;DH225;DH225;;;;PBE1PJ01
+Parts Info;94597;2004;4NVXH0466AEA;;;;;;OR
+Parts Info;94598;2004;4NVXH0466AEA;;;;;;PRE1PJ01
+Parts Info;94599;2004;4NVXH0466AEA;D225;D225;;;;See DH225
+Parts Info;94600;2004;4NVXH0466AEA;D220;D220;;;;See DH225
+Parts Info;94601;2004;4NVXH0466AEA;D210;D210;;;;See DH225
+Parts Info;94602;2004;4NVXH0466AEA;D300;D300;;;;PBE2PL01;;;;;EGR Valve;;EGR Cooler;;Piston;;IDM;;IPR valve;1842428C94;HP Pump
+Parts Info;94603;2004;4NVXH0466AEA;;;;;;OR
+Parts Info;94604;2004;4NVXH0466AEA;;;;;;PRE2PL01
+Parts Info;94605;2004;4NVXH0466AEA;D285;D285;;;;See D300;;;;;;;;;;;;;;See D300
+Parts Info;94606;2004;4NVXH0466AEA;D260;D260;;;;See D300;;;;;;;;;;;;;;See D300
+Parts Info;94607;2004;4NVXH0466AEA;D255;D255;;;;See D300;;;;;;;;;;;;;;See D300
+Parts Info;94608;2004;4NVXH0466AEA;;;;;;ALSO
+Parts Info;94609;2004;4NVXH0466AEA;;;;;;PTE2PM00
+Parts Info;94610;2004;4NVXH0466AEA;DH245;DH245;;;;See D300;;;;;;;;;;;;;;See D300
+Parts Info;94611;2004;4NVXH0466AEA;D245;D245;;;;See D300;;;;;;;;;;;;;;See D300
+Parts Info;94612;2004;4NVXH0466AEA;DH225;DH225;;;;PBE1PL01;;;;;;;;;;;;;;See D300
+Parts Info;94613;2004;4NVXH0466AEA;;;;;;OR
+Parts Info;94614;2004;4NVXH0466AEA;;;;;;PRE1PL01
+Parts Info;94615;2004;4NVXH0466AEA;D225;D225;;;;See DH225;;;;;;;;;;;;;;See D300
+Parts Info;94616;2004;4NVXH0466AEA;D220;D220;;;;See DH225;;;;;;;;;;;;;;See D300
+Parts Info;94617;2004;4NVXH0466AEA;D210;D210;;;;See DH225;;;;;;;;;;;;;;See D300
+Parts Info;94618;2004;4NVXH0466AGA;DG285;DG285;;1846023C1;1842337C92;1839368C1;CTOX;;Crank position;1828345C91;EGR Valve;1845018C2;EGR Cooler;1842837C1;Piston;1842622C2;IDM;1845117C2;IPR valve;1842719C1;HP Pump;1842424C1
+Parts Info;94619;2004;4NVXH0466AGA;;;;;1842338C92;PEE2PL00;1841242C1;;Cam position;1835985C92;;;;;;;;ANZKHA03
+Parts Info;94620;2004;4NVXH0466AGA;;;;;1842339C92;EFRC 2162;;;Int. man. press.;1839416C91
+Parts Info;94621;2004;4NVXH0466AGA;;;;;;;;;Barometric press;1807253C1
+Parts Info;94622;2004;4NVXH0466AGA;;;;;;;;;Rail oil press;1845536C91
+Parts Info;94623;2004;4NVXH0466AGA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;94624;2004;4NVXH0466AGA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;94625;2004;4NVXH0466AGA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;94626;2004;4NVXH0466AGA;;;;;;;;;Exhaust press.;1845891C1
+Parts Info;94627;2004;4NVXH0466AGA;DG225;DG225;;1846022C1;1842216C92;PEE1PL00;See DG285;;See DG285;See DG285;;See DG285;;1842839C1;;1842227C1;;ANZKLA03;;See DG285;;See DG285
+Parts Info;94628;2004;4NVXH0466AGA;;;;;1842218C92;EFRC 1141
+Parts Info;94629;2004;4NVXH0466AGA;;;;;1842219C92
+Parts Info;94630;2004;4NVXH0466AGA;DG220;DG220;;1846022C1;See DG225;PEE1PL00;See DG285;;See DG285;See DG285;;See DG285;;See DG225;;See DG225;;See DG225;;See DG285;;See DG285
+Parts Info;94631;2004;4NVXH0466AGA;;;;;;EFRC 1131
+Parts Info;94632;2004;4NVXH0466ANA;C175;C175;;1830560C2;1826344C92;1833341C1,2;;;Speed / Timing;1807339C92
+Parts Info;94633;2004;4NVXH0466ANA;;;;;1826378C92;1833342C1,2;;;Manifold psi;1840078C1
+Parts Info;94634;2004;4NVXH0466ANA;;;;;1836091C92;either with ;;;Barometric psi;1807253C1
+Parts Info;94635;2004;4NVXH0466ANA;;;;;;PRD1AU01 or PLD1AU01;;;Rail oil psi;1830669C91
+Parts Info;94636;2004;4NVXH0466ANA;;;;;; PBD1AU01 or PTD1AW00;;;Oil temp.;1814320C1
+Parts Info;94637;2004;4NVXH0466ANA;;;;;;EFRC 1111;;;Inlet air temp.;1814320C1
+Parts Info;94638;2004;4NVXH0466ANA;C195;C195;;See C175;1836093C92;Same as C175 ;;;See C175;See C175
+Parts Info;94639;2004;4NVXH0466ANA;;;;;1825632C92;plus PBD1AU00
+Parts Info;94640;2004;4NVXH0466ANA;;;;;1826588C92;except
+Parts Info;94641;2004;4NVXH0466ANA;;;;;1830735C92;EFRC 1121
+Parts Info;94642;2004;4NVXH0466ANA;CH195;CH195;;See C175;See C195;Same as ;;;See C175;See C175
+Parts Info;94643;2004;4NVXH0466ANA;;;;;;C175 except
+Parts Info;94644;2004;4NVXH0466ANA;;;;;;EFRC 1112
+Parts Info;94645;2004;4NVXH0466ANA;CL215;CL215;;See C175;1830493C92;Same as ;;;See C175;See C175
+Parts Info;94646;2004;4NVXH0466ANA;;;;;1830494C92;C175 except
+Parts Info;94647;2004;4NVXH0466ANA;;;;;1830495C92;EFRC 1151
+Parts Info;94648;2004;4NVXH0466ANA;;;;;1830496C92
+Parts Info;94649;2004;4NVXH0466ANA;;;;;1836092C92
+Parts Info;94650;2004;4NVXH0466ANA;C215;C215;;See C175;See CL215;Same as ;;;See C175;See C175
+Parts Info;94651;2004;4NVXH0466ANA;;;;;;C195 except
+Parts Info;94652;2004;4NVXH0466ANA;;;;;;EFRC 1131
+Parts Info;94653;2004;4NVXH0466ANA;CH215;CH215;;See C175;See CL215;Same as ;;;See C175;See C175
+Parts Info;94654;2004;4NVXH0466ANA;;;;;;C195 except
+Parts Info;94655;2004;4NVXH0466ANA;;;;;;EFRC 1122
+Parts Info;94656;2004;4NVXH0466ANB;C230;C230;;1830560C2;1830497C92;1833341C1,2;;;Speed / Timing;1807339C92
+Parts Info;94657;2004;4NVXH0466ANB;;;;;1830498C92;1833342C1,2;;;Manifold psi;1840078C1
+Parts Info;94658;2004;4NVXH0466ANB;;;;;1830499C92;either with;;;Barometric psi;1807253C1
+Parts Info;94659;2004;4NVXH0466ANB;;;;;1830637C92;PRD1AU01 or PLD1AU01;;;Rail oil psi;1830669C91
+Parts Info;94660;2004;4NVXH0466ANB;;;;;1836094C92; PBD1AU01 or PTD1AW00;;;Oil temp.;1814320C1
+Parts Info;94661;2004;4NVXH0466ANB;;;;;;PLD1AU00;;;Inlet air temp.;1814320C1
+Parts Info;94662;2004;4NVXH0466ANB;;;;;;EFRC 1141
+Parts Info;94663;2004;4NVXH0466ANB;CH230;CH230;;See C230;See C230;Same as;;;See C230;See C230
+Parts Info;94664;2004;4NVXH0466ANB;;;;;;C230 except
+Parts Info;94665;2004;4NVXH0466ANB;;;;;;PRD2AU01 or PLD2AU01
+Parts Info;94666;2004;4NVXH0466ANB;;;;;;PBD2AU01 or PTD2AW00
+Parts Info;94667;2004;4NVXH0466ANB;;;;;;PLD2AU00
+Parts Info;94668;2004;4NVXH0466ANB;;;;;;EFRC 2132
+Parts Info;94669;2004;4NVXH0466ANB;C250;C250;;See C230;See C230;Same as;;;See C230;See C230
+Parts Info;94670;2004;4NVXH0466ANB;;;;;;CH230 except
+Parts Info;94671;2004;4NVXH0466ANB;;;;;;EFRC 2142
+Parts Info;94672;2004;4NVXH0466ANB;CH250;CH250;;See C230;See C230;Same as;;;See C230;See C230
+Parts Info;94673;2004;4NVXH0466ANB;;;;;;CH230 except
+Parts Info;94674;2004;4NVXH0466ANB;;;;;;EFRC 2152
+Parts Info;94675;2004;4NVXH0466FEB;D300CFF;D300CFF;;1846023C3;1842337C92;1839368C1;OXY CAT;;Crank position;1835985C92;EGR Valve;1845018C2;EGR Cooler;1842837C1;Piston;1842622C2;IDM;1845117C2;IPR valve;1842719C1;HP Pump;1842426C1
+Parts Info;94676;2004;4NVXH0466FEB;;;;;1842338C92;PRE2PJ02;1841912C1;;Cam position;1828345C91;;;;;;;;ANZKHA02
+Parts Info;94677;2004;4NVXH0466FEB;;;;;1842339C92;OR;OR;;Int. man. press.;1839416C91
+Parts Info;94678;2004;4NVXH0466FEB;;;;;;PBE2PJ02;1841913C1;;Barometric press;1807253C1
+Parts Info;94679;2004;4NVXH0466FEB;;;;;;EFRC 2172;;;Rail oil press;1845536C91
+Parts Info;94680;2004;4NVXH0466FEB;;;;;;;;;Oil temp.;1836537C91
+Parts Info;94681;2004;4NVXH0466FEB;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;94682;2004;4NVXH0466FEB;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;94683;2004;4NVXH0466FEB;;;;;;;;;Exhaust press.;1845891C1
+Parts Info;94684;2004;4NVXH0466FEB;D285CFF;D285CFF;;See D300CFF;See D300CFF;See D300CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;1842424C1
+Parts Info;94685;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94686;2004;4NVXH0466FEB;;;;;;EFRC 2162
+Parts Info;94687;2004;4NVXH0466FEB;D260CFF;D260CFF;;See D300CFF;See D300CFF;See D300CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D285CFF
+Parts Info;94688;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94689;2004;4NVXH0466FEB;;;;;;EFRC 2152
+Parts Info;94690;2004;4NVXH0466FEB;D255CFF;D255CFF;;See D300CFF;See D300CFF;See D300CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D285CFF
+Parts Info;94691;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94692;2004;4NVXH0466FEB;;;;;;EFRC 2141
+Parts Info;94693;2004;4NVXH0466FEB;DH245CFF;DH245CFF;;See D300CFF;See D300CFF;See D300CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D285CFF
+Parts Info;94694;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94695;2004;4NVXH0466FEB;;;;;;EFRC 2132
+Parts Info;94696;2004;4NVXH0466FEB;D245CFF;D245CFF;;See D300CFF;See D300CFF;See D300CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D300CFF;;See D285CFF
+Parts Info;94697;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94698;2004;4NVXH0466FEB;;;;;;EFRC 2131
+Parts Info;94699;2004;4NVXH0466FEB;DH225CFF;DH225CFF;;1846022C3;1842216C92;1839368C1;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;1842839C1;;1842227C1;;1845117C2;;See D300CFF;;See D285CFF
+Parts Info;94700;2004;4NVXH0466FEB;;;;;1842218C92;PRE1PJ02;;;;;;;;;;;;ANZKLA02
+Parts Info;94701;2004;4NVXH0466FEB;;;;;1842219C92;PPE1PJ00
+Parts Info;94702;2004;4NVXH0466FEB;;;;;;PBE1PJ02
+Parts Info;94703;2004;4NVXH0466FEB;;;;;;EFRC 1122
+Parts Info;94704;2004;4NVXH0466FEB;D225CFF;D225CFF;;seeDH225CFF;seeDH225CFF;seeDH225CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;seeDH225CFF;;seeDH225CFF;;See D300CFF;;See D285CFF
+Parts Info;94705;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94706;2004;4NVXH0466FEB;;;;;;EFRC 1141
+Parts Info;94707;2004;4NVXH0466FEB;D220CFF;D220CFF;;seeDH225CFF;seeDH225CFF;seeDH225CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;seeDH225CFF;;seeDH225CFF;;See D300CFF;;See D285CFF
+Parts Info;94708;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94709;2004;4NVXH0466FEB;;;;;;EFRC 1131
+Parts Info;94710;2004;4NVXH0466FEB;D210CFF;D210CFF;;seeDH225CFF;seeDH225CFF;seeDH225CFF;See D300CFF;;See D300CFF;See D300CFF;;See D300CFF;;See D300CFF;;seeDH225CFF;;seeDH225CFF;;See D300CFF;;See D285CFF
+Parts Info;94711;2004;4NVXH0466FEB;;;;;;same but 
+Parts Info;94712;2004;4NVXH0466FEB;;;;;;EFRC 1121
+Parts Info;94713;2004;4NVXH0466FEB;D300CFF;D300CFF;;;;PBE2PL01;;;;;;;;;;;;;IPR valve;1842428C94
+Parts Info;94714;2004;4NVXH0466FEB;;;;;;OR
+Parts Info;94715;2004;4NVXH0466FEB;;;;;;PRE2PL01
+Parts Info;94716;2004;4NVXH0466FEB;D285CFF;D285CFF;;;;See D300CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94717;2004;4NVXH0466FEB;D260CFF;D260CFF;;;;See D300CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94718;2004;4NVXH0466FEB;D255CFF;D255CFF;;;;See D300CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94719;2004;4NVXH0466FEB;;;;;;ALSO
+Parts Info;94720;2004;4NVXH0466FEB;;;;;;PTE2PM00
+Parts Info;94721;2004;4NVXH0466FEB;DH245CFF;DH245CFF;;;;See D300CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94722;2004;4NVXH0466FEB;D245CFF;D245CFF;;;;See D300CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94723;2004;4NVXH0466FEB;DH225CFF;DH225CFF;;;;PBE1PL01;;;;;;;;;;;;;;See D300CFF
+Parts Info;94724;2004;4NVXH0466FEB;;;;;;OR
+Parts Info;94725;2004;4NVXH0466FEB;;;;;;PRE1PL01
+Parts Info;94726;2004;4NVXH0466FEB;D225CFF;D225CFF;;;;seeDH225CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94727;2004;4NVXH0466FEB;D220CFF;D220CFF;;;;seeDH225CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94728;2004;4NVXH0466FEB;D210CFF;D210CFF;;;;seeDH225CFF;;;;;;;;;;;;;;See D300CFF
+Parts Info;94777;2004;4NVXH0570AEA;D340;D340;;1846025C1;1842337C92;1839368C1;OXY CAT;;Crank position;1828345C91;EGR Valve;1845018C2;EGR Cooler;1842838C1;Piston;1842684C2;IDM;1845117C2;IPR valve;1842719C1;HP Pump;1842426C1
+Parts Info;94778;2004;4NVXH0570AEA;;;;1846025C2;1842338C92;PRE6PK00;1841912C1;;Cam position;1835985C92;;;;;;;;ANZNHA02
+Parts Info;94779;2004;4NVXH0570AEA;;;;;1842339C92;OR;OR;;Int. man. press.;1839416C91
+Parts Info;94780;2004;4NVXH0570AEA;;;;;;PBE6PK00;1841913C1;;Barometric press;1807253C1
+Parts Info;94781;2004;4NVXH0570AEA;;;;;;EFRC 6132;;;Rail oil press;1845536C91
+Parts Info;94782;2004;4NVXH0570AEA;;;;;;;;;Oil temp.;1836537C91
+Parts Info;94783;2004;4NVXH0570AEA;;;;;;;;;Int. man. temp.;1836539C91
+Parts Info;94784;2004;4NVXH0570AEA;;;;;;;;;Ambient air temp;1814320C1
+Parts Info;94785;2004;4NVXH0570AEA;;;;;;;;;Exhaust press.;1845891C91
+Parts Info;94786;2004;4NVXH0570AEA;DH330;DH330;;See D340;See D340;See D340;See D340;;See D340;See D340;;See D340;;See D340;;See D340;;See D340;;See D340;;See D340
+Parts Info;94787;2004;4NVXH0570AEA;;;;;;same but 
+Parts Info;94788;2004;4NVXH0570AEA;;;;;;EFRC 6122
+Parts Info;94789;2004;4NVXH0570AEA;D330;D330;;See D340;See D340;See D340;See D340;;See D340;See D340;;See D340;;See D340;;See D340;;See D340;;See D340;;See D340
+Parts Info;94790;2004;4NVXH0570AEA;;;;;;same but 
+Parts Info;94791;2004;4NVXH0570AEA;;;;;;EFRC 6161
+Parts Info;94792;2004;4NVXH0570AEA;DH310;DH310;;1846024C1;See D340;1839368C1;See D340;;See D340;See D340;;See D340;;See D340;;See D340;;See D340;;See D340;;See D340
+Parts Info;94793;2004;4NVXH0570AEA;;;;1846024C2;;PRE5PK00;;;;;;;;;;;;same but 
+Parts Info;94794;2004;4NVXH0570AEA;;;;;;PBE5PK00;;;;;;;;;;;;ANZNLA02
+Parts Info;94795;2004;4NVXH0570AEA;;;;;;EFRC 5132 
+Parts Info;94796;2004;4NVXH0570AEA;D310;D310;;See DH310;See D340;See DH310;See D340;;See D340;See D340;;See D340;;See D340;;See D340;;See DH310;;See D340;;See D340;;; 
+Parts Info;94797;2004;4NVXH0570AEA;;;;;;same but ;;;;;;;;;;;;;;;;;;; 
+Parts Info;94798;2004;4NVXH0570AEA;;;;;;EFRC 5151 ;;;;;;;;;;;;;;;;;;; 
+Parts Info;94799;2004;4NVXH0570AEA;D295;D295;;See DH310;See D340;See DH310;See D340;;See D340;See D340;;See D340;;1842837C1;;See D340;;See DH310;;See D340;;See D340;;; 
+Parts Info;94800;2004;4NVXH0570AEA;;;;;;same but ;;;;;;;;;;;;;;;;;;; 
+Parts Info;94801;2004;4NVXH0570AEA;;;;;;EFRC 5122 
+Parts Info;94802;2004;4NVXH0570AEA;D285;D285;;See DH310;See D340;See DH310;See D340;;See D340;See D340;;See D340;;See D295;;See D340;;See DH310;;See D340;;See D340
+Parts Info;94803;2004;4NVXH0570AEA;;;;;;same but 
+Parts Info;94804;2004;4NVXH0570AEA;;;;;;EFRC 5121 
+Parts Info;94805;2004;4NVXH0570AEA;D340;D340;;;;;;;;;EGR Valve;;EGR Cooler;;Piston;;IDM;;IPR valve;1842428C94;HP Pump
+Parts Info;94806;2004;4NVXH0570AEA;DH330;DH330;;;;;;;;;;;;;;;;;;See D340
+Parts Info;94807;2004;4NVXH0570AEA;D330;D330;;;;;;;;;;;;;;;;;;See D340
+Parts Info;94808;2004;4NVXH0570AEA;DH310;DH310;;;;;;;;;;;;;;;;;;See D340
+Parts Info;94809;2004;4NVXH0570AEA;D310;D310;;;;;;;;;;;;;;;;;;See D340
+Parts Info;94810;2004;4NVXH0570AEA;D295;D295;;;;;;;;;;;;;;;;;;See D340
+Parts Info;94811;2004;4NVXH0570AEA;D285;D285;;;;;;;;;;;;;;;;;;See D340
+Parts Info;101965;2003;3NVXH0466ANA;C175;C175;;1830560C2;1826344C92;1833341C1;;;Speed / Timing;1807339C92
+Parts Info;101966;2003;3NVXH0466ANA;;;;;1826378C92;1833342C1;;;Manifold psi;1840078C1
+Parts Info;101967;2003;3NVXH0466ANA;;;;;1836091C92;either with ;;;Barometric psi;1807253C1
+Parts Info;101968;2003;3NVXH0466ANA;;;;;;PRD1AU00;;;Rail oil psi;1830669C91
+Parts Info;101969;2003;3NVXH0466ANA;;;;;;or PLD1AU00;;;Oil temp.;1814320C1
+Parts Info;101970;2003;3NVXH0466ANA;;;;;;EFRC 1111;;;Inlet air temp.;1814320C1
+Parts Info;101971;2003;3NVXH0466ANA;C195;C195;;See C175;1836093C92;Same as C175 ;;;See C175;See C175
+Parts Info;101972;2003;3NVXH0466ANA;;;;;1825632C92;plus PBD1AU00
+Parts Info;101973;2003;3NVXH0466ANA;;;;;1826588C92;except
+Parts Info;101974;2003;3NVXH0466ANA;;;;;1830735C92;EFRC 1121
+Parts Info;101975;2003;3NVXH0466ANA;CH195;CH195;;See C175;See C195;Same as ;;;See C175;See C175
+Parts Info;101976;2003;3NVXH0466ANA;;;;;;C175 except
+Parts Info;101977;2003;3NVXH0466ANA;;;;;;EFRC 1112
+Parts Info;101978;2003;3NVXH0466ANA;CL215;CL215;;See C175;1830493C92;Same as ;;;See C175;See C175
+Parts Info;101979;2003;3NVXH0466ANA;;;;;1830494C92;C175 except
+Parts Info;101980;2003;3NVXH0466ANA;;;;;1830495C92;EFRC 1151
+Parts Info;101981;2003;3NVXH0466ANA;;;;;1830496C92
+Parts Info;101982;2003;3NVXH0466ANA;;;;;1836092C92
+Parts Info;101983;2003;3NVXH0466ANA;C215;C215;;See C175;See CL215;Same as ;;;See C175;See C175
+Parts Info;101984;2003;3NVXH0466ANA;;;;;;C195 except
+Parts Info;101985;2003;3NVXH0466ANA;;;;;;EFRC 1131
+Parts Info;101986;2003;3NVXH0466ANA;CH215;CH215;;See C175;See CL215;Same as ;;;See C175;See C175
+Parts Info;101987;2003;3NVXH0466ANA;;;;;;C195 except
+Parts Info;101988;2003;3NVXH0466ANA;;;;;;EFRC 1122
+Parts Info;101989;2003;3NVXH0466ANB;C230;C230;;1830560C2;1830497C92;1833341C1;;;Speed / Timing;1807339C92
+Parts Info;101990;2003;3NVXH0466ANB;;;;;1830498C92;1833342C1;;;Manifold psi;1840078C1
+Parts Info;101991;2003;3NVXH0466ANB;;;;;1830499C92;either with;;;Barometric psi;1807253C1
+Parts Info;101992;2003;3NVXH0466ANB;;;;;1830637C92;PRD1AU00;;;Rail oil psi;1830669C91
+Parts Info;101993;2003;3NVXH0466ANB;;;;;1836094C92;PBD1AU00;;;Oil temp.;1814320C1
+Parts Info;101994;2003;3NVXH0466ANB;;;;;;PLD1AU00;;;Inlet air temp.;1814320C1
+Parts Info;101995;2003;3NVXH0466ANB;;;;;;EFRC 1141
+Parts Info;101996;2003;3NVXH0466ANB;CH230;CH230;;See C230;See C230;Same as;;;See C230;See C230
+Parts Info;101997;2003;3NVXH0466ANB;;;;;;C230 except
+Parts Info;101998;2003;3NVXH0466ANB;;;;;;PRD2AU00
+Parts Info;101999;2003;3NVXH0466ANB;;;;;;PBD2AU00
+Parts Info;102000;2003;3NVXH0466ANB;;;;;;PLD2AU00
+Parts Info;102001;2003;3NVXH0466ANB;;;;;;EFRC 2132
+Parts Info;102002;2003;3NVXH0466ANB;C250;C250;;See C230;See C230;Same as;;;See C230;See C230
+Parts Info;102003;2003;3NVXH0466ANB;;;;;;CH230 except
+Parts Info;102004;2003;3NVXH0466ANB;;;;;;EFRC 2142
+Parts Info;102005;2003;3NVXH0466ANB;CH250;CH250;;See C230;See C230;Same as;;;See C230;See C230
+Parts Info;102006;2003;3NVXH0466ANB;;;;;;CH230 except
+Parts Info;102007;2003;3NVXH0466ANB;;;;;;EFRC 2152
+Parts Info;109668;2002;2NVXH0466ANA;C175;C175;;1830560C2;1826344C92;1833341C1;;;Speed / Timing;1807339C92
+Parts Info;109669;2002;2NVXH0466ANA;;;;;1826378C92;1833342C1;;;Manifold psi;1840078C1
+Parts Info;109670;2002;2NVXH0466ANA;;;;;1836091C92;either with ;;;Barometric psi;1807253C1
+Parts Info;109671;2002;2NVXH0466ANA;;;;;;PRD1AS00;;;Rail oil psi;1830669C91
+Parts Info;109672;2002;2NVXH0466ANA;;;;;;or PBD1AS00;;;Oil temp.;1814320C1
+Parts Info;109673;2002;2NVXH0466ANA;;;;;;EFRC 1111;;;Inlet air temp.;1814320C1
+Parts Info;109674;2002;2NVXH0466ANA;C195;C195;;See C175;1836093C92;Same as ;;;See C175;See C175
+Parts Info;109675;2002;2NVXH0466ANA;;;;;1825632C92;C175 except
+Parts Info;109676;2002;2NVXH0466ANA;;;;;1826588C92;EFRC 1121
+Parts Info;109677;2002;2NVXH0466ANA;;;;;1830735C92
+Parts Info;109678;2002;2NVXH0466ANA;CH195;CH195;;See C175;See C195;Same as ;;;See C175;See C175
+Parts Info;109679;2002;2NVXH0466ANA;;;;;;C175 except
+Parts Info;109680;2002;2NVXH0466ANA;;;;;;EFRC 1112
+Parts Info;109681;2002;2NVXH0466ANA;CL215;CL215;;See C175;1830493C92;Same as ;;;See C175;See C175
+Parts Info;109682;2002;2NVXH0466ANA;;;;;1830494C92;C175 except
+Parts Info;109683;2002;2NVXH0466ANA;;;;;1830495C92;EFRC 1151
+Parts Info;109684;2002;2NVXH0466ANA;;;;;1830496C92
+Parts Info;109685;2002;2NVXH0466ANA;;;;;1836092C92
+Parts Info;109686;2002;2NVXH0466ANA;C215;C215;;See C175;See CL215;Same as ;;;See C175;See C175
+Parts Info;109687;2002;2NVXH0466ANA;;;;;;C175 except
+Parts Info;109688;2002;2NVXH0466ANA;;;;;;EFRC 1131
+Parts Info;109689;2002;2NVXH0466ANA;CH215;CH215;;See C175;See CL215;Same as ;;;See C175;See C175
+Parts Info;109690;2002;2NVXH0466ANA;;;;;;C175 except
+Parts Info;109691;2002;2NVXH0466ANA;;;;;;EFRC 1122;;;;11/01/01
+Parts Info;109692;2002;2NVXH0466ANA;CH195;CH195;;;;PRD1AN00
+Parts Info;109693;2002;2NVXH0466ANA;CL215;CL215;;;;PRD1AN00
+Parts Info;109694;2002;2NVXH0466ANA;C215;C215;;;;PRD1AN00
+Parts Info;109695;2002;2NVXH0466ANA;CH215;CH215;;;;PRD1AN00
+Parts Info;109696;2002;2NVXH0466ANA;;;;;;;;;;12/20/00
+Parts Info;109697;2002;2NVXH0466ANA;C175;C175;;;;PRD1AN00
+Parts Info;109698;2002;2NVXH0466ANA;C195;C195;;;;PRD1AN00
+Parts Info;109699;2002;2NVXH0466ANA;CH195;CH195;;;;PRD1AN00
+Parts Info;109700;2002;2NVXH0466ANA;CL215;CL215;;;;PRD1AN00
+Parts Info;109701;2002;2NVXH0466ANA;C215;C215;;;;PRD1AN00
+Parts Info;109702;2002;2NVXH0466ANA;CH215;CH215;;;;PRD1AN00
+Parts Info;109703;2002;2NVXH0466ANA;;;;;;;;;;12/20/00
+Parts Info;109704;2002;2NVXH0466ANA;C175;C175;;;;PRD1AR00
+Parts Info;109705;2002;2NVXH0466ANA;;;;;;or 
+Parts Info;109706;2002;2NVXH0466ANA;;;;;;PBD1AR00
+Parts Info;109707;2002;2NVXH0466ANA;C195;C195;;;;See C175
+Parts Info;109708;2002;2NVXH0466ANA;CH195;CH195;;;;See C175
+Parts Info;109709;2002;2NVXH0466ANA;CL215;CL215;;;;See C175
+Parts Info;109710;2002;2NVXH0466ANA;C215;C215;;;;See C175
+Parts Info;109711;2002;2NVXH0466ANA;CH215;CH215;;;;See C175
+Parts Info;109712;2002;2NVXH0466ANA;;;;;;;;;;2/12/01
+Parts Info;109713;2002;2NVXH0466ANA;C175;C175;;;;PRD1AS00
+Parts Info;109714;2002;2NVXH0466ANA;;;;;;PBD1AS00
+Parts Info;109715;2002;2NVXH0466ANA;C195;C195;;;;See C175
+Parts Info;109716;2002;2NVXH0466ANA;CH195;CH195;;;;See C175
+Parts Info;109717;2002;2NVXH0466ANA;CL215;CL215;;;;See C175
+Parts Info;109718;2002;2NVXH0466ANA;C215;C215;;;;See C175
+Parts Info;109719;2002;2NVXH0466ANA;CH215;CH215;;;;See C175
+Parts Info;109720;2002;2NVXH0466ANA;;;;;;;;;;10/30/01
+Parts Info;109721;2002;2NVXH0466ANB;C230;C230;;1830560C2;1830497C92;1833341C1;;;Speed / Timing;1807339C92
+Parts Info;109722;2002;2NVXH0466ANB;;;;;1830498C92;1833342C1;;;Manifold psi;1840078C1
+Parts Info;109723;2002;2NVXH0466ANB;;;;;1830499C92;either with ;;;Barometric psi;1807253C1
+Parts Info;109724;2002;2NVXH0466ANB;;;;;1830637C92;PRD1AS00;;;Rail oil psi;1830669C91
+Parts Info;109725;2002;2NVXH0466ANB;;;;;1836094C92;or PBD1AS00;;;Oil temp.;1814320C1
+Parts Info;109726;2002;2NVXH0466ANB;;;;;;EFRC 1141;;;Inlet air temp.;1814320C1
+Parts Info;109727;2002;2NVXH0466ANB;CH230;CH230;;See C230;See C230;Same as ;;;See C230;See C230
+Parts Info;109728;2002;2NVXH0466ANB;;;;;;C230 except
+Parts Info;109729;2002;2NVXH0466ANB;;;;;;PRD2AS00
+Parts Info;109730;2002;2NVXH0466ANB;;;;;;or PBD2AS00
+Parts Info;109731;2002;2NVXH0466ANB;;;;;;EFRC 2132
+Parts Info;109732;2002;2NVXH0466ANB;C250;C250;;See C230;See C230;Same as ;;;See C230;See C230
+Parts Info;109733;2002;2NVXH0466ANB;;;;;;CH230 except
+Parts Info;109734;2002;2NVXH0466ANB;;;;;;EFRC 2142
+Parts Info;109735;2002;2NVXH0466ANB;CH250;CH250;;See C230;See C230;Same as ;;;See C230;See C230
+Parts Info;109736;2002;2NVXH0466ANB;;;;;;CH230 except
+Parts Info;109737;2002;2NVXH0466ANB;;;;;;EFRC 2152;;;;11/01/01
+Parts Info;109738;2002;2NVXH0466ANB;;;;;;;;;;12/20/00
+Parts Info;109739;2002;2NVXH0466ANB;C230;C230;;;;PRD1AR00
+Parts Info;109740;2002;2NVXH0466ANB;;;;;;or 
+Parts Info;109741;2002;2NVXH0466ANB;;;;;;PBD1AR00
+Parts Info;109742;2002;2NVXH0466ANB;CH230;CH230;;;;PRD2AR00
+Parts Info;109743;2002;2NVXH0466ANB;;;;;;or 
+Parts Info;109744;2002;2NVXH0466ANB;;;;;;PBD2AR00
+Parts Info;109745;2002;2NVXH0466ANB;C250;C250;;;;See CH230
+Parts Info;109746;2002;2NVXH0466ANB;CH250;CH250;;;;See CH230
+Parts Info;109747;2002;2NVXH0466ANB;;;;;;;;;;2/12/01
+Parts Info;109748;2002;2NVXH0466ANB;C230;C230;;;;PRD1AS00
+Parts Info;109749;2002;2NVXH0466ANB;;;;;;PBD1AS00
+Parts Info;109750;2002;2NVXH0466ANB;CH230;CH230;;;;PRD2AS00
+Parts Info;109751;2002;2NVXH0466ANB;;;;;;PBD2AS00
+Parts Info;109752;2002;2NVXH0466ANB;C250;C250;;;;See CH230
+Parts Info;109753;2002;2NVXH0466ANB;CH250;CH250;;;;See CH230
+Parts Info;109754;2002;2NVXH0466ANB;;;;;;;;;;10/30/01

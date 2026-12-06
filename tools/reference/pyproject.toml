@@ -1,0 +1,16 @@
+[project]
+name = "esim-reference"
+version = "0.1.0"
+description = "Reference data and fixtures for verifying the simulation kernel"
+requires-python = ">=3.12"
+dependencies = ["cantera>=3.2", "numpy", "ruamel.yaml", "scipy>=1.14", "srcdb"]
+
+[project.scripts]
+esim-ref = "esim_reference.cli:main"
+
+[tool.uv.sources]
+srcdb = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

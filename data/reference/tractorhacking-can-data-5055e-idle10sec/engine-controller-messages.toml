@@ -1,0 +1,352 @@
+# Messages of the engine controller (source address 0) in the published J1939 capture
+# idle10sec.csv of a John Deere 5055E tractor (source record
+# tractorhacking-can-data-5055e-idle10sec, MIT licence): 21.6 s from power-up, engine not
+# running.
+#
+# Method: rows with source 0 grouped by PGN, priority and destination; period statistics
+# are the differences of successive time stamps; first_ms is the time of the first
+# message of the group after the controller's first EEC1 (36 ms after the start of the
+# log, 3 ms after its address claim). No filtering.
+#
+# Uncertainty: the log's time stamps are whole milliseconds as written by the logger, so
+# a period is good to about +/-1 ms and a phase to +/-2 ms. The first_ms values repeat
+# within 3 ms in three other logs of the same folder (start1, highRPM1,
+# tractoron10seconds). Request-driven groups (65253, 60928, transport to address 6) have
+# no period of their own.
+#
+# The tractor's engine is not a 4045 and its controller is a later generation than
+# Level 16; the table shows the link behaviour of a Deere engine controller, nothing more.
+
+name_bytes = "56 F5 29 04 00 00 02 20"   # address claim of source address 0, as logged
+# decoded (least significant byte first): identity number 652630, manufacturer code 33,
+# ECU instance 0, function instance 0, function 0, vehicle system 1, vehicle system
+# instance 0, industry group 2, arbitrary address capable 0
+claim_to_first_broadcast_ms = 3
+engine_configuration_bytes = 34          # TP.CM BAM "20 22 00 05 FF E3 FE 00", every 5.1 s
+bam_packet_spacing_ms = 50               # median 51, range 49-52 between TP.DT packets
+active_fault_message_without_fault = false   # no PGN 65226 from source 0 in the whole log
+
+[[group]]
+pgn = 59904
+label = "Request"
+priority = 6
+destination = 255
+count = 1
+first_ms = 0
+
+[[group]]
+pgn = 60160
+label = "TP.DT"
+priority = 7
+destination = 6
+count = 5
+period_ms_median = 50
+period_ms_min = 49
+period_ms_max = 52
+first_ms = 3103
+
+[[group]]
+pgn = 60160
+label = "TP.DT"
+priority = 7
+destination = 255
+count = 25
+period_ms_median = 51
+period_ms_min = 49
+period_ms_max = 4901
+first_ms = 103
+
+[[group]]
+pgn = 60416
+label = "TP.CM"
+priority = 7
+destination = 6
+count = 1
+first_ms = 3004
+
+[[group]]
+pgn = 60416
+label = "TP.CM"
+priority = 7
+destination = 255
+count = 5
+period_ms_median = 5101
+period_ms_min = 5101
+period_ms_max = 5101
+first_ms = 52
+
+[[group]]
+pgn = 60928
+label = "Address Claimed"
+priority = 6
+destination = 255
+count = 4
+period_ms_median = 100
+period_ms_min = 1
+period_ms_max = 254
+first_ms = -3
+
+[[group]]
+pgn = 61184
+label = "Proprietary A"
+priority = 3
+destination = 255
+count = 1077
+period_ms_median = 20
+period_ms_min = 17
+period_ms_max = 23
+first_ms = 10
+
+[[group]]
+pgn = 61184
+label = "Proprietary A"
+priority = 6
+destination = 6
+count = 216
+period_ms_median = 100
+period_ms_min = 97
+period_ms_max = 102
+first_ms = 31
+
+[[group]]
+pgn = 61184
+label = "Proprietary A"
+priority = 6
+destination = 250
+count = 22
+period_ms_median = 1000
+period_ms_min = 998
+period_ms_max = 1002
+first_ms = 170
+
+[[group]]
+pgn = 61184
+label = "Proprietary A"
+priority = 6
+destination = 255
+count = 215
+period_ms_median = 100
+period_ms_min = 99
+period_ms_max = 101
+first_ms = 51
+
+[[group]]
+pgn = 61184
+label = "Proprietary A"
+priority = 7
+destination = 255
+count = 21
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 992
+
+[[group]]
+pgn = 61443
+label = "EEC2"
+priority = 3
+destination = 255
+count = 1077
+period_ms_median = 20
+period_ms_min = 17
+period_ms_max = 23
+first_ms = 10
+
+[[group]]
+pgn = 61444
+label = "EEC1"
+priority = 3
+destination = 255
+count = 1078
+period_ms_median = 20
+period_ms_min = 19
+period_ms_max = 21
+first_ms = 0
+
+[[group]]
+pgn = 64892
+label = "PGN 64892"
+priority = 6
+destination = 255
+count = 21
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 891
+
+[[group]]
+pgn = 64947
+label = "PGN 64947"
+priority = 6
+destination = 255
+count = 43
+period_ms_median = 500
+period_ms_min = 499
+period_ms_max = 501
+first_ms = 491
+
+[[group]]
+pgn = 65129
+label = "PGN 65129"
+priority = 6
+destination = 255
+count = 21
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 771
+
+[[group]]
+pgn = 65237
+label = "PGN 65237"
+priority = 6
+destination = 255
+count = 22
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 452
+
+[[group]]
+pgn = 65247
+label = "EEC3"
+priority = 6
+destination = 255
+count = 86
+period_ms_median = 249
+period_ms_min = 248
+period_ms_max = 252
+first_ms = 51
+
+[[group]]
+pgn = 65253
+label = "HOURS"
+priority = 6
+destination = 255
+count = 6
+period_ms_median = 1000
+period_ms_min = 1
+period_ms_max = 1050
+first_ms = 1003
+
+[[group]]
+pgn = 65262
+label = "ET1"
+priority = 6
+destination = 255
+count = 22
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 271
+
+[[group]]
+pgn = 65263
+label = "EFL/P1"
+priority = 6
+destination = 255
+count = 43
+period_ms_median = 500
+period_ms_min = 499
+period_ms_max = 501
+first_ms = 71
+
+[[group]]
+pgn = 65266
+label = "LFE"
+priority = 6
+destination = 255
+count = 216
+period_ms_median = 100
+period_ms_min = 99
+period_ms_max = 101
+first_ms = 11
+
+[[group]]
+pgn = 65269
+label = "AMB"
+priority = 6
+destination = 255
+count = 21
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 732
+
+[[group]]
+pgn = 65270
+label = "IC1"
+priority = 6
+destination = 255
+count = 43
+period_ms_median = 500
+period_ms_min = 500
+period_ms_max = 501
+first_ms = 151
+
+[[group]]
+pgn = 65271
+label = "VEP1"
+priority = 6
+destination = 255
+count = 22
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 351
+
+[[group]]
+pgn = 65289
+label = "Proprietary B 65289"
+priority = 6
+destination = 255
+count = 1
+first_ms = 452
+
+[[group]]
+pgn = 65530
+label = "Proprietary B 65530"
+priority = 6
+destination = 255
+count = 21
+period_ms_median = 1000
+period_ms_min = 1000
+period_ms_max = 1001
+first_ms = 700
+# Requests for engine hours (PGN 65253) and the delay to the controller's next answer.
+[[hours_request]]
+time_ms = 1001
+requester = 6
+destination = 255
+answer_delay_ms = 38
+
+[[hours_request]]
+time_ms = 1033
+requester = 23
+destination = 0
+answer_delay_ms = 6
+
+[[hours_request]]
+time_ms = 2021
+requester = 6
+destination = 255
+answer_delay_ms = 18
+
+[[hours_request]]
+time_ms = 3042
+requester = 6
+destination = 255
+answer_delay_ms = 47
+
+[[hours_request]]
+time_ms = 4062
+requester = 6
+destination = 255
+answer_delay_ms = 27
+
+[[hours_request]]
+time_ms = 5082
+requester = 6
+destination = 255
+answer_delay_ms = 7
+

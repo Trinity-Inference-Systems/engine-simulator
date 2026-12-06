@@ -1,0 +1,44 @@
+# Sensor characteristics printed in the Denso service manual TG00400010E (source record
+# denso-tg00400010e-hp3-l200-triton-service-manual-2005), copyright Denso; values copied
+# for reference, not redistributed as a document.
+#
+# Method: the fuel temperature table is printed as text (file page 17, section 4.3);
+# values in parentheses in the manual are reference values without tolerance, the four
+# others carry the printed tolerance. The rail pressure sensor characteristic is a chart
+# with labelled axis values (file page 19, section 6.1): the five points below are the
+# printed labels, no interpolation; Vc is the 5 V supply.
+#
+# Uncertainty: none added by reading; the numbers are printed. The chart's line between
+# the labelled points is straight to drawing accuracy (the labels give 0.0032 per MPa
+# between every pair).
+#
+# Applies to the Denso HP3 system of the Mitsubishi 4D56/4M41. Transfer to the Deere 4045
+# is by component family only (same maker, same pump generation), not by part number.
+
+[fuel_temperature_sensor]
+denso_part_number = "179730-0020"
+columns = ["temperature_degC", "resistance_kohm", "tolerance_plus_kohm", "tolerance_minus_kohm"]
+# tolerance 0 = reference value printed in parentheses
+table = [
+  [-30, 25.40, 0, 0],
+  [-20, 15.40, 1.29, 1.20],
+  [-10, 9.16, 0, 0],
+  [0, 5.74, 0, 0],
+  [10, 3.70, 0, 0],
+  [20, 2.45, 0.14, 0.13],
+  [30, 1.66, 0, 0],
+  [40, 1.15, 0, 0],
+  [50, 0.811, 0, 0],
+  [60, 0.584, 0, 0],
+  [70, 0.428, 0, 0],
+  [80, 0.318, 0.008, 0.008],
+  [90, 0.240, 0, 0],
+  [100, 0.1836, 0, 0],
+  [110, 0.1417, 0.0018, 0.0018],
+  [120, 0.1108, 0, 0],
+]
+
+[rail_pressure_sensor]
+supply_v = 5
+columns = ["pressure_mpa", "output_over_supply"]
+table = [[0, 0.2], [20, 0.264], [100, 0.52], [160, 0.712], [200, 0.84]]
