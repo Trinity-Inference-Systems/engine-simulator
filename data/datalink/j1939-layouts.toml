@@ -1,0 +1,484 @@
+# J1939 parameter-group layouts the simulator can send, shared by all engines (sensors design,
+# Section 12.1). Per group: PGN, acronym, length; per parameter: SPN, start byte (1-based), start
+# bit (1 = least significant, default 1), size in bits, resolution and offset in the J1939 unit,
+# and the source and page that print it. Transcribed from the cited pages; the DDEC IV entries are
+# checked against the facts `datalink.j1939.signals` of the Series 60 (test in esim-j1939).
+# Bytes and bits a group does not list are sent all ones (J10).
+
+[[group]]
+pgn = 61444
+acronym = "EEC1"
+name = "Electronic Engine Controller 1"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+
+[[group.param]]
+spn = 899
+name = "Engine torque mode"
+byte = 1
+bits = 4
+resolution = 1.0
+offset = 0.0
+unit = "state"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+
+[[group.param]]
+spn = 512
+name = "Driver's demand engine percent torque"
+byte = 2
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+
+[[group.param]]
+spn = 513
+name = "Actual engine percent torque"
+byte = 3
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+
+[[group.param]]
+spn = 190
+name = "Engine speed"
+byte = 4
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 566
+
+[[group]]
+pgn = 61443
+acronym = "EEC2"
+name = "Electronic Engine Controller 2"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 567
+
+[[group.param]]
+spn = 91
+name = "Accelerator pedal position"
+byte = 2
+bits = 8
+resolution = 0.4
+offset = 0.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 567
+
+[[group.param]]
+spn = 92
+name = "Percent load at current speed"
+byte = 3
+bits = 8
+resolution = 1.0
+offset = 0.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 567
+
+[[group]]
+pgn = 65247
+acronym = "EEC3"
+name = "Electronic Engine Controller 3"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 568
+
+[[group.param]]
+spn = 514
+name = "Nominal friction percent torque"
+byte = 1
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 568
+
+[[group.param]]
+spn = 515
+name = "Engine's desired operating speed"
+byte = 2
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 568
+
+[[group]]
+pgn = 65253
+acronym = "HOURS"
+name = "Engine Hours, Revolutions"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 570
+
+[[group.param]]
+spn = 247
+name = "Total engine hours"
+byte = 1
+bits = 32
+resolution = 0.05
+offset = 0.0
+unit = "h"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 570
+
+[[group.param]]
+spn = 249
+name = "Total engine revolutions"
+byte = 5
+bits = 32
+resolution = 1000.0
+offset = 0.0
+unit = "rev"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 570
+
+[[group]]
+pgn = 65262
+acronym = "ET1"
+name = "Engine Temperature"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 573
+
+[[group.param]]
+spn = 110
+name = "Engine coolant temperature"
+byte = 1
+bits = 8
+resolution = 1.0
+offset = -40.0
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 573
+
+[[group.param]]
+spn = 174
+name = "Fuel temperature"
+byte = 2
+bits = 8
+resolution = 1.0
+offset = -40.0
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 573
+
+[[group.param]]
+spn = 175
+name = "Engine oil temperature"
+byte = 3
+bits = 16
+resolution = 0.03125
+offset = -273.0
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 573
+
+[[group]]
+pgn = 65263
+acronym = "EFL/P1"
+name = "Engine Fluid Level/Pressure"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 574
+
+[[group.param]]
+spn = 94
+name = "Fuel delivery pressure"
+byte = 1
+bits = 8
+resolution = 4.0
+offset = 0.0
+unit = "kPa"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 574
+
+[[group.param]]
+spn = 100
+name = "Engine oil pressure"
+byte = 4
+bits = 8
+resolution = 4.0
+offset = 0.0
+unit = "kPa"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 574
+
+[[group]]
+pgn = 65266
+acronym = "LFE"
+name = "Fuel Economy"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 578
+
+[[group.param]]
+spn = 183
+name = "Fuel rate"
+byte = 1
+bits = 16
+resolution = 0.05
+offset = 0.0
+unit = "L/h"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 578
+
+[[group]]
+pgn = 65269
+acronym = "AMB"
+name = "Ambient Conditions"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 578
+
+[[group.param]]
+spn = 108
+name = "Barometric pressure"
+byte = 1
+bits = 8
+resolution = 0.5
+offset = 0.0
+unit = "kPa"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 578
+
+[[group]]
+pgn = 65270
+acronym = "IC1"
+name = "Inlet/Exhaust Conditions"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 579
+
+[[group.param]]
+spn = 102
+name = "Boost pressure"
+byte = 2
+bits = 8
+resolution = 2.0
+offset = 0.0
+unit = "kPa"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 579
+
+[[group.param]]
+spn = 105
+name = "Intake manifold temperature"
+byte = 3
+bits = 8
+resolution = 1.0
+offset = -40.0
+unit = "degC"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 579
+
+[[group]]
+pgn = 65271
+acronym = "VEP1"
+name = "Vehicle Electrical Power"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 583
+
+[[group.param]]
+spn = 168
+name = "Electrical potential (voltage)"
+byte = 5
+bits = 16
+resolution = 0.05
+offset = 0.0
+unit = "V"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 583
+
+[[group]]
+pgn = 65243
+acronym = "EFL/P2"
+name = "Engine Fluid Level/Pressure 2"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 584
+
+[[group.param]]
+spn = 157
+name = "Injector metering rail pressure"
+byte = 3
+bits = 16
+resolution = 0.00390625
+offset = 0.0
+unit = "MPa"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 584
+
+[[group]]
+pgn = 65251
+acronym = "EC1"
+name = "Engine Configuration"
+length = 28
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 188
+name = "Engine speed at idle, point 1"
+byte = 1
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 532
+name = "Engine speed at high idle, point 6"
+byte = 16
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 544
+name = "Reference engine torque"
+byte = 20
+bits = 16
+resolution = 1.0
+offset = 0.0
+unit = "N m"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 539
+name = "Percent torque at idle, point 1"
+byte = 3
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 528
+name = "Engine speed at point 2"
+byte = 4
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 540
+name = "Percent torque at point 2"
+byte = 6
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 529
+name = "Engine speed at point 3"
+byte = 7
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 541
+name = "Percent torque at point 3"
+byte = 9
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 530
+name = "Engine speed at point 4"
+byte = 10
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 542
+name = "Percent torque at point 4"
+byte = 12
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 531
+name = "Engine speed at point 5"
+byte = 13
+bits = 16
+resolution = 0.125
+offset = 0.0
+unit = "rpm"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group.param]]
+spn = 543
+name = "Percent torque at point 5"
+byte = 15
+bits = 8
+resolution = 1.0
+offset = -125.0
+unit = "percent"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 591
+
+[[group]]
+pgn = 65257
+acronym = "LFC"
+name = "Fuel Consumption (Liquid)"
+length = 8
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 572
+
+[[group.param]]
+spn = 250
+name = "Total fuel used"
+byte = 5
+bits = 32
+resolution = 0.5
+offset = 0.0
+unit = "L"
+source = "ddc-7sa742-ddec-iv-application-installation-manual-2002"
+page = 572

@@ -1,0 +1,19 @@
+[package]
+name = "esim-ecu"
+description = "Engine controller of the simulator: input processing, engine speed from tooth edges, engine state, diagnostics, fault manager, reactions, control and the published values"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-sensor = { path = "../esim-sensor" }
+libm.workspace = true
+
+[dev-dependencies]
+allocation-counter = "0.8"
+proptest.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

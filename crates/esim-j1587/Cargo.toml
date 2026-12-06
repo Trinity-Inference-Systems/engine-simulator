@@ -1,0 +1,20 @@
+[package]
+name = "esim-j1587"
+description = "SAE J1708/J1587 link of the simulated DDEC IV controller: message framing and checksum, parameter codec, PID 194/195/196 diagnostics, PID 192 sectioning, the J1708 bus timing model, the engine's node and the pseudo-terminal transport"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-rng = { path = "../esim-rng" }
+libm.workspace = true
+nix = { version = "0.31", default-features = false, features = ["term", "fs"] }
+serde.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

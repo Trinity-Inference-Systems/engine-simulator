@@ -1,0 +1,19 @@
+[project]
+name = "esim-conformance"
+version = "0.1.0"
+description = "Datalink conformance of the simulator: independent decoder round trip, message timing, determinism and the live bus"
+requires-python = ">=3.12"
+dependencies = [
+    "pretty-j1939 @ git+https://github.com/nmfta-repo/pretty_j1939@8dcd95549338796ffe6f5b59bb3dc0b49a6a13fc",
+    "pyarrow>=17",
+    # pretty_j1939 at the pinned commit uses bitstring 4 keywords that bitstring 5 removed.
+    "bitstring>=4.0.1,<5",
+    "esim-busclient",
+]
+
+[tool.uv.sources]
+esim-busclient = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

@@ -1,0 +1,20 @@
+[package]
+name = "esim-j1939"
+description = "SAE J1939 node of the simulated engine controller: identifiers, parameter codec, message set, diagnostics messages, transport protocol, address claim, requests, schedule, CAN bus timing model and candump formatting"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-rng = { path = "../esim-rng" }
+libm.workspace = true
+serde.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+allocation-counter = "0.8"
+proptest.workspace = true
+
+[lints]
+workspace = true

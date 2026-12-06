@@ -1,0 +1,16 @@
+[package]
+name = "esim-obd2"
+description = "OBD-II diagnostic layer over CAN: ISO 15765-2 (ISO-TP) transport and SAE J1979 Services 01, 03, 07 and 09 for 11-bit and 29-bit addressing"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-j1939 = { path = "../esim-j1939" }
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "esim-sensor"
+description = "Sensor chains between the plant and the controller: location, element dynamics, transfer, wiring and supplies, ADC, tooth edges, auxiliary oil and rail pressure models, fault hooks"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-plant.workspace = true
+esim-rng = { path = "../esim-rng" }
+libm.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

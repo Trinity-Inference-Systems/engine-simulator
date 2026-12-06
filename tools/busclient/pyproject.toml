@@ -1,0 +1,13 @@
+[project]
+name = "esim-busclient"
+version = "0.1.0"
+description = "Sample J1939 client for the simulator's live bus, standard library only, with seeded bugs for client-testing studies"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+esim-busclient = "esim_busclient.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

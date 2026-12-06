@@ -1,0 +1,1172 @@
+{
+ "J1939SATabledb": {
+  "0": "Engine #1",
+  "1": "Engine #2",
+  "2": "Turbocharger",
+  "3": "Transmission #1",
+  "4": "Transmission #2",
+  "5": "Shift Console - Primary",
+  "6": "Shift Console - Secondary",
+  "7": "Power TakeOff - (Main or Rear)",
+  "8": "Axle - Steering",
+  "9": "Axle - Drive #1",
+  "10": "Axle - Drive #2",
+  "11": "Brake System Controller",
+  "12": "Brakes - Steer Axle",
+  "13": "Brakes - Drive Axle #1",
+  "14": "Brakes - Drive Axle #2",
+  "15": "Retarder - Engine",
+  "16": "Retarder - Driveline",
+  "17": "Cruise Control",
+  "18": "Fuel System",
+  "19": "Steering Controller",
+  "20": "Suspension - Steer Axle",
+  "21": "Suspension - Drive Axle #1",
+  "22": "Suspension - Drive Axle #2",
+  "23": "Instrument Cluster #1",
+  "24": "Trip Recorder",
+  "25": "Passenger-Operator Climate Control #1",
+  "26": "Alternator/Electrical Charging System",
+  "27": "Aerodynamic Control",
+  "28": "Vehicle Navigation",
+  "29": "Vehicle Security",
+  "30": "Electrical System",
+  "31": "Starter System",
+  "32": "Tractor-Trailer Bridge #1",
+  "33": "Body Controller",
+  "34": "Auxiliary Valve Control or Engine Air System Valve Control",
+  "35": "Hitch Control",
+  "36": "Power TakeOff (Front or Secondary)",
+  "37": "Off Vehicle Gateway",
+  "38": "Virtual Terminal (in cab)",
+  "39": "Management Computer #1",
+  "40": "Cab Display #1",
+  "41": "Retarder, Exhaust, Engine #1",
+  "42": "Headway Controller",
+  "43": "On-Board Diagnostic Unit",
+  "44": "Retarder, Exhaust, Engine #2",
+  "45": "Endurance Braking System",
+  "46": "Hydraulic Pump Controller",
+  "47": "Suspension - System Controller #1",
+  "48": "Pneumatic - System Controller",
+  "49": "Cab Controller - Primary",
+  "50": "Cab Controller - Secondary",
+  "51": "Tire Pressure Controller",
+  "52": "Ignition Control Module #1",
+  "53": "Ignition Control Module #2",
+  "54": "Seat Control #1",
+  "55": "Lighting - Operator Controls",
+  "56": "Rear Axle Steering Controller #1",
+  "57": "Water Pump Controller",
+  "58": "Passenger-Operator Climate Control #2",
+  "59": "Transmission Display - Primary",
+  "60": "Transmission Display - Secondary",
+  "61": "Exhaust Emission Controller",
+  "62": "Vehicle Dynamic Stability Controller",
+  "63": "Oil Sensor",
+  "64": "Suspension - System Controller #2",
+  "65": "Information System Controller #1",
+  "66": "Ramp Control",
+  "67": "Clutch/Converter Unit",
+  "68": "Auxiliary Heater #1",
+  "69": "Auxiliary Heater #2",
+  "70": "Engine Valve Controller",
+  "71": "Chassis Controller #1",
+  "72": "Chassis Controller #2",
+  "73": "Propulsion Battery Charger",
+  "74": "Communications Unit, Cellular",
+  "75": "Communications Unit, Satellite",
+  "76": "Communications Unit, Radio",
+  "77": "Steering Column Unit",
+  "78": "Fan Drive Controller",
+  "79": "Seat Control #2",
+  "80": "Parking Brake Controller",
+  "81": "Aftertreatment #1 System Gas Intake",
+  "82": "Aftertreatment #1 System Gas Outlet",
+  "83": "Safety Restraint System",
+  "84": "Cab Display #2",
+  "85": "Diesel Particulate Filter Controller",
+  "86": "Aftertreatment #2 System Gas Intake",
+  "87": "Aftertreatment #2 System Gas Outlet",
+  "88": "Safety Restraint System #2",
+  "89": "Atmospheric Sensor",
+  "247": "Auxiliary Power Unit (APU) #1",
+  "248": "File Server / Printer",
+  "249": "Off Board Diagnostic-Service Tool #1",
+  "250": "Off Board Diagnostic-Service Tool #2",
+  "251": "On-Board Data Logger",
+  "252": "Reserved for Experimental Use",
+  "253": "Reserved for OEM",
+  "254": "Null Address",
+  "255": "Global Address"
+ },
+ "SATableMetadata": {
+  "0": {
+   "Source-Url": "https://github.com/jackm/j1939decode",
+   "License": "MIT"
+  },
+  "1": {
+   "Source-Url": "https://pyramidsolutions.com/wp-content/uploads/2018/07/J1939-Data-Mapping-Explained_Final-1.pdf",
+   "License": "Public Domain (Factual Standard Data)"
+  },
+  "2": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "3": {
+   "Source-Url": "https://pyramidsolutions.com/wp-content/uploads/2018/07/J1939-Data-Mapping-Explained_Final-1.pdf",
+   "License": "Public Domain (Factual Standard Data)"
+  },
+  "4": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "5": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "6": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "7": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "8": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "9": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "10": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "11": {
+   "Source-Url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141869-9999.pdf",
+   "License": "Public Domain"
+  },
+  "12": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "13": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "14": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "15": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "16": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "17": {
+   "Source-Url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141869-9999.pdf",
+   "License": "Public Domain"
+  },
+  "18": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "19": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "20": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "21": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "22": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "23": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "24": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "25": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "26": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "27": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "28": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "29": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "30": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "31": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "32": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "33": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "34": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "35": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "36": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "37": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "38": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "39": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "40": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "41": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "42": {
+   "Source-Url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10141869-9999.pdf",
+   "License": "Public Domain"
+  },
+  "43": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "44": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "45": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "46": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "47": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "48": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "49": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "50": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "51": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "52": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "53": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "54": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "55": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "56": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "57": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "58": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "59": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "60": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "61": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "62": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "63": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "64": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "65": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "66": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "67": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "68": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "69": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "70": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "71": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "72": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "73": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "74": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "75": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "76": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "77": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "78": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "79": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "80": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "81": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "82": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "83": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "84": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "85": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "86": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "87": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "88": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "89": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "247": {
+   "Source-Url": "https://github.com/andrewdodd/decoda",
+   "License": "MIT"
+  },
+  "248": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "249": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "250": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "251": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "252": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "253": {
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "254": {
+   "Source-Url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/can/j1939.h",
+   "License": "GPL-2.0 WITH Linux-syscall-note"
+  },
+  "255": {
+   "Source-Url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/can/j1939.h",
+   "License": "GPL-2.0 WITH Linux-syscall-note"
+  }
+ },
+ "J1939PGNdb": {
+  "59392": {
+   "Label": "ACK",
+   "Name": "ISO Acknowledgment",
+   "SPNs": [],
+   "SPNStartBits": [],
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "59904": {
+   "Label": "RQST",
+   "Name": "Request",
+   "SPNs": [],
+   "SPNStartBits": [],
+   "Source-Url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/can/j1939.h",
+   "License": "GPL-2.0 WITH Linux-syscall-note"
+  },
+  "60160": {
+   "Label": "TP.DT",
+   "Name": "ISO Transport Protocol, Data Transfer",
+   "SPNs": [],
+   "SPNStartBits": [],
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "60416": {
+   "Label": "TP.CM",
+   "Name": "ISO Transport Protocol, Connection Management",
+   "SPNs": [],
+   "SPNStartBits": [],
+   "Source-Url": "https://github.com/wireshark/wireshark/blob/master/epan/dissectors/packet-j1939.c",
+   "License": "GPL-2.0-or-later"
+  },
+  "60928": {
+   "Label": "ACL",
+   "Name": "Address Claimed",
+   "SPNs": [
+    2848
+   ],
+   "SPNStartBits": [
+    0
+   ],
+   "Source-Url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/can/j1939.h",
+   "License": "GPL-2.0 WITH Linux-syscall-note"
+  },
+  "61443": {
+   "Label": "EEC2",
+   "Name": "Electronic Engine Controller 2",
+   "SPNs": [
+    91,
+    92
+   ],
+   "SPNStartBits": [
+    8,
+    16
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.567]",
+   "License": "transcription of the cited page (project)"
+  },
+  "61444": {
+   "Label": "EEC1",
+   "Name": "Electronic Engine Controller 1",
+   "SPNs": [
+    899,
+    512,
+    513,
+    190
+   ],
+   "SPNStartBits": [
+    0,
+    8,
+    16,
+    24
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.566]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65226": {
+   "Label": "DM1",
+   "Name": "Active Diagnostic Trouble Codes",
+   "SPNs": [
+    1214
+   ],
+   "SPNStartBits": [
+    16
+   ],
+   "Source-Url": "https://github.com/andrewdodd/decoda/blob/main/demo.py",
+   "License": "MIT"
+  },
+  "65227": {
+   "Label": "DM2",
+   "Name": "Previously Active Diagnostic Trouble Codes",
+   "SPNs": [
+    1214
+   ],
+   "SPNStartBits": [
+    16
+   ],
+   "Source-Url": "https://github.com/andrewdodd/decoda/blob/main/demo.py",
+   "License": "MIT"
+  },
+  "65243": {
+   "Label": "EFL/P2",
+   "Name": "Engine Fluid Level/Pressure 2",
+   "SPNs": [
+    157
+   ],
+   "SPNStartBits": [
+    16
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.584]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65247": {
+   "Label": "EEC3",
+   "Name": "Electronic Engine Controller 3",
+   "SPNs": [
+    514,
+    515
+   ],
+   "SPNStartBits": [
+    0,
+    8
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.568]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65251": {
+   "Label": "EC1",
+   "Name": "Engine Configuration 1",
+   "SPNs": [
+    188,
+    539,
+    528,
+    540,
+    529,
+    541,
+    530,
+    542,
+    531,
+    543,
+    532,
+    544
+   ],
+   "SPNStartBits": [
+    0,
+    16,
+    24,
+    40,
+    48,
+    64,
+    72,
+    88,
+    96,
+    112,
+    120,
+    152
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65253": {
+   "Label": "HOURS",
+   "Name": "Engine Hours, Revolutions",
+   "SPNs": [
+    247,
+    249
+   ],
+   "SPNStartBits": [
+    0,
+    32
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.570]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65262": {
+   "Label": "ET1",
+   "Name": "Engine Temperature 1",
+   "SPNs": [
+    110,
+    174,
+    175
+   ],
+   "SPNStartBits": [
+    0,
+    8,
+    16
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.573]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65263": {
+   "Label": "EFL/P1",
+   "Name": "Engine Fluid Level/Pressure 1",
+   "SPNs": [
+    94,
+    100
+   ],
+   "SPNStartBits": [
+    0,
+    24
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.574]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65266": {
+   "Label": "LFE",
+   "Name": "Fuel Economy (Liquid)",
+   "SPNs": [
+    183
+   ],
+   "SPNStartBits": [
+    0
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.578]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65269": {
+   "Label": "AMB",
+   "Name": "Ambient Conditions",
+   "SPNs": [
+    108
+   ],
+   "SPNStartBits": [
+    0
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.578]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65270": {
+   "Label": "IC1",
+   "Name": "Inlet/Exhaust Conditions 1",
+   "SPNs": [
+    102,
+    105
+   ],
+   "SPNStartBits": [
+    8,
+    16
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.579]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65271": {
+   "Label": "VEP1",
+   "Name": "Vehicle Electrical Power 1",
+   "SPNs": [
+    168
+   ],
+   "SPNStartBits": [
+    32
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.583]",
+   "License": "transcription of the cited page (project)"
+  },
+  "65257": {
+   "Label": "LFC",
+   "Name": "Fuel Consumption (Liquid)",
+   "SPNs": [
+    250
+   ],
+   "SPNStartBits": [
+    32
+   ],
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.572]",
+   "License": "transcription of the cited page (project)"
+  }
+ },
+ "J1939SPNdb": {
+  "91": {
+   "Name": "Accelerator Pedal Position 1",
+   "Resolution": 0.4,
+   "Offset": 0,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.567]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "92": {
+   "Name": "Engine Percent Load At Current Speed",
+   "Resolution": 1.0,
+   "Offset": 0,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.567]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "94": {
+   "Name": "Engine Fuel Delivery Pressure",
+   "Resolution": 4.0,
+   "Offset": 0,
+   "Units": "kPa",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.574]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "100": {
+   "Name": "Engine Oil Pressure",
+   "Resolution": 4.0,
+   "Offset": 0,
+   "Units": "kPa",
+   "Source-Url": "https://pyramidsolutions.com/wp-content/uploads/2018/07/J1939-Data-Mapping-Explained_Final-1.pdf",
+   "License": "Public Domain (Factual Standard Data)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "102": {
+   "Name": "Engine Intake Manifold #1 Pressure (boost)",
+   "Resolution": 2.0,
+   "Offset": 0,
+   "Units": "kPa",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.579]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "105": {
+   "Name": "Engine Intake Manifold 1 Temperature",
+   "Resolution": 1.0,
+   "Offset": -40,
+   "Units": "deg C",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.579]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "108": {
+   "Name": "Barometric Pressure",
+   "Resolution": 0.5,
+   "Offset": 0,
+   "Units": "kPa",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.578]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "110": {
+   "Name": "Engine Coolant Temperature",
+   "Resolution": 1.0,
+   "Offset": -40,
+   "Units": "deg C",
+   "Source-Url": "https://pyramidsolutions.com/wp-content/uploads/2018/07/J1939-Data-Mapping-Explained_Final-1.pdf",
+   "License": "Public Domain (Factual Standard Data)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "157": {
+   "Name": "Engine Injector Metering Rail 1 Pressure",
+   "Resolution": 0.00390625,
+   "Offset": 0,
+   "Units": "MPa",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.584]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "168": {
+   "Name": "Battery Potential / Power Input 1",
+   "Resolution": 0.05,
+   "Offset": 0,
+   "Units": "V",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.583]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "174": {
+   "Name": "Fuel Temperature",
+   "Resolution": 1.0,
+   "Offset": -40,
+   "Units": "deg C",
+   "Source-Url": "https://pyramidsolutions.com/wp-content/uploads/2018/07/J1939-Data-Mapping-Explained_Final-1.pdf",
+   "License": "Public Domain (Factual Standard Data)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "175": {
+   "Name": "Engine Oil Temperature 1",
+   "Resolution": 0.03125,
+   "Offset": -273,
+   "Units": "deg C",
+   "Source-Url": "https://pyramidsolutions.com/wp-content/uploads/2018/07/J1939-Data-Mapping-Explained_Final-1.pdf",
+   "License": "Public Domain (Factual Standard Data)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "183": {
+   "Name": "Engine Fuel Rate",
+   "Resolution": 0.05,
+   "Offset": 0,
+   "Units": "L/h",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.578]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "188": {
+   "Name": "Engine Speed At Idle, Point 1 (Engine Configuration)",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "190": {
+   "Name": "Engine Speed",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "https://github.com/jackm/j1939decode",
+   "License": "MIT",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "247": {
+   "Name": "Engine Total Hours of Operation",
+   "Resolution": 0.05,
+   "Offset": 0,
+   "Units": "h",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.570]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 32,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "249": {
+   "Name": "Engine Total Revolutions",
+   "Resolution": 1000.0,
+   "Offset": 0,
+   "Units": "r",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.570]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 32,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "512": {
+   "Name": "Driver's Demand Engine - Percent Torque",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.566]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "513": {
+   "Name": "Actual Engine - Percent Torque",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "https://github.com/DanielMartensson/Open-SAE-J1939",
+   "License": "MIT",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "514": {
+   "Name": "Nominal Friction - Percent Torque",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.568]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "515": {
+   "Name": "Engine's Desired Operating Speed",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.568]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "532": {
+   "Name": "Engine Speed At High Idle, Point 6 (Engine Configuration)",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "544": {
+   "Name": "Engine Reference Torque (Engine Configuration)",
+   "Resolution": 1.0,
+   "Offset": 0,
+   "Units": "Nm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "899": {
+   "Name": "Engine Torque Mode",
+   "Resolution": 1.0,
+   "Offset": 0,
+   "Units": "bit",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.566]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 4,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "1214": {
+   "Name": "Suspect Parameter Number",
+   "Resolution": 1.0,
+   "Offset": 0,
+   "Units": "ID",
+   "Source-Url": "https://github.com/andrewdodd/decoda/blob/main/demo.py",
+   "License": "MIT",
+   "SPNLength": 19,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "2848": {
+   "Name": "Controller Application NAME",
+   "Resolution": 1.0,
+   "Offset": 0,
+   "Units": "bit",
+   "Source-Url": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/include/uapi/linux/can/j1939.h",
+   "License": "GPL-2.0 WITH Linux-syscall-note",
+   "SPNLength": 64,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "539": {
+   "Name": "Engine Percent Torque At Idle, Point 1 (Engine Configuration)",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "528": {
+   "Name": "Engine Speed At Point 2 (Engine Configuration)",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "540": {
+   "Name": "Engine Percent Torque At Point 2 (Engine Configuration)",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "529": {
+   "Name": "Engine Speed At Point 3 (Engine Configuration)",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "541": {
+   "Name": "Engine Percent Torque At Point 3 (Engine Configuration)",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "530": {
+   "Name": "Engine Speed At Point 4 (Engine Configuration)",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "542": {
+   "Name": "Engine Percent Torque At Point 4 (Engine Configuration)",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "531": {
+   "Name": "Engine Speed At Point 5 (Engine Configuration)",
+   "Resolution": 0.125,
+   "Offset": 0,
+   "Units": "rpm",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 16,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "543": {
+   "Name": "Engine Percent Torque At Point 5 (Engine Configuration)",
+   "Resolution": 1.0,
+   "Offset": -125,
+   "Units": "%",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.591]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 8,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  },
+  "250": {
+   "Name": "Engine Total Fuel Used",
+   "Resolution": 0.5,
+   "Offset": 0,
+   "Units": "L",
+   "Source-Url": "[src:ddc-7sa742-ddec-iv-application-installation-manual-2002 p.572]",
+   "License": "transcription of the cited page (project)",
+   "SPNLength": 32,
+   "OperationalLow": -1000000000000.0,
+   "OperationalHigh": 1000000000000.0
+  }
+ },
+ "J1939BitDecodings": {},
+ "J1939Manufacturerdb": {},
+ "J1939IndustryGroupdb": {},
+ "J1939Functiondb": {},
+ "J1939VehicleSystemdb": {}
+}

@@ -1,0 +1,13 @@
+[package]
+name = "esim-log"
+description = "Parquet log writers of the simulator (truth, measured, events, datalink) with fixed settings for byte-identical reruns"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+parquet = { version = "60", default-features = false, features = ["zstd"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,7 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 869bd046a77c001508ac3fa304a7c79a078a09d02b60341563dda2bc5d3ebcd0 # shrinks to steps_mature = 0, steps_heal = 1, actions = [Step { cond: false, enable: false, forced: true, suppressed: true }]
