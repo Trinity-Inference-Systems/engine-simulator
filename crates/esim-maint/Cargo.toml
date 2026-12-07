@@ -1,0 +1,18 @@
+[package]
+name = "esim-maint"
+description = "Degradation coupled to the plant: operating stress of duty modes from steady solves, the wear calibration, the multi-rate scheme checked against brute-force transient runs, and the esim-maint binary for fleet optimisation runs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-bench.workspace = true
+esim-ecu = { path = "../esim-ecu" }
+esim-engine.workspace = true
+esim-plant.workspace = true
+esim-wear = { path = "../esim-wear" }
+libm.workspace = true
+
+[lints]
+workspace = true

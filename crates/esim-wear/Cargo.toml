@@ -1,0 +1,15 @@
+[package]
+name = "esim-wear"
+description = "Degradation and maintenance: wear and fluid-ageing states, their rates from operating stress, the plant hooks they drive, maintenance actions, policies, the fleet Monte Carlo and the policy optimiser"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-engine.workspace = true
+esim-rng = { path = "../esim-rng" }
+libm.workspace = true
+
+[lints]
+workspace = true
