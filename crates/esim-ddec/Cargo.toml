@@ -1,0 +1,23 @@
+[package]
+name = "esim-ddec"
+description = "DDEC IV controller of engine 2 (Series 60 12.7 L): sensor chains, input processing, diagnostic codes with flash codes and J1587 PID 194, engine protection, electronic unit injectors, and the J1587 and J1939 message sets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-bench.workspace = true
+esim-ecu = { path = "../esim-ecu" }
+esim-j1587 = { path = "../esim-j1587" }
+esim-j1939 = { path = "../esim-j1939" }
+esim-sensor = { path = "../esim-sensor" }
+libm.workspace = true
+serde.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true

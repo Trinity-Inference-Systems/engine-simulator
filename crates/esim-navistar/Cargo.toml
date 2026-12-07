@@ -1,0 +1,24 @@
+[package]
+name = "esim-navistar"
+description = "Electronic control of engine 3 (Navistar DT 466 EPA04): sensor chains, the ECM's input processing, diagnostic codes, EWPS, governor and air-path control, the CAN 2 link to the injector drive module and the EGR drive module, and the J1587 and J1939 message sets"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-bench.workspace = true
+esim-ecu = { path = "../esim-ecu" }
+esim-j1587 = { path = "../esim-j1587" }
+esim-j1939 = { path = "../esim-j1939" }
+esim-plant.workspace = true
+esim-sensor = { path = "../esim-sensor" }
+libm.workspace = true
+serde.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true
