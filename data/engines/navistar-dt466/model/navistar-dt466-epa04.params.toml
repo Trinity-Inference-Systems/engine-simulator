@@ -1,0 +1,2439 @@
+[meta]
+assumptions = "data/engines/navistar-dt466/model/assumptions.toml"
+builder = "esim_params 0.1.0"
+facts_digest = "sha256:9f5ee2d0d7317cd523f0da26e684198aa9f02815e57d0518544e3dfc19c62cda"
+ratings = "12NPL, 12NPM, 12NPN, 12NPR"
+references = "data/reference/liu-diesel2/liu-diesel2.params.toml, data/reference/liu-tcdi-egr-vgt/liu-tcdi-egr-vgt.params.toml"
+variant = "navistar-dt466-epa04"
+
+[groups.act_egr]
+type = "actuator"
+
+[groups.act_egr.tau_s]
+value = 0.05
+unit = "s"
+class = "literature"
+assumptions = ["N11"]
+
+[groups.act_egr.x_max]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "valve fully open"
+
+[groups.act_egr.x_min]
+value = 0.0
+unit = "1"
+class = "derived"
+derivation = "valve closed (air.egr.position 0 % at start)"
+
+[groups.act_vgt]
+type = "actuator"
+
+[groups.act_vgt.x_max]
+value = 1.0
+unit = "1"
+class = "derived"
+assumptions = ["N10"]
+derivation = "vanes open: u_hi of N10"
+
+[groups.act_vgt.x_min]
+value = 0.0
+unit = "1"
+class = "derived"
+assumptions = ["N10"]
+derivation = "vanes closed: u_lo of N10"
+
+[groups.air_filter]
+type = "orifice"
+
+[groups.air_filter.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "discharge coefficient 1 (engine 1's E5)"
+
+[groups.air_filter.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "engine 1's E6"
+
+[groups.ca]
+type = "crank_angle"
+
+[groups.ca.cd_ev]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["K12"]
+
+[groups.ca.cd_iv]
+value = 0.4986742813017712
+unit = "1"
+class = "derived"
+assumptions = ["N25"]
+derivation = "engine 1's calibrated intake discharge coefficient ca.cd_iv (data/engines/deere-4045/model/deere-4045-hf285-t3.calibration.toml), N25"
+
+[groups.ca.cetane]
+value = 44.0
+unit = "1"
+class = "literature"
+assumptions = ["C9"]
+
+[groups.ca.crown_factor]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["C5"]
+
+[groups.ca.d_ev_m]
+value = 0.05168950570473663
+unit = "m"
+class = "derived"
+facts = ["geometry.valves_per_cylinder [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["N3", "N31"]
+derivation = "equivalent single valve: head diameter (N3) x sqrt(valves of the kind) (N31)"
+
+[groups.ca.d_iv_m]
+value = 0.05618670483308307
+unit = "m"
+class = "derived"
+facts = ["geometry.valves_per_cylinder [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["N3", "N31"]
+derivation = "equivalent single valve: head diameter (N3) x sqrt(valves of the kind) (N31)"
+
+[groups.ca.evc_deg]
+value = 370.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.evo_deg]
+value = 140.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.ivc_deg]
+value = 580.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.ivo_deg]
+value = 360.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.l_ev_m]
+value = 0.013979501064058047
+unit = "m"
+class = "derived"
+facts = ["geometry.cam_lobe_lift.exhaust [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.437]", "geometry.valve_lash.exhaust [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.437]", "geometry.valves_per_cylinder [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["N4", "C2", "N31"]
+derivation = "equivalent single valve: (cam lobe lift x rocker ratio (N4) - cold valve lash) x sqrt(valves of the kind) (N31)"
+
+[groups.ca.l_iv_m]
+value = 0.01349159738503933
+unit = "m"
+class = "derived"
+facts = ["geometry.cam_lobe_lift.intake [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.437]", "geometry.valve_lash.intake [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.437]", "geometry.valves_per_cylinder [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["N4", "C2", "N31"]
+derivation = "equivalent single valve: (cam lobe lift x rocker ratio (N4) - cold valve lash) x sqrt(valves of the kind) (N31)"
+
+[groups.ca.m_rec_kg]
+value = 3.2
+unit = "kg"
+class = "estimated"
+assumptions = ["N20"]
+
+[groups.ca.soi_deg]
+value = -2.5
+unit = "deg"
+class = "estimated"
+assumptions = ["C8"]
+
+[groups.ca.step_deg]
+value = 0.5
+unit = "deg"
+class = "setting"
+assumptions = ["C11"]
+
+[groups.ca.tdc_deg]
+value = [0.0, 480.0, 240.0, 600.0, 120.0, 360.0]
+unit = "deg"
+class = "derived"
+facts = ["general.firing_order [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+derivation = "firing top dead centre of each cylinder by number, equal intervals of 720/z deg in the firing order"
+
+[groups.ca.wiebe_beta]
+value = 0.1
+unit = "1"
+class = "literature"
+assumptions = ["C7"]
+
+[groups.ca.wiebe_dur_p_deg]
+value = 7.0
+unit = "deg"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.wiebe_m_d]
+value = 0.9
+unit = "1"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.wiebe_m_p]
+value = 3.0
+unit = "1"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.woschni_c1]
+value = 3.26
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c2_cv]
+value = 2.28
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c2_ge]
+value = 6.18
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c3_m_per_s_k]
+value = 0.00324
+unit = "m/(s K)"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_eps_pa]
+value = 1000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C4"]
+
+[groups.ca.woschni_lift_blend_m]
+value = 0.0005
+unit = "m"
+class = "setting"
+assumptions = ["C4"]
+
+[groups.ca.woschni_n]
+value = 1.32
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_scale]
+value = 1.0
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca_design]
+type = "design"
+
+[groups.ca_design.dur_max_deg]
+value = 180.0
+unit = "deg"
+class = "estimated"
+assumptions = ["N25"]
+
+[groups.ca_design.dur_min_deg]
+value = 20.0
+unit = "deg"
+class = "estimated"
+assumptions = ["N25"]
+
+[groups.ca_design.dur_start_deg]
+value = 100.0
+unit = "deg"
+class = "estimated"
+assumptions = ["N25"]
+
+[groups.cac]
+type = "orifice"
+
+[groups.cac.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "discharge coefficient 1 (engine 1's E5)"
+
+[groups.cac.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "engine 1's E6"
+
+[groups.cac_design]
+type = "design"
+
+[groups.cac_design.cooling_air_dt_k]
+value = 25.0
+unit = "K"
+class = "setting"
+assumptions = ["A2"]
+
+[groups.cac_design.dp_pa]
+value = 10000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N7"]
+
+[groups.cac_design.eps]
+value = 0.8
+unit = "1"
+class = "assumed"
+assumptions = ["N7"]
+
+[groups.cac_hx]
+type = "heat_exchanger"
+
+[groups.cac_hx.beta_hot]
+value = 0.5
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.cac_hx.mixed_hot]
+value = 0.0
+unit = "1"
+class = "assumed"
+assumptions = ["A3"]
+note = "0: crossflow with the cooling air (cold side) mixed"
+
+[groups.cac_hx.n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.cac_hx.n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.comp]
+type = "compressor"
+
+[groups.comp.duct_length_m]
+value = 1.0
+unit = "m"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.comp.k_reverse_0]
+value = 0.3
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.comp.k_reverse_t]
+value = 2.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.comp.u_cap]
+value = 0.95
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.comp.x_sw]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.conditions]
+type = "conditions"
+
+[groups.conditions.p_amb_pa]
+value = 100000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["N1"]
+
+[groups.conditions.t_amb_k]
+value = 298.15
+unit = "K"
+class = "setting"
+assumptions = ["N1"]
+
+[groups.conditions.t_fuel_k]
+value = 313.15
+unit = "K"
+class = "setting"
+assumptions = ["N1"]
+
+[groups.controller]
+type = "controller"
+
+[groups.controller.egr_dp_band_pa]
+value = 2000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N35"]
+
+[groups.controller.egr_fraction_peak]
+value = 0.03
+unit = "1"
+class = "assumed"
+assumptions = ["N32"]
+
+[groups.controller.egr_fraction_rated]
+value = 0.15
+unit = "1"
+class = "assumed"
+assumptions = ["N32"]
+
+[groups.controller.ipr_band_pa]
+value = 4000000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N18"]
+
+[groups.controller.ipr_ti_s]
+value = 0.05
+unit = "s"
+class = "assumed"
+assumptions = ["N18"]
+
+[groups.controller.ki_per_s]
+value = 2.0
+unit = "1/s"
+class = "assumed"
+assumptions = ["N18"]
+
+[groups.controller.kp_kg_s_per_rad]
+value = 2e-06
+unit = "kg s/rad"
+class = "assumed"
+assumptions = ["N18"]
+
+[groups.controller.lambda_smoke]
+value = 1.3
+unit = "1"
+class = "literature"
+assumptions = ["K8"]
+
+[groups.controller.part_load_exponent]
+value = 1.0
+unit = "1"
+class = "literature"
+assumptions = ["N16"]
+
+[groups.controller.q_peak_12npl_kg]
+value = 9.359842555555556e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]", "rating.peak_torque [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+derivation = "declared fuel mass rate at peak torque (52 lb_per_h at 1400 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_peak_12npm_kg]
+value = 9.377842252777779e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]"]
+derivation = "declared fuel mass rate at peak torque (52.1 lb_per_h at 1400 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_peak_12npn_kg]
+value = 9.431841344444445e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]"]
+derivation = "declared fuel mass rate at peak torque (52.4 lb_per_h at 1400 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_peak_12npr_kg]
+value = 0.00010979815305555556
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+derivation = "declared fuel mass rate at peak torque (61 lb_per_h at 1400 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_rated_12npl_kg]
+value = 9.093760074879228e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]", "rating.peak_torque [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+derivation = "declared fuel mass rate at rated power (83 lb_per_h at 2300 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_rated_12npm_kg]
+value = 9.093760074879228e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]"]
+derivation = "declared fuel mass rate at rated power (83 lb_per_h at 2300 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_rated_12npn_kg]
+value = 9.37862484830918e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]"]
+derivation = "declared fuel mass rate at rated power (85.6 lb_per_h at 2300 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.q_rated_12npr_kg]
+value = 9.794965671014494e-05
+unit = "kg"
+class = "derived"
+facts = ["rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+derivation = "declared fuel mass rate at rated power (89.4 lb_per_h at 2300 rpm) over the injections per second (cylinders x rpm / 120); the model of the table is matched by rated power and peak torque"
+
+[groups.controller.torque_fraction_low_idle]
+value = 0.7
+unit = "1"
+class = "literature"
+assumptions = ["N16"]
+
+[groups.controller.vgt_band_pa]
+value = 60000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N18"]
+
+[groups.controller.vgt_ti_s]
+value = 0.5
+unit = "s"
+class = "assumed"
+assumptions = ["N18"]
+
+[groups.crank]
+type = "crank"
+
+[groups.crank.a0_pa]
+value = -57000.0
+unit = "Pa"
+class = "estimated"
+assumptions = ["A44"]
+note = "balancer-free inline-6 Chen-Flynn constant fitted to Scania 12.7 L DC13 rubbing FMEP under A37 slopes"
+
+[groups.crank.a_c_pa_s_per_m]
+value = 16200.0
+unit = "Pa s/m"
+class = "literature"
+assumptions = ["A37"]
+note = "Chen-Flynn slope on mean piston speed (Larsen Eq. 2.31)"
+
+[groups.crank.a_cc_pa_s2_per_m2]
+value = 0.0
+unit = "Pa s2/m2"
+class = "literature"
+assumptions = ["A37"]
+note = "Chen-Flynn quadratic piston-speed term (Larsen Eq. 2.31)"
+
+[groups.crank.a_p]
+value = 0.005
+unit = "1"
+class = "literature"
+assumptions = ["A37"]
+note = "Chen-Flynn slope on peak cylinder pressure (Larsen Eq. 2.31)"
+
+[groups.crank.fmep_floor_eps_pa]
+value = 5000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C12"]
+
+[groups.crank.fmep_floor_pa]
+value = 0.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C12"]
+
+[groups.crank.j_kg_m2]
+value = 1.8
+unit = "kg m2"
+class = "estimated"
+assumptions = ["N19"]
+
+[groups.crank.n_v]
+value = 0.3
+unit = "1"
+class = "literature"
+assumptions = ["A39"]
+
+[groups.crank.nu_a_m2_per_s]
+value = 0.000128
+unit = "m2/s"
+class = "literature"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]", "lube.oil_viscosity [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]"]
+assumptions = ["N24"]
+note = "engine 1's 15W-40 at the DT 466's preferred grade (N24)"
+
+[groups.crank.nu_b_m2_per_s]
+value = 1.56e-05
+unit = "m2/s"
+class = "literature"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]", "lube.oil_viscosity [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]"]
+assumptions = ["N24"]
+note = "engine 1's 15W-40 at the DT 466's preferred grade (N24)"
+
+[groups.crank.omega_eps_rad_per_s]
+value = 2.0
+unit = "rad/s"
+class = "setting"
+assumptions = ["K17"]
+
+[groups.crank.omega_high_idle_rad_per_s]
+value = 290.0737216814575
+unit = "rad/s"
+class = "fact"
+facts = ["rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+note = "the highest high idle of the variant's ratings"
+
+[groups.crank.t_a_k]
+value = 313.15
+unit = "K"
+class = "derived"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]"]
+derivation = "40 degC (fact condition)"
+
+[groups.crank.t_b_k]
+value = 373.15
+unit = "K"
+class = "derived"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]"]
+derivation = "100 degC (fact condition)"
+
+[groups.crank.t_ref_k]
+value = 373.15
+unit = "K"
+class = "estimated"
+assumptions = ["A41"]
+
+[groups.cyl]
+type = "cylinders"
+
+[groups.cyl.beta_per_k]
+value = 0.00083
+unit = "1/K"
+class = "literature"
+assumptions = ["K4"]
+
+[groups.cyl.bore_m]
+value = 0.1166
+unit = "m"
+class = "fact"
+facts = ["geometry.bore [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+
+[groups.cyl.c_p1]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "ideal gas-exchange loop (cylinder design P1)"
+
+[groups.cyl.c_q1]
+value = [0.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "no fuel parabola: c_q2 = 0 (cylinder design, I4)"
+
+[groups.cyl.c_q2]
+value = [0.0, 0.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "no fuel parabola: c_q2 = 0 (cylinder design, I4)"
+
+[groups.cyl.comb_a_c]
+value = 0.05
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.comb_b_c]
+value = 0.12
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.comb_p]
+value = 20.0
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.cp_liquid_j_per_kg_k]
+value = 2000.0
+unit = "J/(kg K)"
+class = "assumed"
+assumptions = ["K3"]
+
+[groups.cyl.dt_charge_k]
+value = 15.0
+unit = "K"
+class = "assumed"
+assumptions = ["K5"]
+
+[groups.cyl.k_theta_per_deg2]
+value = 0.001
+unit = "1/deg2"
+class = "assumed"
+assumptions = ["K10"]
+
+[groups.cyl.lambda_smoke]
+value = 1.3
+unit = "1"
+class = "literature"
+assumptions = ["K8"]
+
+[groups.cyl.lhv_j_per_kg]
+value = 42640000.0
+unit = "J/kg"
+class = "literature"
+assumptions = ["K2"]
+
+[groups.cyl.n_c]
+value = 1.35
+unit = "1"
+class = "estimated"
+assumptions = ["K11"]
+
+[groups.cyl.n_cyl]
+value = 6.0
+unit = "1"
+class = "fact"
+facts = ["general.cylinders [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+
+[groups.cyl.omega_eps_rad_per_s]
+value = 2.0
+unit = "rad/s"
+class = "setting"
+assumptions = ["K17"]
+
+[groups.cyl.r_c]
+value = 16.5
+unit = "1"
+class = "fact"
+facts = ["geometry.compression_ratio [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+
+[groups.cyl.residual_correction]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "residual-gas factor (A4) of the cylinder design applied (flag)"
+
+[groups.cyl.rho_ref_kg_per_m3]
+value = 844.0
+unit = "kg/m3"
+class = "derived"
+facts = ["fuel.certification_density [epa-hd-highway-engine-certification-archive-1996-2011 p.1]", "rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]"]
+derivation = "density at which the declared mass and volume fuel rates of the certification table agree (mass rate over volume rate)"
+
+[groups.cyl.rod_m]
+value = 0.21945
+unit = "m"
+class = "derived"
+facts = ["geometry.connecting_rod_length.min [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.440]", "geometry.connecting_rod_length.max [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.440]"]
+derivation = "centre of the new-part range"
+
+[groups.cyl.stroke_m]
+value = 0.11900000000000001
+unit = "m"
+class = "fact"
+facts = ["geometry.stroke [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+
+[groups.cyl.t_rho_ref_k]
+value = 288.65
+unit = "K"
+class = "derived"
+derivation = "reference temperature 15.5 degC of the density; the certification table states none"
+
+[groups.doc]
+type = "orifice"
+
+[groups.doc.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "discharge coefficient 1 (engine 1's E5)"
+
+[groups.doc.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "engine 1's E6"
+
+[groups.dyno]
+type = "dyno"
+
+[groups.dyno.j_kg_m2]
+value = 1.0
+unit = "kg m2"
+class = "setting"
+assumptions = ["N26"]
+
+[groups.dyno.ki_n_m_per_rad]
+value = 600.0
+unit = "N m/rad"
+class = "setting"
+assumptions = ["N26"]
+
+[groups.dyno.kp_n_m_s_per_rad]
+value = 120.0
+unit = "N m s/rad"
+class = "setting"
+assumptions = ["N26"]
+
+[groups.dyno.tau_aw_s]
+value = 0.05
+unit = "s"
+class = "setting"
+assumptions = ["N26"]
+
+[groups.dyno.tq_max_n_m]
+value = 3000.0
+unit = "N m"
+class = "setting"
+assumptions = ["N26"]
+
+[groups.ecm]
+type = "ecm"
+
+[groups.ecm.adc_bits]
+value = 12.0
+unit = "1"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.aps_high_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.accelerator_pedal.fault.dtc132 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.312]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.aps_high_volt]
+value = 4.55
+unit = "V"
+class = "fact"
+facts = ["sensor.accelerator_pedal.fault.dtc132 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.312]"]
+
+[groups.ecm.aps_low_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.accelerator_pedal.fault.dtc131 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.312]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.aps_low_volt]
+value = 0.147
+unit = "V"
+class = "fact"
+facts = ["sensor.accelerator_pedal.fault.dtc131 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.312]"]
+
+[groups.ecm.aps_volt]
+value = [0.65, 3.8499999999999996]
+unit = "V"
+class = "derived"
+facts = ["sensor.accelerator_pedal.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.312]"]
+derivation = "midpoints of the printed low-idle and high-idle voltage ranges"
+
+[groups.ecm.bap_high_s]
+value = 0.5
+unit = "s"
+class = "derived"
+facts = ["sensor.barometric_pressure.fault.dtc151 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.bap_high_volt]
+value = 4.95
+unit = "V"
+class = "fact"
+facts = ["sensor.barometric_pressure.fault.dtc151 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321]"]
+
+[groups.ecm.bap_low_s]
+value = 0.5
+unit = "s"
+class = "derived"
+facts = ["sensor.barometric_pressure.fault.dtc152 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.bap_low_volt]
+value = 1.0
+unit = "V"
+class = "fact"
+facts = ["sensor.barometric_pressure.fault.dtc152 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321]"]
+
+[groups.ecm.bap_p_pa]
+value = [60000.0, 105000.0]
+unit = "Pa"
+class = "derived"
+facts = ["sensor.barometric_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321]"]
+assumptions = ["N1"]
+derivation = "lowest and highest printed pressure, absolute"
+
+[groups.ecm.bap_volt]
+value = [2.5978082191780834, 4.872465753424658]
+unit = "V"
+class = "derived"
+facts = ["sensor.barometric_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321]"]
+assumptions = ["N1"]
+derivation = "least-squares line through the printed points, slope 0.05055 V/kPa"
+
+[groups.ecm.bat_high_s]
+value = 0.5
+unit = "s"
+class = "derived"
+facts = ["ecu.supply_voltage.max [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.386]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.bat_high_volt]
+value = 23.0
+unit = "V"
+class = "fact"
+facts = ["ecu.supply_voltage.max [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.386]"]
+
+[groups.ecm.bat_low_volt]
+value = 7.0
+unit = "V"
+class = "fact"
+facts = ["ecu.supply_voltage.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.386]"]
+
+[groups.ecm.battery_ratio]
+value = 0.2
+unit = "1"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.can2_bit_rate_per_s]
+value = 250000.0
+unit = "1/s"
+class = "assumed"
+assumptions = ["N39"]
+
+[groups.ecm.can2_command_period_s]
+value = 0.01
+unit = "s"
+class = "assumed"
+assumptions = ["N39"]
+
+[groups.ecm.can2_idm_status_period_s]
+value = 0.1
+unit = "s"
+class = "assumed"
+assumptions = ["N39"]
+
+[groups.ecm.can2_position_period_s]
+value = 0.01
+unit = "s"
+class = "assumed"
+assumptions = ["N39"]
+
+[groups.ecm.clamp_volt]
+value = 0.3
+unit = "V"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.crank_missing]
+value = 2.0
+unit = "1"
+class = "fact"
+facts = ["sensor.crank_position.missing_teeth [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.355]"]
+
+[groups.ecm.crank_positions]
+value = 60.0
+unit = "1"
+class = "fact"
+facts = ["sensor.crank_position.teeth [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.355]"]
+
+[groups.ecm.derate_k]
+value = 380.15
+unit = "K"
+class = "fact"
+facts = ["ecu.derate.coolant_temp [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.446]"]
+
+[groups.ecm.derate_per_k]
+value = 0.06
+unit = "1/K"
+class = "derived"
+facts = ["ecu.derate.coolant_temp_slope [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.446]"]
+derivation = "printed 6 percent of the fuel per degC"
+
+[groups.ecm.ebp_excess_pa]
+value = 260000.0
+unit = "Pa"
+class = "derived"
+facts = ["ecu.dtc.343.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.300]"]
+derivation = "printed gauge threshold"
+
+[groups.ecm.ebp_excess_s]
+value = 2.5
+unit = "s"
+class = "derived"
+facts = ["ecu.dtc.343.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.300]"]
+derivation = "time printed in the fact's condition"
+
+[groups.ecm.ebp_high_s]
+value = 0.5
+unit = "s"
+class = "derived"
+facts = ["sensor.exhaust_backpressure.fault.dtc342 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.369]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.ebp_high_volt]
+value = 4.9
+unit = "V"
+class = "fact"
+facts = ["sensor.exhaust_backpressure.fault.dtc342 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.369]"]
+
+[groups.ecm.ebp_low_s]
+value = 0.5
+unit = "s"
+class = "derived"
+facts = ["sensor.exhaust_backpressure.fault.dtc341 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.369]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.ebp_low_volt]
+value = 0.039
+unit = "V"
+class = "fact"
+facts = ["sensor.exhaust_backpressure.fault.dtc341 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.369]"]
+
+[groups.ecm.ebp_p_pa]
+value = [100000.0, 224000.0]
+unit = "Pa"
+class = "derived"
+facts = ["sensor.exhaust_backpressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.369]"]
+assumptions = ["N1"]
+derivation = "lowest and highest printed pressure, absolute"
+
+[groups.ecm.ebp_volt]
+value = [0.6291956653138764, 1.9193588636559882]
+unit = "V"
+class = "derived"
+facts = ["sensor.exhaust_backpressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.369]"]
+assumptions = ["N1"]
+derivation = "least-squares line through the printed points, slope 0.01040 V/kPa"
+
+[groups.ecm.ect_critical_k]
+value = 385.15
+unit = "K"
+class = "fact"
+facts = ["ecu.shutdown.coolant_temp [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.446]"]
+
+[groups.ecm.ect_high_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.coolant_temp.fault.dtc115 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.397]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.ect_high_volt]
+value = 4.6
+unit = "V"
+class = "fact"
+facts = ["sensor.coolant_temp.fault.dtc115 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.397]"]
+
+[groups.ecm.ect_low_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.coolant_temp.fault.dtc114 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.397]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.ect_low_volt]
+value = 0.127
+unit = "V"
+class = "fact"
+facts = ["sensor.coolant_temp.fault.dtc114 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.397]"]
+
+[groups.ecm.ect_r_ohm]
+value = [208000.0, 91100.0, 3000.0, 1605.0]
+unit = "ohm"
+class = "derived"
+facts = ["sensor.coolant_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.401]"]
+derivation = "printed table resistances"
+
+[groups.ecm.ect_r_pull_down_ohm]
+value = 231748.48400309237
+unit = "ohm"
+class = "derived"
+facts = ["sensor.coolant_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.401]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.615 V behind 17848 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.ect_r_pull_up_ohm]
+value = 19337.71099957121
+unit = "ohm"
+class = "derived"
+facts = ["sensor.coolant_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.401]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.615 V behind 17848 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.ect_t_k]
+value = [255.34999999999997, 273.15, 360.84999999999997, 381.15]
+unit = "K"
+class = "derived"
+facts = ["sensor.coolant_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.401]"]
+derivation = "printed table temperatures"
+
+[groups.ecm.ect_warning_k]
+value = 383.15
+unit = "K"
+class = "fact"
+facts = ["ecu.warning.coolant_temp [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.446]"]
+
+[groups.ecm.egr_module_timeout_s]
+value = 1.0
+unit = "s"
+class = "fact"
+facts = ["ecu.dtc.368.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.429]"]
+
+[groups.ecm.egr_position_dev]
+value = 0.1
+unit = "1"
+class = "assumed"
+assumptions = ["N41"]
+
+[groups.ecm.egr_position_dev_s]
+value = 5.0
+unit = "s"
+class = "assumed"
+assumptions = ["N41"]
+
+[groups.ecm.eop_high_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.oil_pressure.fault.dtc212 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.436]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.eop_high_volt]
+value = 4.9
+unit = "V"
+class = "fact"
+facts = ["sensor.oil_pressure.fault.dtc212 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.436]"]
+
+[groups.ecm.eop_low_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.oil_pressure.fault.dtc211 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.436]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.eop_low_volt]
+value = 0.039
+unit = "V"
+class = "fact"
+facts = ["sensor.oil_pressure.fault.dtc211 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.436]"]
+
+[groups.ecm.eop_p_pa]
+value = [34000.0, 414000.0]
+unit = "Pa"
+class = "derived"
+facts = ["sensor.oil_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.436]"]
+assumptions = ["N1"]
+derivation = "lowest and highest printed pressure, gauge"
+
+[groups.ecm.eop_volt]
+value = [0.8989106623216678, 3.6202222270661446]
+unit = "V"
+class = "derived"
+facts = ["sensor.oil_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.436]"]
+assumptions = ["N1"]
+derivation = "least-squares line through the printed points, slope 0.00716 V/kPa"
+
+[groups.ecm.eot_high_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.oil_temp.fault.dtc312 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.eot_high_volt]
+value = 4.78
+unit = "V"
+class = "fact"
+facts = ["sensor.oil_temp.fault.dtc312 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]"]
+
+[groups.ecm.eot_low_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.oil_temp.fault.dtc311 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.eot_low_volt]
+value = 0.2
+unit = "V"
+class = "fact"
+facts = ["sensor.oil_temp.fault.dtc311 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]"]
+
+[groups.ecm.eot_r_ohm]
+value = [91100.0, 35500.0, 2000.0]
+unit = "ohm"
+class = "derived"
+facts = ["sensor.oil_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]"]
+derivation = "printed table resistances"
+
+[groups.ecm.eot_r_pull_down_ohm]
+value = 251318.26459168803
+unit = "ohm"
+class = "derived"
+facts = ["sensor.oil_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.808 V behind 9640 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.eot_r_pull_up_ohm]
+value = 10024.716395045585
+unit = "ohm"
+class = "derived"
+facts = ["sensor.oil_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.808 V behind 9640 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.eot_t_k]
+value = [273.15, 293.15, 373.15]
+unit = "K"
+class = "derived"
+facts = ["sensor.oil_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.443]"]
+derivation = "printed table temperatures"
+
+[groups.ecm.ewps_option]
+value = 0.0
+unit = "1"
+class = "setting"
+assumptions = ["N40"]
+
+[groups.ecm.heal_s]
+value = 1.0
+unit = "s"
+class = "estimated"
+assumptions = ["N38"]
+
+[groups.ecm.iat_high_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.intake_air_temp.fault.dtc155 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.iat_high_volt]
+value = 4.6
+unit = "V"
+class = "fact"
+facts = ["sensor.intake_air_temp.fault.dtc155 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]"]
+
+[groups.ecm.iat_low_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.intake_air_temp.fault.dtc154 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.iat_low_volt]
+value = 0.127
+unit = "V"
+class = "fact"
+facts = ["sensor.intake_air_temp.fault.dtc154 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]"]
+
+[groups.ecm.iat_r_ohm]
+value = [91100.0, 35500.0, 2000.0]
+unit = "ohm"
+class = "derived"
+facts = ["sensor.intake_air_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]"]
+derivation = "printed table resistances"
+
+[groups.ecm.iat_r_pull_down_ohm]
+value = 249944.58913891643
+unit = "ohm"
+class = "derived"
+facts = ["sensor.intake_air_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.629 V behind 18545 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.iat_r_pull_up_ohm]
+value = 20031.714991708166
+unit = "ohm"
+class = "derived"
+facts = ["sensor.intake_air_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.629 V behind 18545 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.iat_t_k]
+value = [273.15, 293.15, 373.15]
+unit = "K"
+class = "derived"
+facts = ["sensor.intake_air_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.460]"]
+derivation = "printed table temperatures"
+
+[groups.ecm.icp_dev_large_pa]
+value = 9500000.0
+unit = "Pa"
+class = "derived"
+facts = ["ecu.dtc.334.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.480]"]
+derivation = "printed difference from desired"
+
+[groups.ecm.icp_dev_large_s]
+value = 3.0
+unit = "s"
+class = "derived"
+facts = ["ecu.dtc.334.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.480]"]
+derivation = "time printed in the fact's condition"
+
+[groups.ecm.icp_dev_pa]
+value = 3000000.0
+unit = "Pa"
+class = "derived"
+facts = ["ecu.dtc.333.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.479]"]
+derivation = "printed difference from desired"
+
+[groups.ecm.icp_dev_s]
+value = 7.0
+unit = "s"
+class = "derived"
+facts = ["ecu.dtc.333.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.479]"]
+derivation = "time printed in the fact's condition"
+
+[groups.ecm.icp_excess_pa]
+value = 30000000.0
+unit = "Pa"
+class = "derived"
+facts = ["ecu.dtc.331.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.478]"]
+derivation = "printed gauge threshold"
+
+[groups.ecm.icp_excess_s]
+value = 1.5
+unit = "s"
+class = "derived"
+facts = ["ecu.dtc.331.threshold [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.478]"]
+derivation = "time printed in the fact's condition"
+
+[groups.ecm.icp_high_s]
+value = 0.1
+unit = "s"
+class = "derived"
+facts = ["sensor.injection_control_pressure.fault.dtc125 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.472]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.icp_high_volt]
+value = 4.9
+unit = "V"
+class = "fact"
+facts = ["sensor.injection_control_pressure.fault.dtc125 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.472]"]
+
+[groups.ecm.icp_low_s]
+value = 0.1
+unit = "s"
+class = "derived"
+facts = ["sensor.injection_control_pressure.fault.dtc124 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.471]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.icp_low_volt]
+value = 0.039
+unit = "V"
+class = "fact"
+facts = ["sensor.injection_control_pressure.fault.dtc124 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.471]"]
+
+[groups.ecm.icp_p_pa]
+value = [4500000.0, 23000000.0]
+unit = "Pa"
+class = "derived"
+facts = ["sensor.injection_control_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "sensor.injection_control_pressure.signal_voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]", "fuel.injection_control_pressure.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+derivation = "lowest and highest printed ICP, gauge"
+
+[groups.ecm.icp_volt]
+value = [0.9250000000000002, 3.7]
+unit = "V"
+class = "derived"
+facts = ["sensor.injection_control_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "sensor.injection_control_pressure.signal_voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]", "fuel.injection_control_pressure.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+derivation = "least-squares line through the specification pairs and the cranking pair, slope 0.1500 V/MPa (zero-pressure intercept 0.250 V)"
+
+[groups.ecm.idm_timeout_s]
+value = 1.0
+unit = "s"
+class = "assumed"
+assumptions = ["N39"]
+
+[groups.ecm.map_high_s]
+value = 0.4
+unit = "s"
+class = "derived"
+facts = ["sensor.intake_manifold_pressure.fault.dtc121 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.511]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.map_high_volt]
+value = 4.9
+unit = "V"
+class = "fact"
+facts = ["sensor.intake_manifold_pressure.fault.dtc121 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.511]"]
+
+[groups.ecm.map_idle_high_pa]
+value = 115000.0
+unit = "Pa"
+class = "fact"
+facts = ["sensor.intake_manifold_pressure.fault.dtc123 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.511]"]
+note = "absolute, at low idle"
+
+[groups.ecm.map_low_s]
+value = 0.4
+unit = "s"
+class = "derived"
+facts = ["sensor.intake_manifold_pressure.fault.dtc122 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.511]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.map_low_volt]
+value = 0.039
+unit = "V"
+class = "fact"
+facts = ["sensor.intake_manifold_pressure.fault.dtc122 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.511]"]
+
+[groups.ecm.map_p_pa]
+value = [100000.0, 293000.0]
+unit = "Pa"
+class = "derived"
+facts = ["sensor.intake_manifold_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.510]"]
+assumptions = ["N1"]
+derivation = "lowest and highest printed pressure, absolute"
+
+[groups.ecm.map_volt]
+value = [0.920035776502087, 3.68441874875776]
+unit = "V"
+class = "derived"
+facts = ["sensor.intake_manifold_pressure.transfer_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.510]"]
+assumptions = ["N1"]
+derivation = "least-squares line through the printed points, slope 0.01432 V/kPa"
+
+[groups.ecm.mat_high_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.intake_manifold_temp.fault.dtc162 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.mat_high_volt]
+value = 4.58
+unit = "V"
+class = "fact"
+facts = ["sensor.intake_manifold_temp.fault.dtc162 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]"]
+
+[groups.ecm.mat_low_s]
+value = 0.35
+unit = "s"
+class = "derived"
+facts = ["sensor.intake_manifold_temp.fault.dtc161 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]"]
+derivation = "maturation time printed in the fact's condition"
+
+[groups.ecm.mat_low_volt]
+value = 0.098
+unit = "V"
+class = "fact"
+facts = ["sensor.intake_manifold_temp.fault.dtc161 [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]"]
+
+[groups.ecm.mat_r_ohm]
+value = [93800.0, 47600.0, 15800.0, 2300.0]
+unit = "ohm"
+class = "derived"
+facts = ["sensor.intake_manifold_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]"]
+derivation = "printed table resistances"
+
+[groups.ecm.mat_r_pull_down_ohm]
+value = 253649.125173594
+unit = "ohm"
+class = "derived"
+facts = ["sensor.intake_manifold_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.810 V behind 9662 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.mat_r_pull_up_ohm]
+value = 10044.666056223514
+unit = "ohm"
+class = "derived"
+facts = ["sensor.intake_manifold_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]", "ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+derivation = "pull-up to the 5 V reference and pull-down whose Thevenin source 4.810 V behind 9662 ohm fits the printed signal voltages by least squares"
+
+[groups.ecm.mat_t_k]
+value = [273.15, 288.15, 313.15, 373.15]
+unit = "K"
+class = "derived"
+facts = ["sensor.intake_manifold_temp.resistance_table [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.517]"]
+derivation = "printed table temperatures"
+
+[groups.ecm.mature_s]
+value = 1.0
+unit = "s"
+class = "estimated"
+assumptions = ["N38"]
+
+[groups.ecm.module_timeout_s]
+value = 1.0
+unit = "s"
+class = "assumed"
+assumptions = ["N39"]
+
+[groups.ecm.noise_volt]
+value = 0.001
+unit = "V"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.oil_critical_pa]
+value = [14000.0, 83000.0, 152000.0]
+unit = "Pa"
+class = "derived"
+facts = ["ecu.shutdown.oil_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.447]"]
+derivation = "printed gauge pressures at the printed speeds"
+
+[groups.ecm.oil_line_rad_per_s]
+value = [73.30382858376184, 146.60765716752368, 209.43951023931953]
+unit = "rad/s"
+class = "derived"
+facts = ["ecu.warning.oil_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.447]"]
+derivation = "printed speeds"
+
+[groups.ecm.oil_omega_ref_rad_per_s]
+value = 290.0737216814575
+unit = "rad/s"
+class = "fact"
+facts = ["rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+
+[groups.ecm.oil_p_cap_pa]
+value = 689000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N44"]
+
+[groups.ecm.oil_p_ref_pa]
+value = 480000.0
+unit = "Pa"
+class = "derived"
+facts = ["lube.oil_pressure.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]"]
+assumptions = ["N43"]
+derivation = "printed high-idle minimum, gauge"
+
+[groups.ecm.oil_t_ref_k]
+value = 373.15
+unit = "K"
+class = "estimated"
+assumptions = ["N43"]
+
+[groups.ecm.oil_warning_pa]
+value = [34000.0, 69000.0, 138000.0]
+unit = "Pa"
+class = "derived"
+facts = ["ecu.warning.oil_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.447]"]
+derivation = "printed gauge pressures at the printed speeds"
+
+[groups.ecm.overspeed_rad_per_s]
+value = 356.0471674068432
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.warning.engine_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.447]"]
+
+[groups.ecm.r_pull_down_ohm]
+value = 100000.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.r_series_ohm]
+value = 0.1
+unit = "ohm"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.r_short_ohm]
+value = 0.001
+unit = "ohm"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.r_source_ohm]
+value = 10.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.r_supply_wire_ohm]
+value = 0.1
+unit = "ohm"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.sub_bap_pa]
+value = 101000.0
+unit = "Pa"
+class = "fact"
+facts = ["sensor.barometric_pressure.default_value [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.319]"]
+
+[groups.ecm.sub_ect_run_k]
+value = 355.15
+unit = "K"
+class = "fact"
+facts = ["sensor.coolant_temp.default_value [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.397]"]
+
+[groups.ecm.sub_ect_start_k]
+value = 253.14999999999998
+unit = "K"
+class = "fact"
+facts = ["sensor.coolant_temp.default_value [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.397]"]
+
+[groups.ecm.sub_eot_run_k]
+value = 373.15
+unit = "K"
+class = "fact"
+facts = ["sensor.oil_temp.default_value [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.439]"]
+
+[groups.ecm.sub_eot_start_k]
+value = 253.14999999999998
+unit = "K"
+class = "fact"
+facts = ["sensor.oil_temp.default_value [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.439]"]
+
+[groups.ecm.sub_iat_k]
+value = 298.15
+unit = "K"
+class = "fact"
+facts = ["sensor.intake_air_temp.default_value [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.456]"]
+
+[groups.ecm.supply_i_limit_amp]
+value = 0.1
+unit = "A"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.supply_r_out_ohm]
+value = 1.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["N36"]
+
+[groups.ecm.tau_air_s]
+value = 1.0
+unit = "s"
+class = "estimated"
+assumptions = ["N37"]
+
+[groups.ecm.tau_liquid_s]
+value = 1.0
+unit = "s"
+class = "estimated"
+assumptions = ["N37"]
+
+[groups.ecm.tau_pressure_s]
+value = 0.01
+unit = "s"
+class = "estimated"
+assumptions = ["N37"]
+
+[groups.ecm.v_ref_volt]
+value = 5.0
+unit = "V"
+class = "fact"
+facts = ["ecu.vref.voltage [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.546]"]
+note = "VREF A and B; also the ADC reference"
+
+[groups.egr]
+type = "orifice"
+
+[groups.egr.area_m2]
+value = 0.0007158555729984302
+unit = "m2"
+class = "derived"
+facts = ["geometry.displacement [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["N9"]
+derivation = "LiU EGR/VGT model A_egr,max (tcdi_base.a_egr_max_m2) x DT 466 displacement / LiU displacement (tcdi_base.v_d_m3), discharge coefficient 1 (N9)"
+
+[groups.egr.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "discharge coefficient 1 (engine 1's E5)"
+
+[groups.egr.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "engine 1's E6"
+
+[groups.egr_design]
+type = "design"
+
+[groups.egr_design.conductance_ratio]
+value = 1.0
+unit = "1"
+class = "derived"
+facts = ["air.egr.cooler.length [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.99]"]
+assumptions = ["A17"]
+derivation = "core length of the variant's EGR cooler over the 11.5 in core's: the conductance of a core of the same section at the same flows (A17)"
+
+[groups.egr_design.coolant_fraction]
+value = 0.1
+unit = "1"
+class = "assumed"
+assumptions = ["A10"]
+
+[groups.egr_design.eps]
+value = 0.85
+unit = "1"
+class = "assumed"
+assumptions = ["A17"]
+note = "the 11.5 in core at the base rating's rated EGR flow"
+
+[groups.egr_hx]
+type = "heat_exchanger"
+
+[groups.egr_hx.beta_hot]
+value = 0.9
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.egr_hx.counterflow]
+value = 1.0
+unit = "1"
+class = "derived"
+facts = ["air.egr.cooler.flow_arrangement [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.98]", "air.egr.cooler [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.15]"]
+derivation = "counterflow core (flag): exhaust gas runs from the rear of the cooler to the front, coolant from the front to the rear"
+
+[groups.egr_hx.n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.egr_hx.n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.exhaust]
+type = "orifice"
+
+[groups.exhaust.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "discharge coefficient 1 (engine 1's E5)"
+
+[groups.exhaust.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "engine 1's E6"
+
+[groups.exhaust_design]
+type = "design"
+
+[groups.exhaust_design.dp_air_filter_pa]
+value = 3100.0
+unit = "Pa"
+class = "estimated"
+assumptions = ["N6"]
+
+[groups.exhaust_design.dp_doc_pa]
+value = 3000.0
+unit = "Pa"
+class = "estimated"
+assumptions = ["N8"]
+
+[groups.exhaust_design.dp_tail_pa]
+value = 5000.0
+unit = "Pa"
+class = "estimated"
+assumptions = ["N8"]
+
+[groups.gas]
+type = "gas"
+
+[groups.gas.fuel_h_per_c]
+value = 1.8
+unit = "1"
+class = "literature"
+assumptions = ["K1"]
+
+[groups.gas.fuel_o_per_c]
+value = 0.0
+unit = "1"
+class = "literature"
+assumptions = ["K1"]
+note = "no oxygen in the fuel"
+
+[groups.icp]
+type = "icp"
+
+[groups.icp.a_relief_m2]
+value = 2e-06
+unit = "m2"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.bulk_modulus_pa]
+value = 1200000000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.cd]
+value = 0.7
+unit = "1"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.eta_mech]
+value = 0.85
+unit = "1"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.intensification]
+value = 7.1
+unit = "1"
+class = "fact"
+facts = ["fuel.injector.intensification_ratio [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.34]"]
+
+[groups.icp.omega_high_idle_rad_per_s]
+value = 290.0737216814575
+unit = "rad/s"
+class = "fact"
+facts = ["rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+note = "speed of p_high_idle_pa"
+
+[groups.icp.omega_low_idle_rad_per_s]
+value = 73.30382858376184
+unit = "rad/s"
+class = "fact"
+facts = ["rating.low_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+note = "speed of p_low_idle_pa"
+
+[groups.icp.p_high_idle_pa]
+value = 15000000.0
+unit = "Pa"
+class = "fact"
+facts = ["fuel.injection_control_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]"]
+note = "gauge, no load"
+
+[groups.icp.p_leak_zero_pa]
+value = 200000000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.p_lin_pa]
+value = 100000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.p_low_idle_pa]
+value = 4500000.0
+unit = "Pa"
+class = "fact"
+facts = ["fuel.injection_control_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]"]
+note = "gauge, no load"
+
+[groups.icp.p_open_pa]
+value = 3000000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N14"]
+
+[groups.icp.p_relief_pa]
+value = 32000000.0
+unit = "Pa"
+class = "fact"
+facts = ["fuel.icp_relief_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.31]"]
+note = "gauge; about 32 MPa"
+
+[groups.icp.p_relief_span_pa]
+value = 2000000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.p_start_pa]
+value = 5000000.0
+unit = "Pa"
+class = "fact"
+facts = ["fuel.injection_control_pressure.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+note = "gauge: the cranking minimum, read as the threshold that enables injection"
+
+[groups.icp.pump_margin]
+value = 1.4
+unit = "1"
+class = "assumed"
+assumptions = ["N13"]
+
+[groups.icp.pump_ratio]
+value = 1.2
+unit = "1"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.rho_oil_kg_per_m3]
+value = 870.0
+unit = "kg/m3"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.v_m3]
+value = 0.0005
+unit = "m3"
+class = "assumed"
+assumptions = ["N12"]
+
+[groups.icp.vop_pa]
+value = 28000000.0
+unit = "Pa"
+class = "fact"
+facts = ["fuel.injector.valve_opening_pressure [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.34]"]
+note = "gauge, about 28 MPa"
+
+[groups.manifold_design]
+type = "design"
+
+[groups.manifold_design.d_m]
+value = 0.06
+unit = "m"
+class = "assumed"
+assumptions = ["N5"]
+
+[groups.manifold_design.k_w_per_m_k]
+value = 0.0545
+unit = "W/(m K)"
+class = "literature"
+assumptions = ["A13"]
+
+[groups.manifold_design.l_m]
+value = 0.9
+unit = "m"
+class = "assumed"
+assumptions = ["N5"]
+
+[groups.manifold_design.mu_pa_s]
+value = 3.58e-05
+unit = "Pa s"
+class = "literature"
+assumptions = ["A13"]
+
+[groups.ratings]
+type = "table"
+
+[groups.ratings.calibration]
+value = [1.0, 0.0, 1.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "1 for the calibration ratings 12NPL, 12NPN, 0 for the held-out ratings (alternate ratings in order of power and peak torque, starting at the lowest; docs/validation.md)"
+
+[groups.ratings.omega_high_idle_rad_per_s]
+value = [290.0737216814575, 290.0737216814575, 290.0737216814575, 272.2713633111154]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]", "rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.high_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+
+[groups.ratings.omega_low_idle_rad_per_s]
+value = [73.30382858376184, 73.30382858376184, 73.30382858376184, 73.30382858376184]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.low_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]", "rating.low_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.low_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.low_idle_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+
+[groups.ratings.omega_peak_rad_per_s]
+value = [146.60765716752368, 146.60765716752368, 146.60765716752368, 146.60765716752368]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.peak_torque_speed [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]", "rating.peak_torque_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.peak_torque_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.peak_torque_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+
+[groups.ratings.omega_rated_rad_per_s]
+value = [240.85543677521747, 240.85543677521747, 240.85543677521747, 240.85543677521747]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]", "rating.rated_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.rated_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.rated_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+note = "Appendix A (canonical), not the 2600 rpm of the description"
+
+[groups.ratings.p_em_peak_pa]
+value = [195000.0, 205000.0, 203000.0, 210000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "absolute: gauge exhaust back pressure plus the assumed barometer (N1)"
+
+[groups.ratings.p_em_rated_pa]
+value = [270000.0, 272000.0, 259000.0, 265000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "absolute: gauge exhaust back pressure plus the assumed barometer (N1)"
+
+[groups.ratings.p_icp_peak_pa]
+value = [17000000.0, 17000000.0, 17000000.0, 17000000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "gauge: injection control pressure above the oil sump"
+
+[groups.ratings.p_icp_rated_pa]
+value = [23000000.0, 23000000.0, 23000000.0, 23000000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "gauge: injection control pressure above the oil sump"
+
+[groups.ratings.p_icp_tol_pa]
+value = [1000000.0, 1000000.0, 1000000.0, 1000000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "production tolerance of the ICP (+/-), printed at both points"
+
+[groups.ratings.p_im_peak_pa]
+value = [190000.0, 188000.0, 198000.0, 210000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "absolute: gauge boost plus the assumed barometer (N1)"
+
+[groups.ratings.p_im_rated_pa]
+value = [252000.0, 252000.0, 244000.0, 245000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "absolute: gauge boost plus the assumed barometer (N1)"
+
+[groups.ratings.p_im_tol_pa]
+value = [14000.0, 14000.0, 14000.0, 14000.0]
+unit = "Pa"
+class = "fact"
+facts = ["rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.604]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.606]", "rating.performance_spec [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.610]"]
+note = "production tolerance of the boost (+/-), printed at both points"
+
+[groups.ratings.power_w]
+value = [156596.9730322768, 164053.9717480995, 167782.47110601084, 167782.47110601084]
+unit = "W"
+class = "fact"
+facts = ["rating.power [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.power [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+
+[groups.ratings.torque_peak_n_m]
+value = [705.0253331323283, 732.1416920989564, 759.2580510655844, 840.6071279654684]
+unit = "N m"
+class = "fact"
+facts = ["rating.peak_torque [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.603]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.605]", "rating.peak_torque [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.609]"]
+
+[groups.tc]
+type = "shaft"
+
+[groups.tc.c_visc_n_m_s]
+value = 3.23e-06
+unit = "N m s"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.thermal]
+type = "thermal"
+
+[groups.thermal.area_engine_m2]
+value = 5.6
+unit = "m2"
+class = "estimated"
+assumptions = ["N21"]
+
+[groups.thermal.c_metal_j_per_k]
+value = 211365.0
+unit = "J/K"
+class = "derived"
+facts = ["general.dry_weight [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["A23"]
+derivation = "phi_m x dry mass x 420 J/(kg K) (thermal design, Nodes)"
+
+[groups.thermal.c_oil_j_per_k]
+value = 47600.0
+unit = "J/K"
+class = "derived"
+facts = ["lube.oil_capacity [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["A15"]
+derivation = "oil density x specific heat x oil capacity with filter"
+
+[groups.thermal.coolant_enthalpy_state]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "coolant node holds its energy, exact conservation with temperature-dependent rho c_p (thermal network option, flag)"
+
+[groups.thermal.coolant_volume_m3]
+value = 0.0256
+unit = "m3"
+class = "derived"
+facts = ["cooling.coolant_capacity [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]"]
+assumptions = ["A24"]
+derivation = "engine coolant capacity plus the external volume (radiator, hoses)"
+
+[groups.thermal.emissivity]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["A20"]
+
+[groups.thermal.fan_drive_ratio]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["N23"]
+note = "direct drive"
+
+[groups.thermal.fan_omega_ref_rad_per_s]
+value = 240.85543677521747
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+note = "fan power reference speed"
+
+[groups.thermal.fan_p_ref_w]
+value = 10000.0
+unit = "W"
+class = "estimated"
+assumptions = ["N23"]
+
+[groups.thermal.g_mo_w_per_k]
+value = 50.0
+unit = "W/K"
+class = "assumed"
+assumptions = ["A30"]
+
+[groups.thermal.g_sa_w_per_k]
+value = 28.0
+unit = "W/K"
+class = "derived"
+assumptions = ["A21", "N21"]
+derivation = "natural convection coefficient x envelope area"
+
+[groups.thermal.glycol_mass_percent]
+value = 52.7
+unit = "1"
+class = "literature"
+assumptions = ["A14"]
+
+[groups.thermal.hysteresis_k]
+value = 2.0
+unit = "K"
+class = "assumed"
+assumptions = ["A32"]
+
+[groups.thermal.leak_fraction]
+value = 0.02
+unit = "1"
+class = "assumed"
+assumptions = ["A33"]
+
+[groups.thermal.manifold_to_coolant]
+value = 0.0
+unit = "1"
+class = "derived"
+derivation = "dry exhaust manifold (thermal design, Wall node)"
+
+[groups.thermal.pump_omega_ref_rad_per_s]
+value = 240.85543677521747
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]"]
+note = "water pump reference speed"
+
+[groups.thermal.rad_beta_hot]
+value = 0.15
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.thermal.rad_mixed_hot]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "crossflow radiator, coolant mixed (thermal design, Radiator and fan)"
+
+[groups.thermal.rad_n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.thermal.rad_n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.thermal.t_full_k]
+value = 369.15
+unit = "K"
+class = "fact"
+facts = ["cooling.thermostat.full_open [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]"]
+note = "8 mm stroke"
+
+[groups.thermal.t_open_k]
+value = 360.15
+unit = "K"
+class = "derived"
+facts = ["cooling.thermostat.start_open.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]", "cooling.thermostat.start_open.max [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]"]
+derivation = "centre of the nominal opening range at 0.38 mm lift"
+
+[groups.thermal.tau_wax_s]
+value = 10.0
+unit = "s"
+class = "assumed"
+assumptions = ["A25"]
+
+[groups.thermal.x_fo]
+value = 0.5
+unit = "1"
+class = "literature"
+assumptions = ["A28"]
+
+[groups.thermal.x_pc]
+value = 0.1
+unit = "1"
+class = "estimated"
+assumptions = ["A27"]
+
+[groups.thermal_design]
+type = "design"
+
+[groups.thermal_design.dt_metal_k]
+value = 35.0
+unit = "K"
+class = "assumed"
+assumptions = ["A29"]
+
+[groups.thermal_design.dt_oil_k]
+value = 15.0
+unit = "K"
+class = "assumed"
+assumptions = ["A29"]
+
+[groups.thermal_design.dt_radiator_k]
+value = 5.0
+unit = "K"
+class = "estimated"
+facts = ["cooling.radiator_delta_temp.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]", "cooling.radiator_delta_temp.max [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]"]
+assumptions = ["N22"]
+note = "midpoint of the published 3-7 degC"
+
+[groups.thermal_design.pump_dp_pa]
+value = 100000.0
+unit = "Pa"
+class = "estimated"
+assumptions = ["A31"]
+
+[groups.thermal_design.pump_eta]
+value = 0.5
+unit = "1"
+class = "estimated"
+assumptions = ["A31"]
+
+[groups.thermal_design.radiator_oversize]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["N22"]
+
+[groups.turb]
+type = "turbine"
+
+[groups.turb.bsr_opt0]
+value = 0.7071067811865476
+unit = "1"
+class = "literature"
+assumptions = ["N27"]
+note = "radial-turbine optimal blade speed ratio 1/sqrt(2) (N27)"
+
+[groups.turb.bsr_opt1]
+value = 0.0
+unit = "1"
+class = "derived"
+assumptions = ["N27"]
+derivation = "constant optimal blade speed ratio across turbine speeds (N27)"
+
+[groups.turb.bsr_opt2]
+value = 0.0
+unit = "1"
+class = "derived"
+assumptions = ["N27"]
+derivation = "constant optimal blade speed ratio across turbine speeds (N27)"
+
+[groups.turb.c_vgt1]
+value = 1.5858991965356934
+unit = "1"
+class = "derived"
+assumptions = ["N10"]
+derivation = "tcdi_base.c_vgt1 / (u_hi - u_lo): the ellipse half-width in vane position (N10)"
+
+[groups.turb.c_vgt2]
+value = 1.214309336028846
+unit = "1"
+class = "derived"
+assumptions = ["N10"]
+derivation = "(tcdi_base.c_vgt2 - u_lo) / (u_hi - u_lo): the ellipse centre in vane position (N10)"
+
+[groups.turb.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.turb.r0]
+value = 2.0
+unit = "1"
+class = "literature"
+assumptions = ["N27"]
+note = "symmetric parabolic efficiency shape g(r) = 2r - r^2 (Form Z with r0 = 2, N27)"
+
+[groups.turb.s_eta_t]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["S3"]
+
+[groups.turb.s_pi_t]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["S3"]
+
+[groups.turbo_base]
+type = "design"
+
+[groups.turbo_base.flow_match]
+value = 1.25
+unit = "1"
+class = "assumed"
+assumptions = ["N33"]
+
+[groups.turbo_base.omega_rad_per_s]
+value = 11153.0
+unit = "rad/s"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.turbo_base.p_out_pa]
+value = 297700.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.turbo_base.t_em_k]
+value = 802.0
+unit = "K"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.turbo_base.vgt_eta_loss_max]
+value = 0.6
+unit = "1"
+class = "assumed"
+assumptions = ["N34"]
+
+[groups.turbo_base.w_kg_per_s]
+value = 0.572
+unit = "kg/s"
+class = "assumed"
+assumptions = ["N28"]
+
+[groups.turbo_base.x_vgt_rated]
+value = 0.5
+unit = "1"
+class = "assumed"
+assumptions = ["N30"]
+
+[groups.vol_ci]
+type = "volume"
+
+[groups.vol_ci.v_m3]
+value = 0.005
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_co]
+type = "volume"
+
+[groups.vol_co.v_m3]
+value = 0.008
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_dco]
+type = "volume"
+
+[groups.vol_dco.v_m3]
+value = 0.01
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_em]
+type = "volume"
+
+[groups.vol_em.v_m3]
+value = 0.007
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_im]
+type = "volume"
+
+[groups.vol_im.v_m3]
+value = 0.012
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_to]
+type = "volume"
+
+[groups.vol_to.v_m3]
+value = 0.012
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.wall_em]
+type = "wall"
+
+[groups.wall_em.area_out_m2]
+value = 0.3
+unit = "m2"
+class = "assumed"
+assumptions = ["N5"]
+
+[groups.wall_em.c_j_per_k]
+value = 10500.0
+unit = "J/K"
+class = "derived"
+assumptions = ["N5"]
+derivation = "casting mass x 420 J/(kg K), cast iron (thermal design, Wall node)"
+
+[groups.wall_em.emissivity]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["A20"]
+
+[groups.wall_em.exponent]
+value = 0.8
+unit = "1"
+class = "derived"
+derivation = "turbulent pipe flow, Nu proportional to Re^0.8, thermal design (W1)"
+
+[groups.wall_em.ha_out_w_per_k]
+value = 1.5
+unit = "W/K"
+class = "derived"
+assumptions = ["A21", "N5"]
+derivation = "natural convection coefficient x outer area"

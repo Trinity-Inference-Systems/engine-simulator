@@ -1,0 +1,326 @@
+# Fault catalogue of engine 3, Navistar DT 466 EPA04 (210-225 hp, 12NPL), and the operating
+# points of its isolability matrix (faults and harness design, Sections 3 and 6; report
+# `docs/reports/ops-dt466.md`).
+#
+# Same form as the catalogues of engines 1 and 2: one table per fault with `id`, the hook it
+# drives (`layer`, `target`, `hook` and the hook's extra fields, as a scenario's [[fault]]
+# table names them), the magnitude range `range` in the hook's unit (absent for hooks
+# without a magnitude), the sound value `sound`, the matrix magnitude `matrix`, and `basis`:
+# the physical basis with its source, or the assumption id. Engine 1's assumptions F2, F5,
+# F6 and F7 (faults and harness design, Section 9) carry over where named; F8 holds the
+# magnitudes of engine 3's own hooks (`actuator`, `icp`, `injector`, `can2` layers and the
+# DT 466 code targets `p<PID>.<FMI>` / `s<SID>.<FMI>`, `crates/esim-run/src/dt466.rs`).
+# Sound drops quoted below are the model's at the rated point, full load (the matrix's
+# fault-free twin).
+
+variant = "navistar-dt466-epa04"
+
+# ---- Operating points --------------------------------------------------------------------
+# Pedal operation: the pedal sets the fuel; the dynamometer holds speed at load, or holds
+# zero torque at low idle (700 rpm, rating.low_idle_speed), where the ECM's idle governor
+# holds the speed. The bench's steady start does not converge at full load at 1400 rpm or
+# at low idle from its first estimates: those points start at part load or at 1000 rpm and
+# reach their state long before the matrix window (45-65 s).
+
+[[point]]
+id = "rated"
+label = "2300 rpm, full load (pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 2300.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 2300.0
+
+[[point]]
+id = "peak"
+label = "1400 rpm, full load (pedal 100 %, speed-controlled dynamometer; start at half load)"
+speed_rpm = 1400.0
+fuel_fraction = 0.5
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 1400.0
+
+[[point]]
+id = "part"
+label = "1800 rpm, pedal 50 % (speed-controlled dynamometer)"
+speed_rpm = 1800.0
+fuel_fraction = 0.5
+governor = "pedal"
+lever = 0.5
+dyno = "speed"
+dyno_setpoint = 1800.0
+
+[[point]]
+id = "idle"
+label = "700 rpm low idle, no load (pedal released; start at 1000 rpm)"
+speed_rpm = 1000.0
+fuel_fraction = 0.1
+governor = "pedal"
+lever = 0.0
+dyno = "torque"
+dyno_setpoint = 0.0
+
+# ---- Plant ---------------------------------------------------------------------------------
+
+[[fault]]
+id = "air_filter_restriction"
+layer = "plant"
+target = "air_filter"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.72
+basis = "Filter loading. At fixed flow the drop scales with 1/A^2; 0.72 raises the sound 3.25 kPa at rated to the DT 466 maximum air cleaner restriction at full load, rated speed, 6.2 kPa [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]; 0.5 quadruples it."
+
+[[fault]]
+id = "charge_air_leak"
+layer = "plant"
+target = "cac_leak"
+hook = "area_factor"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 1.0
+basis = "Boost leak between cooler and manifold (loose clamp, split hose); leak area up to 100 mm2 as engine 1 (F2), the closed edge of navistar-dt466-epa04.fault-edges.toml."
+
+[[fault]]
+id = "exhaust_restriction"
+layer = "plant"
+target = "exhaust"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.63
+basis = "Blocked muffler or crushed pipe downstream of the oxidation catalyst. 0.63 raises the restriction after the turbocharger from the sound 8.2 kPa at rated to the DT 466 maximum, 16.1 kPa at 2300 rpm [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602] (the catalyst's 3.1 kPa unchanged, the pipe's 5.1 kPa scaled by 1/A^2)."
+
+[[fault]]
+id = "turbine_efficiency"
+layer = "plant"
+target = "turb"
+hook = "eta_factor"
+range = [0.97, 1.0]
+sound = 1.0
+matrix = 0.97
+basis = "Turbine fouling: about 2.8 % efficiency recovered by cleaning, 3 % in severe cases [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.29]."
+
+[[fault]]
+id = "compressor_efficiency"
+layer = "plant"
+target = "comp"
+hook = "eta_factor"
+range = [0.973, 1.0]
+sound = 1.0
+matrix = 0.973
+basis = "Compressor fouling: 2.7 % efficiency loss in severe cases [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.30]."
+
+[[fault]]
+id = "egr_cooler_fouling"
+layer = "plant"
+target = "egr"
+hook = "fouling"
+range = [0.0, 3.7e-3]
+sound = 0.0
+matrix = 3.7e-3
+basis = "Exhaust-side soot deposits in the EGR cooler as a hot-side fouling resistance (K/W); 3.7e-3 K/W removes 30 % of the cooler's design conductance (114.7 W/K from egr_hx eps 0.85 at its design capacity rates), the field loss of EGR coolers [src:abarham-2011-deer-egr-cooler-thermophoretic-deposition p.4]."
+
+[[fault]]
+id = "thermostat_stuck_open"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 1.0
+basis = "Valve held at full lift: all pump flow through the radiator; sound, the balanced-pressure wax-pellet thermostat starts to open at 86-88 degC and is fully open at 96 degC [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]."
+
+[[fault]]
+id = "thermostat_stuck_closed"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.0
+basis = "Valve held shut: only the leak path reaches the radiator [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]."
+
+[[fault]]
+id = "coolant_pump_wear"
+layer = "plant"
+target = "coolant_pump"
+hook = "flow_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Impeller erosion or belt slip lowers coolant flow; no open rate (F6)."
+
+[[fault]]
+id = "oil_viscosity_loss"
+layer = "plant"
+target = "oil"
+hook = "viscosity_factor"
+range = [0.70, 1.0]
+sound = 1.0
+matrix = 0.77
+basis = "Fuel dilution or shear of the 15W-40 oil the DT 466 takes above -6 degC [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599]: the 12 cSt abnormal (0.77 of a new oil's 15.6 cSt at 100 degC) and 11 cSt critical (0.70) limits [src:navistar-ik1200776-understanding-used-oil-analysis-2014 p.2] [src:deere-plus-50-ii-product-specification-sheet p.1]."
+
+# ---- Air-path actuators, ICP system, injectors (engine 3's hooks) ------------------------------
+
+[[fault]]
+id = "vgt_stuck_open"
+layer = "actuator"
+target = "vgt"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 1.0
+basis = "VGT vanes seized at the open stop of the actuator's linkage [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.437] (F8): the ECM's back-pressure loop loses its actuator; boost and EBP fall."
+
+[[fault]]
+id = "egr_valve_stuck"
+layer = "actuator"
+target = "egr"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.5
+basis = "EGR valve seized half open by deposits (F8); the drive module sees the valve stay away from the position it drives to and reports an EGR actuator fault, on which the ECM sets DTC 365, EGR Valve Position above/below desired level [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.419] [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.650] (N41)."
+
+[[fault]]
+id = "hpop_wear"
+layer = "icp"
+target = "pump"
+hook = "displacement_factor"
+range = [0.0, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Worn high-pressure oil pump delivering half its displacement (F8): the IPR cannot hold the desired ICP at full load; DTC 333, ICP more than 3 MPa from desired for 7 s [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.479]."
+
+[[fault]]
+id = "ipr_stuck"
+layer = "icp"
+target = "ipr"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.5
+basis = "Injection pressure regulator held at half duty (F8): ICP above desired at light load, below at full load (DTC 333 [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.479])."
+
+[[fault]]
+id = "injector3_open"
+layer = "injector"
+target = "3"
+hook = "open"
+basis = "Injector 3 coil circuit open: no injection on cylinder 3, DTC 423, high side to low side open [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.494]."
+
+# ---- CAN 2 (private link to the drive modules) -------------------------------------------------
+
+[[fault]]
+id = "egr_module_silent"
+layer = "can2"
+target = "egr_module"
+hook = "silent"
+basis = "EGR drive module without power or connection: the module closes the valve (N39); DTC 368 after one second without its messages [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.429]."
+
+# ---- Sensor chain ------------------------------------------------------------------------------
+
+[[fault]]
+id = "ect_open"
+layer = "sensor"
+target = "ect"
+hook = "open_signal"
+basis = "Wiring stage: open signal wire; the pin goes to the pull-up: DTC 115, PID 110 FMI 3 [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.647]."
+
+[[fault]]
+id = "mat_bias"
+layer = "sensor"
+target = "mat"
+hook = "bias"
+range = [-15.0, 15.0]
+sound = 0.0
+matrix = 15.0
+basis = "Element stage, offset (K); four times the 3.4 K tolerance of a generic NTC at 100 degC [src:bosch-motorsport-ntc-m12-datasheet p.1]; the smoke limit reads the manifold air temperature."
+
+[[fault]]
+id = "map_gain"
+layer = "sensor"
+target = "map"
+hook = "gain"
+range = [0.8, 1.2]
+sound = 1.0
+matrix = 0.8
+basis = "Element stage, span error of the MAP sensor (F7); the smoke limit and the EGR pressure-difference check (N35) read the MAP."
+
+[[fault]]
+id = "ebp_short_ground"
+layer = "sensor"
+target = "ebp"
+hook = "short_ground"
+basis = "Wiring stage: EBP signal shorted to ground: DTC 341, signal out-of-range low [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.649]; the VGT loop opens."
+
+[[fault]]
+id = "eop_short_ground"
+layer = "sensor"
+target = "eop"
+hook = "short_ground"
+basis = "Wiring stage: EOP signal shorted to ground: DTC 211, signal out-of-range low [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.648]."
+
+[[fault]]
+id = "icp_gain"
+layer = "sensor"
+target = "icp"
+hook = "gain"
+range = [0.8, 1.2]
+sound = 1.0
+matrix = 0.8
+basis = "Element stage, span error of the ICP sensor (F7): the ICP loop holds the rail a quarter above desired."
+
+[[fault]]
+id = "eot_stuck"
+layer = "sensor"
+target = "eot"
+hook = "stuck"
+basis = "Element stage: output frozen at its value at onset."
+
+# ---- Controller ----------------------------------------------------------------------------------
+
+[[fault]]
+id = "spurious_p164_10"
+layer = "ecu"
+target = "p164.10"
+hook = "force"
+basis = "Controller: DTC 333, ICP above/below desired level [src:navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.649], set without a cause (diagnostic software fault)."
+
+# ---- J1939 datalink ------------------------------------------------------------------------------
+
+[[fault]]
+id = "et1_stop"
+layer = "datalink"
+target = "65262"
+hook = "stop"
+basis = "ET1 no longer broadcast."
+
+[[fault]]
+id = "eec1_drop"
+layer = "datalink"
+target = "61444"
+hook = "drop"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 0.5
+basis = "Half the EEC1 instances lost."
+
+[[fault]]
+id = "eec1_corrupt"
+layer = "datalink"
+target = "61444"
+hook = "corrupt"
+byte = 4
+mask = 1
+basis = "EEC1 byte 5 (speed high byte) bit 1 flipped: +32 rpm on SPN 190."
+
+# ---- Combinations --------------------------------------------------------------------------------
+
+[[combination]]
+id = "charge_air_leak+map_gain"
+faults = ["charge_air_leak", "map_gain"]

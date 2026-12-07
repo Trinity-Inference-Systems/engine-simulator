@@ -1,0 +1,566 @@
+# Calibration overlay: values the parameter build cannot compute without the
+# kernel's equations (class derived) and fitted values (class calibrated).
+# Written by `cargo run --release -p esim-bench --bin esim-dt466 -- calibrate`; do not edit.
+
+[calibration]
+base_params_hash = "sha256:597420e9b64c15f508e5b472b3d256e0d7c8a65ec0cd24a6a722d0788d78565a"
+iterations = 84
+max_relative_change = 8.435828536375637e-7
+
+[groups.air_filter]
+type = "orifice"
+
+[groups.air_filter.area_m2]
+value = 0.00362470973969277
+unit = "m2"
+class = "derived"
+derivation = "effective area for the air cleaner restriction (N6) at the base rating's rated air flow"
+
+[groups.ca]
+type = "crank_angle"
+
+[groups.ca.dur_d0_deg]
+value = 103.13573519179322
+unit = "deg"
+class = "calibrated"
+calibration = "linear mixing-controlled burn duration in n/1000 rpm through ca_design.dur_rated_deg and ca_design.dur_peak_deg (N25)"
+
+[groups.ca.dur_d1_deg]
+value = -10.482841472010405
+unit = "deg"
+class = "calibrated"
+calibration = "as dur_d0_deg"
+
+[groups.ca.dur_d2_deg]
+value = 0.0
+unit = "deg"
+class = "calibrated"
+calibration = "two speeds: no quadratic term (N25)"
+
+[groups.ca_design]
+type = "design"
+
+[groups.ca_design.dur_peak_deg]
+value = 88.45975713097864
+unit = "deg"
+class = "calibrated"
+calibration = "mixing-controlled burn duration at peak-torque speed (N25), within [dur_min_deg, dur_max_deg]: the mean relative error of the brake torque at the published fuel (rating.certification_fuel_rate) over the calibration ratings' peak-torque points is zero"
+
+[groups.ca_design.dur_rated_deg]
+value = 79.02519980616928
+unit = "deg"
+class = "calibrated"
+calibration = "mixing-controlled burn duration at rated speed (N25), within [dur_min_deg, dur_max_deg]: the mean relative error of the brake torque at the published fuel (rating.certification_fuel_rate) over the calibration ratings' rated points is zero"
+
+[groups.cac]
+type = "orifice"
+
+[groups.cac.area_m2]
+value = 0.0015566027839282238
+unit = "m2"
+class = "derived"
+derivation = "effective area for the charge air cooler drop (N7) at the base rating's rated air flow into the intake manifold pressure, upstream at the compressor outlet temperature"
+
+[groups.cac_hx]
+type = "heat_exchanger"
+
+[groups.cac_hx.c_cold_w_per_k]
+value = 6956.495657161897
+unit = "W/K"
+class = "derived"
+derivation = "cooling-air capacity rate (Q_rej + Q_cac) / cooling-air temperature rise (A2) at the base rating's rated state"
+
+[groups.cac_hx.c_hot_w_per_k]
+value = 308.739105433716
+unit = "W/K"
+class = "derived"
+derivation = "rated air flow x mean c_p over the cooler at the effectiveness N7"
+
+[groups.cac_hx.eps]
+value = 0.8
+unit = "1"
+class = "derived"
+derivation = "the design effectiveness N7"
+
+[groups.cac_hx.mdot_cold_ref_kg_per_s]
+value = 6.93385339923841
+unit = "kg/s"
+class = "derived"
+derivation = "cooling-air capacity rate / c_p of air at ambient"
+
+[groups.cac_hx.mdot_hot_ref_kg_per_s]
+value = 0.3033569462539846
+unit = "kg/s"
+class = "derived"
+derivation = "the base rating's rated air flow"
+
+[groups.comp]
+type = "compressor"
+
+[groups.comp.duct_area_m2]
+value = 0.004764162218172575
+unit = "m2"
+class = "derived"
+derivation = "duct of the scaled impeller diameter D2_b sqrt(s_W) (S1)"
+
+[groups.comp.s_eta]
+value = 0.6874192058247123
+unit = "1"
+class = "calibrated"
+calibration = "with vgt_eta_loss, the mean published boost of the calibration ratings at rated and at peak torque with the full-load EGR fraction N32 (rating.performance_spec); no compressor outlet temperature is published (turbomachinery design 10, step 2)"
+
+[groups.comp.s_n]
+value = 1.2069228898339384
+unit = "1"
+class = "derived"
+derivation = "1/sqrt(s_W), geometric similarity S1"
+
+[groups.comp.s_pi]
+value = 0.9656380990518956
+unit = "1"
+class = "derived"
+derivation = "(Pi_target - 1)/(Pi_base - 1): the base rating's published rated boost plus the cooler drop over the compressor inlet (step 2)"
+
+[groups.comp.s_w]
+value = 0.6865006489034079
+unit = "W"
+class = "derived"
+derivation = "matching factor N33 times the plant's corrected rated air flow of the base rating over the LiU base point's (N28; turbomachinery design 10, step 2)"
+
+[groups.controller]
+type = "controller"
+
+[groups.controller.ebp_peak_p0_pa]
+value = 149776.67140825032
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load EBP target at peak torque: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_peak_p1_pa]
+value = 194246.08819345658
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load EBP target at peak torque: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_peak_q0_kg]
+value = 0.00010979815305555556
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EBP target at peak torque: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_peak_q1_kg]
+value = 0.00013589771402777777
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EBP target at peak torque: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_rated_p0_pa]
+value = 199806.3510160284
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load EBP target at rated: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_rated_p1_pa]
+value = 224946.51599490308
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load EBP target at rated: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_rated_q0_kg]
+value = 0.00010529040279468598
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EBP target at rated: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.ebp_rated_q1_kg]
+value = 0.00011997189496376813
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EBP target at rated: least-squares line of the calibration ratings' published exhaust back pressure (gauge) against their fuel (N17)"
+
+[groups.controller.egr_peak_q0_kg]
+value = 0.00010979815305555556
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EGR valve position at peak torque: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_peak_q1_kg]
+value = 0.00013589771402777777
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EGR valve position at peak torque: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_peak_x0]
+value = 0.046444283590605685
+unit = "1"
+class = "calibrated"
+calibration = "full-load EGR valve position at peak torque: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_peak_x1]
+value = 0.04535653260344621
+unit = "1"
+class = "calibrated"
+calibration = "full-load EGR valve position at peak torque: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_rated_q0_kg]
+value = 0.00010529040279468598
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EGR valve position at rated: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_rated_q1_kg]
+value = 0.00011997189496376813
+unit = "kg"
+class = "calibrated"
+calibration = "full-load EGR valve position at rated: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_rated_x0]
+value = 0.2932010801526328
+unit = "1"
+class = "calibrated"
+calibration = "full-load EGR valve position at rated: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.egr_rated_x1]
+value = 0.29884457131976033
+unit = "1"
+class = "calibrated"
+calibration = "full-load EGR valve position at rated: least-squares line in fuel of the calibration ratings' positions that give the full-load EGR fraction (N32)"
+
+[groups.controller.icp_peak_p0_pa]
+value = 16039260.312944522
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load ICP target at peak torque: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_peak_p1_pa]
+value = 15610241.820768137
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load ICP target at peak torque: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_peak_q0_kg]
+value = 0.00010979815305555556
+unit = "kg"
+class = "calibrated"
+calibration = "full-load ICP target at peak torque: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_peak_q1_kg]
+value = 0.00013589771402777777
+unit = "kg"
+class = "calibrated"
+calibration = "full-load ICP target at peak torque: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_rated_p0_pa]
+value = 25000000.0
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load ICP target at rated: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_rated_p1_pa]
+value = 25000000.0
+unit = "Pa"
+class = "calibrated"
+calibration = "full-load ICP target at rated: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_rated_q0_kg]
+value = 0.00010529040279468598
+unit = "kg"
+class = "calibrated"
+calibration = "full-load ICP target at rated: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.controller.icp_rated_q1_kg]
+value = 0.00011997189496376813
+unit = "kg"
+class = "calibrated"
+calibration = "full-load ICP target at rated: least-squares line of the calibration ratings' published injection control pressure against their fuel (N17)"
+
+[groups.cyl]
+type = "cylinders"
+
+[groups.cyl.c_0]
+value = 0.8394140788219708
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares line in n/1000 rpm of the indicated-efficiency factor that gives its gross IMEP at the published fuel at the calibration ratings' Appendix A points"
+
+[groups.cyl.c_e]
+value = 263.4531629355006
+unit = "1"
+class = "derived"
+derivation = "c_i times the squared ratio of the intake to the exhaust valve's effective area at peak lift"
+
+[groups.cyl.c_i]
+value = 306.9858781374939
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level with c_p0_pa"
+
+[groups.cyl.c_n1]
+value = 0.03407235981062161
+unit = "1"
+class = "derived"
+derivation = "as c_0"
+
+[groups.cyl.c_n2]
+value = 0.0
+unit = "1"
+class = "derived"
+derivation = "two speeds: no quadratic term"
+
+[groups.cyl.c_p0_pa]
+value = 12595.994583601356
+unit = "Pa"
+class = "derived"
+derivation = "generated from the crank-angle level: least squares of (P1) with c_p1 = 1 on its pumping mean effective pressure at the calibration ratings' Appendix A points"
+
+[groups.cyl.c_v0]
+value = 1.0536665033057349
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares line in n/1000 rpm through its volumetric efficiency at the calibration ratings' Appendix A points (two speeds: no quadratic term), at the plant's manifold states (crank-angle design, Section 8)"
+
+[groups.cyl.c_v1]
+value = -0.046312483231772804
+unit = "1"
+class = "derived"
+derivation = "as c_v0"
+
+[groups.cyl.c_v2]
+value = 0.0
+unit = "1"
+class = "derived"
+derivation = "two speeds: no quadratic term"
+
+[groups.cyl.ha_ref_w_per_k]
+value = 84.25833055089538
+unit = "W/K"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares level of (W1)-(W2) on its Woschni wall heat at the calibration ratings' Appendix A points"
+
+[groups.cyl.mdot_ref_kg_per_s]
+value = 0.36899891858401107
+unit = "kg/s"
+class = "derived"
+derivation = "reference flow of the wall-heat scaling (W1): the base rating's rated cylinder-out flow"
+
+[groups.cyl.theta_g]
+value = 0.8806486707925796
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: with wall_exponent and (hA)_ref, least squares of (W1)-(W2) on its wall heat at the calibration ratings' Appendix A points (grid 0.005, exponent 0.5-0.8, theta_g 0.3-1.0)"
+
+[groups.cyl.wall_exponent]
+value = 0.8
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level with theta_g"
+
+[groups.cyl.x_cv]
+value = 0.0762410171322979
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least squares of (P2) on its peak pressure at the calibration ratings' Appendix A points"
+
+[groups.doc]
+type = "orifice"
+
+[groups.doc.area_m2]
+value = 0.00570296881026855
+unit = "m2"
+class = "derived"
+derivation = "effective area for the oxidation catalyst drop (N8) at the base rating's rated exhaust flow and turbine outlet temperature"
+
+[groups.egr_hx]
+type = "heat_exchanger"
+
+[groups.egr_hx.c_cold_w_per_k]
+value = 2522.755047714379
+unit = "W/K"
+class = "derived"
+derivation = "coolant flow through the cooler x c_p"
+
+[groups.egr_hx.c_hot_w_per_k]
+value = 63.2914717664487
+unit = "W/K"
+class = "derived"
+derivation = "the base rating's rated EGR flow x c_p of exhaust at the manifold temperature"
+
+[groups.egr_hx.eps]
+value = 0.9389713825226064
+unit = "1"
+class = "derived"
+derivation = "counterflow effectiveness at the design flows of the variant's core: the transfer units that give the 11.5 in core the effectiveness A17, times the conductance ratio of the core lengths (egr_design.conductance_ratio)"
+
+[groups.egr_hx.mdot_cold_ref_kg_per_s]
+value = 0.6886160039675518
+unit = "kg/s"
+class = "derived"
+derivation = "coolant fraction A10 x rated pump flow"
+
+[groups.egr_hx.mdot_hot_ref_kg_per_s]
+value = 0.05353357600863757
+unit = "kg/s"
+class = "derived"
+derivation = "the base rating's rated EGR flow"
+
+[groups.exhaust]
+type = "orifice"
+
+[groups.exhaust.area_m2]
+value = 0.004532406750491988
+unit = "m2"
+class = "derived"
+derivation = "effective area for the pipe and muffler drop (N8) at the base rating's rated exhaust flow and turbine outlet temperature"
+
+[groups.icp]
+type = "icp"
+
+[groups.icp.a_ipr_m2]
+value = 1.9960008668719467e-6
+unit = "m2"
+class = "derived"
+derivation = "regulator area that passes the low-idle delivery at p_open (N14) and holds the printed high-idle ICP at no load with 20 % IPR control headroom"
+
+[groups.icp.d_pump_m3]
+value = 4.036968977453809e-6
+unit = "m3"
+class = "derived"
+derivation = "pump margin N13 x the largest injector oil draw at rated speed among the variant's calibration ratings, over the pump speed and its volumetric efficiency at the rated ICP"
+
+[groups.tc]
+type = "shaft"
+
+[groups.tc.inertia_kg_m2]
+value = 0.00013666912834288487
+unit = "kg m2"
+class = "derived"
+derivation = "LiU J_tc x s_W^2.5 (S1)"
+
+[groups.tc.omega_max_rad_per_s]
+value = 15544.86601332095
+unit = "rad/s"
+class = "derived"
+derivation = "scaled map maximum corrected speed (range check bound)"
+
+[groups.thermal]
+type = "thermal"
+
+[groups.thermal.c_coolant_j_per_k]
+value = 95260.44564685512
+unit = "J/K"
+class = "derived"
+derivation = "rho c_p of the coolant at 90 degC x coolant volume (energy check only)"
+
+[groups.thermal.cp_air_j_per_kg_k]
+value = 1003.2654653364857
+unit = "J/(kg K)"
+class = "derived"
+derivation = "c_p of dry air at the test ambient temperature (N1)"
+
+[groups.thermal.fan_rho_ref_kg_per_m3]
+value = 1.1685071837323362
+unit = "kg/m3"
+class = "derived"
+derivation = "dry air at the test conditions (N1)"
+
+[groups.thermal.fan_vdot_ref_m3_per_s]
+value = 5.933941610090017
+unit = "m3/s"
+class = "derived"
+derivation = "cooling-air flow of the rated design point at the test density, fan at its reference speed (rated)"
+
+[groups.thermal.g_mc_w_per_k]
+value = 2193.178424035894
+unit = "W/K"
+class = "derived"
+derivation = "((1 - x_pc) Q_wall + (1 - x_fo) P_fric - Q_surf) / 35 K at the base rating's rated state (A29)"
+
+[groups.thermal.g_oc_w_per_k]
+value = 1275.12599863536
+unit = "W/K"
+class = "derived"
+derivation = "(x_pc Q_wall + x_fo P_fric + P_bearing) / 15 K at the base rating's rated state (A29)"
+
+[groups.thermal.pump_mdot_ref_kg_per_s]
+value = 6.886160039675518
+unit = "kg/s"
+class = "derived"
+derivation = "heat rejection at the base rating's rated state / (c_p x the 5 K radiator drop, N22)"
+
+[groups.thermal.pump_p_ref_w]
+value = 1355.1843521116346
+unit = "W"
+class = "derived"
+derivation = "dp_ref x rated coolant volume flow / eta_wp (A31)"
+
+[groups.thermal.rad_c_cold_w_per_k]
+value = 6956.495657161897
+unit = "W/K"
+class = "derived"
+derivation = "cooling-air capacity rate of the charge air cooler (A2, A7)"
+
+[groups.thermal.rad_c_hot_w_per_k]
+value = 25227.55047714379
+unit = "W/K"
+class = "derived"
+derivation = "rated coolant flow x c_p"
+
+[groups.thermal.rad_eps]
+value = 0.28273350759161936
+unit = "1"
+class = "derived"
+derivation = "radiator rejecting the rated heat with the coolant at the thermostat's full-open temperature and the cooling air raised by the charge air cooler (N22, A7)"
+
+[groups.thermal.rad_mdot_cold_ref_kg_per_s]
+value = 6.93385339923841
+unit = "kg/s"
+class = "derived"
+derivation = "cooling-air capacity rate / c_p of air at ambient"
+
+[groups.thermal.rad_mdot_hot_ref_kg_per_s]
+value = 6.886160039675518
+unit = "kg/s"
+class = "derived"
+derivation = "rated coolant flow"
+
+[groups.turb]
+type = "turbine"
+
+[groups.turb.r_t_m]
+value = 0.03604207059656081
+unit = "m"
+class = "derived"
+derivation = "LiU tip radius x sqrt(s_W) (S1)"
+
+[groups.turb.s_n_t]
+value = 1.2069228898339384
+unit = "1"
+class = "derived"
+derivation = "the compressor's s_N on the common shaft (S1)"
+
+[groups.turb.s_w_t]
+value = 0.6930126756182382
+unit = "1"
+class = "derived"
+derivation = "the turbine flow factor that puts the VGT at the position N30 at the base rating's rated point with the back pressure at its target"
+
+[groups.turb.vgt_eta_loss]
+value = 0.11717489976397692
+unit = "1"
+class = "calibrated"
+calibration = "closed-vane turbine efficiency loss k of 1 - k (1 - x)^2, with s_eta, in [0, N34]"
+
+[groups.wall_em]
+type = "wall"
+
+[groups.wall_em.ha_ref_w_per_k]
+value = 51.672368726963896
+unit = "W/K"
+class = "derived"
+derivation = "Gnielinski with the Filonenko friction factor on the runner (N5) at the base rating's rated cylinder-out flow, air transport properties at 750 K (A13)"
+
+[groups.wall_em.mdot_ref_kg_per_s]
+value = 0.36899891858401107
+unit = "kg/s"
+class = "derived"
+derivation = "the base rating's rated cylinder-out flow"

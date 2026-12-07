@@ -1,0 +1,441 @@
+# Fault catalogue of engine 1, John Deere PowerTech E 4045HF285 (faults and harness design,
+# Section 3), and the operating points of its isolability matrix (Section 6).
+#
+# One table per fault: `id`, the hook it drives (`layer`, `target`, `hook` and the hook's
+# extra fields, exactly as a scenario's [[fault]] table names them), the magnitude range
+# `range` in the hook's unit (absent for hooks without a magnitude), the hook's sound value
+# `sound`, the magnitude `matrix` at which the isolability matrix is computed, and `basis`:
+# the physical basis with its source, or the assumption id (F*) of the design's Section 9.
+# Citations use the project's [src:<id> p.N] form; the design document carries them too.
+
+variant = "deere-4045-hf285-t3"
+
+# ---- Operating points (Section 6.1) ----------------------------------------------------
+
+[[point]]
+id = "rated"
+label = "2200 rpm, full load (pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 2200.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 2200.0
+
+[[point]]
+id = "peak"
+label = "1400 rpm, full load (pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 1400.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 1400.0
+
+[[point]]
+id = "part"
+label = "1500 rpm, 200 N m (all-speed governor, torque-controlled dynamometer)"
+speed_rpm = 1500.0
+fuel_fraction = 0.5
+governor = "all_speed"
+lever = 0.4375
+dyno = "torque"
+dyno_setpoint = 200.0
+
+[[point]]
+id = "idle"
+label = "800 rpm low idle, no load"
+speed_rpm = 800.0
+fuel_fraction = 0.1
+governor = "all_speed"
+lever = 0.0
+dyno = "torque"
+dyno_setpoint = 0.0
+
+# ---- Plant (Section 3.1) --------------------------------------------------------------
+
+[[fault]]
+id = "air_filter_restriction"
+layer = "plant"
+target = "air_filter"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Filter loading. The sound area passes the rated air flow at the 3 kPa test restriction [src:deere-4045hf285-performance-curve-86kw-2006 p.1]; at fixed flow the drop scales with 1/A^2, so 0.69 is the 6.25 kPa dirty-cleaner limit [src:deere-4045hf285-performance-curve-86kw-2006 p.2] and 0.5 the 12 kPa top of the measured range [src:dziubak-2022-energies-air-filter-pressure-drop p.8]."
+
+[[fault]]
+id = "charge_air_leak"
+layer = "plant"
+target = "cac_leak"
+hook = "area_factor"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 1.0
+basis = "Boost leak between cooler and manifold, the most probable cause the controller names for 102.02 [src:deere-ctm502-level16-hpcr-2015 p.166]; leak area up to 100 mm2 (F2)."
+
+[[fault]]
+id = "cac_fouling"
+layer = "plant"
+target = "cac"
+hook = "fouling"
+range = [0.0, 2.2e-3]
+sound = 0.0
+matrix = 2.2e-3
+basis = "Charge-air-side deposits as a hot-side fouling resistance (K/W); 2.2e-3 K/W removes 30 % of the cooler's design conductance (191 W/K), the field loss of EGR coolers [src:abarham-2011-deer-egr-cooler-thermophoretic-deposition p.4]; no charge-air-cooler data (F4)."
+
+[[fault]]
+id = "exhaust_restriction"
+layer = "plant"
+target = "exhaust"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.58
+basis = "Blocked muffler or crushed pipe. The sound area gives the 7.5 kPa installation maximum at rated [src:deere-4045hf285-performance-curve-86kw-2006 p.2]; 0.58 triples it (22.5 kPa at the same flow), 0.5 quadruples it (F3)."
+
+[[fault]]
+id = "turbine_efficiency"
+layer = "plant"
+target = "turb"
+hook = "eta_factor"
+range = [0.97, 1.0]
+sound = 1.0
+matrix = 0.97
+basis = "Turbine fouling: about 2.8 % efficiency recovered by cleaning, 3 % in severe cases [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.29]."
+
+[[fault]]
+id = "compressor_efficiency"
+layer = "plant"
+target = "comp"
+hook = "eta_factor"
+range = [0.973, 1.0]
+sound = 1.0
+matrix = 0.973
+basis = "Compressor fouling: 2.7 % efficiency loss in severe cases [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.30]."
+
+[[fault]]
+id = "injector_deposits"
+layer = "plant"
+target = "injector"
+hook = "flow_factor"
+range = [0.90, 1.0]
+sound = 1.0
+matrix = 0.95
+basis = "Nozzle deposits reduce delivered fuel per command; the DW10B test loses at least 5 % power [src:mcgilvery-imperial-diesel-injector-nozzle-deposits p.4]; down to 0.90 (F5)."
+
+[[fault]]
+id = "injector_wear"
+layer = "plant"
+target = "injector"
+hook = "flow_factor"
+range = [1.0, 1.05]
+sound = 1.0
+matrix = 1.05
+basis = "Nozzle erosion raises delivered fuel per command; no open rate (F5)."
+
+[[fault]]
+id = "thermostat_stuck_open"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 1.0
+basis = "Valve held at full lift: all pump flow through the radiator whatever the coolant temperature; the valve opens 82 to 95 degC when sound [src:deere-4045hf285-performance-curve-86kw-2006 p.2]."
+
+[[fault]]
+id = "thermostat_stuck_closed"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.0
+basis = "Valve held shut: only the leak path reaches the radiator [src:deere-4045hf285-performance-curve-86kw-2006 p.2]."
+
+[[fault]]
+id = "coolant_pump_wear"
+layer = "plant"
+target = "coolant_pump"
+hook = "flow_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Impeller erosion or belt slip lowers coolant flow; no open rate (F6)."
+
+[[fault]]
+id = "oil_viscosity_loss"
+layer = "plant"
+target = "oil"
+hook = "viscosity_factor"
+range = [0.70, 1.0]
+sound = 1.0
+matrix = 0.77
+basis = "Fuel dilution or shear: from the 15.6 cSt of new oil at 100 degC [src:deere-plus-50-ii-product-specification-sheet p.1] to the 12 cSt abnormal (0.77) and 11 cSt critical (0.70) limits for 15W-40 [src:navistar-ik1200776-understanding-used-oil-analysis-2014 p.2]."
+
+# Per-cylinder faults run at the crank-angle level (crank-angle design, Section 7.4).
+
+[[fault]]
+id = "misfire_cyl3"
+layer = "plant"
+target = "cyl3"
+hook = "fuel_factor"
+range = [0.0, 1.0]
+sound = 1.0
+matrix = 0.0
+level = "crank_angle"
+basis = "Cylinder 3 receives no fuel (injector stuck closed or its drive open); the controller's injector circuit codes are not modelled. Crank-speed signature: cylinder 3's segment decelerates (crank-angle design, 7.3)."
+
+[[fault]]
+id = "injector_drift_cyl2"
+layer = "plant"
+target = "cyl2"
+hook = "fuel_factor"
+range = [0.9, 1.05]
+sound = 1.0
+matrix = 0.9
+level = "crank_angle"
+basis = "One injector delivering 10 % less than commanded, the low end of the injector flow range (F5); the other cylinders unchanged."
+
+[[fault]]
+id = "compression_loss_cyl4"
+layer = "plant"
+target = "cyl4"
+hook = "leak_area"
+range = [0.0, 3.0e-6]
+sound = 0.0
+matrix = 2.0e-6
+level = "crank_angle"
+basis = "Leak from cylinder 4 to the crankcase (rings, valve seat). At the crank-angle level 0.56 mm2 lowers the cylinder's compression pressure at 200 rpm by the 350 kPa largest spread allowed between cylinders [src:deere-ctm104-base-engine-2014 p.455]; the matrix magnitude 2 mm2 lowers it by 1.3 MPa."
+
+# ---- Sensor chain (Section 3.2) ---------------------------------------------------------
+
+[[fault]]
+id = "mat_location_wrong"
+layer = "sensor"
+target = "mat"
+hook = "location_wrong"
+text = "co.t_k"
+basis = "Location stage: the MAT sensor fitted upstream of the charge air cooler, reading the compressor outlet temperature (a misplaced sensor after a repair)."
+
+[[fault]]
+id = "mat_bias"
+layer = "sensor"
+target = "mat"
+hook = "bias"
+range = [-15.0, 15.0]
+sound = 0.0
+matrix = 15.0
+basis = "Element stage, offset (K); four times the 3.4 K tolerance of a generic NTC at 100 degC [src:bosch-motorsport-ntc-m12-datasheet p.1]; the M4 design's paired case."
+
+[[fault]]
+id = "map_gain"
+layer = "sensor"
+target = "map"
+hook = "gain"
+range = [0.8, 1.2]
+sound = 1.0
+matrix = 0.8
+basis = "Element stage, span error; the M4 design's case paired with the charge air leak (F7)."
+
+[[fault]]
+id = "ect_drift"
+layer = "sensor"
+target = "ect"
+hook = "drift"
+range = [-0.1, 0.1]
+sound = 0.0
+matrix = 0.1
+basis = "Element stage, drift (K/s): 6 K a minute, a fast drift that the run window resolves (F7)."
+
+[[fault]]
+id = "ect_stuck"
+layer = "sensor"
+target = "ect"
+hook = "stuck"
+basis = "Element stage: output frozen at its value at onset."
+
+[[fault]]
+id = "ect_wrong_transfer"
+layer = "sensor"
+target = "ect"
+hook = "wrong_transfer"
+basis = "Transfer stage: a manifold-air thermistor fitted in the coolant port (the MAT table on the ECT channel), sibling tables [src:deere-ctm114619-4045-it4-below-130kw-2015 p.1982] [src:deere-ctm114619-4045-it4-below-130kw-2015 p.1983]."
+
+[[fault]]
+id = "ect_open"
+layer = "sensor"
+target = "ect"
+hook = "open_signal"
+basis = "Wiring stage: open signal wire; the pin goes to the pull-up (110.03) [src:deere-ctm502-level16-hpcr-2015 p.459]."
+
+[[fault]]
+id = "oil_p_short_ground"
+layer = "sensor"
+target = "oil_p"
+hook = "short_ground"
+basis = "Wiring stage: signal shorted to ground (100.04) [src:deere-ctm502-level16-hpcr-2015 p.412]."
+
+[[fault]]
+id = "map_series_resistance"
+layer = "sensor"
+target = "map"
+hook = "series_resistance"
+range = [0.0, 5000.0]
+sound = 0.0
+matrix = 5000.0
+basis = "Wiring stage: corroded connector, series resistance (ohm) against the 100 kOhm pull-down (F7)."
+
+[[fault]]
+id = "map_intermittent"
+layer = "sensor"
+target = "map"
+hook = "intermittent"
+tau_on_s = 2.0
+tau_off_s = 0.05
+basis = "Wiring stage: intermittent contact, mean 2 s connected and 50 ms open (F7)."
+
+[[fault]]
+id = "sup2_short_ground"
+layer = "sensor"
+target = "sup2"
+hook = "supply_short_ground"
+basis = "Supply stage: sensor supply #2 (oil pressure, MAP) shorted to ground (3510.04) [src:deere-ctm502-level16-hpcr-2015 p.818]."
+
+[[fault]]
+id = "sup1_offset"
+layer = "sensor"
+target = "sup1"
+hook = "supply_offset"
+range = [-0.4, 0.25]
+sound = 0.0
+matrix = -0.3
+basis = "Supply stage: supply #1 (rail pressure) 0.3 V low, inside the 4.59 V limit [src:deere-ctm502-level16-hpcr-2015 p.810]; the ratiometric correction should hide it (Q11)."
+
+[[fault]]
+id = "map_adc_gain"
+layer = "sensor"
+target = "map"
+hook = "adc_gain"
+range = [0.98, 1.02]
+sound = 1.0
+matrix = 0.98
+basis = "ADC stage: 2 % conversion gain error on the MAP input (F7)."
+
+[[fault]]
+id = "map_adc_stuck_bit"
+layer = "sensor"
+target = "map"
+hook = "adc_stuck_bit"
+range = [0.0, 11.0]
+sound = "free"
+matrix = 7.0
+text = "1"
+basis = "ADC stage: bit 7 (128 counts, about 15.6 kPa) stuck at 1."
+
+[[fault]]
+id = "crank_missing_edges"
+layer = "sensor"
+target = "crank"
+hook = "missing_edges"
+basis = "Speed sensor: crank sensor open (637.08), pump-wheel speed takes over [src:deere-ctm502-level16-hpcr-2015 p.603]."
+
+[[fault]]
+id = "crank_timing_offset"
+layer = "sensor"
+target = "crank"
+hook = "timing_offset"
+range = [0.0, 0.1745]
+sound = 0.0
+matrix = 0.1745
+basis = "Speed sensor: crank wheel slipped 10 degrees on its hub (rad); beyond the 4 degree check of 637.07 [src:deere-ctm502-level16-hpcr-2015 p.598]."
+
+# ---- Controller (Section 3.3) -----------------------------------------------------------
+
+[[fault]]
+id = "spurious_1347_07"
+layer = "ecu"
+target = "1347.7"
+hook = "force"
+basis = "Controller: a rail-pressure mismatch code set without a cause (diagnostic software fault)."
+
+[[fault]]
+id = "suppressed_102_02"
+layer = "ecu"
+target = "102.2"
+hook = "suppress"
+basis = "Controller: the MAP rationality check disabled; silent until a MAP fault or boost leak occurs."
+
+# ---- Datalink (Section 3.4) -------------------------------------------------------------
+
+[[fault]]
+id = "et1_stop"
+layer = "datalink"
+target = "65262"
+hook = "stop"
+basis = "ET1 no longer broadcast (the M4 hook of the client bug `stale`)."
+
+[[fault]]
+id = "eec1_drop"
+layer = "datalink"
+target = "61444"
+hook = "drop"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 0.5
+basis = "Half the EEC1 instances lost."
+
+[[fault]]
+id = "et1_freeze"
+layer = "datalink"
+target = "65262"
+hook = "freeze"
+basis = "ET1 repeats its last payload (an encoder that stopped refreshing)."
+
+[[fault]]
+id = "eec1_corrupt"
+layer = "datalink"
+target = "61444"
+hook = "corrupt"
+byte = 4
+mask = 1
+basis = "EEC1 byte 5 (speed high byte) bit 1 flipped: +32 rpm on SPN 190."
+
+[[fault]]
+id = "dm1_tp_drop"
+layer = "datalink"
+target = "65226"
+hook = "tp_drop"
+packet = 1
+basis = "The first TP.DT of every DM1 BAM lost (the transport fault of the client bug `bam_seq`)."
+
+[[fault]]
+id = "competing_claim"
+layer = "datalink"
+target = "node"
+hook = "competing_claim"
+text = "0000000000000000"
+basis = "A node with a lower NAME claims the engine's address; the engine goes to Cannot Claim."
+
+[[fault]]
+id = "bus_off"
+layer = "datalink"
+target = "node"
+hook = "bus_off"
+basis = "The engine's CAN controller bus-off: no transmission, no reception."
+
+# ---- Combinations (Section 6.4) ----------------------------------------------------------
+# Faults that are silent alone at a steady point, paired with the faults that expose them.
+
+[[combination]]
+id = "map_gain+suppressed_102_02"
+faults = ["map_gain", "suppressed_102_02"]
+
+[[combination]]
+id = "thermostat_stuck_open+et1_freeze"
+faults = ["thermostat_stuck_open", "et1_freeze"]
+
+[[combination]]
+id = "ect_open+spurious_1347_07+dm1_tp_drop"
+faults = ["ect_open", "spurious_1347_07", "dm1_tp_drop"]

@@ -1,0 +1,181 @@
+# Sensor channels and controller inputs of Engine 1, Deere 4045HF285 Level 16 ECU
+# (sensors design, Section 4.1). One table per analog input in ADC channel order; the
+# numbers (time constants, ranges, circuit values, filters) are leaves of the parameter
+# set's `sensor` and `ecu` groups, named here by class.
+#
+# element: liquid | air | ecu | pressure | none   (time constant class, Q8)
+# transfer: ect_table | mat_table | fuel_table (thermistor, Q1) | map | oil | rail | bap
+#   (ratiometric, Q5) | throttle (Q30) | wif (Q17) | supply_monitor | battery_monitor (Q10)
+# circuit: thermistor (pull-up, Q3) | voltage (pull-down, Q7) | voltage_pull_up (pulled to
+#   the reference, the rail pressure input, Q7) | internal
+# supply: regulator 1-3 (Q34), 0 for none; filter: temperature | pressure | throttle | none
+# (Q13). Pins are facts (sensor.*.ecu_pin, ecu.sensor_supply_pin.*); MAP and throttle pins are
+# not printed for the 4.5 L harness.
+
+[[channel]]
+id = "ect"
+quantity = "coolant temperature"
+spn = 110
+pin = "J1-C4"
+location = "thermal.t_coolant_k"
+element = "liquid"
+transfer = "ect_table"
+circuit = "thermistor"
+supply = 0
+filter = "temperature"
+
+[[channel]]
+id = "fuel_t"
+quantity = "fuel temperature"
+spn = 174
+pin = "J1-F4"
+location = "scn.fuel_supply_t_k"
+element = "liquid"
+transfer = "fuel_table"
+circuit = "thermistor"
+supply = 0
+filter = "temperature"
+
+[[channel]]
+id = "mat"
+quantity = "manifold air temperature"
+spn = 105
+pin = "J1-C2"
+location = "cac.t_out_k"          # the sensor sees air leaving the cooler (location imt)
+element = "air"
+transfer = "mat_table"
+circuit = "thermistor"
+supply = 0
+filter = "temperature"
+
+[[channel]]
+id = "map"
+quantity = "manifold absolute pressure"
+spn = 102
+pin = ""
+location = "im.p_pa"              # location map
+element = "pressure"
+transfer = "map"
+circuit = "voltage"
+supply = 2
+filter = "pressure"
+
+[[channel]]
+id = "oil_p"
+quantity = "oil gallery pressure, gauge"
+spn = 100
+pin = "J1-A3"
+location = "aux.p_oil_gauge_pa"
+element = "pressure"
+transfer = "oil"
+circuit = "voltage"
+supply = 2
+filter = "pressure"
+
+[[channel]]
+id = "rail_p"
+quantity = "rail pressure, gauge"
+spn = 157
+pin = "J1-E3"
+location = "aux.p_rail_pa"
+element = "pressure"
+transfer = "rail"
+circuit = "voltage_pull_up"
+supply = 1
+filter = "pressure"
+
+[[channel]]
+id = "bap"
+quantity = "barometric pressure"
+spn = 108
+pin = ""
+location = "amb.p_pa"
+element = "pressure"
+transfer = "bap"
+circuit = "internal"
+supply = 0
+filter = "pressure"
+
+[[channel]]
+id = "ecu_t"
+quantity = "ECU temperature"
+spn = 1136
+pin = ""
+location = "scn.ecu_t_k"
+element = "ecu"
+transfer = "ect_table"
+circuit = "thermistor"
+supply = 0
+filter = "temperature"
+
+[[channel]]
+id = "thr"
+quantity = "primary analog throttle"
+spn = 91
+pin = ""
+location = "scn.throttle"
+element = "none"
+transfer = "throttle"
+circuit = "voltage"
+supply = 3
+filter = "throttle"
+
+[[channel]]
+id = "wif"
+quantity = "water in fuel"
+spn = 97
+pin = "J1-B2"
+location = "scn.wif"
+element = "none"
+transfer = "wif"
+circuit = "voltage"
+supply = 0
+filter = "none"
+
+[[channel]]
+id = "vbat"
+quantity = "ECU battery supply"
+spn = 168
+pin = "J2-L1"
+location = "scn.battery_v"
+element = "none"
+transfer = "battery_monitor"
+circuit = "internal"
+supply = 0
+filter = "none"
+
+[[channel]]
+id = "sup1"
+quantity = "sensor supply 1"
+spn = 3509
+pin = "J1-D3"
+location = "sup.1_v"
+element = "none"
+transfer = "supply_monitor"
+circuit = "internal"
+supply = 0
+filter = "none"
+
+[[channel]]
+id = "sup2"
+quantity = "sensor supply 2"
+spn = 3510
+pin = "J1-F3"
+location = "sup.2_v"
+element = "none"
+transfer = "supply_monitor"
+circuit = "internal"
+supply = 0
+filter = "none"
+
+[[channel]]
+id = "sup3"
+quantity = "sensor supply 3"
+spn = 3511
+pin = ""
+location = "sup.3_v"
+element = "none"
+transfer = "supply_monitor"
+circuit = "internal"
+supply = 0
+filter = "none"

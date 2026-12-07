@@ -1,0 +1,2086 @@
+# Audit ledger, slice degradation: oil degradation, wear, fouling, component life and maintenance cost
+# assumptions (DG, MC, SDG, SMC, NDG, NMC). One [[item]] per inventory entry of data/audit/slices.toml.
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG1"
+name = "oil_pan_volume_m3"
+quantity = "Oil fill volume of the 4045HF285 crankcase with oil pan option 1903."
+searched = [
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 (searched 'oil pan', option codes): oil fill by pan option on file p.149 (4045, option 1903: 13.0 L); p.38 lists the pans of the 86 kW rating as 1903, 19AE, 19BC, 1923 and 1976",
+  "Stored deere-4045hf285-performance-curve-86kw-2006 and deere-ctm104-base-engine-2014 (searched 'oil capacity', 'crankcase'): no single capacity, the fill depends on the pan option",
+  "Existing fact lube.oil_capacity in data/engines/deere-4045/facts/lube.toml",
+]
+outcome = "engine"
+kind = "fact"
+value = 0.013
+range = [0.013, 0.0205]
+facts = [
+  "lube.oil_capacity [deere-omrg37407-powertech-e-operators-manual-2018 p.149] (existing fact: option 1903 13.0 L, 19BC 14.7 L, 1923 15.0 L, 19AE 15.2 L, 1976 20.5 L)",
+]
+citations = [
+  "deere-omrg37407-powertech-e-operators-manual-2018 p.149",
+  "deere-omrg37407-powertech-e-operators-manual-2018 p.38",
+]
+decision = "Replace the assumption by the existing fact: 13.0 L is printed for pan 1903, and the range 13.0-20.5 L is the span of the five pans the manual lists for the 86 kW rating. Which pan the simulated unit carries stays a stated choice of configuration."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG2"
+name = "oil_density_kg_per_m3"
+quantity = "Density of new SAE 15W-40 engine oil (John Deere Plus-50 II) in the 4045 sump."
+searched = [
+  "Stored deere-plus-50-ii-product-specification-sheet (searched 'density'): viscosity, TBN, pour and flash point, no density",
+  "Web query 'John Deere Plus-50 II 15W-40 safety data sheet relative density kg/m3': the blender's safety data sheet, stored as chevron-deere-plus-50-ii-15w-40-sds-2017: density 0.8795 kg/l at 15 degC (typical), specific gravity 0.8750-0.90 (file p.4)",
+  "Web query 'Shell Rotella T 15W-40 CI-4 technical data sheet density kg/l TBN kinematic viscosity 100 °C pdf': shell-rotella-t-triple-protection-15w-40-cj4-tds-2015, 0.879 kg/l at 15 degC (file p.2)",
+]
+outcome = "part"
+kind = "fact"
+value = 879.5
+range = [875.0, 900.0]
+facts = [
+  "lube.oil_density [chevron-deere-plus-50-ii-15w-40-sds-2017 p.4]",
+]
+citations = [
+  "chevron-deere-plus-50-ii-15w-40-sds-2017 p.4",
+  "shell-rotella-t-triple-protection-15w-40-cj4-tds-2015 p.2",
+]
+decision = "Adopt 879.5 kg/m3 at 15 degC with the range of the same sheet: it is the maker's sheet for the recommended oil, and a second maker's 15W-40 agrees to 0.5 kg/m3. The sheet gives no temperature dependence, so 'at fill temperature' stays an approximation."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG3"
+name = "oil_consumption_per_fuel"
+quantity = "Mass of engine oil the 4045 consumes per mass of fuel burned, new engine."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for '\"oil consumption\"': deere-ctm104-base-engine-2014 p.440 and p.457 print Deere's limit of acceptable long-term consumption, 0.95 L of oil per 379 L of fuel (400:1); the earlier 'no Deere consumption figure' note is wrong for the limit; no typical value in any Deere document",
+  "Stored deere-4045hf285-performance-curve-86kw-2006 (searched 'oil', 'blow-by'): maximum oil carry-over in blow-by 1.0 g/h, no consumption",
+  "New document froelund-swri-oil-consumption-diesel-emissions-nrel-workshop (read as page images): a good diesel engine stays below 0.10 % relative oil consumption (oil per fuel) at every operating point (file p.4); engines not named",
+  "Web page dieselnet.com/tech/lube_cons.php (Lubricating Oil Consumption): subscription preview only; the search listing quotes Froelund's 0.10-0.45 g/kWh, 0.05-0.23 % of fuel for 2002 heavy- and medium-duty engines; not opened in full",
+  "Web query 'diesel engine lubricating oil consumption typical percent of fuel consumption heavy-duty \"oil consumption\" g/kWh OR \"% of fuel\" measured study open access': DieselNet page (preview), SAE 2005-01-3715 (paywalled), the Froelund workshop slides",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results: 0.033-0.050 % of fuel by volume for that fleet",
+]
+outcome = "engine"
+kind = "estimated"
+range = [0.0003, 0.0026]
+facts = [
+  "lube.oil_consumption.max [deere-ctm104-base-engine-2014 p.440]",
+]
+citations = [
+  "deere-ctm104-base-engine-2014 p.440",
+  "deere-ctm104-base-engine-2014 p.457",
+  "froelund-swri-oil-consumption-diesel-emissions-nrel-workshop p.4",
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+]
+paywalled = [
+  "Laboratory Benchmarking of Seven Model Year 2003-2004 Heavy-Duty Diesel Engines Using a CI-4 Lubricant, SAE Technical Paper 2005-01-3715, https://saemobilus.sae.org/papers/laboratory-benchmarking-seven-model-year-2003-2004-heavy-duty-diesel-engines-using-a-ci-4-lubricant-2005-01-3715",
+  "Lubricating Oil Consumption, DieselNet Technology Guide (subscription), https://dieselnet.com/tech/lube_cons.php",
+]
+decision = "Keep 0.1 % and change the range to 0.03-0.26 %. The upper bound is Deere's own acceptance limit for this engine family (1 qt per 100 gal, about 0.26 % by mass at 0.88 and 0.84 kg/l); the lower bound is a measured fleet average of another engine class, and a laboratory source puts a good diesel below 0.10 %. No source prints a typical value for the 4045."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG4"
+name = "soot_at_500_h_rated"
+quantity = "Soot mass fraction of the 4045's oil after 500 h at rated power from fresh oil."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'soot': Deere documents print no soot-in-oil figure; limits only in the Detroit, Navistar and Cummins oil-analysis documents",
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): soot is 'normal' below 1.5 % at the 500 h reading of medium and large engines and at the 250 h reading of small Deere engines (2012, p.1); the 2010 viscosity table treats soot of 2-4 % at about 500 h as high (2010, p.1)",
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213: accelerated tests (retarded timing), not a field rate",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "Stored agocs-2024-lubricants-soot-oil-condition p.9-10: linear accumulation, test-bench oil without top-up",
+]
+outcome = "sibling"
+kind = "estimated"
+citations = [
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1",
+  "agocs-2024-lubricants-soot-oil-condition p.10",
+]
+paywalled = [
+  "Laboratory Benchmarking of Seven Model Year 2003-2004 Heavy-Duty Diesel Engines Using a CI-4 Lubricant, SAE Technical Paper 2005-01-3715, https://saemobilus.sae.org/papers/laboratory-benchmarking-seven-model-year-2003-2004-heavy-duty-diesel-engines-using-a-ci-4-lubricant-2005-01-3715",
+]
+decision = "Keep 1.0 % with the range 0.5-2 %. The reviewer's point holds for the old citation: the Agocs page shows only that soot rises linearly. The bound now comes from Deere's dealer guideline, stored as text in this pass: soot below 1.5 % is normal at a 500 h sample and 2 % or more at 500 h is called high. That bounds field oil of Deere engines as a class; the 4045 is not named and no accumulation rate is printed."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG5"
+name = "soot_phi_exponent"
+quantity = "Exponent of the equivalence ratio in the model's soot-to-oil source term."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'soot' and 'smoke': no relation between soot reaching the oil and equivalence ratio",
+  "Deere documents of the variant (operator's manual, CTM104, CTM502, performance curve): smoke values at rated points only, no soot-in-oil data",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "Stored agocs-2024-lubricants-soot-oil-condition and docs/references/degradation.md section 1.1: no open soot-to-oil transfer law",
+]
+outcome = "none"
+kind = "assumed"
+decision = "Keep as an assumed model constant with its full range; no document or paper found gives a fitted dependence of soot-in-oil on equivalence ratio."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG6"
+name = "fuel_dilution_equilibrium_rated"
+quantity = "Equilibrium mass fraction of fuel in the 4045's hot oil at continuous rated operation."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'fuel dilution': limits only (Detroit 2.5 %, Cummins 5 %, Navistar: use viscosity); Deere operator's manual p.31 only says a rising level may indicate dilution",
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): fuel is 'normal' below 1 % (both versions, p.1)",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions p.3: dilution up to 10 % in short-trip passenger cars, no steady value for an industrial diesel",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement': SAE 2019-01-2354 and a 2021 paper in Fuel, both paywalled, describe fitted evaporation models; no open constant",
+]
+outcome = "sibling"
+kind = "estimated"
+citations = [
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+  "taylor-2021-lubricants-fuel-lubricant-interactions p.3",
+]
+paywalled = [
+  "Prediction of Oil Dilution by Post-injection in DPF Regeneration Mode, SAE Technical Paper 2019-01-2354, https://saemobilus.sae.org/papers/prediction-oil-dilution-post-injection-dpf-regeneration-mode-2019-01-2354",
+  "Prediction of oil dilution formation rate due to post injections in diesel engines, Fuel (2021), https://www.sciencedirect.com/science/article/pii/S0016236121014897",
+]
+decision = "Keep 0.5 % with its range: it sits inside the 'normal' band below 1 % of Deere's dealer guideline, now stored as text; no measured steady dilution for this engine was found."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG7"
+name = "fuel_evaporation_tau_s"
+quantity = "Time constant with which diesel fuel evaporates from the 4045's sump oil at 100 degC."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'evaporat': no fuel-from-oil evaporation data",
+  "Deere documents of the variant: none address fuel evaporation from oil",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement': SAE 2019-01-2354 and a 2021 paper in Fuel, both paywalled, describe fitted evaporation models; no open constant",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions and chybowski-2024-energies-fuel-dilution-oil-model: mixing rules and flash point, no evaporation kinetics",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Prediction of Oil Dilution by Post-injection in DPF Regeneration Mode, SAE Technical Paper 2019-01-2354, https://saemobilus.sae.org/papers/prediction-oil-dilution-post-injection-dpf-regeneration-mode-2019-01-2354",
+  "Prediction of oil dilution formation rate due to post injections in diesel engines, Fuel (2021), https://www.sciencedirect.com/science/article/pii/S0016236121014897",
+]
+decision = "Keep as an assumed constant. Two papers with fitted evaporation models exist but are paywalled; until one is bought the value has no source."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG8"
+name = "fuel_evaporation_t_e_k"
+quantity = "Temperature rise of the sump oil that multiplies the fuel evaporation rate by e."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'evaporat': no fuel-from-oil evaporation data",
+  "Deere documents of the variant: none address fuel evaporation from oil",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement': SAE 2019-01-2354 and a 2021 paper in Fuel, both paywalled, describe fitted evaporation models; no open constant",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions and chybowski-2024-energies-fuel-dilution-oil-model: mixing rules and flash point, no evaporation kinetics",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Prediction of Oil Dilution by Post-injection in DPF Regeneration Mode, SAE Technical Paper 2019-01-2354, https://saemobilus.sae.org/papers/prediction-oil-dilution-post-injection-dpf-regeneration-mode-2019-01-2354",
+  "Prediction of oil dilution formation rate due to post injections in diesel engines, Fuel (2021), https://www.sciencedirect.com/science/article/pii/S0016236121014897",
+]
+decision = "Keep as an assumed constant. Two papers with fitted evaporation models exist but are paywalled; until one is bought the value has no source."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG9"
+name = "fuel_per_cold_start_kg"
+quantity = "Mass of fuel that reaches the 4045's sump during one cold start."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'cold start' and 'dilution': no quantity per start",
+  "Deere operator's manual and CTM104: cold-start aids and procedures, no dilution figure",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement': SAE 2019-01-2354 and a 2021 paper in Fuel, both paywalled, describe fitted evaporation models; no open constant",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions p.3: cold operation dilutes oil, no mass per start",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Prediction of Oil Dilution by Post-injection in DPF Regeneration Mode, SAE Technical Paper 2019-01-2354, https://saemobilus.sae.org/papers/prediction-oil-dilution-post-injection-dpf-regeneration-mode-2019-01-2354",
+]
+decision = "Keep as assumed with its wide range; no source quantifies fuel to the sump per start for a heavy-duty diesel."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG10"
+name = "shear_loss_asymptote"
+quantity = "Permanent loss of 100 degC kinematic viscosity of a 15W-40 oil by shear of its viscosity-index improver, as a fraction of the new value."
+searched = [
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213",
+  "Stored deere-plus-50-ii-product-specification-sheet p.1: 15.6 cSt new at 100 degC",
+  "Stored ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16: 12.5 cSt used-oil minimum for 15W-40",
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages); its table of estimated engine oil viscosity in engine use at 100 degC prints for 15W-40 Plus-50 II: new 16.0-15.1, 50 h 14.7-13.2, 125 h 13.7-12.5, 250 h 13.5-14.7, 500 h 15.5-16.7 cSt, 'at 125H the oil reaches the lowest viscosity point' (2012, p.1); the 2010 version prints 15.1-15.7 new and 12.5-13.5 at 125 h",
+]
+outcome = "sibling"
+kind = "estimated"
+value = 0.15
+range = [0.09, 0.22]
+citations = [
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1",
+  "api-1509-24th-edition-eolcs p.195",
+  "api-1509-24th-edition-eolcs p.213",
+]
+decision = "Change to 15 % with range 9-22 %. Deere's own table for this oil in engine use puts the lowest viscosity at 125 h, 13.7-12.5 cSt against 16.0-15.1 cSt new: 16 % between band centres, 9 % and 22 % between the band edges; the 2010 version gives the same 16 %. The drop includes normal fuel dilution (below 1 %), hence 15 %. The stored copies are text renderings of unofficial uploads, and the table speaks of Deere engines as a class, so this is an estimate, not a fact of the 4045; the API shear limits (up to 19.9 % loss) are consistent with it."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG11"
+name = "shear_tau_s"
+quantity = "Operating time over which the oil's shear loss approaches its asymptote at rated speed."
+searched = [
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213: shear is specified in bench cycles (30 or 90 passes), not in engine hours",
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages); its table of estimated engine oil viscosity in engine use at 100 degC prints for 15W-40 Plus-50 II: new 16.0-15.1, 50 h 14.7-13.2, 125 h 13.7-12.5, 250 h 13.5-14.7, 500 h 15.5-16.7 cSt, 'at 125H the oil reaches the lowest viscosity point' (2012, p.1); the 2010 version prints 15.1-15.7 new and 12.5-13.5 at 125 h",
+  "Stored documents of all three engines and their siblings, full-text search for 'shear': Navistar IK1200776 p.2-4 states that oil-actuated injectors shear the oil; no time constant anywhere",
+  "Web query 'permanent shear viscosity loss engine oil field service hours viscosity modifier degradation heavy-duty diesel \"viscosity loss\" early drain interval study': two SAE field studies of viscosity-modifier shear in heavy-duty engines (2003-01-3223 and a 2014 field and bench study), both paywalled",
+  "Web query 'used oil viscosity decrease first hours operation polymer shear diesel engine kinematic viscosity 100 °C versus operating hours measurement open access': passenger-car oil studies per distance, no time constant for a heavy-duty 15W-40",
+  "Web query 'Kurt Orbahn 30 cycles 90 cycles correlation field shear heavy-duty diesel miles \"permanent shear stability index\" truck fleet' and the open Infineum article 'Shear stability up close' (infineuminsight.com/en-gb/articles/shear-stability-up-close/): 90 bench cycles match the loss at a 35,000 mile drain; no curve against hours or miles",
+]
+outcome = "sibling"
+kind = "estimated"
+value = 180000.0
+range = [108000.0, 360000.0]
+citations = [
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+]
+paywalled = [
+  "Mechanical Degradation of Viscosity Modifiers in Heavy Duty Diesel Engine Lubricants in Field Service, SAE Technical Paper 2003-01-3223, https://saemobilus.sae.org/papers/mechanical-degradation-viscosity-modifiers-heavy-duty-diesel-engine-lubricants-field-service-2003-01-3223",
+  "Field and Bench Study of Shear Stability of Heavy Duty Diesel Lubricants, SAE International Journal of Fuels and Lubricants (2014), https://www.jstor.org/stable/26273728",
+]
+decision = "Change to 50 h with range 30-100 h. The reviewer is right that the first pass searched for soot, not shear; the shear searches are now listed, and the field studies they find are paywalled. The time scale comes from Deere's viscosity table: between band centres the oil has lost 1.6 cSt at 50 h and 2.45 cSt at 125 h, where it is lowest; a first-order approach through both points has a time constant of about 58 h in field use, shorter at rated speed. Derived from a table of expected values for Deere engines as a class, so an estimate."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG12"
+name = "fuel_nu100_m2_per_s"
+quantity = "Kinematic viscosity of diesel fuel at 100 degC, used in the oil-fuel viscosity mixing rule."
+searched = [
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions p.2, Table 1 (searched '\"kinematic viscosity\" diesel'): measured diesel fuel 3.08, 2.16, 1.62 and 1.28 cSt at 40, 60, 80 and 100 degC; text: an earlier US study found about 4 to 1.5 cSt from 20 to 100 degC",
+  "Stored chevron-diesel-fuels-technical-review-2007 p.52 and ddc-7se270-lubricating-oil-fuel-filters-2007 p.26: specification limits at 40 degC only",
+  "Stored cat-sebu6250-32-machine-fluids-recommendations-2023 p.103: limits at 40 degC only",
+]
+outcome = "literature"
+kind = "literature"
+value = 1.28e-06
+range = [1.28e-06, 1.5e-06]
+citations = [
+  "taylor-2021-lubricants-fuel-lubricant-interactions p.2",
+]
+decision = "Change to 1.28 cSt with range 1.28-1.5 cSt, the two values the stored review prints for 100 degC (a measured table and an earlier US study). The first-pass lower bound of 1.0 cSt was not printed anywhere and is withdrawn, as is the present value of 1.0 cSt."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG13"
+name = "soot_thickening_per_mass_fraction"
+quantity = "Relative rise of the oil's 100 degC kinematic viscosity per mass percent of soot."
+searched = [
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213: Mack T-11 requires at least 6.00 % soot before the viscosity has risen 12.0 mm2/s; Mack T-8E allows a relative viscosity of 2.1 at 4.8 % soot and 11.5 mm2/s at 3.8 %",
+  "Stored agocs-2024-lubricants-soot-oil-condition p.11: viscosity rises with soot and returns when soot is removed; no coefficient for a 15W-40 heavy-duty oil",
+  "Stored deere-plus-50-ii-product-specification-sheet p.1: 15.6 cSt new",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "New document deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1: 15W-40 at 500 h 15.5-16.0 cSt, with soot of 2-4 % at about 500 h 16.1-17.5 cSt, about 1 cSt more for roughly 2 points more soot",
+]
+outcome = "literature"
+kind = "estimated"
+range = [2.0, 13.0]
+citations = [
+  "api-1509-24th-edition-eolcs p.213",
+  "api-1509-24th-edition-eolcs p.196",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1",
+]
+decision = "Keep 5 % per percent and set the upper bound to 13: for an oil of the CI-4 PLUS or later class the T-11 limit caps the average rise at 12 mm2/s per 6 % soot, about 13 % per percent on 15.6 cSt. These are pass limits of an accelerated test, so they bound the value and do not give it."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG14"
+name = "tbn_limit"
+quantity = "Total base number at which the 4045's oil is condemned."
+searched = [
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): the 2010 version prints TBN of engines normal above 5, abnormal 2.6-4.9, critical below 2.5; the 2012 table (abnormal below 3, critical below 2 with 15 ppm fuel) lies on pages the stored text does not hold",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'OILSCAN', 'TBN', 'soot', 'oil analysis'): recommend the OILSCAN programme, print no numeric limits",
+  "Stored cummins-3810340-engine-oil-analysis-recommendations-2009 p.16, ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16, ddc-6se483-series-60-service-manual-2004 p.1336, navistar-ik1200776-understanding-used-oil-analysis-2014 p.2-3: other makers' limits",
+]
+outcome = "sibling"
+kind = "literature"
+citations = [
+  "navistar-ik1200776-understanding-used-oil-analysis-2014 p.3",
+  "cummins-3810340-engine-oil-analysis-recommendations-2009 p.16",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1",
+]
+paywalled = [
+  "The two 1988 Tribology International papers on TBN depletion modelling named in docs/references/degradation.md (listings only)",
+]
+decision = "Keep 3 mg KOH/g as a literature value: Navistar prints 3 as its critical level and 3.5 as abnormal, Cummins 2.5. Deere's own 2012 figure (abnormal below 3) is on pages that could not be stored; the stored 2010 version prints other bands (abnormal 2.6-4.9, critical below 2.5), so the Deere basis should be cited with that caveat."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG15"
+name = "soot_limit"
+quantity = "Soot mass fraction at which the 4045's oil is condemned."
+searched = [
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): soot below 1.5 %, 1.5-2.9 %, 3-4.9 %, above 5 % in both versions (p.1)",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'OILSCAN', 'TBN', 'soot', 'oil analysis'): recommend the OILSCAN programme, print no numeric limits",
+  "Stored cummins-3810340-engine-oil-analysis-recommendations-2009 p.16, ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16, ddc-6se483-series-60-service-manual-2004 p.1336, navistar-ik1200776-understanding-used-oil-analysis-2014 p.2-3: other makers' limits",
+]
+outcome = "sibling"
+kind = "literature"
+citations = [
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+  "cummins-3810340-engine-oil-analysis-recommendations-2009 p.16",
+  "navistar-ik1200776-understanding-used-oil-analysis-2014 p.3",
+]
+decision = "Keep 3 %: Deere's guideline, now stored as text, starts its upper abnormal band at 3 % and Cummins prints 3.0 % for midrange engines; Navistar prints 4 % and Detroit 1.5 % for older oils."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG16"
+name = "fuel_limit"
+quantity = "Fuel mass fraction at which the 4045's oil is condemned."
+searched = [
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): fuel below 1 %, 1-1.5 %, 1.6-2 %, above 2 % and 'the allowable limit is <2% of volume' (2010, p.1); the 2012 small-engine table prints the same bands",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'OILSCAN', 'TBN', 'soot', 'oil analysis'): recommend the OILSCAN programme, print no numeric limits",
+  "Stored cummins-3810340-engine-oil-analysis-recommendations-2009 p.16, ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16, ddc-6se483-series-60-service-manual-2004 p.1336, navistar-ik1200776-understanding-used-oil-analysis-2014 p.2-3: other makers' limits",
+]
+outcome = "sibling"
+kind = "literature"
+citations = [
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+  "ddc-6se483-series-60-service-manual-2004 p.1336",
+  "cummins-3810340-engine-oil-analysis-recommendations-2009 p.16",
+]
+decision = "Keep 2 %. The reviewer was right that no stored source printed it; Deere's guideline is now stored as text and prints critical above 2 % and an allowable limit below 2 % of volume for Deere engines as a class. Detroit's 2.5 % and Cummins' 5 % give the upper range."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG17"
+name = "nu100_limit_m2_per_s"
+quantity = "Lowest 100 degC kinematic viscosity at which the 4045's 15W-40 oil is still acceptable."
+searched = [
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): 'viscosity should never be more than 1.0 cSt lower than expected viscosity at hour level' (2012, p.1), with expected 13.7-12.5 cSt at 125 h",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'OILSCAN', 'TBN', 'soot', 'oil analysis'): recommend the OILSCAN programme, print no numeric limits",
+  "Stored cummins-3810340-engine-oil-analysis-recommendations-2009 p.16, ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16, ddc-6se483-series-60-service-manual-2004 p.1336, navistar-ik1200776-understanding-used-oil-analysis-2014 p.2-3: other makers' limits",
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213: 12.5 mm2/s is the minimum after shear for an XW-40 oil (file p.192, 195)",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "api-1509-24th-edition-eolcs p.195",
+  "ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+]
+decision = "Keep 12.5 cSt: the lower edge of the SAE 40 grade used by API and by Detroit. Deere's own rule, now readable, is 1 cSt below the expected value, which at the 125 h minimum (13.7-12.5 cSt) gives 12.7-11.5 cSt, around the same figure."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG18"
+name = "filter_paper_area_m2"
+quantity = "Filter paper area of the primary air cleaner element fitted to the 4045HF285."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for '\"dust capacity\" OR \"dirt holding\" OR \"dust holding\"' and 'donaldson': nothing on element area or dust capacity",
+  "Stored deere-4045hf285-performance-curve-86kw-2006 p.2: engine air flow 8.3 m3/min, maximum intake restriction and required air cleaner efficiency; the air cleaner is chosen by the installer, no element named",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 p.91, 101, 123: service by restriction indicator; no element part number",
+  "Web query 'Donaldson air filter primary element dust capacity grams ISO 5011 \"media area\" engine air cleaner FPG OR \"PowerCore\" specification sheet' and Donaldson product specification sheets (for example P139293): dimensions and the test standard, no media area or dust capacity",
+  "Stored dziubak-2021-separations-two-stage-air-filter p.7: papers hold 220-250 g/m2",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "dziubak-2021-separations-two-stage-air-filter p.7",
+]
+decision = "Keep 3 m2 as assumed. The engine is sold without an air cleaner, no part number exists to look up, and maker's sheets for elements of this size print neither area nor dust capacity."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG19"
+name = "filter_efficiency"
+quantity = "Mass efficiency of the air cleaner the 4045HF285 installation must have."
+searched = [
+  "Stored deere-4045hf285-performance-curve-86kw-2006 p.2, Engine Installation Criteria, Air System (searched '\"air cleaner\" efficiency'): 'Air Cleaner Efficiency--% ... 99.9'; already recorded as fact air.air_cleaner_efficiency; the basis 'structural' in the assumption file overlooks it",
+  "Stored deere-4045hfc92 performance curves (Interim Tier 4 sibling): the same line",
+  "Donaldson ECG catalogue (donaldson-f110027-ecg-konepac-air-cleaner-catalog): no efficiency figure",
+]
+outcome = "engine"
+kind = "fact"
+value = 0.999
+facts = [
+  "air.air_cleaner_efficiency [deere-4045hf285-performance-curve-86kw-2006 p.2] (existing fact)",
+]
+citations = [
+  "deere-4045hf285-performance-curve-86kw-2006 p.2",
+]
+decision = "Replace the assumption by the fact: Deere prints 99.9 % for this variant as an installation requirement. The value does not change; the range should be dropped or kept only for a damaged element."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG20"
+name = "cac_conductance_loss_asymptote"
+quantity = "Largest loss of heat-transfer conductance of the 4045's air-to-air charge air cooler by air-side fouling."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'charge air cooler' with 'foul', 'clean', 'plugg': inspection and cleaning instructions only",
+  "Deere operator's manual and CTM104: keep the cooler fins clean; no performance loss figure",
+  "Web query 'charge air cooler fouling effectiveness loss field study diesel truck': only the paywalled ASME paper on charge-air cooler health (2009); no fouling rate or asymptote",
+  "Stored abarham-2011-deer-egr-cooler-thermophoretic-deposition p.4: 20-30 % loss for EGR coolers (gas side, soot), a different mechanism",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Assessment of Charge-Air Cooler Health in Diesel Engines Using Nonlinear Time Series Analysis of Intake Manifold Temperature, ASME J. Dyn. Sys., Meas., Control 131(4) 041009 (2009), https://asmedigitalcollection.asme.org/dynamicsystems/article/131/4/041009/466022",
+]
+decision = "Keep 30 % as assumed. No charge air cooler fouling measurement was found; the EGR cooler figure it borrows is for soot deposition inside tubes, not dust on fins."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG21"
+name = "cac_tau_s"
+quantity = "Time constant of charge air cooler fouling at the reference dust concentration."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'charge air cooler' with 'foul', 'hours': no rate",
+  "Deere documents of the variant: no cleaning interval in hours for the cooler",
+  "Web query 'charge air cooler fouling effectiveness loss field study diesel truck': only the paywalled ASME paper on charge-air cooler health (2009); no fouling rate or asymptote",
+  "Stored lance-2018-ijhmt-egr-cooler-fouling-operating-conditions: asymptotic form for EGR coolers, no charge air cooler rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Assessment of Charge-Air Cooler Health in Diesel Engines Using Nonlinear Time Series Analysis of Intake Manifold Temperature, ASME J. Dyn. Sys., Meas., Control 131(4) 041009 (2009), https://asmedigitalcollection.asme.org/dynamicsystems/article/131/4/041009/466022",
+]
+decision = "Keep 3000 h as assumed with its factor-of-ten range; no source."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG22"
+name = "dust_ref_kg_per_m3"
+quantity = "Ambient dust concentration to which the charge air cooler fouling time constant DG21 is referred."
+searched = [
+  "Stored dziubak-2022-energies-inlet-dust-engine-wear p.4-5: dust concentrations on roads and off-road",
+  "Not an engine property: it only fixes the dust level at which DG21 is quoted",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dziubak-2022-energies-inlet-dust-engine-wear p.4",
+]
+decision = "Keep. It is a normalising constant of the model, meaningful only together with DG21."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG23"
+name = "turbo_tau_s"
+quantity = "Time constant of efficiency loss of the 4045's turbocharger compressor and turbine by fouling at rated flow."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'turbocharger' with 'foul', 'deposit', 'clean': inspection for deposits only",
+  "Deere CTM104 and operator's manual: turbocharger inspection, no cleaning interval or performance loss",
+  "Web query 'turbocharger compressor fouling efficiency loss truck diesel closed crankcase ventilation oil deposits hours': SAE papers on compressor deposits from crankcase ventilation oil (2013, 2019), both paywalled; a Parker Racor brochure without numbers",
+  "Stored karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.28-30: marine heavy-fuel engines, 10 % delivery pressure in about 12000 h",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.28",
+]
+paywalled = [
+  "Eliminating Engine Performance Degradation Over Time Through Crankcase Ventilation Oil Mist Separation (title as listed), SAE International Journal of Engines, 2013, https://www.jstor.org/stable/26277661",
+  "Insight into Effect of Blow-By Oil Mist Deposits on Turbocharger Performance Deterioration in a Diesel Engine, SAE Technical Paper 2019-26-0340, https://saemobilus.sae.org/papers/insight-effect-blow-oil-mist-deposits-turbocharger-performance-deterioration-a-diesel-engine-2019-26-0340",
+]
+decision = "Keep 4000 h with its range. The only printed rate is for marine engines on heavy fuel and does not transfer to a distillate-fuelled industrial engine; papers on compressor deposits from crankcase ventilation oil are paywalled."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG24"
+name = "injector_spray_loss_asymptote"
+quantity = "Largest loss of combustion efficiency of the 4045 from deposits in its common-rail injector nozzles."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'injector' with 'deposit', 'coking': none",
+  "Deere CTM502 and CTM104: injector tests and replacement, no deposit effect",
+  "Web query 'injector nozzle coking field heavy-duty diesel flow loss percent after hours unit injector deposits power loss study': butmarasri-2022-ijae-nozzle-hole-deposit-fuel-injection (stored: zinc-accelerated rig, injection rate down 10-19 % in 10-20 h, levelling after 5-10 h), an ASME paper and SAE 2020-28-0332 (paywalled); no field rate",
+  "Stored mcgilvery-imperial-diesel-injector-nozzle-deposits p.4: at least 5 % power loss in the zinc-accelerated DW10B test",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "butmarasri-2022-ijae-nozzle-hole-deposit-fuel-injection p.6",
+]
+paywalled = [
+  "Diesel Injector Coking: Optical-Chemical Analysis of Deposits and Influence on Spray Behavior, ASME J. Eng. Gas Turbines Power 134(6) 062801 (2012), https://asmedigitalcollection.asme.org/gasturbinespower/article/134/6/062801/409081",
+  "Experimental Analysis of Injector Nozzle Coking in a Multi-Cylinder Diesel Engine Considering Worst-Case Operating Conditions Including Engine Exhaust Brake, SAE Technical Paper 2020-28-0332, https://www.sae.org/articles/experimental-analysis-injector-nozzle-coking-multi-cylinder-diesel-engine-considering-worst-case-operating-conditions-including-engine-exhaust-brake-2020-28-0332",
+]
+decision = "Keep 1 % as assumed. Published deposit tests report loss of injected fuel or power under zinc-doped fuel, not a loss of combustion efficiency, and none is a field measurement."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG25"
+name = "injector_tau_s"
+quantity = "Time constant of nozzle deposit build-up in the 4045's injectors at rated fuel flow."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'injector' with 'deposit', 'hours': none",
+  "Deere documents of the variant: no injector service life",
+  "Web query 'injector nozzle coking field heavy-duty diesel flow loss percent after hours unit injector deposits power loss study': butmarasri-2022-ijae-nozzle-hole-deposit-fuel-injection (stored: zinc-accelerated rig, injection rate down 10-19 % in 10-20 h, levelling after 5-10 h), an ASME paper and SAE 2020-28-0332 (paywalled); no field rate",
+  "Stored mcgilvery-imperial-diesel-injector-nozzle-deposits p.4: 32 h accelerated dirty-up",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Diesel Injector Coking: Optical-Chemical Analysis of Deposits and Influence on Spray Behavior, ASME J. Eng. Gas Turbines Power 134(6) 062801 (2012), https://asmedigitalcollection.asme.org/gasturbinespower/article/134/6/062801/409081",
+  "Experimental Analysis of Injector Nozzle Coking in a Multi-Cylinder Diesel Engine Considering Worst-Case Operating Conditions Including Engine Exhaust Brake, SAE Technical Paper 2020-28-0332, https://www.sae.org/articles/experimental-analysis-injector-nozzle-coking-multi-cylinder-diesel-engine-considering-worst-case-operating-conditions-including-engine-exhaust-brake-2020-28-0332",
+]
+decision = "Keep 4000 h as assumed; only accelerated rig times (5 to 32 h) are published."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG26"
+name = "truck_mean_speed_m_per_s"
+quantity = "Mean road speed of the trucks behind Koszalka's liner wear rates, used to turn wear per distance into wear per hour."
+searched = [
+  "Stored koszalka-2011-ein-prc-durability-prediction p.4 and koszalka-2007-kones-cylinder-liner-wear-profile (searched 'km', 'speed', 'hours'): about 10,000 km per month, no operating hours or speed",
+  "Stored international-cge-533-2-dt466-dt530-brochure-2002 p.2: a medium truck engine's oil interval printed as 15,000 mi or 550 h, 27 mph (12.2 m/s)",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1333: stop-and-go service 6,000 miles or 300 hours, 20 mph (8.9 m/s)",
+  "New document fhwa-highway-statistics-2024-table-vm-1: average miles per vehicle in 2024, single-unit trucks 10,880, combination trucks 55,276 (file p.1): distances only, no hours",
+]
+outcome = "literature"
+kind = "estimated"
+range = [8.9, 19.44]
+citations = [
+  "koszalka-2011-ein-prc-durability-prediction p.4",
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.2",
+  "ddc-6se483-series-60-service-manual-2004 p.1333",
+]
+decision = "Keep 50 km/h and extend the lower bound to 32 km/h. The Koszalka papers do not print hours; two engine makers' own mile-hour pairs for trucks give 20 and 27 mph, which bracket the value from below."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG27"
+name = "truck_ring_load_factor"
+quantity = "Mean ring load (peak cylinder pressure times speed, relative to rated) of the truck duty behind the published wear rates."
+searched = [
+  "Stored koszalka-2011-ein-prc-durability-prediction p.4: 12 t trucks with a 110 kW engine, no load data",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.19, Table 4-1: load factor of Series 60 highway trucks 40-45 % long haul, 45-50 % short haul, above 55 % severe",
+  "Stored dieselnet-iso-8178-4-test-cycles: weighting factors only",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "ddc-7se270-lubricating-oil-fuel-filters-2007 p.19",
+  "koszalka-2011-ein-prc-durability-prediction p.4",
+]
+decision = "Keep 0.6 with its range. A maker's table puts truck load factors at 0.40 to above 0.55, which supports the range; load factor there is a power fraction, not the ring load the model uses, so the value itself stays an estimate."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG28"
+name = "liner_limit_at_blowby_limit"
+quantity = "Ratio of blow-by at the liner wear limit to blow-by of the run-in engine."
+searched = [
+  "Stored koszalka-2011-ein-prc-durability-prediction p.4-5 and koszalka-2010-kones-combustion-chamber-tightness p.5: limit of 2.5 times run-in blow-by from retired engines",
+  "Stored deere-4045hf285-performance-curve-86kw-2006 p.2: maximum blow-by air flow 100 L/min and crankcase pressure 0.5 kPa (facts limit.blowby.max, limit.crankcase_pressure.max); an installation sizing figure for the breather",
+  "Stored deere-ctm104-base-engine-2014 and deere-ctm114619-4045-it4-below-130kw-2015 (searched '\"crankcase pressure\"', 'blow-by'): the blow-by test of the Interim Tier 4 manual names causes, no worn-engine limit",
+]
+outcome = "literature"
+kind = "literature"
+facts = [
+  "limit.blowby.max [deere-4045hf285-performance-curve-86kw-2006 p.2] (existing fact)",
+]
+citations = [
+  "koszalka-2011-ein-prc-durability-prediction p.4",
+  "deere-4045hf285-performance-curve-86kw-2006 p.2",
+]
+decision = "Keep 2.5: the factor is printed in the cited paper for a truck engine of similar bore. Deere prints an absolute maximum blow-by of 100 L/min for this variant; the later wave should check the run-in blow-by times 2.5 against it."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG29"
+name = "dust_wear_ref_kg_per_m3"
+quantity = "Dust concentration reaching the cylinders at which abrasive wear equals the dust-free wear."
+searched = [
+  "Stored dziubak-2022-energies-inlet-dust-engine-wear p.20 (searched '1.14', '7000'): prints an engine life of 7000 h at 0.2 mg/m3 and about 2000 h when the aspirated dust mass triples; the exponent 1.14 is printed nowhere in the paper",
+  "Stored documents of all three engines and their siblings, full-text search for 'dust' with 'wear': the makers' manuals warn of dust ingestion, give no rate",
+  "Stored deere-ctm104-base-engine-2014 p.457: silicon check by oil analysis after dust ingestion, no rate",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "dziubak-2022-energies-inlet-dust-engine-wear p.20",
+]
+decision = "Keep, and state it as derived: the paper prints two service lives (7000 h at 0.2 mg/m3, about 2000 h at three times the dust), from which the exponent follows as ln 3.5 / ln 3 = 1.14; that abrasive wear equals dust-free wear at 0.2 mg/m3 is the model's reading of the first point, not a printed statement. Another engine, nothing closer to the 4045."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG30"
+name = "oil_wear_factor"
+quantity = "Multiplier on ring, liner and bearing wear per unit of the oil condition index."
+searched = [
+  "Stored agocs-2024-lubricants-soot-oil-condition p.19: 420 % more tribometer wear volume at the end of oil life",
+  "Stored documents of all three engines and their siblings, full-text search for 'wear' with 'oil change' or 'drain interval': Detroit 7SE270 p.22 says overextended drains cut life to overhaul, no number",
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213: liner wear limits of the Cummins and Mack tests at fixed soot, no dependence on oil age",
+  "Web query 'connecting rod bearing wear rate diesel engine field measurement micrometres per 1000 hours overlay life': a Lubrication Science paper on a 1000 h off-highway engine test and a 2025 Tribology International paper, both behind publisher access; no open rate",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "agocs-2024-lubricants-soot-oil-condition p.19",
+]
+decision = "Keep 1.0 with range 0.3-4.2. Only the upper bound is sourced, from a tribometer and not an engine; the reports show the oil interval depends on this factor, so it should stay flagged as the weakest sourced link of the oil optimum."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG31"
+name = "bearing_life_ratio"
+quantity = "Life of the 4045's connecting rod bearings to their clearance limit, relative to liner life, under the maker's duty."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'bearing' with 'life', 'hours', 'overhaul': clearance limits only",
+  "Stored deere-ctm104-base-engine-2014 p.57: overhaul guidelines by symptoms (oil use, power loss, hard starting), no hours",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Web query 'connecting rod bearing wear rate diesel engine field measurement micrometres per 1000 hours overlay life': a Lubrication Science paper on a 1000 h off-highway engine test and a 2025 Tribology International paper, both behind publisher access; no open rate",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "wvu-jayasinghe-2006-duty-cycles-component-life p.62",
+]
+paywalled = [
+  "Wear study and EHD lubrication analysis on connecting rod big end bearings of off-highway application engine, Lubrication Science (2020), https://onlinelibrary.wiley.com/doi/pdf/10.1002/ls.1497",
+  "Numerical and experimental investigations on life-time wear evolution of commercial vehicle engine main bearings (title as listed), Tribology International (2025), https://www.sciencedirect.com/science/article/pii/S0301679X25004062",
+]
+decision = "Keep 1.2 as assumed. Service sources only show that rings, liners and bearings are renewed together at an in-frame overhaul; no bearing wear rate or life ratio is published openly."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG32"
+name = "bearing_viscosity_exponent"
+quantity = "Exponent with which bearing wear rate grows as oil viscosity falls."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'bearing' with 'viscosity': none",
+  "Deere documents of the variant: oil viscosity grades by temperature, no wear relation",
+  "Web query 'connecting rod bearing wear rate diesel engine field measurement micrometres per 1000 hours overlay life': a Lubrication Science paper on a 1000 h off-highway engine test and a 2025 Tribology International paper, both behind publisher access; no open rate",
+  "Stored krishnan-2014-chalmers-friction-strip-test: mixed-lubrication friction model, no wear exponent",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear study and EHD lubrication analysis on connecting rod big end bearings of off-highway application engine, Lubrication Science (2020), https://onlinelibrary.wiley.com/doi/pdf/10.1002/ls.1497",
+  "Numerical and experimental investigations on life-time wear evolution of commercial vehicle engine main bearings (title as listed), Tribology International (2025), https://www.sciencedirect.com/science/article/pii/S0301679X25004062",
+]
+decision = "Keep 1.0 as an assumed model constant with its range."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG33"
+name = "valve_seat_angle_deg"
+quantity = "Angle of the valve seats in the 4045HF285 two-valve cylinder head."
+searched = [
+  "Stored deere-ctm104-base-engine-2014 p.546 (and p.99), searched '\"seat angle\"': 'Valve Seat Grinding ... Seat Angle 30°'; already recorded as fact geometry.valve_seat_angle; valve face angle 29.25 degrees. The basis 'engine 1 not published' in the assumption file is wrong",
+  "Stored deere-ctm114619-4045-it4-below-130kw-2015 p.108, 1930: 30 degrees for the four-valve sibling as well",
+]
+outcome = "engine"
+kind = "fact"
+value = 30.0
+facts = [
+  "geometry.valve_seat_angle [deere-ctm104-base-engine-2014 p.546] (existing fact)",
+]
+citations = [
+  "deere-ctm104-base-engine-2014 p.546",
+]
+decision = "Replace 45 by the printed 30 degrees; the assumption contradicts an existing fact from Deere's manual for this head."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG34"
+name = "valve_seat_constants"
+quantity = "Impact exponent and seat-area exponent of the Lewis valve recession model for the 4045's seats."
+searched = [
+  "Stored lewis-2004-valve-recession-predictive-model p.13: n 1, j 10 (cast seat), n 0.3, j 6 (sintered) for a 1.8 L car diesel inlet valve",
+  "New document ornl-tm-2009-259-wear-model-diesel-exhaust-valves (searched 'recession', 'angle', 'rate', 'hours'): abrasive seat wear scaled by tan of the seat angle relative to 45 degrees (file p.26), heavy-duty exhaust valves after several hundred hours described, illustrative constants only, no recession per hour",
+  "Web query 'exhaust valve seat recession rate heavy-duty diesel engine mm per 1000 hours test': ornl-tm-2009-259-wear-model-diesel-exhaust-valves (stored), a 2011 paper in Wear (paywalled), an open sensitivity study of the Lewis model (not opened)",
+  "Deere CTM104 (searched 'seat insert', 'recess'): seat width and valve recess specifications, no wear data",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "lewis-2004-valve-recession-predictive-model p.13",
+  "ornl-tm-2009-259-wear-model-diesel-exhaust-valves p.26",
+]
+paywalled = [
+  "Wear mechanism study of exhaust valve system in modern heavy duty combustion engines, Wear 271 (2011), https://www.sciencedirect.com/science/article/pii/S0043164811002171",
+]
+decision = "Keep: the constants are printed for a small car engine and no heavy-duty set exists in the open; the range between the two printed seat materials is the honest spread."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG35"
+name = "exhaust_valve_rate_ratio"
+quantity = "Recession rate of the 4045's exhaust valve seats relative to its intake seats."
+searched = [
+  "New document ornl-tm-2009-259-wear-model-diesel-exhaust-valves (searched 'recession', 'angle', 'rate', 'hours'): abrasive seat wear scaled by tan of the seat angle relative to 45 degrees (file p.26), heavy-duty exhaust valves after several hundred hours described, illustrative constants only, no recession per hour",
+  "Web query 'exhaust valve seat recession rate heavy-duty diesel engine mm per 1000 hours test': ornl-tm-2009-259-wear-model-diesel-exhaust-valves (stored), a 2011 paper in Wear (paywalled), an open sensitivity study of the Lewis model (not opened)",
+  "Stored lewis-2004-valve-recession-predictive-model p.13: intake valves only",
+  "Deere CTM104: the same seat angle, width and recess limits for both valves; no rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear mechanism study of exhaust valve system in modern heavy duty combustion engines, Wear 271 (2011), https://www.sciencedirect.com/science/article/pii/S0043164811002171",
+]
+decision = "Keep 1.5 as assumed; sources describe exhaust seats as hotter and more worn without a ratio."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG36"
+name = "coolant_calendar_share"
+quantity = "Share of the coolant inhibitor depletion of the 4045 that runs on calendar time rather than operating hours."
+searched = [
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 p.41, 91 and facts maintenance.coolant_change.interval: every drain interval is printed as hours or months, whichever first (6000 h or 6 years, 2000 h or 24 months, 3000 h or 36 months, 5000 h or 60 months)",
+  "Stored ddc-7se298-coolant-requirements-2007 p.23: additives deplete 'during normal engine operation', extender at 300,000 miles, 2 years or 10,000 hours",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per'): liner-pitting additive kept between 1.2 and 5.0 units per gallon, tested at 150,000 mi, 4000 h or yearly; nitrite depletes faster than phosphate (file p.7, 32); no rate",
+  "Web query 'supplemental coolant additive nitrite depletion rate heavy duty diesel field test ppm per 1000 hours OR miles liner cavitation pitting rate study': cummins-3666132-coolant-requirements-maintenance-2004 (stored), ASTM STP 1491 (paywalled); no depletion or pitting rate",
+]
+outcome = "engine"
+kind = "estimated"
+citations = [
+  "deere-omrg37407-powertech-e-operators-manual-2018 p.41",
+  "ddc-7se298-coolant-requirements-2007 p.23",
+]
+paywalled = [
+  "ASTM STP 1491, Engine Coolant Technologies, 5th Volume, ASTM International",
+]
+decision = "Keep 0.5 with its range. Deere prints paired hour and calendar limits (1000 h per year), which is why an even split is the neutral reading; no source separates the two mechanisms."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG37"
+name = "coolant_t_e_k"
+quantity = "Coolant temperature rise that multiplies the inhibitor depletion rate by e."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'deplet': qualitative statements only",
+  "Deere operator's manual and CTM104 p.46-47: additives deplete gradually, no temperature dependence",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per'): liner-pitting additive kept between 1.2 and 5.0 units per gallon, tested at 150,000 mi, 4000 h or yearly; nitrite depletes faster than phosphate (file p.7, 32); no rate",
+  "Web query 'supplemental coolant additive nitrite depletion rate heavy duty diesel field test ppm per 1000 hours OR miles liner cavitation pitting rate study': cummins-3666132-coolant-requirements-maintenance-2004 (stored), ASTM STP 1491 (paywalled); no depletion or pitting rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "ASTM STP 1491, Engine Coolant Technologies, 5th Volume, ASTM International",
+]
+decision = "Keep the doubling-per-10-K rule as an assumed constant."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG38"
+name = "coolant_inhibitor_limit"
+quantity = "Fraction of the new inhibitor concentration at which the 4045's coolant must be changed or recharged."
+searched = [
+  "Stored ddc-7se298-coolant-requirements-2007 p.16-17 and facts maintenance.coolant_test.nitrite.min/max (Series 60): nitrite band 900-3200 ppm (other documents 800-3200), recharge at 900 ppm or less: 0.28 of the upper level",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per'): liner-pitting additive kept between 1.2 and 5.0 units per gallon, tested at 150,000 mi, 4000 h or yearly; nitrite depletes faster than phosphate (file p.7, 32); no rate: 1.2 of 5.0 units per gallon, 0.24 of the upper level",
+  "Deere 'Construction and Forestry Reference Guidelines for Wear Metals, Contaminants, Lubricants, Coolant and Fuel': second pass over every route. The dealer document server linked from the Deere parts-marketing index did not serve the file on any request (error 503, connection reset, empty page); no archived copy exists (web archive availability and index queries empty); academia.edu/18450279 shows the text only after sign-up. The reader pages of two uploads render without an account and are now stored as text: deere-cf-wear-metals-contaminants-reference-guidelines-2012 (version 24 July 2012, first four pages) and deere-cf-wear-metals-contaminants-reference-guidelines-2010 (version 12 January 2010, all 16 pages): Cool-Gard nitrite minimum 300 ppm with no maximum printed (2010, p.1), so no ratio follows; the 500-1500 ppm band quoted earlier is on 2012 pages that are not stored",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 p.41 and deere-ctm104-base-engine-2014 p.45-47: test strips and replenishment, no numeric band",
+]
+outcome = "literature"
+kind = "estimated"
+range = [0.24, 0.7]
+citations = [
+  "ddc-7se298-coolant-requirements-2007 p.16",
+  "cummins-3666132-coolant-requirements-maintenance-2004 p.7",
+]
+decision = "Keep 0.5 and widen the lower bound to 0.24: two makers' stored maintenance bands put the recharge point at 0.24 (Cummins, 1.2 of 5.0 units per gallon) and 0.28 (Detroit, 900 of 3200 ppm) of the upper level; a Deere band giving 0.33 is not on a stored page. The model calibrates this fraction to the drain interval, so the choice sets a scale, not a rate."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG39"
+name = "cavitation_damage_tau_s"
+quantity = "Operating time to perforation of a 4045 wet liner by cavitation with fully depleted coolant inhibitor."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'cavitation liner': every maker requires protection; none gives a pitting rate",
+  "Stored deere-ctm104-base-engine-2014 p.45 and deere-ctm114619-4045-it4-below-130kw-2015 p.39: coolant must pass the John Deere Cavitation Test Method; the result is not printed",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per'): liner-pitting additive kept between 1.2 and 5.0 units per gallon, tested at 150,000 mi, 4000 h or yearly; nitrite depletes faster than phosphate (file p.7, 32); no rate",
+  "Web query 'supplemental coolant additive nitrite depletion rate heavy duty diesel field test ppm per 1000 hours OR miles liner cavitation pitting rate study': cummins-3666132-coolant-requirements-maintenance-2004 (stored), ASTM STP 1491 (paywalled); no depletion or pitting rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "ASTM D7583, Standard Test Method for John Deere Coolant Cavitation Test, ASTM International",
+  "ASTM STP 1491, Engine Coolant Technologies, 5th Volume, ASTM International",
+]
+decision = "Keep 2000 h as assumed. The John Deere cavitation test (ASTM D7583) is the document most likely to hold a pitting rate and must be bought."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG40"
+name = "duty_c1"
+quantity = "Off-road duty scenario of the 4045 as ISO 8178 C1 modes and time shares."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1: weighting factors of the ISO 8178 cycles",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dieselnet-iso-8178-4-test-cycles p.1",
+]
+decision = "Keep as a scenario; the weights are the standard's, the choice of C1 for the field duty is the study's."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG41"
+name = "duty_d2"
+quantity = "Generator-set duty scenario of the 4045 as ISO 8178 D2 modes at 1800 rpm."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1: weighting factors of the ISO 8178 cycles",
+  "Not an engine property: a duty scenario chosen for the study",
+  "Stored deere-4045hf285-genset-spec-sheet-2016 p.1: 1800 rpm generator drive rating",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dieselnet-iso-8178-4-test-cycles p.1",
+]
+decision = "Keep as a scenario."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG42"
+name = "utilisation"
+quantity = "Operating hours per year of the 4045 under the three duty scenarios."
+searched = [
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 p.41, 91: interval pairs 500 h or 12 months, 2000 h or 24 months, 6000 h or 6 years, all near 1000 h per year or less",
+  "Not an engine property: a scenario input",
+  "New document epa-420-r-10-016-nr-005d-median-life-annual-activity-load-factor-2010 (the publisher's server refused connections again; opened from the archived copy named in the record): annual activity and load factor of diesel agricultural tractors 475 h and 0.59, light commercial generator sets 338 h and 0.43, irrigation sets 749 h, excavators 1092 h, forklifts 1700 h (file p.27-28)",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "deere-omrg37407-powertech-e-operators-manual-2018 p.91",
+  "epa-420-r-10-016-nr-005d-median-life-annual-activity-load-factor-2010 p.27",
+  "epa-420-r-10-016-nr-005d-median-life-annual-activity-load-factor-2010 p.28",
+]
+decision = "Keep as scenario inputs, with the published figures beside them: the maker's hour-month pairs give 500-1000 h per year, and EPA's nonroad model assumes 475 h for tractors, 338 h for light commercial generator sets and 749-1700 h for irrigation sets, excavators and forklifts. The assumed 1500 h (off-road) and 4000 h (generator) are therefore high-use scenarios and should be reported as such."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG43"
+name = "dust_kg_per_m3"
+quantity = "Ambient dust concentration at the air cleaner inlet under the three duty scenarios."
+searched = [
+  "Stored dziubak-2022-energies-inlet-dust-engine-wear p.4-5: 0.4-100 mg/m3 on highways, up to 2.5 g/m3 off-road",
+  "Not an engine property: a scenario input",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dziubak-2022-energies-inlet-dust-engine-wear p.4",
+]
+decision = "Keep as scenario inputs inside the cited ranges; the reports show results are very sensitive to it, so each scenario value should be reported with the result."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG44"
+name = "cold_starts_per_s"
+quantity = "Cold starts per operating second under the three duty scenarios."
+searched = [
+  "Not an engine property: a scenario input",
+  "Stored documents: no start-frequency statistics",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as scenario inputs."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG45"
+name = "field_fuel_sulfur"
+quantity = "Sulfur mass fraction of the fuel in the field duty scenarios."
+searched = [
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.26, 29: ultra-low sulfur diesel 15 ppm (0.0015 %), on sale for highway use since 2007",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 p.37 and fact fuel.sulfur.recommended_max: below 1000 ppm recommended, higher allowed with shorter oil intervals",
+  "Not an engine property: a scenario input fixed by fuel regulation",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "ddc-7se270-lubricating-oil-fuel-filters-2007 p.26",
+]
+decision = "Keep 15 ppm: it is the regulated fuel, printed in a stored maker's fuel specification."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG46"
+name = "unit_cv"
+quantity = "Unit-to-unit coefficients of variation of the nine degradation rates in the fleet simulation."
+searched = [
+  "Stored koszalka-2007-kones-cylinder-liner-wear-profile p.3: about 20 % difference in liner wear between measuring planes (within engines, not between units)",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine: overhaul mileage spread of about plus or minus 10 % within a service class",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results: make-up oil 0.0002-0.0003 quarts per mile between truck groups",
+  "Web query 'Weibull shape parameter diesel engine cylinder liner piston ring wear life distribution field data trucks': 2024-2025 papers on ring and liner wear reliability behind publisher access; no open spread for a truck or industrial diesel",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul': no maker's B-life document; only forum and reseller pages (leads, not used)",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear life prediction of piston ring and cylinder liner based on ..., Engineering Failure Analysis (2024), https://www.sciencedirect.com/science/article/pii/S1350630724003054",
+]
+decision = "Keep as assumed. One of the nine values has a loosely related source; no published life distribution for these engines or their class was found, and the reports show the optimum depends on this spread."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG47"
+name = "slow_step_s"
+quantity = "Step of the slow-clock integration of the fleet simulation."
+searched = [
+  "docs/reports/m8-degradation-and-maintenance.md: step study",
+  "Not an engine property: a numerical setting",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep; justified by the report's step study."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC1"
+name = "labour_cu_per_s"
+quantity = "Workshop labour rate of the maintenance cost model."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+]
+decision = "Keep as a scenario input. One published figure exists for a truck fleet shop, $50.00 per hour in 2000-2001; it dates and locates the rate, it does not fix a currency unit."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC2"
+name = "downtime_cu_per_s"
+quantity = "Cost of one hour of engine downtime."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; it depends on the application and no published figure was found."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC3"
+name = "oil_change"
+quantity = "Parts cost and duration of an oil and filter change on the 4045."
+searched = [
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1842",
+]
+decision = "Keep as a scenario input. The oil volume is sourced (DG1); for another engine a maker-independent chart gives 0.8 h for the filter and 2.0 h for an engine service, which supports the order of 1 h."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC4"
+name = "oil_sample"
+quantity = "Cost of one oil analysis sample."
+searched = [
+  "Web page deere.com fluid analysis flyer (dswt103) and the Deere parts-marketing fluid analysis index: kits described, no price",
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC5"
+name = "air_filter_change"
+quantity = "Parts cost and duration of a primary air cleaner element change."
+searched = [
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1842",
+]
+decision = "Keep as a scenario input; a published work time for a truck air cleaner is 0.3 h."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC6"
+name = "cac_clean"
+quantity = "Duration of cleaning the charge air cooler."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; no published time."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC7"
+name = "coolant_change"
+quantity = "Parts cost and duration of a coolant drain, flush and refill."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; the coolant volume is a fact (cooling.coolant_capacity), no published time or price."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC8"
+name = "coolant_test"
+quantity = "Cost of one coolant test."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC9"
+name = "valve_adjust"
+quantity = "Parts cost and duration of a valve clearance check and adjustment."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; no Deere labour time is published in the stored manuals."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC10"
+name = "overhaul"
+quantity = "Cost and downtime of a planned in-frame overhaul of the 4045."
+searched = [
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored deere-ctm104-base-engine-2014 p.57: Deere overhaul kits recommended by symptom, no price or time",
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "wvu-jayasinghe-2006-duty-cycles-component-life p.62",
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841",
+]
+decision = "Keep as a scenario input. The list of parts in the statement matches what a service-centre survey reports for an in-frame overhaul; the published work time for a 12.7 L engine overhaul is 30 h, so 40 h downtime for a 4.5 L engine is not contradicted."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC11"
+name = "failure_factor"
+quantity = "Cost multiplier and downtime of an overhaul forced by a wear limit reached in service."
+searched = [
+  "Stored rausand-ntnu-ch9-optimization-of-replacement-intervals: cost ratio as a free parameter",
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; no published ratio of unplanned to planned overhaul cost was found. The reports' age-replacement results depend on it."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC12"
+name = "valve_failure"
+quantity = "Cost and downtime of a cylinder head repair after a valve is held open."
+searched = [
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841",
+]
+decision = "Keep as a scenario input; the published work time for a 12.7 L cylinder head repair is 10.4 h plus 4.0 h to replace."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC13"
+name = "cavitation_failure"
+quantity = "Cost and downtime of repairing a liner perforated by cavitation."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; no published figure."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC14"
+name = "fuel_cu_per_kg"
+quantity = "Fuel price of the cost model."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+]
+decision = "Keep as a scenario input; a dated fleet price is published ($1.53 per gallon in 2000-2001) but the unit is abstract."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC15"
+name = "lost_output_cu_per_j"
+quantity = "Value of output the engine fails to deliver at full-load modes."
+searched = [
+  "Stored Deere documents of the variant (operator's manual, CTM104, CTM502), full-text search for 'labor', 'flat rate', 'hours' with 'replace': no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Not an engine property: a cost input in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a scenario input; application dependent, no published figure."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG1"
+name = "oil_new_properties"
+quantity = "Density, total base number and kinematic viscosity at 100 and 40 degC of the fresh SAE 15W-40 oil in the Series 60."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1323-1336 and ddc-7se270-lubricating-oil-fuel-filters-2007 p.12, 47 (searched 'TBN', '15W-40'): API CI-4/CH-4 15W-40 required, TBN at least 7.0 (D2896) and a list of approved oils with their TBN; no density or viscosity of a product",
+  "New document shell-rotella-t-triple-protection-15w-40-cj4-tds-2015 p.2: 0.879 kg/l at 15 degC, 120 and 15.5 mm2/s at 40 and 100 degC, TBN 10.1",
+  "New document chevron-deere-plus-50-ii-15w-40-sds-2017 p.4 and stored deere-plus-50-ii-product-specification-sheet p.1: 0.8795 kg/l, 128 and 15.6 cSt, TBN 10.5",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 (searched 'MIL-PRF-2104', '15W-40'): military 15W-40 named, no properties",
+  "Stored deere-plus-50-ii-product-specification-sheet p.1: 15W-40, 128 cSt at 40 degC, 15.6 cSt at 100 degC, TBN 10.5; 118 cSt is printed on neither sheet",
+]
+outcome = "literature"
+kind = "literature"
+value = [879.5, 0.0105, 1.56e-05, 0.000128]
+citations = [
+  "deere-plus-50-ii-product-specification-sheet p.1",
+  "chevron-deere-plus-50-ii-15w-40-sds-2017 p.4",
+  "shell-rotella-t-triple-protection-15w-40-cj4-tds-2015 p.2",
+  "ddc-7se270-lubricating-oil-fuel-filters-2007 p.12",
+]
+decision = "Change the 40 degC viscosity to 128 cSt and the density to 879.5 kg/m3, so that all four values come from one printed oil (Plus-50 II 15W-40: 128 and 15.6 cSt, TBN 10.5, 0.8795 kg/l). The reviewer is right that 118 cSt is printed by neither cited sheet; a second maker's 15W-40 prints 120 cSt, 15.5 cSt, TBN 10.1 and 0.879 kg/l. Literature values for the oil class, since Detroit prints no product data."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG2"
+name = "oil_ageing_targets"
+quantity = "Oil consumption per fuel, soot build-up, fuel dilution, fuel evaporation and cold-start fuel of the Series 60 oil ageing model."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results: by volume 0.033-0.050 % of the fuel",
+  "Stored ddc-svc-man-0039-series-60-on-highway-operators-guide-2006 p.68, Figure 11 (searched '\"oil consumption\"'): a chart grading consumption in miles per quart; ddc-6se483-series-60-service-manual-2004 p.1931 refers to a consumption report form, no number",
+  "Stored fact lube.oil_consumption of the 14 L generator-set sibling: 0.18 lb/h at standby power (ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.3)",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1336 and ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16: soot limit 1.5 % (2004) and 4.5 % (2021), fuel 2.5 %; no accumulation rates",
+  "New document froelund-swri-oil-consumption-diesel-emissions-nrel-workshop (read as page images): a good diesel engine stays below 0.10 % relative oil consumption (oil per fuel) at every operating point (file p.4); engines not named",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement': SAE 2019-01-2354 and a 2021 paper in Fuel, both paywalled, describe fitted evaporation models; no open constant",
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213",
+]
+outcome = "sibling"
+kind = "estimated"
+value = [0.0004, 0.008, 3.0, 0.005, 180000.0, 15.0, 0.012]
+facts = [
+  "lube.oil_consumption.per_mile.min [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.19]",
+  "lube.oil_consumption.per_mile.max [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.19]",
+]
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.19",
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+  "froelund-swri-oil-consumption-diesel-emissions-nrel-workshop p.4",
+]
+paywalled = [
+  "Laboratory Benchmarking of Seven Model Year 2003-2004 Heavy-Duty Diesel Engines Using a CI-4 Lubricant, SAE Technical Paper 2005-01-3715, https://saemobilus.sae.org/papers/laboratory-benchmarking-seven-model-year-2003-2004-heavy-duty-diesel-engines-using-a-ci-4-lubricant-2005-01-3715",
+  "Prediction of Oil Dilution by Post-injection in DPF Regeneration Mode, SAE Technical Paper 2019-01-2354, https://saemobilus.sae.org/papers/prediction-oil-dilution-post-injection-dpf-regeneration-mode-2019-01-2354",
+  "Prediction of oil dilution formation rate due to post injections in diesel engines, Fuel (2021), https://www.sciencedirect.com/science/article/pii/S0016236121014897",
+]
+decision = "Change the oil consumption to 0.04 % of fuel (range 0.03-0.10 %): a government fleet study measured it on Series 60 trucks of the same rating, and it is 2.5 times lower than the value carried over from engine 1. Soot, dilution, evaporation and cold-start values stay assumed; no Series 60 rates were found."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG3"
+name = "oil_viscosity_model"
+quantity = "Shear loss, shear time constant, fuel viscosity and soot thickening of the Series 60 oil viscosity model."
+searched = [
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions p.2: diesel fuel 1.28 cSt at 100 degC",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1336: used-oil viscosity at 40 degC may rise 40 % or fall 15 %; ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16: 12.5-21.9 cSt at 100 degC",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "New documents deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1 and deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1: Deere's expected viscosity of 15W-40 in engine use, new 16.0-15.1 cSt, 50 h 14.7-13.2, lowest at 125 h 13.7-12.5 ('15W-40 Other': 14.8-15.5 new, 13.0-12.0 at 125 h); Deere engines, not this one",
+  "Web query 'permanent shear viscosity loss engine oil field service hours viscosity modifier degradation heavy-duty diesel \"viscosity loss\" early drain interval study': two SAE field studies of viscosity-modifier shear in heavy-duty engines (2003-01-3223 and a 2014 field and bench study), both paywalled",
+  "Web query 'used oil viscosity decrease first hours operation polymer shear diesel engine kinematic viscosity 100 °C versus operating hours measurement open access': passenger-car oil studies per distance, no time constant for a heavy-duty 15W-40",
+  "Web query 'Kurt Orbahn 30 cycles 90 cycles correlation field shear heavy-duty diesel miles \"permanent shear stability index\" truck fleet' and the open Infineum article 'Shear stability up close' (infineuminsight.com/en-gb/articles/shear-stability-up-close/): 90 bench cycles match the loss at a 35,000 mile drain; no curve against hours or miles",
+]
+outcome = "literature"
+kind = "estimated"
+value = [0.08, 360000.0, 1.28e-06, 5.0]
+citations = [
+  "taylor-2021-lubricants-fuel-lubricant-interactions p.2",
+  "api-1509-24th-edition-eolcs p.195",
+  "api-1509-24th-edition-eolcs p.213",
+  "ddc-6se483-series-60-service-manual-2004 p.1336",
+]
+paywalled = [
+  "Mechanical Degradation of Viscosity Modifiers in Heavy Duty Diesel Engine Lubricants in Field Service, SAE Technical Paper 2003-01-3223, https://saemobilus.sae.org/papers/mechanical-degradation-viscosity-modifiers-heavy-duty-diesel-engine-lubricants-field-service-2003-01-3223",
+  "Field and Bench Study of Shear Stability of Heavy Duty Diesel Lubricants, SAE International Journal of Fuels and Lubricants (2014), https://www.jstor.org/stable/26273728",
+]
+decision = "Change the fuel viscosity to 1.28 cSt (printed measurement). Keep the 8 % shear asymptote and 100 h time constant: Deere's table for its own engines shows about 16 % loss by 125 h, but Detroit condemns Series 60 oil at a 15 % fall in 40 degC viscosity, so the normal loss in this engine must lie below that and the Deere figure does not transfer; the range should run to 15 % and the time constant down to 30 h. Soot thickening stays bounded at 13 % per percent by the T-11 limit."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG4"
+name = "filter_element"
+quantity = "Filter paper area and mass efficiency of the primary air cleaner element of the Series 60 truck."
+searched = [
+  "Stored army-tm-9-2320-302-24p-m915a3-repair-parts p.85 (searched 'AIR CLEANER'): air cleaner ECG11-2530, elements P15-3551 and P52-6746, maker code 18265",
+  "New document donaldson-f110027-ecg-konepac-air-cleaner-catalog (part-number search 'Donaldson P526746 air filter primary element specifications ECG11-2530'): the ECG Konepac family, 11 inch latched models 1200 cfm at 6 inH2O initial restriction, primary element P153551; no media area, dust capacity or efficiency",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1365, 1786 and ddc-svc-man-0039-series-60-on-highway-operators-guide-2006 p.118: dry-type elements, service by restriction; no efficiency or area",
+  "Stored dziubak-2021-separations-two-stage-air-filter p.7: 220-250 g/m2 dust holding of filter papers",
+  "Academic search: the Dziubak papers above are the only open source of paper dust capacity found",
+]
+outcome = "part"
+kind = "assumed"
+citations = [
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.85",
+  "donaldson-f110027-ecg-konepac-air-cleaner-catalog p.2",
+]
+decision = "Keep both values as assumed. The air cleaner of the M915A3 is now identified by part number, but its maker's catalogue prints neither area, dust capacity nor efficiency; a request to the maker or a measured element is the remaining route."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG5"
+name = "fouling_rates"
+quantity = "Fouling asymptotes and time constants of the Series 60 charge air cooler, turbocharger and injectors."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'foul', 'deposit', 'coking': the Series 60 manual gives inspection steps for a restricted charge air cooler (p.1953) and turbocharger limits, no rates",
+  "Stored ddc-6se483-series-60-service-manual-2004 and army-tm-9-2320-302-34-m915a3: no cleaning interval or performance loss for cooler, turbocharger or unit injectors",
+  "Web query 'charge air cooler fouling effectiveness loss field study diesel truck': only the paywalled ASME paper on charge-air cooler health (2009); no fouling rate or asymptote",
+  "Web query 'turbocharger compressor fouling efficiency loss truck diesel closed crankcase ventilation oil deposits hours': SAE papers on compressor deposits from crankcase ventilation oil (2013, 2019), both paywalled; a Parker Racor brochure without numbers",
+  "Web query 'injector nozzle coking field heavy-duty diesel flow loss percent after hours unit injector deposits power loss study': butmarasri-2022-ijae-nozzle-hole-deposit-fuel-injection (stored: zinc-accelerated rig, injection rate down 10-19 % in 10-20 h, levelling after 5-10 h), an ASME paper and SAE 2020-28-0332 (paywalled); no field rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Assessment of Charge-Air Cooler Health in Diesel Engines Using Nonlinear Time Series Analysis of Intake Manifold Temperature, ASME J. Dyn. Sys., Meas., Control 131(4) 041009 (2009), https://asmedigitalcollection.asme.org/dynamicsystems/article/131/4/041009/466022",
+  "Eliminating Engine Performance Degradation Over Time Through Crankcase Ventilation Oil Mist Separation (title as listed), SAE International Journal of Engines, 2013, https://www.jstor.org/stable/26277661",
+  "Insight into Effect of Blow-By Oil Mist Deposits on Turbocharger Performance Deterioration in a Diesel Engine, SAE Technical Paper 2019-26-0340, https://saemobilus.sae.org/papers/insight-effect-blow-oil-mist-deposits-turbocharger-performance-deterioration-a-diesel-engine-2019-26-0340",
+  "Diesel Injector Coking: Optical-Chemical Analysis of Deposits and Influence on Spray Behavior, ASME J. Eng. Gas Turbines Power 134(6) 062801 (2012), https://asmedigitalcollection.asme.org/gasturbinespower/article/134/6/062801/409081",
+]
+decision = "Keep all six values as assumed, as for engine 1 (DG20-DG25); nothing specific to the Series 60 or to on-highway engines was found."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG6"
+name = "liner_wear_scaling"
+quantity = "Reference truck speed and ring load, blow-by limit, abrasive dust reference and oil wear factor of the Series 60 liner wear model."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1681 and facts limit.crankcase_pressure.max: crankcase pressure at full load at most 0.75 kPa (3 inH2O); p.1789: check every 600 hours; no volumetric blow-by anywhere in the Series 60 documents (searched 'blow-by', 'blowby', 'crankcase')",
+  "Stored ddc-6063hv35-series-60-14l-genset-performance-data-2007: no blow-by flow",
+  "Stored army-tm-9-2320-302-34-m915a3 and facts limit.cylinder_liner.bore.max, limit.piston_ring.*: liner and ring wear limits of this variant",
+  "Stored koszalka-2011-ein-prc-durability-prediction p.4-5, dziubak-2022-energies-inlet-dust-engine-wear p.20, agocs-2024-lubricants-soot-oil-condition p.19: the framework's sources",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul': no maker's B-life document; only forum and reseller pages (leads, not used)",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "koszalka-2011-ein-prc-durability-prediction p.4",
+  "ddc-6se483-series-60-service-manual-2004 p.1681",
+  "wvu-jayasinghe-2006-duty-cycles-component-life p.62",
+]
+decision = "Keep. The framework values are printed for another truck engine; the 270 L/min blow-by limit is scaled by displacement and has no Series 60 source, since Detroit limits crankcase pressure and not flow. The later wave should use the printed liner bore and ring gap limits of this variant as the wear limit itself."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG7"
+name = "bearing_wear_model"
+quantity = "Life of the Series 60 rod bearings relative to liner life and the exponent of bearing wear on oil viscosity."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 and facts limit.rod_bearing.clearance.*: new clearance 0.040-0.127 mm, limit 0.152 mm; no life or wear rate",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h; no bearing replacement interval",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Web query 'connecting rod bearing wear rate diesel engine field measurement micrometres per 1000 hours overlay life': a Lubrication Science paper on a 1000 h off-highway engine test and a 2025 Tribology International paper, both behind publisher access; no open rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear study and EHD lubrication analysis on connecting rod big end bearings of off-highway application engine, Lubrication Science (2020), https://onlinelibrary.wiley.com/doi/pdf/10.1002/ls.1497",
+  "Numerical and experimental investigations on life-time wear evolution of commercial vehicle engine main bearings (title as listed), Tribology International (2025), https://www.sciencedirect.com/science/article/pii/S0301679X25004062",
+]
+decision = "Keep both values as assumed (as DG31-DG32); the wear limit itself is printed for this variant and already a fact."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG8"
+name = "valve_seat_model"
+quantity = "Lash checking band, seat width, seat angle, Lewis exponents and exhaust-to-intake rate ratio of the Series 60 valve recession model."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.167 (searched '\"seat angle\"'): valve seat insert angle 31 degrees. Seat width, read on the page images of p.771-772, where each caption stands below its table: diesel intake insert 0.48-2.14 mm (Table 1-34), diesel exhaust insert 0.67-2.66 mm (Table 1-36); the 0.83-4.24 mm and 0.92-3.37 mm bands quoted in the first pass are the natural-gas inserts (Tables 1-35, 1-37). Valve recess 1.4-1.8 mm (facts limit.valve.recess.*)",
+  "Stored ddc-6se483-series-60-service-manual-2004 and facts geometry.valve_lash.*: single cold lash settings, no checking band",
+  "Stored lewis-2004-valve-recession-predictive-model p.13",
+  "New document ornl-tm-2009-259-wear-model-diesel-exhaust-valves (searched 'recession', 'angle', 'rate', 'hours'): abrasive seat wear scaled by tan of the seat angle relative to 45 degrees (file p.26), heavy-duty exhaust valves after several hundred hours described, illustrative constants only, no recession per hour",
+  "Web query 'exhaust valve seat recession rate heavy-duty diesel engine mm per 1000 hours test': ornl-tm-2009-259-wear-model-diesel-exhaust-valves (stored), a 2011 paper in Wear (paywalled), an open sensitivity study of the Lewis model (not opened)",
+]
+outcome = "engine"
+kind = "fact"
+value = [5e-05, 0.00131, 31.0, 1.0, 10.0, 1.5]
+facts = [
+  "geometry.valve_seat_angle [ddc-6se483-series-60-service-manual-2004 p.167]",
+  "limit.valve_seat.width.intake.min [ddc-6se483-series-60-service-manual-2004 p.771]",
+  "limit.valve_seat.width.intake.max [ddc-6se483-series-60-service-manual-2004 p.771]",
+  "limit.valve_seat.width.exhaust.min [ddc-6se483-series-60-service-manual-2004 p.772]",
+  "limit.valve_seat.width.exhaust.max [ddc-6se483-series-60-service-manual-2004 p.772]",
+]
+citations = [
+  "ddc-6se483-series-60-service-manual-2004 p.167",
+  "ddc-6se483-series-60-service-manual-2004 p.771",
+  "ddc-6se483-series-60-service-manual-2004 p.772",
+  "lewis-2004-valve-recession-predictive-model p.13",
+]
+paywalled = [
+  "Wear mechanism study of exhaust valve system in modern heavy duty combustion engines, Wear 271 (2011), https://www.sciencedirect.com/science/article/pii/S0043164811002171",
+]
+decision = "Change the seat angle to the printed 31 degrees and the seat width to a value inside the printed diesel intake band. The reviewer is right: the first pass read the natural-gas tables; the diesel intake seat is 0.48-2.14 mm wide, so the assumed 2.2 mm lies outside it (it fits only the exhaust band, 0.67-2.66 mm). No nominal is printed; 1.31 mm is the middle of the intake band and stays an estimate within a printed band. The lash band, Lewis exponents and rate ratio stay as for engine 1."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG9"
+name = "coolant_model"
+quantity = "Calendar share, temperature sensitivity, condemning fraction and cavitation time constant of the Series 60 coolant model."
+searched = [
+  "Stored ddc-7se298-coolant-requirements-2007 p.16-17, 23 and facts maintenance.coolant_test.nitrite.*: nitrite kept between 900 and 3200 ppm, recharge at 900 ppm or less; extender for OAT coolant at 300,000 miles, 2 years or 10,000 hours, 'fleet testing has determined the rate of depletion' (rate not printed)",
+  "Stored ddc-svc-bro-0002-coolant-requirements-2020 p.7-12 and ddc-svc-man-0039-series-60-on-highway-operators-guide-2006 p.109-116: test intervals and drain at 600,000 miles or 4 years",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.466, 473: cavitation erosion as an inspection finding, no rate",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per'): liner-pitting additive kept between 1.2 and 5.0 units per gallon, tested at 150,000 mi, 4000 h or yearly; nitrite depletes faster than phosphate (file p.7, 32); no rate",
+  "Web query 'supplemental coolant additive nitrite depletion rate heavy duty diesel field test ppm per 1000 hours OR miles liner cavitation pitting rate study': cummins-3666132-coolant-requirements-maintenance-2004 (stored), ASTM STP 1491 (paywalled); no depletion or pitting rate",
+]
+outcome = "engine"
+kind = "estimated"
+citations = [
+  "ddc-7se298-coolant-requirements-2007 p.16",
+  "ddc-7se298-coolant-requirements-2007 p.23",
+]
+paywalled = [
+  "ASTM STP 1491, Engine Coolant Technologies, 5th Volume, ASTM International",
+]
+decision = "Keep. Detroit's nitrite band puts the recharge point at 0.28 of the upper level (the model uses 0.5 as a scale tied to the drain interval); the calendar share follows from paired mile, hour and year limits; the temperature rule and the 2000 h cavitation constant have no source."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG10"
+name = "highway_mean_speed_m_per_s"
+quantity = "Mean road speed of a Series 60 highway truck, used to convert the maker's mileage intervals to operating hours."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1333, Table 5-5: highway truck 15,000 miles with no hour figure; stop-and-go service 6,000 miles, 300 hours or 3 months (20 mph). The basis in the assumption file pairs 15,000 miles with 300 hours, which the table does not print",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1789: crankcase pressure and engine mounts every 600 hours or 60,000 miles (100 mph, not a usable speed)",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results: no operating hours",
+  "New document fhwa-highway-statistics-2024-table-vm-1: average miles per vehicle in 2024, single-unit trucks 10,880, combination trucks 55,276 (file p.1)",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.19-20: long haul means more than 60,000 miles per year, idle time 0-25 %",
+]
+outcome = "engine"
+kind = "estimated"
+range = [8.94, 26.82]
+citations = [
+  "ddc-6se483-series-60-service-manual-2004 p.1333",
+]
+decision = "Keep 80 km/h as an estimate and widen the lower bound to 32 km/h. The only clean mile-hour pair Detroit prints is for stop-and-go service (20 mph); for highway service no hours are printed, so the stated basis must be corrected."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG11"
+name = "oem_oil_schedule_extras"
+quantity = "Calendar limits of oil and coolant and the fuel sulfur rule for the Series 60 oil drain interval."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1737: maintenance every 15,000 miles or 6 months; p.1333: fuel sulfur above 0.5 % requires a shorter drain interval and/or a higher TBN oil, no factor printed",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.29 (searched 'sulfur'): engines on 500 ppm fuel with CJ-4 oil 'require a reduction in oil drain intervals', no factor; the 1999 edition (9901) the service manual refers to is not stored",
+  "Stored cat-sebu6250-32-machine-fluids-recommendations-2023 p.74: TBN-to-sulfur rule of another maker",
+  "Stored ddc-7se298-coolant-requirements-2007 and facts maintenance.coolant_change.interval: coolant drain intervals",
+]
+outcome = "engine"
+kind = "estimated"
+citations = [
+  "ddc-6se483-series-60-service-manual-2004 p.1737",
+  "ddc-6se483-series-60-service-manual-2004 p.1333",
+]
+decision = "Keep the 6-month oil limit and the 0.5 % threshold as facts of this variant; the halving factor is not printed in any stored Detroit document and stays an estimate until the 1999 edition of 7SE270 is found."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG12"
+name = "duty_c1"
+quantity = "Variable-speed duty scenario of the Series 60 as ISO 8178 C1 modes."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1: weighting factors of the ISO 8178 cycles",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dieselnet-iso-8178-4-test-cycles p.1",
+]
+decision = "Keep as a scenario; C1 is an off-road cycle applied to a truck engine by choice."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG13"
+name = "duty_d2"
+quantity = "Constant-speed duty scenario of the Series 60 as ISO 8178 D2 modes."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1: weighting factors of the ISO 8178 cycles",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dieselnet-iso-8178-4-test-cycles p.1",
+]
+decision = "Keep as a scenario."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG14"
+name = "duty_environments"
+quantity = "Operating hours per year, ambient dust and cold-start frequency of the three Series 60 duty scenarios."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results: about 103,000-111,000 miles per truck and year",
+  "New document fhwa-highway-statistics-2024-table-vm-1: average miles per vehicle in 2024, single-unit trucks 10,880, combination trucks 55,276 (file p.1)",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.19-20 and ddc-svc-bro-0002-coolant-requirements-2020 p.8: Detroit's service classes by annual mileage, idle time and load factor",
+  "Stored dziubak-2022-energies-inlet-dust-engine-wear p.4-5",
+  "Not an engine property: scenario inputs",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+  "fhwa-highway-statistics-2024-table-vm-1 p.1",
+  "ddc-7se270-lubricating-oil-fuel-filters-2007 p.19",
+]
+decision = "Keep as scenario inputs. Published mileages span 55,000 (national average) to 110,000 miles per year (a two-shift fleet), about 1100 to 2200 h at 50 mph, so 2000-2500 h per year is the high-use end."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG15"
+name = "field_fuel_sulfur"
+quantity = "Sulfur mass fraction of the fuel in the Series 60 field duty scenarios."
+searched = [
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.26, 29: 15 ppm (0.0015 %) ultra-low sulfur diesel",
+  "Not an engine property: a scenario input fixed by fuel regulation",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "ddc-7se270-lubricating-oil-fuel-filters-2007 p.26",
+]
+decision = "Keep 15 ppm; for the engine's own years (1999-2002) highway fuel held up to 500 ppm, which belongs in a period scenario."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG16"
+name = "unit_cv"
+quantity = "Unit-to-unit coefficients of variation of the nine Series 60 degradation rates."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results: oil make-up differs by a factor of 1.5 between truck groups",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Web query 'Weibull shape parameter diesel engine cylinder liner piston ring wear life distribution field data trucks': 2024-2025 papers on ring and liner wear reliability behind publisher access; no open spread for a truck or industrial diesel",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul': no maker's B-life document; only forum and reseller pages (leads, not used)",
+  "Stored Series 60 documents: no life distribution or B-life figure",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear life prediction of piston ring and cylinder liner based on ..., Engineering Failure Analysis (2024), https://www.sciencedirect.com/science/article/pii/S1350630724003054",
+]
+decision = "Keep as assumed, as DG46."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG17"
+name = "slow_step_s"
+quantity = "Step of the slow-clock integration."
+searched = [
+  "docs/reports/m8-degradation-and-maintenance.md: step study",
+  "Not an engine property: a numerical setting",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC1"
+name = "labour_and_downtime"
+quantity = "Workshop labour rate and downtime cost of the Series 60 cost model."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price'): no labour times or prices",
+  "Not an engine property: cost inputs in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+]
+decision = "Keep as scenario inputs. A published fleet figure is $50.00 per labour hour (2000-2001); downtime cost has no source."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC2"
+name = "routine_service_costs"
+quantity = "Parts cost and duration of oil change, air filter change, charge air cooler cleaning, coolant change and valve and injector adjustment on the Series 60."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price'): no labour times or prices",
+  "Not an engine property: cost inputs in abstract currency units",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1837-1838: 'Service' covers draining and replenishing lubricants; the work time is 'expressed as manhours', the 'active time required to perform that maintenance function', including preparation and quality assurance; the chart has no row for valve adjustment, charge air cooler cleaning or a coolant change",
+]
+outcome = "engine"
+kind = "fact"
+value = [[280.0, 7200.0], [160.0, 1080.0], [0.0, 5400.0], [320.0, 7200.0], [45.0, 10800.0]]
+facts = [
+  "maintenance.work_time.engine_service [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841]",
+  "maintenance.work_time.oil_filter_replace [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1842]",
+  "maintenance.work_time.air_cleaner_replace [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1842]",
+]
+citations = [
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841",
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1842",
+]
+decision = "Accepted: the entry mixes two things and should be split in the next wave. The durations are work times printed for this variant: engine service 2.0 h (oil change, with the oil filter at 0.8 h listed separately) and air cleaner 0.3 h replace the assumed 1 h and 0.5 h; the three tasks the chart does not list keep their assumed times. The parts costs in the same entry are scenario inputs in abstract currency and stay settings."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC3"
+name = "sampling_and_energy_costs"
+quantity = "Costs of an oil sample and a coolant test, fuel price and value of lost output for the Series 60."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price'): no labour times or prices",
+  "Not an engine property: cost inputs in abstract currency units",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.39: oil analysis kit part numbers, no price",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+]
+decision = "Keep as scenario inputs; dated fleet prices exist for fuel ($1.53 per gallon) and oil ($0.85 per quart) in 2000-2001."
+
+[[item]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC4"
+name = "overhaul_and_failure_costs"
+quantity = "Cost and downtime of a planned in-frame overhaul, a forced overhaul, a valve failure and a liner cavitation failure of the Series 60."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price'): no labour times or prices",
+  "Not an engine property: cost inputs in abstract currency units",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul': no maker's B-life document; only forum and reseller pages (leads, not used)",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1837-1838: 'Service' covers draining and replenishing lubricants; the work time is 'expressed as manhours', the 'active time required to perform that maintenance function', including preparation and quality assurance; the chart has no row for valve adjustment, charge air cooler cleaning or a coolant change",
+]
+outcome = "setting"
+kind = "setting"
+facts = [
+  "maintenance.work_time.engine_overhaul [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841]",
+  "maintenance.work_time.piston_rod_replace [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841]",
+  "maintenance.work_time.cylinder_head_repair [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841]",
+  "maintenance.work_time.engine_replace [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841]",
+]
+citations = [
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841",
+  "wvu-jayasinghe-2006-duty-cycles-component-life p.62",
+]
+decision = "Rebutted in part: the durations in this entry are downtimes (60 h, 160 h, 24 h, 32 h), and the chart's figures are active man-hours (overhaul 30.0, pistons and rods 18.0, cylinder head repair 10.4, engine replace 17.0), which are facts of the variant but a different quantity; they are recorded and bound the downtime from below for one mechanic. Costs and downtimes therefore both stay scenario inputs, and the labels now agree."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG1"
+name = "oil_new_and_limits"
+quantity = "Properties of fresh 15W-40 oil and the used-oil condemning limits (TBN, soot, fuel, viscosity) for the DT 466."
+searched = [
+  "Stored navistar-ik1200776-understanding-used-oil-analysis-2014 p.2-3: for 15W-40 oil in 'All Others - Pre 2007' engines, abnormal at viscosity below 12 cSt, soot above 4 %, TBN below 3.5; critical at 11 cSt, 5 %, 3; no fuel dilution limit (viscosity is to be used instead); new oil of TBN 10 or higher assumed",
+  "Stored navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual (facts lube.oil_specification, lube.oil_viscosity): API CI-4, 15W-40 preferred; no oil properties",
+  "New documents shell-rotella-t-triple-protection-15w-40-cj4-tds-2015 p.2 and chevron-deere-plus-50-ii-15w-40-sds-2017 p.4: density and viscosity of 15W-40 oils",
+  "The DT 466 operation and maintenance manual 1171809R5 (record navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005): web query 'International DT 466 DT 570 HT 570 engine operation and maintenance manual 1171809R5 pdf' found only a script-rendered upload and Navistar's paid digital copy; the facts taken from it earlier remain unverified",
+  "Stored deere-plus-50-ii-product-specification-sheet p.1: 15W-40, 128 cSt at 40 degC, 15.6 cSt at 100 degC, TBN 10.5; 118 cSt is printed on neither sheet",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1336: fuel 2.5 % by volume is Detroit's used-oil limit, the only stored source of that figure",
+]
+outcome = "engine"
+kind = "fact"
+value = [879.5, 0.0105, 1.56e-05, 0.000128, 0.0035, 0.04, 0.025, 1.2e-05]
+facts = [
+  "maintenance.oil_analysis.viscosity_100c.min [navistar-ik1200776-understanding-used-oil-analysis-2014 p.3]",
+  "maintenance.oil_analysis.soot.max [navistar-ik1200776-understanding-used-oil-analysis-2014 p.3]",
+  "maintenance.oil_analysis.tbn.min [navistar-ik1200776-understanding-used-oil-analysis-2014 p.3]",
+]
+citations = [
+  "navistar-ik1200776-understanding-used-oil-analysis-2014 p.3",
+  "navistar-ik1200776-understanding-used-oil-analysis-2014 p.2",
+  "deere-plus-50-ii-product-specification-sheet p.1",
+  "chevron-deere-plus-50-ii-15w-40-sds-2017 p.4",
+  "ddc-6se483-series-60-service-manual-2004 p.1336",
+]
+decision = "Change the TBN, soot and viscosity limits to Navistar's printed abnormal levels for pre-2007 engines (3.5, 4 %, 12 cSt); these three become facts. Both reviewer points are accepted: the 2.5 % fuel limit is Detroit's, not Navistar's, and Navistar tells the reader to judge dilution by viscosity, so the later wave should drop the fuel criterion for this engine or label it as another maker's; and 118 cSt at 40 degC is printed nowhere, so the fresh-oil values are set to one printed oil (128 and 15.6 cSt, TBN 10.5, 879.5 kg/m3), a literature value."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG2"
+name = "oil_ageing_targets"
+quantity = "Oil consumption per fuel, soot build-up, fuel dilution, fuel evaporation and cold-start fuel of the DT 466 oil ageing model."
+searched = [
+  "Stored navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.261, 573 (searched '\"oil consumption\"'): consumption is judged by trend together with crankcase pressure, no figure",
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and the 2002 brochure international-cge-533-2-dt466-dt530-brochure-2002: 'lower oil consumption' claimed, no figure",
+  "The DT 466 operation and maintenance manual 1171809R5 (record navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005): web query 'International DT 466 DT 570 HT 570 engine operation and maintenance manual 1171809R5 pdf' found only a script-rendered upload and Navistar's paid digital copy; the facts taken from it earlier remain unverified",
+  "New document froelund-swri-oil-consumption-diesel-emissions-nrel-workshop (read as page images): a good diesel engine stays below 0.10 % relative oil consumption (oil per fuel) at every operating point (file p.4); engines not named",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results (another engine)",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement': SAE 2019-01-2354 and a 2021 paper in Fuel, both paywalled, describe fitted evaporation models; no open constant",
+  "Stored navistar-ik1200776-understanding-used-oil-analysis-2014 p.3: soot limits only",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "froelund-swri-oil-consumption-diesel-emissions-nrel-workshop p.4",
+]
+paywalled = [
+  "Laboratory Benchmarking of Seven Model Year 2003-2004 Heavy-Duty Diesel Engines Using a CI-4 Lubricant, SAE Technical Paper 2005-01-3715, https://saemobilus.sae.org/papers/laboratory-benchmarking-seven-model-year-2003-2004-heavy-duty-diesel-engines-using-a-ci-4-lubricant-2005-01-3715",
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+  "Prediction of Oil Dilution by Post-injection in DPF Regeneration Mode, SAE Technical Paper 2019-01-2354, https://saemobilus.sae.org/papers/prediction-oil-dilution-post-injection-dpf-regeneration-mode-2019-01-2354",
+]
+decision = "Keep. No DT 466 consumption, soot or dilution rate is published; the consumption of 0.1 % of fuel equals the level a laboratory source calls the ceiling of a good diesel, and the higher soot target for a cooled-EGR engine is a reasoned guess without a number behind it."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG3"
+name = "oil_viscosity_model"
+quantity = "Shear loss, shear time constant, fuel viscosity and soot thickening of the DT 466 oil viscosity model."
+searched = [
+  "Stored navistar-ik1200776-understanding-used-oil-analysis-2014 p.2-4: minimum viscosity limits carry a footnote that oil-actuated fuel systems shear the oil; abnormal minimum 12 cSt for 15W-40",
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear'): pass limits of the Mack T-8E and T-11 soot tests and of the injector shear test, file p.191-196, 201, 213",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions p.2: diesel fuel 1.28 cSt at 100 degC",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR': no field rate found; only general pages",
+  "New documents deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1 and deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1: Deere's expected viscosity of 15W-40 in engine use, new 16.0-15.1 cSt, 50 h 14.7-13.2, lowest at 125 h 13.7-12.5 ('15W-40 Other': 14.8-15.5 new, 13.0-12.0 at 125 h); Deere engines, not this one",
+  "Web query 'permanent shear viscosity loss engine oil field service hours viscosity modifier degradation heavy-duty diesel \"viscosity loss\" early drain interval study': two SAE field studies of viscosity-modifier shear in heavy-duty engines (2003-01-3223 and a 2014 field and bench study), both paywalled",
+  "Web query 'used oil viscosity decrease first hours operation polymer shear diesel engine kinematic viscosity 100 °C versus operating hours measurement open access': passenger-car oil studies per distance, no time constant for a heavy-duty 15W-40",
+  "Web query 'Kurt Orbahn 30 cycles 90 cycles correlation field shear heavy-duty diesel miles \"permanent shear stability index\" truck fleet' and the open Infineum article 'Shear stability up close' (infineuminsight.com/en-gb/articles/shear-stability-up-close/): 90 bench cycles match the loss at a 35,000 mile drain; no curve against hours or miles",
+]
+outcome = "literature"
+kind = "estimated"
+value = [0.15, 180000.0, 1.28e-06, 5.0]
+citations = [
+  "taylor-2021-lubricants-fuel-lubricant-interactions p.2",
+  "navistar-ik1200776-understanding-used-oil-analysis-2014 p.3",
+  "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1",
+  "api-1509-24th-edition-eolcs p.195",
+]
+paywalled = [
+  "Mechanical Degradation of Viscosity Modifiers in Heavy Duty Diesel Engine Lubricants in Field Service, SAE Technical Paper 2003-01-3223, https://saemobilus.sae.org/papers/mechanical-degradation-viscosity-modifiers-heavy-duty-diesel-engine-lubricants-field-service-2003-01-3223",
+  "Field and Bench Study of Shear Stability of Heavy Duty Diesel Lubricants, SAE International Journal of Fuels and Lubricants (2014), https://www.jstor.org/stable/26273728",
+]
+decision = "Change the fuel viscosity to 1.28 cSt, the shear asymptote to 15 % and its time constant to 50 h. Navistar states that this engine family's oil-driven injectors shear the oil and sets its abnormal limit at 12 cSt, 23 % below new; the only printed time course is Deere's table for its own engines (16 % by 125 h, time constant about 58 h in field use), which for an engine that shears harder is a lower estimate. Soot thickening stays bounded by the T-11 limit."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG4"
+name = "filter_element"
+quantity = "Filter paper area and mass efficiency of the primary air cleaner element of a DT 466 truck."
+searched = [
+  "Stored navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.176, 234, 602: air cleaner restriction limits (3.1 kPa, element replaced above 12.5 inH2O; intake below 25 inH2O); no element, area or efficiency",
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual: the air cleaner belongs to the vehicle, not to the engine manual",
+  "No part number is available: the engine manuals name no air cleaner, and the vehicle (truck or bus model) is not fixed for this variant",
+  "Web query 'Donaldson air filter primary element dust capacity grams ISO 5011 \"media area\" engine air cleaner FPG OR \"PowerCore\" specification sheet': maker's sheets print no media area or dust capacity",
+  "Stored dziubak-2021-separations-two-stage-air-filter p.7 (academic source of paper dust capacity)",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "dziubak-2021-separations-two-stage-air-filter p.7",
+]
+decision = "Keep both values as assumed; choosing a vehicle model would give a part number to look up."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG5"
+name = "fouling_rates"
+quantity = "Fouling asymptotes and time constants of the DT 466 charge air cooler, variable-geometry turbocharger and injectors."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'foul', 'deposit', 'coking': the DT 466 manuals give inspection steps only",
+  "Stored navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.65, 91 (now stored): charge air cooler inspected before operation, compressor wheels inspected for dirt at 180,000-200,000 miles; no performance loss",
+  "Web query 'charge air cooler fouling effectiveness loss field study diesel truck': only the paywalled ASME paper on charge-air cooler health (2009); no fouling rate or asymptote",
+  "Web query 'turbocharger compressor fouling efficiency loss truck diesel closed crankcase ventilation oil deposits hours': SAE papers on compressor deposits from crankcase ventilation oil (2013, 2019), both paywalled; a Parker Racor brochure without numbers",
+  "Web query 'injector nozzle coking field heavy-duty diesel flow loss percent after hours unit injector deposits power loss study': butmarasri-2022-ijae-nozzle-hole-deposit-fuel-injection (stored: zinc-accelerated rig, injection rate down 10-19 % in 10-20 h, levelling after 5-10 h), an ASME paper and SAE 2020-28-0332 (paywalled); no field rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Assessment of Charge-Air Cooler Health in Diesel Engines Using Nonlinear Time Series Analysis of Intake Manifold Temperature, ASME J. Dyn. Sys., Meas., Control 131(4) 041009 (2009), https://asmedigitalcollection.asme.org/dynamicsystems/article/131/4/041009/466022",
+  "Eliminating Engine Performance Degradation Over Time Through Crankcase Ventilation Oil Mist Separation (title as listed), SAE International Journal of Engines, 2013, https://www.jstor.org/stable/26277661",
+  "Insight into Effect of Blow-By Oil Mist Deposits on Turbocharger Performance Deterioration in a Diesel Engine, SAE Technical Paper 2019-26-0340, https://saemobilus.sae.org/papers/insight-effect-blow-oil-mist-deposits-turbocharger-performance-deterioration-a-diesel-engine-2019-26-0340",
+  "Diesel Injector Coking: Optical-Chemical Analysis of Deposits and Influence on Spray Behavior, ASME J. Eng. Gas Turbines Power 134(6) 062801 (2012), https://asmedigitalcollection.asme.org/gasturbinespower/article/134/6/062801/409081",
+]
+decision = "Keep all six values as assumed (as DG20-DG25)."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG6"
+name = "liner_wear_scaling"
+quantity = "Reference truck speed and ring load, blow-by limit, abrasive dust reference and oil wear factor of the DT 466 liner wear model."
+searched = [
+  "Stored navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.260-261, 573: crankcase pressure is measured at high idle through a test adapter with an orifice and compared with a specification in Appendix A; the orifice size is not printed, so no blow-by flow follows",
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and facts limit.cylinder_liner.*, limit.piston_ring.*: liner taper and ring gap limits of this variant",
+  "Stored international-cge-533-2-dt466-dt530-brochure-2002 p.2 and navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.65: 15,000 miles paired with 550 hours, a mean speed of 27 mph (12.2 m/s) for this engine family",
+  "Stored koszalka-2011-ein-prc-durability-prediction p.4-5, dziubak-2022-energies-inlet-dust-engine-wear p.20, agocs-2024-lubricants-soot-oil-condition p.19",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul': no maker's B-life document; only forum and reseller pages (leads, not used)",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "koszalka-2011-ein-prc-durability-prediction p.4",
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.2",
+]
+decision = "Keep. The framework values are printed for a truck engine of nearly the same bore (110 mm against 116.5 mm); the 168 L/min blow-by limit is scaled by displacement and has no Navistar source. Navistar's own mile-hour pair (27 mph) lies close to the 50 km/h reference speed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG7"
+name = "bearing_wear_model"
+quantity = "Clearance wear limit of the DT 466 rod bearings, their life relative to liner life and the viscosity exponent of bearing wear."
+searched = [
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and facts limit.rod_bearing.clearance.*: new clearance 0.030-0.107 mm, no service limit (searched 'bearing' with 'limit', 'maximum', 'wear')",
+  "Stored ddc-6se483-series-60-service-manual-2004 (another engine): limit 0.152 mm against a new maximum of 0.127 mm",
+  "The DT 466 operation and maintenance manual 1171809R5 (record navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005): web query 'International DT 466 DT 570 HT 570 engine operation and maintenance manual 1171809R5 pdf' found only a script-rendered upload and Navistar's paid digital copy; the facts taken from it earlier remain unverified",
+  "Web query 'connecting rod bearing wear rate diesel engine field measurement micrometres per 1000 hours overlay life': a Lubrication Science paper on a 1000 h off-highway engine test and a 2025 Tribology International paper, both behind publisher access; no open rate",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear study and EHD lubrication analysis on connecting rod big end bearings of off-highway application engine, Lubrication Science (2020), https://onlinelibrary.wiley.com/doi/pdf/10.1002/ls.1497",
+  "Numerical and experimental investigations on life-time wear evolution of commercial vehicle engine main bearings (title as listed), Tribology International (2025), https://www.sciencedirect.com/science/article/pii/S0301679X25004062",
+]
+decision = "Keep all three as assumed. Navistar prints only the new clearance; the 0.145 mm limit is a guess above it, and no bearing life or wear law was found."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG8"
+name = "valve_seat_model"
+quantity = "Lash checking band, seat angle, Lewis exponents and exhaust-to-intake rate ratio of the DT 466 valve recession model."
+searched = [
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual p.159 and p.438 (searched '\"seat angle\"'): valve seat angles intake 59.75-60 degrees, exhaust 44.75-45 degrees (facts geometry.valve_seat_angle.intake/.exhaust); valve recession at most 1.02 mm intake and 1.40 mm exhaust; seat width 1.91-2.16 mm",
+  "Stored facts geometry.valve_lash.*: cold lash settings, no checking band",
+  "Stored lewis-2004-valve-recession-predictive-model p.13",
+  "New document ornl-tm-2009-259-wear-model-diesel-exhaust-valves (searched 'recession', 'angle', 'rate', 'hours'): abrasive seat wear scaled by tan of the seat angle relative to 45 degrees (file p.26), heavy-duty exhaust valves after several hundred hours described, illustrative constants only, no recession per hour",
+  "Web query 'exhaust valve seat recession rate heavy-duty diesel engine mm per 1000 hours test': ornl-tm-2009-259-wear-model-diesel-exhaust-valves (stored), a 2011 paper in Wear (paywalled), an open sensitivity study of the Lewis model (not opened)",
+]
+outcome = "engine"
+kind = "fact"
+facts = [
+  "geometry.valve_seat_angle.intake [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.438] (existing fact)",
+  "geometry.valve_seat_angle.exhaust [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.438] (existing fact)",
+]
+citations = [
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.159",
+  "lewis-2004-valve-recession-predictive-model p.13",
+]
+paywalled = [
+  "Wear mechanism study of exhaust valve system in modern heavy duty combustion engines, Wear 271 (2011), https://www.sciencedirect.com/science/article/pii/S0043164811002171",
+]
+decision = "Replace the single 30 degrees by the printed angles: 60 degrees for the intake seat and 45 degrees for the exhaust seat. The manual does not say from which plane it measures; if the intake figure is taken from the valve axis it equals the assumed 30 degrees, but the exhaust seat differs either way, so the model needs one angle per valve. The other values stay as for engine 1; the printed recession limits can serve as wear limits."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG9"
+name = "coolant_model"
+quantity = "Calendar share, temperature sensitivity, condemning fraction and cavitation time constant of the DT 466 coolant model."
+searched = [
+  "Stored international-cge-533-2-dt466-dt530-brochure-2002 p.2: extended-life coolant replaced at 300,000 mi or 11,000 h, extender at 150,000 mi, 6,000 h or 2.5 years",
+  "Stored navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.66-67, 91: extender at 150,000 miles, 30 months or 6,000 hours; cooling system service at 300,000 miles, 5 years or 12,000 hours",
+  "The DT 466 operation and maintenance manual 1171809R5 (record navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005): web query 'International DT 466 DT 570 HT 570 engine operation and maintenance manual 1171809R5 pdf' found only a script-rendered upload and Navistar's paid digital copy; the facts taken from it earlier remain unverified",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per'): liner-pitting additive kept between 1.2 and 5.0 units per gallon, tested at 150,000 mi, 4000 h or yearly; nitrite depletes faster than phosphate (file p.7, 32); no rate",
+  "Web query 'supplemental coolant additive nitrite depletion rate heavy duty diesel field test ppm per 1000 hours OR miles liner cavitation pitting rate study': cummins-3666132-coolant-requirements-maintenance-2004 (stored), ASTM STP 1491 (paywalled); no depletion or pitting rate",
+]
+outcome = "sibling"
+kind = "estimated"
+citations = [
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.2",
+  "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.67",
+]
+paywalled = [
+  "ASTM STP 1491, Engine Coolant Technologies, 5th Volume, ASTM International",
+]
+decision = "Keep the four model constants: paired mile, hour and year limits of the sibling manuals support a mixed calendar and operating depletion, and nothing gives the temperature rule, the condemning fraction or a cavitation rate."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG10"
+name = "oem_service_intervals"
+quantity = "Maker's service intervals of the DT 466: oil change, coolant drain, coolant test and valve lash adjustment, in hours and calendar time."
+searched = [
+  "Stored international-cge-533-2-dt466-dt530-brochure-2002 p.2 (file stored in this audit), Preventive Maintenance Schedule of the 2002 DT 466E: oil and filter up to 15,000 mi or 550 h (30-qt pan), 13,000 mi or 500 h (28-qt pan); antifreeze 300,000 mi or 11,000 h, extender at 150,000 mi, 6,000 h or 2.5 years",
+  "Stored navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.65-67 (file stored in this audit), MaxxForce DT of 2013: coolant freeze point check at 15,000 miles, 6 months or 550 hours; valve lash at 120,000 miles or 5,000 hours; cooling system at 300,000 miles, 5 years or 12,000 hours; oil interval by fuel used",
+  "Existing unverified facts of the EPA04 manual (maintenance.toml, verification none): oil 15,000 mi, 550 h or 6 months; valve lash 120,000 mi or 5,000 h; coolant 300,000 mi, 5 years or 12,000 h. They match the 2013 sibling throughout and the 2002 sibling for oil; the 2002 brochure differs on coolant hours (11,000) and has no valve lash line",
+  "The DT 466 operation and maintenance manual 1171809R5 (record navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005): web query 'International DT 466 DT 570 HT 570 engine operation and maintenance manual 1171809R5 pdf' found only a script-rendered upload and Navistar's paid digital copy; the facts taken from it earlier remain unverified",
+  "Stored navistar-eges-265-2 and navistar-eges-270-1 (searched '\"oil change\" interval hours'): no schedule",
+]
+outcome = "sibling"
+kind = "literature"
+value = [1980000.0, 15778800.0, 43200000.0, 157788000.0, 1980000.0, 18000000.0]
+facts = [
+  "maintenance.oil_change.interval [international-cge-533-2-dt466-dt530-brochure-2002 p.2]",
+  "maintenance.coolant_change.interval [international-cge-533-2-dt466-dt530-brochure-2002 p.2]",
+  "maintenance.valve_lash_adjust.interval [navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.66]",
+  "maintenance.coolant_change.interval [navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.67]",
+]
+citations = [
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.2",
+  "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.65",
+  "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.66",
+  "navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.67",
+]
+paywalled = [
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+]
+decision = "Change to the schedule printed for the siblings, each figure from its own source. Oil 550 h: the 2002 DT 466E brochure (15,000 mi or 550 h); the 6-month limit only in the unverified EPA04 text. Valve lash 5,000 h: the 2013 MaxxForce DT manual alone; the 2002 brochure prints no lash interval. Coolant: 11,000 h in the 2002 brochure, 12,000 h or 5 years in the 2013 manual and in the unverified EPA04 text, so 12,000 h is proposed with 11,000 h as the lower figure. Coolant check 550 h or 6 months: the 2013 manual. None is printed in a stored document for the EPA04 variant, hence literature from siblings, not a fact; the assumed 400 h, 4000 h and 2000 h appear in no Navistar document. Buying 1171809R5 would settle it."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG11"
+name = "oem_sulfur_grid"
+quantity = "Fuel sulfur bands and the factor by which the DT 466 oil drain interval is shortened for high-sulfur fuel."
+searched = [
+  "Existing unverified fact maintenance.oil_change.interval (EPA04 manual, notes): 'reduce the oil interval if fuel sulfur exceeds 0.05 %', no factor",
+  "Stored navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 (searched 'sulfur'): ultra-low sulfur fuel required for the 2013 sibling, no derating table",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1333 and cat-sebu6250-32-machine-fluids-recommendations-2023 p.74: other makers' sulfur rules, no factor of one half printed",
+  "The DT 466 operation and maintenance manual 1171809R5 (record navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005): web query 'International DT 466 DT 570 HT 570 engine operation and maintenance manual 1171809R5 pdf' found only a script-rendered upload and Navistar's paid digital copy; the facts taken from it earlier remain unverified",
+  "Academic search: no open rule relating drain interval to fuel sulfur beyond the makers' statements",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+]
+decision = "Keep as assumed and correct the description: the only Navistar statement seen sets the threshold at 0.05 % (500 ppm), not 0.5 %, and prints no factor. The paid manual is the place to check."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG12"
+name = "duty_c1"
+quantity = "Variable-speed duty scenario of the DT 466 as ISO 8178 C1 modes."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1: weighting factors of the ISO 8178 cycles",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dieselnet-iso-8178-4-test-cycles p.1",
+]
+decision = "Keep as a scenario."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG13"
+name = "duty_d2"
+quantity = "Constant-speed duty scenario of the DT 466 as ISO 8178 D2 modes."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1: weighting factors of the ISO 8178 cycles",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "dieselnet-iso-8178-4-test-cycles p.1",
+]
+decision = "Keep as a scenario."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG14"
+name = "duty_environments"
+quantity = "Operating hours per year, ambient dust and cold-start frequency of the three DT 466 duty scenarios."
+searched = [
+  "New document fhwa-highway-statistics-2024-table-vm-1: average miles per vehicle in 2024, single-unit trucks 10,880, combination trucks 55,276 (file p.1)",
+  "Stored international-cge-533-2-dt466-dt530-brochure-2002 p.2: 15,000 mi per 550 h (27 mph) and 6 months per 550 h (1100 h per year) in the maker's schedule",
+  "Stored dziubak-2022-energies-inlet-dust-engine-wear p.4-5",
+  "Not an engine property: scenario inputs",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "fhwa-highway-statistics-2024-table-vm-1 p.1",
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.2",
+]
+decision = "Keep as scenario inputs. The maker's own pairing (550 h per 6 months) implies about 1100 h per year, and the national average for single-unit trucks (10,880 miles) is about 400 h at 27 mph, so 1500-1800 h per year describes a heavily used truck."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG15"
+name = "field_fuel_sulfur"
+quantity = "Sulfur mass fraction of the fuel in the DT 466 field duty scenarios."
+searched = [
+  "Stored navistar-4328100r3-maxxforce-dt-9-10-operation-maintenance-manual-2015 p.37: ultra-low sulfur diesel, 15 ppm maximum (2013 sibling)",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.29: ultra-low sulfur fuel phased in for highway use from 2007; in 2004-2006 highway diesel held up to 500 ppm",
+  "Not an engine property: a scenario input fixed by fuel regulation",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "ddc-7se270-lubricating-oil-fuel-filters-2007 p.29",
+]
+decision = "Keep 15 ppm for a present-day scenario and correct the basis: the fuel sold when the EPA04 engine was certified held up to 500 ppm; 15 ppm applies from 2006-2007."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG16"
+name = "unit_cv"
+quantity = "Unit-to-unit coefficients of variation of the nine DT 466 degradation rates."
+searched = [
+  "Web query 'Weibull shape parameter diesel engine cylinder liner piston ring wear life distribution field data trucks': 2024-2025 papers on ring and liner wear reliability behind publisher access; no open spread for a truck or industrial diesel",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul': no maker's B-life document; only forum and reseller pages (leads, not used)",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+  "Stored DT 466 documents: no life distribution or B-life figure",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Wear life prediction of piston ring and cylinder liner based on ..., Engineering Failure Analysis (2024), https://www.sciencedirect.com/science/article/pii/S1350630724003054",
+]
+decision = "Keep as assumed, as DG46."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG17"
+name = "slow_step_s"
+quantity = "Step of the slow-clock integration."
+searched = [
+  "docs/reports/m8-degradation-and-maintenance.md: step study",
+  "Not an engine property: a numerical setting",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC1"
+name = "labour_and_downtime"
+quantity = "Workshop labour rate and downtime cost of the DT 466 cost model."
+searched = [
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual (searched 'labor', 'flat rate', 'hours' with 'replace'): no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results (another engine class)",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h (another engine)",
+  "Not an engine property: cost inputs in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37",
+]
+decision = "Keep as scenario inputs; the one published shop rate found is $50.00 per hour for a truck fleet in 2000-2001."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC2"
+name = "routine_service_costs"
+quantity = "Parts cost and duration of oil change, air filter change, charge air cooler cleaning, coolant change and valve lash adjustment on the DT 466."
+searched = [
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual (searched 'labor', 'flat rate', 'hours' with 'replace'): no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results (another engine class)",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h (another engine)",
+  "Not an engine property: cost inputs in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as scenario inputs; the oil volume (28 L) is a fact, no Navistar labour times are published in the stored manuals."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC3"
+name = "sampling_and_energy_costs"
+quantity = "Costs of an oil sample and a coolant test, fuel price and value of lost output for the DT 466."
+searched = [
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual (searched 'labor', 'flat rate', 'hours' with 'replace'): no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results (another engine class)",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h (another engine)",
+  "Not an engine property: cost inputs in abstract currency units",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as scenario inputs."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC4"
+name = "overhaul_and_failure_costs"
+quantity = "Cost and downtime of a planned in-frame overhaul, a forced overhaul, a valve failure and a liner cavitation failure of the DT 466."
+searched = [
+  "Stored navistar-eges-265-2-dt466-dt570-ht570-service-manual and navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual (searched 'labor', 'flat rate', 'hours' with 'replace'): no labour times or prices",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost'): 20 Series 60 trucks, make-up oil 0.0002-0.0003 quarts per mile, 8,604-9,283 miles per truck and month, 6.47-6.68 mpg, labour costed at $50.00 per hour, parts and labour hours by vehicle system (file p.19, 37-40); no used-oil analysis results (another engine class)",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843): work times for the M915A3 engine, among them engine service 2.0 h, oil filter 0.8 h, air cleaner 0.3 h, turbocharger 0.8 h, injector 2.0 h, cylinder head repair 10.4 h, pistons and rods 18.0 h, engine replace 17.0 h, engine overhaul 30.0 h (another engine)",
+  "Not an engine property: cost inputs in abstract currency units",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere'): a Cummins ISM study; overhaul at 500,000-600,000 miles short haul and 700,000-800,000 miles long haul and the parts replaced at an in-frame overhaul (file p.62, section 4.6); no wear rates, oil data, costs or data on a registry engine",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841",
+]
+decision = "Keep as scenario inputs; published work times exist only for a 12.7 L engine (30 h overhaul), which does not contradict 50 h of downtime."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "(plant: valve geometry, lubrication limits)"
+facts = ["geometry.valve_seat_angle [deere-ctm104-base-engine-2014 p.546] (existing)", "limit.blowby.max [deere-4045hf285-performance-curve-86kw-2006 p.2] (existing)", "lube.oil_consumption.max [deere-ctm104-base-engine-2014 p.440]"]
+note = "Any plant assumption of engine 1 on valve seat geometry, blow-by flow or oil consumption can use these printed values: seat angle 30 degrees, maximum blow-by 100 L/min, acceptable oil consumption up to 0.95 L per 379 L of fuel."
+
+[[extra]]
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "(plant: valve geometry; duty)"
+facts = ["geometry.valve_seat_angle [ddc-6se483-series-60-service-manual-2004 p.167]", "lube.oil_consumption.per_mile.max [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.19]"]
+note = "The NREL fleet report also prints the rating of the 1998 Series 60 trucks (430 hp at 1800 rpm, 1550 lb-ft at 1200 rpm, file p.11) and fleet fuel economy of 6.47-6.68 mpg at 80,000 lb gross combination weight (p.37), usable as validation data for the Series 60 plant slice."
+
+[[extra]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "(fuel sulfur of the EPA04 years)"
+facts = []
+note = "Assumptions that describe the DT 466 EPA04 fuel as 15 ppm ultra-low sulfur diesel (for example NDG15's basis) conflict with ddc-7se270-lubricating-oil-fuel-filters-2007 p.29: ultra-low sulfur fuel reached highway pumps from 2006-2007; the 2004-2006 engine was certified on fuel of up to 500 ppm."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "(engine life behind the wear calibration: DG26-DG31, SDG6, NDG6)"
+facts = []
+note = "epa-420-r-10-016-nr-005d-median-life-annual-activity-load-factor-2010 p.5-6 prints the median engine life EPA's nonroad model uses: 7,000 hours at full load for heavy-duty highway diesels (from engine makers) and above 300 hp, 4,667 hours at full load for 51-300 hp, the class of the 4045 (86 kW) and of the DT 466; divided by a load factor of 0.59 this is about 7,900 h. A published life figure against which the liner-life calibration of all three engines can be checked."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "(oil analysis observables)"
+facts = []
+note = "deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1 and the 2010 version are now stored as text: wear-metal bands (Fe, Cu, Pb, Al, Cr, Si) at 250 h and 500 h readings and Deere's expected oil viscosity against hours. Any assumption on simulated oil-analysis readings of engine 1 can cite them, with the caveat that the 4045 is not named."

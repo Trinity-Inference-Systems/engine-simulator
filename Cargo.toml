@@ -16,6 +16,7 @@ esim-engine = { path = "crates/esim-engine" }
 esim-flow = { path = "crates/esim-flow" }
 esim-plant = { path = "crates/esim-plant" }
 esim-solve = { path = "crates/esim-solve" }
+esim-bench = { path = "crates/esim-bench" }
 esim-thermo = { path = "crates/esim-thermo" }
 libm = "0.2"
 proptest = "1"

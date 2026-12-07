@@ -1,0 +1,2032 @@
+# Labelled assumptions of the Detroit Diesel Series 60 12.7 L DDEC IV parameter set
+# (ddc-s60-12.7-ddec4), in SI.
+#
+# Same format and ids as engine 1's file (data/engines/deere-4045/model/assumptions.toml):
+# K cylinder and crankshaft, A thermal and friction, P plant assembly, S turbomachinery,
+# C crank-angle level, E bench, Q sensors and controller, J datalink. The generic
+# assumptions of the design documents keep their id and value; D ids are the Series 60
+# build (M7). Sibling data (14.0 L generator set 6063HV35) enters only where an entry says
+# so, for scaling. The parameter build (`uv run esim-params build ddc-s60-12.7-ddec4`)
+# reads this file; no assumed number appears anywhere else.
+#
+# Labels after the assumption audit (data/audit/): `kind` is `literature` (the value is
+# printed in a cited source for a similar engine, part or fluid), `estimated` (no printed
+# value; a cited or derived range bounds it), `assumed` (no source found) or `setting`
+# (numerical setting, property of the simulated test rig, scenario or cost input);
+# `searched` lists the documents and queries that were searched. Entries a published fact
+# replaced are gone (A14, D4, DQ9, E7, E8; part of SDG8 and SMC2): the parameter build
+# reads the fact. D16-D18 carry the transfer of the maker's turbocharger map
+# (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/transfer.toml).
+
+[[assumption]]
+id = "K1"
+name = "fuel_h_per_c"
+value = 1.8
+unit = "1"
+range = [1.8, 1.93]
+kind = "literature"
+statement = "Fuel composition C H_1.8, no oxygen"
+basis = "Printed: C H_1.80 is the regulatory default for No. 2 diesel and the textbook value; the range runs from No. 2 to No. 1 diesel (1.93). A fuel property, not the engine's. [epa-40cfr-1065-655-2010 p.7] [mit-ocw-2-61-2017-lec15-diesel-combustion p.4]"
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'hydrogen', 'carbon', 'H/C'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "new document epa-40cfr-1065-655-2010 p.7 (Table 1 of 40 CFR 1065.655)",
+  "stored documents, mit-ocw-2-61-2017-lec15-diesel-combustion p.4",
+  "stored documents, full-text search 'hydrogen carbon ratio diesel'",
+  "web query '40 CFR 1065.655 table default values #2 Diesel hydrogen-to-carbon ratio'",
+]
+
+[[assumption]]
+id = "K2"
+name = "lhv_j_per_kg"
+value = 42870000.0
+unit = "J/kg"
+range = [42400000.0, 43000000.0]
+kind = "literature"
+statement = "Fuel lower heating value 42.87 MJ/kg, the manufacturer's typical CONUS DF-2 (also A22)"
+basis = "Printed by the manufacturer for typical CONUS DF-2: 131,207 Btu/gal at 34.2 API (0.853 kg/L), which is 42.87 MJ/kg [ddc-6se483-series-60-service-manual-2004 p.1324]; typical fuel, not the certification test fuel, which is not documented. The range is the span of printed diesel values [chevron-diesel-fuels-technical-review-2007 p.41] [chevron-diesel-fuels-technical-review-2007 p.47]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'heat content', 'Btu/gal', 'heating value'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "K3"
+name = "cp_liquid_j_per_kg_k"
+value = 2000.0
+unit = "J/(kg K)"
+range = [1800.0, 2200.0]
+kind = "assumed"
+statement = "Liquid fuel specific heat"
+basis = "No citable value: the open preprint found lacks its tables [glen-2016-inrim-preprint-diesel-blends-density-viscosity-heat-capacity p.8], measured values are in two paywalled journal articles. 2000 J/(kg K) with 1800-2200 is unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'specific heat'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, full-text search 'specific heat diesel fuel liquid'",
+  "web query 'diesel fuel liquid specific heat capacity measured J/kg K temperature ULSD NIST thermophysical properties report'",
+  "new document glen-2016-inrim-preprint-diesel-blends-density-viscosity-heat-capacity",
+  "MDPI Energies 15(18) 6622 (thermal analysis review) opened: no specific heat of petroleum diesel printed",
+  "second academic query 'isobaric heat capacity petroleum diesel fuel calorimetry temperature dependence kJ/kg K'",
+]
+
+[[assumption]]
+id = "K4"
+name = "beta_per_k"
+value = 0.00083
+unit = "1/K"
+range = [0.0007, 0.0009]
+kind = "literature"
+statement = "Fuel thermal expansion coefficient"
+basis = "Printed by a fuel maker for diesel fuel: 0.00083 per degC [chevron-diesel-fuels-technical-review-2007 p.40]. A fuel property; no engine document prints one. The range has no citation."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'expansion', 'fuel density'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, full-text search 'thermal expansion fuel coefficient'",
+  "stored engine documents of all three engines, same search: no value printed",
+  "not searched further: ASTM D1250 / API MPMS 11.1 volume correction tables give the coefficient as a function of density (paywalled)",
+]
+
+[[assumption]]
+id = "K5"
+name = "dt_charge_k"
+value = 15.0
+unit = "K"
+range = [5.0, 25.0]
+kind = "assumed"
+statement = "Charge heating at intake"
+basis = "No source separates charge heating from volumetric efficiency; the intake discharge coefficient is calibrated to the design air flow, so the split between the two is a modelling convention. The cited lecture describes the effect without a value [mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.6]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'charge', 'intake air' with 'heat'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.6",
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel and wahlstrom-eriksson-2011-vgt-egr-mvem p.7",
+  "stored engine documents: rated air flow, boost and manifold temperature are printed for the Deere and Series 60, which fix the product of volumetric efficiency and charge heating but not each one",
+  "academic query 'intake charge heating temperature rise during induction diesel engine volumetric efficiency wall heat transfer'",
+  "second academic query 'volumetric efficiency charge temperature increase intake port heat transfer turbocharged diesel mean value model'",
+]
+
+[[assumption]]
+id = "K7"
+name = "combustion_efficiency"
+value = [0.05, 0.12, 20.0]
+unit = "1"
+range = [0.02, 0.1]
+kind = "estimated"
+statement = "Combustion efficiency lean-side form a_c, b_c, p; the range applies to a_c"
+basis = "The lean limit is bounded by the printed 99 % combustion efficiency of lean diesel operation [mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.4] [mit-ocw-2-61-2017-lec4-combustion-thermochemistry p.4]; the 5 % shortfall at lambda = 1 and the width 0.12 are not printed and stay estimates inside the range."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'smoke', 'air fuel ratio', 'combustion efficiency'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.4 (added in this audit)",
+  "stored documents, mit-ocw-2-61-2017-lec4-combustion-thermochemistry p.4",
+  "stored documents, full-text search 'combustion efficiency'",
+  "web/academic: no dedicated query returned a measured eta_c(lambda) curve for a diesel; Heywood's Figure 3-9 is the usual reference (paywalled)",
+]
+
+[[assumption]]
+id = "K8"
+name = "lambda_smoke"
+value = 1.3
+unit = "1"
+range = [1.2, 1.5]
+kind = "literature"
+statement = "Smoke-limited lambda, used by the plant margin and the controller smoke limiter"
+basis = "Class value: three sources print smoke-limited lambda 1.30, 1.31 and 1.38 [mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.9] [mit-ocw-2-61-2017-lec15-diesel-combustion p.2] [ddc-us7063076b1-method-of-smoke-limiting-engine-2006 p.1]. The DDEC documents confirm boost-based smoke control, not its limit."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'smoke', 'air fuel ratio'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.9 (added in this audit)",
+  "stored documents, mit-ocw-2-61-2017-lec15-diesel-combustion p.2",
+  "stored documents, liu-diesel2-software-2018",
+  "stored engine documents: the Deere performance curves and the Series 60 data print full-load air and fuel flows, from which each engine's own minimum lambda follows (engine slices)",
+  "new document ddc-us7063076b1-method-of-smoke-limiting-engine-2006",
+]
+
+[[assumption]]
+id = "K9"
+name = "c_gamma_transfer"
+value = 1.0
+unit = "1"
+range = [0.5, 1.5]
+kind = "literature"
+statement = "gamma_cyl(phi) coefficients transfer from LiU Diesel 2; the range scales c_gamma1"
+basis = "The coefficients are LiU Diesel 2's fit for a heavy-duty diesel of the same class [liu-diesel2-software-2018]; gas composition at a given equivalence ratio does not depend on the engine, and the printed charts of gamma span less than the range [mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.2]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'specific heat', 'gamma'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents: liu-diesel2-software-2018 (parameter file under data/reference/liu-diesel2) holds the fitted coefficients for a 12.7 L heavy-duty diesel",
+  "stored documents, mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.2 (added in this audit)",
+  "stored documents, cantera-gri30-yaml",
+  "web query 'A Temperature-dependent Model of Ratio of Specific Heats Applying in Diesel Engine' (hdl.handle.net/11250/2452262) seen in results, not opened",
+]
+
+[[assumption]]
+id = "K10"
+name = "k_theta_per_deg2"
+value = 0.001
+unit = "1"
+range = [0.0005, 0.002]
+kind = "assumed"
+statement = "Injection timing sensitivity (1/deg^2)"
+basis = "No source. It acts only when timing departs from the calibrated map (faults, scenarios); no timing sweep is published for the Series 60."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'injection timing', 'timing' with 'efficiency' or 'fuel economy'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.1 (added in this audit)",
+  "stored documents, finesso-2025-heat-release-from-testbed-data p.1",
+  "stored engine documents: no timing sweep data",
+  "academic query 'diesel engine injection timing retard indicated efficiency loss per degree crank angle sensitivity'",
+  "second academic query 'start of injection sweep brake thermal efficiency heavy-duty diesel BSFC NOx trade-off degrees'",
+]
+
+[[assumption]]
+id = "K11"
+name = "peak_pressure"
+value = 1.35
+unit = "1"
+range = [1.3, 1.38]
+kind = "estimated"
+statement = "Polytropic compression exponent n_c of the mean-value peak pressure and of the ignition-delay compressed state; the constant-volume fraction x_cv is generated from the crank-angle level (M6)"
+basis = "Bounded, not printed: the upper end 1.38 is the adiabatic exponent of air over the compression temperature range from printed specific heats [lienhard-2024-a-heat-transfer-textbook-6e p.769]; wall heat loss places the effective value below it. No motoring trace of the engine is published."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'polytropic', 'compression pressure'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.137",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.769 (Table A.6)",
+  "stored documents, finesso-2025-heat-release-from-testbed-data p.1",
+  "stored documents, mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.2 (added in this audit)",
+  "new document finesso-2016-polito-postprint-real-time-hrr-pressure-model",
+  "MDPI Energies 10(1) 143 opened, no value printed",
+]
+
+[[assumption]]
+id = "K12"
+name = "valve_flow"
+value = 0.6
+unit = "1"
+range = [0.58, 0.72]
+kind = "literature"
+statement = "Exhaust valve discharge coefficient on the effective area (C2); the intake coefficient is calibrated to the rated air flow and the mean-value valve-loss coefficients are generated from the crank-angle level (M6)"
+basis = "Printed for the exhaust valve of a heavy-duty diesel: discharge coefficients 0.58 to 0.72 [wang-2013-kth-exhaust-port-flow-losses p.73] [wang-2013-kth-exhaust-port-flow-losses p.74]; another engine's port, hence literature. The range is the printed span."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'discharge', 'flow coefficient', 'port flow'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 (stored by another slice) p.92-93 (Tables 15 and 16)",
+  "stored engine documents of the three engines: valve diameters and lifts printed, no flow bench data",
+  "new document wang-2013-kth-exhaust-port-flow-losses p.73-74",
+  "not obtained: Heywood's flow coefficient charts (paywalled)",
+]
+
+[[assumption]]
+id = "K17"
+name = "omega_eps_rad_per_s"
+value = 2.0
+unit = "rad/s"
+range = [0.5, 5.0]
+kind = "setting"
+statement = "Standstill regularization speed of pumping, friction and accessory torques"
+basis = "Numerical setting: 2 rad/s is 19 rpm, far below cranking speed; no published engine datum depends on it."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "no document search applies: a numerical regularization constant of the model (cylinder design K17)",
+  "stored documents, hairer-wanner-1996-solving-odes-ii-stiff (registered, not stored)",
+]
+
+[[assumption]]
+id = "C2"
+name = "lift_profile"
+value = 1.0
+unit = "1"
+kind = "assumed"
+statement = "Valve lift L_max sin^2(pi phi / duration) over the open duration, peak lift the centre of the new-part range; effective area C_d pi d L / sqrt(1 + (4L/d)^2), curtain-limited at low lift and port-limited at high lift"
+basis = "No lift curve or lobe profile is published for the Series 60 camshaft (C1); the sine-squared shape and the area formula are unsourced modelling choices. Peak lifts are in D5."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'valve lift', 'lobe'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 (stored by another slice) p.27-28",
+  "stored engine documents: peak lifts and valve diameters are printed (for example deere-ctm104-base-engine-2014 p.544); no lift-against-angle table for any of the three engines",
+  "stored documents, mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.1",
+  "purdue-ramesh-2018-vva-dissertation p.42",
+  "no academic query run for cam profiles of the specific engines; that is the engine slices' search",
+]
+
+[[assumption]]
+id = "C3"
+name = "woschni"
+value = [3.26, 6.18, 2.28, 0.00324, 1.32, 1.0]
+unit = "1"
+range = [0.8, 1.2]
+kind = "literature"
+statement = "Woschni wall heat with the published constants C1 3.26 (kPa), C2 6.18 in gas exchange and 2.28 closed, C3 3.24e-3 m/(s K) in combustion and expansion, motored exponent 1.32, and scale 1; the range applies to the scale"
+basis = "The constants are Woschni's published ones as restated [libicepost-woschni-heat-transfer-model p.1]; Woschni is expected to under-predict heat transfer [larsen-2015-dtu-machinery-systems-large-ships p.64]. No Series 60 heat rejection is published to calibrate the scale, which stays 1 with the range 0.8-1.2."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'heat transfer', 'Woschni'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.137",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, libicepost-woschni-heat-transfer-model p.1",
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.63-64",
+  "stored documents, mit-ocw-2-61-2017-lec18-engine-heat-transfer p.7",
+  "not obtained: the original paper (SAE 670931), paywalled",
+]
+
+[[assumption]]
+id = "C4"
+name = "woschni_rounding"
+value = [0.0005, 1000.0]
+unit = "1"
+kind = "setting"
+statement = "Numerical roundings: C2 changes over the first 0.5 mm of valve lift; the combustion term takes a smooth positive part of p - p_mot of width 1 kPa"
+basis = "Numerical settings that keep the right-hand side continuous (crank-angle design, Section 5); not properties of the engine."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "docs/design/crank-angle.md section 5",
+  "no document search applies: numerical setting",
+]
+
+[[assumption]]
+id = "C5"
+name = "crown_factor"
+value = 1.0
+unit = "1"
+range = [1.0, 1.3]
+kind = "assumed"
+statement = "Head and piston crown as flat discs of the bore; the bowl surface is not added"
+basis = "No piston bowl dimension or drawing is published for the Series 60 (service manual section 1.17, two aftermarket parts catalogues), and no crown-to-bore area ratio is printed for the class. Value and range are unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'bowl', 'crown', 'dome'",
+  "dsg-series-60-parts-catalog-2025 and ipd-tb0020-detroit-diesel-series-60-parts-guide-2009",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents: sandia-ecn-piston-bowl-geometry-study and busch-2018-sae-2018-01-0228-bowl-geometry are registered without stored files; no stored source prints a bowl surface area for a medium- or heavy-duty piston",
+  "stored engine documents of the three engines: piston drawings with bowl dimensions are not printed (the engine slices re-check parts catalogues and service manuals)",
+  "stored documents, binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 (added in this audit) p.2",
+  "academic query 'piston bowl surface area ratio bore area direct injection diesel combustion chamber surface area'",
+  "second academic query 'piston bowl geometry combustion chamber surface-to-volume ratio heavy-duty diesel wall heat loss area'",
+  "stored parts documents (dsg-series-60-parts-catalog-2025, ipd-tb0020-detroit-diesel-series-60-parts-guide-2009, deere-4045hf285-replacement-part-guide-2023, army-tm-9-2320-302-24p-m915a3-repair-parts)",
+  "part searches on the web, 'Navistar DT466E piston combustion bowl diameter depth' and 'John Deere 4045 PowerTech piston combustion bowl diameter depth'",
+  "the two registered bowl-geometry sources opened as accepted manuscripts at osti.gov (purl 1513728 for busch-2018-sae-2018-01-0228-bowl-geometry, purl 1429449 for a companion study)",
+  "stored documents, sun-2014-tamu-phd-dual-fuel-jd4045hf485 p.100",
+]
+
+[[assumption]]
+id = "C6"
+name = "wiebe_shapes"
+value = [3.0, 7.0, 0.9]
+unit = "1"
+kind = "literature"
+statement = "Double Wiebe: premixed shape 3 and duration 7 deg, mixing-controlled shape 0.9; the mixing-controlled duration is calibrated"
+basis = "Miyamoto's constants for direct-injection diesels as a class, as restated in an open thesis [larsen-2015-dtu-machinery-systems-large-ships p.65] [larsen-2015-dtu-machinery-systems-large-ships p.66]; the original paper is paywalled. No Wiebe parameters are printed for a Series 60."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'heat release', 'combustion' with 'duration'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions (figures 4-x)",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.65-66",
+  "stored documents, tadros-2025-chen-flynn-friction-marine-df p.8",
+  "not obtained: the original paper (SAE 850107), paywalled",
+]
+
+[[assumption]]
+id = "C7"
+name = "premixed_fraction"
+value = 0.1
+unit = "1"
+range = [0.06, 0.15]
+kind = "literature"
+statement = "Premixed fraction of the fuel burned at high load"
+basis = "Measured on a 12.7 L Series 60 of the earlier 15:1 build: premixed fraction 6 to 15 % at 75-100 % load [nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.113]; a sibling, hence literature. The fraction rises at lower load, which the single value does not follow; the 16.5:1 engine with later injection hardware may sit lower in the band."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'premix', 'heat release'",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.113",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+]
+
+[[assumption]]
+id = "C9"
+name = "cetane"
+value = 47.0
+unit = "1"
+range = [43.0, 49.0]
+kind = "literature"
+statement = "Fuel cetane number 47 for the ignition delay"
+basis = "The manufacturer's typical CONUS DF-2: cetane number 47 [ddc-6se483-series-60-service-manual-2004 p.1324]. Range from the 2007 minimum 43 [ddc-7se270-lubricating-oil-fuel-filters-2007 p.26] to the typical OCONUS DF-2, 49; the service manual requires at least 45 [ddc-6se483-series-60-service-manual-2004 p.1322]. Typical fuel, not the certification test fuel."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'cetane'",
+]
+
+[[assumption]]
+id = "C11"
+name = "step_deg"
+value = 0.5
+unit = "deg"
+range = [0.25, 1.0]
+kind = "setting"
+statement = "Largest substep of the crank-angle integration"
+basis = "Numerical setting backed by the convergence study of the crank-angle design (Section 9)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "docs/design/crank-angle.md section 9",
+  "no document search applies: numerical setting",
+]
+
+[[assumption]]
+id = "C12"
+name = "fmep_floor"
+value = [0.0, 5000.0]
+unit = "Pa"
+kind = "setting"
+statement = "Friction mean effective pressure held at or above 0 Pa by a smooth max of width 5 kPa (thermal design F7): friction dissipates; with the fitted negative constant term the Chen-Flynn sum turns negative below about 1000 rpm"
+basis = "A structural constraint (friction dissipates) with a numerical smoothing width; not a property of the engine."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "stored documents, mit-ocw-2-61-2017-lec19 (opened, not stored) and finesso-2025-heat-release-from-testbed-data p.1",
+  "no engine or part search: a numerical safeguard of the model",
+]
+
+[[assumption]]
+id = "A2"
+name = "cooling_air_dt_k"
+value = 25.0
+unit = "K"
+range = [15.0, 35.0]
+kind = "setting"
+statement = "Cooling-air temperature rise across the cooling stack at the design point"
+basis = "A property of the simulated test rig: no source prints a design cooling-air rise; it follows from the installation's fan flow [amcp-706-361-military-vehicle-power-plant-cooling-1975 p.401]. The only printed Series 60 figure is the charge-air limit of 16.7 degC from ambient to engine inlet [ddc-6se483-series-60-service-manual-2004 p.1681]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'cooling air', 'air temperature rise', 'air-to-water'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005 p.6",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit), search 'temperature rise', 'air flow'",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit) p.369, p.401, p.431",
+  "stored engine documents, full-text search 'charge air cooler ambient'",
+  "academic query 'radiator cooling air temperature rise design truck cooling package'",
+  "stored engine documents: deere-t3-cooling-system-performance-spreadsheet-2008 (stored by another slice) prints, for Deere cooling packages on the 4045HF285, air-to-boil, charge-air-cooler outlet temperature and core and fan pressure drops, and an observed 10 C air temperature rise ahead of the",
+]
+
+[[assumption]]
+id = "A3"
+name = "cac_mixed_hot"
+value = 0.0
+unit = "1"
+kind = "setting"
+statement = "Charge air cooler treated as crossflow with the cooling air mixed (0: cold side mixed)"
+basis = "A choice between two textbook effectiveness formulas whose results differ by one to two percent [lienhard-2024-a-heat-transfer-textbook-6e p.139] [lienhard-2024-a-heat-transfer-textbook-6e p.148]. The cooler is the vehicle maker's part; no core description is published."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'charge air cooler', 'intercooler' with 'core' or 'crossflow'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.139",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit)",
+  "no engine document search: the cooler core belongs to the installation, not to the engine",
+]
+
+[[assumption]]
+id = "A4"
+name = "film_exponent"
+value = 0.8
+unit = "1"
+range = [0.5, 0.8]
+kind = "literature"
+statement = "Film conductance exponents of the charge air cooler and radiator cores"
+basis = "Printed exponents: 0.8 for turbulent duct flow and 0.5 for laminar developing flow [lienhard-2024-a-heat-transfer-textbook-6e p.382] [lienhard-2024-a-heat-transfer-textbook-6e p.320]; louvered-fin air sides lie near the lower one. Textbook correlations, not this cooler's."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.382",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit)",
+  "not obtained: louvered-fin correlations (Chang and Wang 1997, j factor proportional to Re^-0.49, that is h proportional to flow^0.51) are paywalled",
+]
+
+[[assumption]]
+id = "A6"
+name = "hot_side_share"
+value = [0.5, 0.15]
+unit = "1"
+kind = "assumed"
+statement = "Hot-side share of the clean resistance: charge air cooler 0.5, radiator coolant side 0.15 (air side 0.85); sensitivity +/-0.2"
+basis = "No source: a property of the truck's heat exchangers, for which no drawing or core data is published (radiator and charge air cooler are listed as assemblies in the M915A3 parts manual)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'radiator', 'charge air cooler' with 'fin', 'core', 'tube'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "A13"
+name = "exhaust_transport_properties"
+value = [3.58e-05, 0.0545]
+unit = "1"
+kind = "literature"
+statement = "Exhaust gas viscosity (Pa s) and conductivity (W/(m K)) at 750 K equal to air's; sensitivity +/-10 %"
+basis = "Printed properties of air at 750 K: 3.58e-5 Pa s and 0.0545 W/(m K) [lienhard-2024-a-heat-transfer-textbook-6e p.769] [lienhard-2024-a-heat-transfer-textbook-6e p.748]. Lean diesel exhaust differs from air by a few percent."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.769 (Table A.6, air at 1 atm, layout text)",
+  "stored documents, cantera-gri30-yaml",
+  "no engine search: a gas property",
+]
+
+[[assumption]]
+id = "A15"
+name = "oil_properties"
+value = [850.0, 2000.0]
+unit = "1"
+kind = "estimated"
+statement = "Oil density (kg/m3) and specific heat (J/(kg K)); sensitivity +/-10 %"
+basis = "Bounded by one printed figure: 1.9 kJ/(kg K) for hot engine oil [lienhard-2024-a-heat-transfer-textbook-6e p.144], inside +/-10 %. The manufacturer's oil table gives viscosity, viscosity index, pour and flash point of 15W-40 oils but no density or specific heat [ddc-7se270-lubricating-oil-fuel-filters-2007 p.16]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'density', 'specific gravity', 'specific heat' in the oil sections",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.144 (problem 3.5)",
+  "stored documents, deere-plus-50-ii-product-specification-sheet",
+  "stored documents, soler-2020-upv-thesis-radial-turbochargers-unsteady p.89 and leufven-2013-liu-diss-1516-centrifugal-compressors p.30",
+  "web query 'Heat Transfer Properties of Engine Oils Wrenick specific heat thermal conductivity 15W-40'",
+  "academic query 'specific heat capacity engine oil temperature measurement 15W-40'",
+]
+
+[[assumption]]
+id = "A20"
+name = "emissivity"
+value = 0.6
+unit = "1"
+range = [0.57, 0.85]
+kind = "literature"
+statement = "Emittance of hot cast iron and steel"
+basis = "Printed span for oxidized cast iron and rusted iron: 0.57 to 0.85 [lienhard-2024-a-heat-transfer-textbook-6e p.560]. A material property, not measured on this engine."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.560 (Table 10.1, layout text)",
+  "stored engine documents: no surface emittance or paint data",
+  "no further web search: the textbook table is the class value",
+]
+
+[[assumption]]
+id = "A21"
+name = "h_natural_w_per_m2_k"
+value = 5.0
+unit = "W/(m2 K)"
+range = [3.0, 10.0]
+kind = "literature"
+statement = "Natural convection coefficient on engine and manifold surfaces"
+basis = "Printed textbook value 4.2 W/(m2 K) for a wall of engine height at a 30 K difference; the quarter-power law gives 5 to 8 for the 60-300 K differences of block and manifold [lienhard-2024-a-heat-transfer-textbook-6e p.35]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.35 (Table 1.1)",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction (added in this audit) p.112",
+  "no engine search: a physical coefficient; under a running fan the surfaces see forced convection, which the rig setting should state",
+]
+
+[[assumption]]
+id = "A23"
+name = "metal_fraction"
+value = 0.75
+unit = "1"
+range = [0.5, 0.9]
+kind = "assumed"
+statement = "Fraction of dry mass that is thermally active metal (cast iron, 420 J/(kg K))"
+basis = "No breakdown of the 2850 lb engine into thermally active mass is published; only the specific heat of cast iron is a cited property [lienhard-2024-a-heat-transfer-textbook-6e p.753]. The fraction and its range are unsourced; a published warm-up curve would settle it."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'dry weight', 'mass'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.753 (Table A.1)",
+  "stored engine documents: dry mass is printed for each engine; no breakdown into block, head, crank train and bolt-on parts (the Deere mass-elastic spreadsheet stored by another slice gives rotating inertias, not masses of the structure)",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction and burke-2011-bath-phd-thermal-lubrication-control",
+  "academic query 'engine structure thermal mass lumped capacity diesel engine warm-up model metal mass fraction'",
+  "second academic query 'engine warm-up thermal inertia effective heat capacity block head mass kJ/K diesel'",
+]
+
+[[assumption]]
+id = "A25"
+name = "tau_wax_s"
+value = 10.0
+unit = "s"
+range = [5.0, 60.0]
+kind = "assumed"
+statement = "Thermostat wax time constant"
+basis = "No source for the value. The only printed claim is a vendor page that puts full opening at 60-90 s, which a first-order lag reaches with a time constant of 20-30 s [btt-solutions-wax-thermostat-response-time-2026 p.1]; too weak to set the value, it widens the range to 5-60 s. The Series 60 documents print opening temperatures only."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'thermostat'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, palm-2016-chalmers-real-time-coolant-temperature-model (added in this audit) p.37",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide and amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit), search 'thermostat'",
+  "stored engine documents, full-text search 'wax time constant'",
+  "web query 'wax thermostat engine cooling model hysteresis time constant' and academic query 'wax thermostat response time constant seconds engine cooling valve lift dynamic model'",
+  "second academic query 'thermostat wax actuator transient response delay engine coolant temperature control oscillation' and web query 'engine wax thermostat time constant seconds response model coolant thesis'",
+  "new document btt-solutions-wax-thermostat-response-time-2026 (a thermostat vendor's blog page, graded low)",
+  "part search: Series 60 thermostats 23503825 (180 F), 23503827 and 23503828 (dsg-series-60-parts-catalog-2025); web query 'Detroit Diesel 23503825 thermostat 180 F Series 60 specifications start to open fully open travel datasheet' returned seller listings with cross-references only, no response",
+]
+
+[[assumption]]
+id = "A27"
+name = "x_pc"
+value = 0.1
+unit = "1"
+range = [0.05, 0.2]
+kind = "estimated"
+statement = "Fraction of cylinder wall heat to oil"
+basis = "Bounded by printed figures for light-duty diesels: about 0.06 of structure heat to oil with piston cooling jets, about 0.01 without [zammit-2012-nottingham-phd-thermal-state-friction p.100] [zammit-2012-nottingham-phd-thermal-state-friction p.112] [addison-2015-nottingham-phd-thermal-management-friction p.116]; the share of cylinder-only wall heat is somewhat higher. Nothing is printed for the Series 60."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'heat rejection', 'oil cooler'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "new document zammit-2012-nottingham-phd-thermal-state-friction p.92",
+  "new document addison-2015-nottingham-phd-thermal-management-friction p.116",
+  "stored engine documents: whether each engine has piston cooling jets is in its service manual (engine slices); none prints oil heat rejection separately",
+  "stored documents, mit-ocw-2-61-2017-lec18-engine-heat-transfer p.5",
+]
+
+[[assumption]]
+id = "A28"
+name = "x_fo"
+value = 0.5
+unit = "1"
+range = [0.2, 0.5]
+kind = "literature"
+statement = "Fraction of friction heat to oil"
+basis = "Printed for lumped engine models: 0.2 and 0.5 [zammit-2012-nottingham-phd-thermal-state-friction p.40] [zammit-2012-nottingham-phd-thermal-state-friction p.127] [zammit-2012-nottingham-phd-thermal-state-friction p.128]; light-duty sources, same mechanism."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'friction'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "new document zammit-2012-nottingham-phd-thermal-state-friction p.40",
+  "stored documents, burke-2011-bath-phd-thermal-lubrication-control p.145, p.160",
+  "stored engine documents: oil cooler heat rejection is not printed separately from jacket heat for the three engines",
+  "academic query 'lumped thermal model diesel engine warm-up friction heat fraction oil coolant'",
+]
+
+[[assumption]]
+id = "A29"
+name = "design_dt_k"
+value = [35.0, 15.0]
+unit = "K"
+range = [0.5, 1.5]
+kind = "assumed"
+statement = "Design temperature differences at rated: metal above coolant, oil above coolant; the range scales both"
+basis = "No source. The cited lecture only caps the metal offset from above (the hottest wall face is about 120 K over the coolant) and does not bound a lumped mean of 35 K [mit-ocw-2-61-2017-lec18-engine-heat-transfer p.6]. The Series 60 tables print maximum, not normal, oil and coolant temperatures."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'oil temperature', 'coolant temperature' limits",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, mit-ocw-2-61-2017-lec18-engine-heat-transfer p.6 (figure read from the rendered page)",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction p.20, p.77",
+  "stored engine documents, full-text search 'oil temperature'",
+  "no academic query found a printed mean metal-coolant difference for a lumped engine metal node",
+]
+
+[[assumption]]
+id = "A30"
+name = "g_mo_w_per_k"
+value = 50.0
+unit = "W/K"
+range = [0.0, 200.0]
+kind = "assumed"
+statement = "Metal-oil conductance"
+basis = "No source prints a lumped metal-to-oil conductance; a crankcase film coefficient of 50 W/(m2 K) is cited [zammit-2012-nottingham-phd-thermal-state-friction p.92] but the wetted area of this engine is not published."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction (added in this audit) p.92, p.112",
+  "stored documents, burke-2011-bath-phd-thermal-lubrication-control",
+  "stored engine documents: none print internal oil-to-structure heat transfer",
+  "academic query 'lumped thermal model diesel engine warm-up friction heat fraction oil coolant'",
+  "second academic query 'engine thermal network oil to block heat transfer coefficient crankcase warm-up simulation conductance'",
+]
+
+[[assumption]]
+id = "A31"
+name = "water_pump"
+value = [100000.0, 0.5]
+unit = "1"
+kind = "estimated"
+statement = "Water pump pressure rise (Pa) and efficiency at rated; sensitivity 50-200 kPa, 0.4-0.7"
+basis = "Efficiency 0.5 is printed as typical at the design point (0.5-0.6) [fatigati-2021-e3s-sliding-vane-pump-hd-engine-cooling p.4] [mariani-2020-e3s-engine-coolant-pump-design p.3]. The pressure rise is printed nowhere: it lies between the 40 kPa external restriction of a 4.5 L engine's pump [deere-4045hfc92-performance-curve-l-2016 p.3] and the 190 kPa printed for a 12.9 L engine. The Series 60 pump is listed by part number only."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'water pump' with 'pressure', 'head', 'kPa'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.129",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored engine documents: deere-4045hfc92-performance-curve-l-2016 p.3 (Interim Tier 4 sibling of the 4045) prints coolant flow 302 L/min at 10 kPa and 280 L/min at 40 kPa external restriction and a maximum external restriction of 40 kPa; ddc-6se483-series-60-service-manual-2004 p.1681 prints",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide p.19",
+  "new document fatigati-2021-e3s-sliding-vane-pump-hd-engine-cooling p.3-4",
+  "new document mariani-2020-e3s-engine-coolant-pump-design p.3 (same routes)",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975, search 'pump efficiency'",
+  "second academic query 'mechanical coolant pump map head flow efficiency truck engine cooling circuit simulation' and web query 'truck engine coolant pump pump efficiency centrifugal water pump heavy-duty diesel pressure rise kPa rated speed'",
+]
+
+[[assumption]]
+id = "A32"
+name = "hysteresis_k"
+value = 2.0
+unit = "K"
+range = [0.0, 4.0]
+kind = "assumed"
+statement = "Thermostat hysteresis width"
+basis = "No source prints a width: the literature establishes that wax thermostats have hysteresis [palm-2016-chalmers-real-time-coolant-temperature-model p.37]. Value and range are unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'thermostat', 'start to open', 'fully open'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, palm-2016-chalmers-real-time-coolant-temperature-model (added in this audit) p.37, p.39",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide p.21-22 and amcp-706-361-military-vehicle-power-plant-cooling-1975 p.320 (both added in this audit)",
+  "stored engine documents, full-text search 'thermostat hysteresis'",
+  "web query 'wax thermostat engine cooling model hysteresis time constant'",
+  "part-number search not done here: thermostat makers' sheets by part number are the engine slices' lead",
+]
+
+[[assumption]]
+id = "A33"
+name = "leak_fraction"
+value = 0.02
+unit = "1"
+range = [0.0, 0.05]
+kind = "assumed"
+statement = "Thermostat leak flow fraction"
+basis = "No source prints a flow fraction: sources state that a bleed exists [amcp-706-361-military-vehicle-power-plant-cooling-1975 p.320] [burke-2011-bath-phd-thermal-lubrication-control p.131]. Value and range are unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'thermostat' with 'leak', 'bypass'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit) p.320",
+  "stored documents, burke-2011-bath-phd-thermal-lubrication-control p.131",
+  "stored engine documents, full-text search 'thermostat'",
+  "web query on wax thermostats",
+]
+
+[[assumption]]
+id = "A35"
+name = "radiator_oversize"
+value = 1.0
+unit = "1"
+range = [1.0, 1.1]
+kind = "setting"
+statement = "Radiator sized exactly to the minimum air-to-boil requirement at the maximum top tank temperature"
+basis = "A property of the simulated test rig: a limit-sized installation is the conservative choice for overheating studies; real margins are the installer's decision [amcp-706-361-military-vehicle-power-plant-cooling-1975 p.209] [cat-lebw4978-16-cooling-systems-ai-guide p.110]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'radiator'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit) p.209",
+  "stored engine documents: the Deere and Detroit Diesel installation data print the required ambient capability or maximum top tank temperature (engine slices); deere-ag09-cooling-system-2015, stored by another slice, is the Deere application guideline",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit) p.110",
+  "stored engine documents: deere-t3-cooling-system-performance-spreadsheet-2008 (stored by another slice) prints air-to-boil of 46-53 C for Deere's own cooling package on the 86 kW 4045HF285; the rig could be that published package instead of a limit-sized radiator, which is the Deere slice's decision",
+]
+
+[[assumption]]
+id = "A37"
+name = "torino_slopes"
+value = [0.005, 16200.0, 0.0]
+unit = "1, Pa s/m, Pa s2/m2"
+kind = "literature"
+statement = "Chen-Flynn heavy-duty diesel friction slopes on peak cylinder pressure (a_p = 0.005), mean piston speed (a_c = 16200 Pa s/m) and speed squared (a_cc = 0); only the constant a0 is engine-specific"
+basis = "Original Chen-Flynn heavy-duty diesel correlation restated as FMEP [bar] = 0.137 + P_m/200 + 0.162 v [larsen-2015-dtu-machinery-systems-large-ships p.76] [tadros-2025-chen-flynn-friction-marine-df p.4]; shared across all three engine models and verified against the two-speed 4045HF285 motoring friction sheets."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'friction'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.76 (Eq. 2.31)",
+  "stored documents, finesso-2025-heat-release-from-testbed-data p.1 (Eq. 16)",
+  "stored documents, tadros-2025-chen-flynn-friction-marine-df p.4 (Eq. 4)",
+]
+
+[[assumption]]
+id = "A39"
+name = "viscosity_exponent"
+value = 0.3
+unit = "1"
+range = [0.24, 0.5]
+kind = "literature"
+statement = "Friction viscosity exponent n_v"
+basis = "Printed viscosity indices: 0.24 for the whole engine, 0.3 to 0.5 for the piston group, crankshaft and hydrodynamic terms [addison-2015-nottingham-phd-thermal-management-friction p.25] [addison-2015-nottingham-phd-thermal-management-friction p.52] [addison-2015-nottingham-phd-thermal-management-friction p.57]; light-duty engines, same lubrication regimes."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'friction', 'viscosity'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "new document addison-2015-nottingham-phd-thermal-management-friction p.25 (Table 2.1)",
+  "new document zammit-2012-nottingham-phd-thermal-state-friction p.69, p.139",
+  "docs/design/thermal-and-friction.md",
+  "academic query 'engine friction oil viscosity exponent warm-up FMEP viscosity scaling'",
+]
+
+[[assumption]]
+id = "A41"
+name = "t_oil_ref_k"
+value = 373.15
+unit = "K"
+range = [363.15, 383.15]
+kind = "estimated"
+statement = "Oil temperature to which the friction constant a0 (D6) is referred: operating oil temperature right after fired running, 100 degC"
+basis = "Bounded, not printed: the literature's fully-warm reference is 90 degC for light-duty engines [addison-2015-nottingham-phd-thermal-management-friction p.52], and heavy-duty sump temperatures at rated load are higher. No friction figure is published for a Series 60, so the reference only places the assumed friction constant (D6)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'friction horsepower', 'motoring'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored engine documents: the Deere sheets print friction power without the oil temperature; rated oil temperatures and limits are printed separately (engine slices)",
+  "stored documents, addison-2015-nottingham-phd-thermal-management-friction (added in this audit) p.52",
+  "stored documents, finesso-2025-heat-release-from-testbed-data",
+  "not obtained: SAE J1995 and ISO 3046 test conditions for lubricant temperature (paywalled)",
+]
+
+[[assumption]]
+id = "S1"
+name = "geometric_similarity"
+value = 1.0
+unit = "1"
+kind = "literature"
+statement = "Turbocharger wheels: the printed diameters of the Garrett GT4294 rotating assembly (compressor exducer 94 mm, turbine wheel 82 mm), map speeds unscaled (s_N = 1); rotor inertia J = J_b s_W^2.5 and wastegate port area A_b s_W stay scaled from the LiU base turbocharger with s_W the corrected design flow over the base point's (E1)"
+basis = "Printed by the maker for the catalogue turbocharger 731376-1 (CHRA 712402-7): compressor wheel 70.3/94 mm, turbine wheel 82 mm, 84 trim [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]. A part-level value, not this engine's own: the rating's turbocharger is Detroit Diesel 23522188 [army-tm-9-2320-302-24p-m915a3-repair-parts p.91], a number filled by Garrett and by BorgWarner; the Garrett unit was the GT4294JNS 702015 (CHRA 451638-7) until April 2000 and the GTA4294 714788 after [ddc-6se483-series-60-service-manual-2004 p.1453]; 714788 and the catalogue unit share CHRA 712402 and both wheel part numbers, on a Garrett distributor's catalogue [turbomaster-garrett-714788-5001s p.1] [turbomaster-garrett-731376-5001s p.1]. Which of the three units a model year 2000 engine carries, and that the GT4294JNS wheels equal the GTA wheels, are inferences; the BorgWarner K31 is not covered. Rotor inertia and wastegate port are not printed and stay scaled from LiU Diesel 2 by the flow ratio of the design point to E1."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'TMF', 'GT42', 'GTA', 'compressor wheel', 'trim'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+]
+
+[[assumption]]
+id = "S3"
+name = "turbine_secondary_factors"
+value = [1.0, 1.0]
+unit = "1"
+range = [0.93, 1.0]
+kind = "literature"
+statement = "Turbine pressure-ratio factor s_Pi,t = 1 and efficiency factor s_eta,t = 1 on the maker's 74 % peak efficiency; the range applies to s_eta,t"
+basis = "The maker prints 'Maximum Efficiency 74%' for the 82 mm, 84 trim turbine of the catalogue turbocharger [garrett-gt4294-731376-1-catalog-sheet-2005 p.1] and 69 % for the same turbocharger with the 1.15 A/R housing in its 2002 catalogue [garrett-performance-products-catalog-2002 p.32]: the efficiency factor on the 74 % peak runs 0.93 to 1.0. No source gives a reason to rescale the expansion-ratio axis. Part-level: the catalogue housings are free-float, the fitted housing 451911-27 is wastegated, and the efficiency loss of a wastegated housing with the gate shut is printed nowhere found and is not in the range. Reference conditions of the turbine flow: [garrett-performance-products-catalog-2002 p.41]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'turbine' with 'efficiency', 'flow', 'A/R'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+]
+
+[[assumption]]
+id = "E1"
+name = "scaling_base_point"
+value = [0.572, 297700.0, 11153.0, 802.0]
+unit = "1"
+kind = "literature"
+statement = "Base point of the quantities still scaled from LiU Diesel 2 (rotor inertia, wastegate port area): its steady state at the cylinder design's point C (1800 rpm, 200 mg, throttle open, wastegate closed): compressor flow (kg/s), compressor outlet pressure (Pa), shaft speed (rad/s), exhaust manifold temperature (K), at LiU's ambient 100 320 Pa and 298 K; the compressor and turbine maps are the maker's (D10, D16-D18, S3)"
+basis = "LiU Diesel 2's steady state at the cylinder design's point C [liu-diesel2-software-2018]. For this engine it no longer scales a map: compressor and turbine are the maker's catalogue map of the Garrett GT4294 731376-1 [garrett-gt4294-731376-1-catalog-sheet-2005 p.1], read at the map's own reference conditions, 545 degR and 13.95 psi [garrett-performance-products-catalog-2002 p.42] (at sea-level standard the flow would be understated by 7.9 %), a part-level map that holds wheel for wheel only for the Garrett GTA4294 714788 [turbomaster-garrett-714788-5001s p.1] [turbomaster-garrett-731376-5001s p.1]. The base point remains only as the reference of the two quantities that stay scaled (rotor inertia, wastegate port area: S1, E14) and of solver starting values."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'compressor map', 'turbocharger' with 'speed', 'flow'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+]
+
+[[assumption]]
+id = "E2"
+name = "c_visc_n_m_s"
+value = 3.23e-06
+unit = "N m s"
+range = [0.0, 1e-05]
+kind = "literature"
+statement = "Turbocharger bearing viscous friction coefficient, GT1749MV value unscaled"
+basis = "Printed, but for a turbocharger several times smaller (GT1749MV) [leufven-2013-liu-diss-1516-centrifugal-compressors p.46]: it transfers in order of magnitude only, hence the range 0 to 1e-5. Garrett prints no mechanical efficiency for the GT4294."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'bearing' in the turbocharger sections",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (manufacturer's sheet, archived)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, leufven-2013-liu-diss-1516-centrifugal-compressors p.46",
+  "stored documents, full-text search 'bearing friction turbocharger'",
+  "stored turbocharger documents of the three engines (parts listings, service manuals): no bearing friction data",
+  "web: no dedicated query for bearing friction of the specific turbocharger models; the engine slices search by turbocharger part number",
+]
+
+[[assumption]]
+id = "E3"
+name = "duct_length_m"
+value = 1.0
+unit = "m"
+range = [0.3, 3.0]
+kind = "setting"
+statement = "Compressor Moore-Greitzer duct length; duct diameter equals the impeller diameter"
+basis = "A property of the simulated installation's piping; it affects surge frequency only and no published engine datum depends on it [leufven-2013-liu-diss-1516-centrifugal-compressors p.50] [leufven-eriksson-2011-ifac-surge-choke-compressor p.3]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'duct', 'pipe' at the compressor",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, leufven-2013-liu-diss-1516-centrifugal-compressors p.50-51 and leufven-eriksson-2011-ifac-surge-choke-compressor p.3",
+  "stored documents, liu-diesel2-software-2018",
+  "stored documents, mit-ocw-2-61-2017-lec20-turbocharging p.9 (added in this audit)",
+  "no engine search: the charge-air piping length belongs to the installation",
+]
+
+[[assumption]]
+id = "E4"
+name = "compressor_extension"
+value = [2.0, 0.3, 0.99, 0.95]
+unit = "1"
+kind = "estimated"
+statement = "Compressor extension outside the fitted map: CPgui reverse-flow exponent Kt and scale K0, beyond-choke switch x_sw, reverse-branch cap u_cap"
+basis = "Stands in for the unmeasured reverse-flow and deep-choke behaviour: Kt = 2 and K0 = 0.3 are the rule-of-thumb values the model's authors print for compressors in general [llamas-eriksson-2018-lith-isy-r-3102-cpgui p.10] [llamas-eriksson-2018-lith-isy-r-3102-cpgui p.11]; x_sw and u_cap are switching constants of the implementation. The maker's chart covers neither region."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "stored documents, llamas-eriksson-2018-lith-isy-r-3102-cpgui p.10-11",
+  "stored documents, leufven-eriksson-2011-ifac-surge-choke-compressor p.3",
+  "no engine or part search: no turbocharger maker publishes reverse-flow or deep-choke data for these units",
+  "stored part documents: garrett-gt4294-731376-1-catalog-sheet-2005 p.1, the maker's compressor map for the Series 60 turbocharger family, covers the measured region only (speed lines and efficiency islands), not reverse flow or deep choke",
+]
+
+[[assumption]]
+id = "E5"
+name = "orifice_cd"
+value = 1.0
+unit = "1"
+kind = "setting"
+statement = "Discharge coefficient 1 of the air filter, charge air cooler and exhaust restrictions: each area is derived from a pressure drop at a flow, so only the product C_d A matters"
+basis = "A normalization, not a property: each area is derived from a pressure drop at a flow, so only the product of coefficient and area enters [liu-ekberg-2018-sne-open-mvem-hd-diesel p.6]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "stored engine documents: each restriction's pressure drop limit or rated value is a fact (air filter, charge air cooler and exhaust back pressure limits), which determines the product of coefficient and area",
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel p.6",
+]
+
+[[assumption]]
+id = "E6"
+name = "pi_lin"
+value = 0.99
+unit = "1"
+kind = "setting"
+statement = "Pressure-ratio linearization threshold of every restriction (numerical regularization)"
+basis = "Numerical setting of the flow regularization [liu-ekberg-2018-sne-open-mvem-hd-diesel p.3]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets): not a documented quantity, no text search",
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel p.3",
+  "no engine search applies: numerical regularization",
+]
+
+[[assumption]]
+id = "E9"
+name = "turbine_form_z"
+value = [0.7071067811865476, 2.0]
+unit = "1"
+range = [0.6, 0.71]
+kind = "literature"
+statement = "Turbine efficiency Form Z: peak efficiency the maker's 74 % at every speed; optimal blade speed ratio BSR_opt = 1/sqrt(2) = 0.7071 (radial inflow turbine at 50 % reaction) and symmetric parabolic shape r0 = 2.0 (g(r) = 2r - r^2); the range applies to BSR_opt"
+basis = "The peak is bounded by the maker's two figures for the catalogue turbocharger with this wheel, 69 % and 74 % (the facts and their range are in S3) [garrett-gt4294-731376-1-catalog-sheet-2005 p.1] [garrett-performance-products-catalog-2002 p.32]. Garrett prints no efficiency-against-BSR curve for the GT4294. Ideal radial inflow turbines with 50 % reaction peak at BSR = 1/sqrt(2) = 0.707 [winkler-2008-kth-lic-transient-simulations-hd-diesel-turbine p.20]; measured radial turbocharger turbines peak in BSR 0.6 to 0.7 [leufven-2013-liu-diss-1516-centrifugal-compressors p.45] and are commonly modelled with the symmetric parabola r0 = 2 (Eq. 2.22) [leufven-2013-liu-diss-1516-centrifugal-compressors p.47]. LiU Diesel 2's BSR_opt polynomial (0.82-0.87) belongs to its own larger scaled turbine wheel and does not pair with the GT4294's 82 mm wheel."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'turbine efficiency'",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "winkler-2008-kth-lic-transient-simulations-hd-diesel-turbine p.20",
+  "leufven-2013-liu-diss-1516-centrifugal-compressors p.45, p.47",
+]
+
+[[assumption]]
+id = "E11"
+name = "dynamometer"
+value = [150.0, 750.0, 0.05, 4000.0, 1.5]
+unit = "1"
+kind = "setting"
+statement = "Speed-controlled dynamometer: proportional gain (N m s/rad), integral gain (N m/rad), anti-windup time (s), torque limit (N m, four-quadrant), inertia (kg m2); engine 1's gains scaled 2.5 times with the torque"
+basis = "A property of the simulated test rig (speed-controlled dynamometer); not an engine quantity."
+searched = [
+  "not an engine quantity; no search applies beyond confirming that no document describes a test cell for this engine (epa-420-r-08-005-pems-measurement-allowance-2008 describes SwRI's cell for the 14 L sibling without dynamometer data)",
+]
+
+[[assumption]]
+id = "E13"
+name = "controller_air_estimate"
+value = 1.0
+unit = "1"
+kind = "estimated"
+statement = "The controller's smoke-limit air estimate uses the plant's calibrated volumetric efficiency and the measured boost and manifold temperature (speed density)"
+basis = "The DDEC documents confirm that boost pressure is the smoke-control input [ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000 p.36], and a Detroit Diesel patent of the next engine generation prints the speed-density form [ddc-us7063076b1-method-of-smoke-limiting-engine-2006 p.1]. The estimator's volumetric-efficiency table is not printed; that it equals the plant's is a simplification."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'smoke control', 'turbo boost sensor', 'air temperature sensor'",
+]
+
+[[assumption]]
+id = "C1"
+name = "valve_timing_deg"
+value = [350.0, 580.0, 140.0, 370.0]
+unit = "deg"
+range = [25.0, 60.0]
+kind = "estimated"
+statement = "Valve events after firing top dead centre: intake opens 10 deg before and closes 40 deg after bottom dead centre of the intake stroke (350, 580), exhaust opens 40 deg before bottom dead centre and closes 10 deg after the gas-exchange top dead centre (140, 370); the range applies to the IVC and EVO offsets from bottom dead centre"
+basis = "Class fallback: printed timings of comparable engines span intake closing 25 to 60 deg after and exhaust opening 25 to 60 deg before bottom dead centre [mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.1] [binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 p.2] [purdue-ramesh-2018-vva-dissertation p.42] [guan-2019-brunel-miller-cycle-egr-hd-diesel p.8]. No valve event angle is printed for the Series 60: the service manual checks cam timing by injector-cam roller lift, which fixes the injector lobe, not the valve events [ddc-6se483-series-60-service-manual-2004 p.572]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'valve lift', 'cam lift', 'valve timing', 'opens', 'closes', 'overlap'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.43",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "web query 'Detroit Diesel Series 60 12.7 intake valve closes IVC degrees ABDC engine specifications table thesis'",
+  "stored documents, mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.1",
+  "stored documents, binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 (added in this audit) p.2",
+  "stored engine documents, full-text search 'valve timing opens closes BTDC ABDC'",
+  "purdue-ramesh-2018-vva-dissertation, p.42 (nominal parameters of a Cummins 6.7 L, 107 x 124 mm)",
+  "new document guan-2019-brunel-miller-cycle-egr-hd-diesel p.8",
+]
+
+[[assumption]]
+id = "C8"
+name = "soi_deg"
+value = -2.5
+unit = "deg"
+range = [-9.0, 0.0]
+kind = "estimated"
+statement = "Start of injection (end of the electronic unit injector's solenoid delay) 2.5 deg before firing top dead centre at every speed and load"
+basis = "Class fallback: printed start-of-injection values run from near top dead centre for NOx control to 9 deg before on a 1990s heavy-duty research engine [mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.1] [binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 p.2] [tadros-2025-chen-flynn-friction-marine-df p.12] [guan-2019-brunel-miller-cycle-egr-hd-diesel p.16] [purdue-ramesh-2018-vva-dissertation p.106]. DDEC IV varies timing with temperatures and barometer [ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000 p.27]; no timing value or map is printed, and the 1992 sibling's timing is marked on crank-angle plots only (nuszkowski-2008-wvu-fuel-additives-diesel-emissions, figures 4-17 to 4-19)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'injection timing', 'BOI', 'beginning of injection', 'start of injection'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions (figures 4-17 to 4-19)",
+  "web query 'DDC Series 60 12.7L start of injection OR beginning of injection BTDC degrees DDEC full load test'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored documents, mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.1 (added in this audit)",
+  "stored documents, binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 (added in this audit) p.2",
+  "stored documents, tadros-2025-chen-flynn-friction-marine-df p.12",
+  "stored engine documents: static timing and timing check values are printed for some variants; the electronic timing maps are not (engine slices re-check service manuals, certification documents and test-bench papers)",
+  "new document guan-2019-brunel-miller-cycle-egr-hd-diesel p.16",
+]
+
+[[assumption]]
+id = "C10"
+name = "m_rec_kg"
+value = 3.5
+unit = "kg"
+range = [2.5, 4.5]
+kind = "assumed"
+statement = "Reciprocating mass per cylinder (two-piece piston with floating pin, rings, pin and the reciprocating share of the closed-end rod)"
+basis = "No piston, pin or rod mass is printed. The M915A3 engine has the two-piece piston with a floating pin held by two retaining rings and a closed-end rod (cylinder kit 23524596, piston 23524597, pin 23521649, rod 23523195) [army-tm-9-2320-302-34-m915a3 p.376] [army-tm-9-2320-302-24p-m915a3-repair-parts p.41], not a cast-iron cross-head piston. Value: engine 1's 1.6 kg scaled by the bore cubed, (130/106)^3 = 1.84, rounded up; unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'weigh', 'mass' near 'piston' or 'connecting rod'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.41",
+  "web queries on the part numbers ('23524596 Detroit Diesel cylinder kit', '23524098 OR 23524597 Detroit piston dome skirt')",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "K15"
+name = "j_engine_kg_m2"
+value = 3.0
+unit = "kg m2"
+range = [2.0, 4.5]
+kind = "assumed"
+statement = "Engine rotating inertia: SAE 1 flywheel, crankshaft (408 lb, general.crankshaft_mass), damper and gears"
+basis = "No flywheel or crankshaft inertia is published (installation drawings and torsional data are on the dealer network). A 185 kg crankshaft of 80 mm throw contributes about 0.6 kg m2 and a heavy-duty SAE 1 flywheel 2 to 3 kg m2; unsourced. The reference truck drives a torque converter through a flex plate, so the inertia on the bench depends on the rig coupling more than on a clutch flywheel."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'inertia', 'flywheel' with 'weigh' or 'mass'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.39 (flywheel housing group)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "web queries 'Detroit Diesel Series 60 flywheel weight lbs SAE 1 15.5 clutch', 'Series 60 12.7 flywheel moment of inertia kg m2'",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "P1"
+name = "volumes_m3"
+value = [0.0085, 0.014, 0.0225, 0.0113, 0.028]
+unit = "m3"
+range = [0.5, 2.0]
+kind = "assumed"
+statement = "Volumes ci, co, im, em, to; engine 1's volumes scaled by displacement (12.7/4.5); the range scales all five"
+basis = "No drawing or volume is published for engine or truck; engine 1's volumes scaled by displacement, unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'volume', 'manifold'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "A19"
+name = "manifold_geometry"
+value = [0.065, 1.0, 0.3]
+unit = "1"
+range = [0.5, 1.5]
+kind = "assumed"
+statement = "Exhaust manifold runner diameter (m), length (m) and outer area (m2); the casting mass is the fact general.exhaust_manifold_mass; the range scales the gas-side conductance"
+basis = "No drawing of the manifold is published; the parts manual lists manifold sections by part number without dimensions. Unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'manifold' with 'diameter', 'length', 'volume'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 and the maker's outline drawing of the GT4294R (garrettmotion.com, Garrett_GT4294R_774595_1_2_3_4_new.pdf)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "A36"
+name = "fan_power_w"
+value = 15000.0
+unit = "W"
+range = [10000.0, 30000.0]
+kind = "assumed"
+statement = "Engine-driven cooling fan absorbs 15 kW at rated speed, direct drive, fan law; off the crank for the gross comparisons (E7)"
+basis = "No fan power, diameter or drive ratio is published for the M915A3 or any Series 60 installation (fan clutch control and parts only). Value and range are unsourced; it acts only in the duty cycles."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'fan' with 'hp', 'horsepower', 'kW', 'ratio'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.122-123 (fan clutch plumbing)",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005 p.6",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "E10"
+name = "governor"
+value = [2e-06, 2.0]
+unit = "1"
+range = [0.5, 2.0]
+kind = "setting"
+statement = "Bench speed governor: proportional gain (kg fuel per cycle per rad/s) and integral rate (1/s), isochronous; engine 1's gains with the proportional gain doubled for the 2.4 times larger fuel per cycle; the range scales both gains"
+basis = "The isochronous bench governor is a property of the simulated test rig, so its gains are settings. The engine's own limiting-speed governor is documented by its typical droop, 125 rpm [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.652], which sets the no-load speed (D13)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'droop', 'governor gain', 'isochronous'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+]
+
+[[assumption]]
+id = "E12"
+name = "full_load_below_table"
+value = 1.0
+unit = "1"
+kind = "assumed"
+statement = "Full-load fuel per cycle below the 1200 rpm peak-torque point held at its value down to low idle (600 rpm, rating.low_idle_speed); the smoke limit cuts it where the air is short"
+basis = "No document gives the fuelling or torque of a 12.7 L DDEC IV rating below 1200 rpm. Unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'torque curve', 'power curve', 'performance curve'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3 and epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Models Info, 1998 to 2000)",
+  "ddc-3sa353-series-60-truck-spec-sheet-2005 p.2",
+  "epa-420-r-08-005-pems-measurement-allowance-2008 p.469",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "E14"
+name = "wastegate"
+value = 1.0
+unit = "1"
+range = [0.5, 2.0]
+kind = "estimated"
+statement = "Wastegate bypass from the exhaust manifold to the turbine outlet, area LiU's times s_W (value: factor on that area, range for the sensitivity study), C_d 1 as LiU, isentropic orifice law; its pneumatic actuator senses compressor outlet pressure against ambient; the actuator's lag is neglected"
+basis = "The actuator hose runs to the compressor housing on the M915A3 turbocharger [army-tm-9-2320-302-24p-m915a3-repair-parts p.89], as the service manual says of the GTA42 of the natural-gas sibling [ddc-6se483-series-60-service-manual-2004 p.1454]: the sense port is established. The bypass area is printed nowhere; it is LiU Diesel 2's port scaled by the flow ratio, with the factor range 0.5-2."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'wastegate', 'actuator'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.89 (Figure 34 sheet 1, read on the rendered page) with the list on p.91",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+]
+
+[[assumption]]
+id = "E15"
+name = "wastegate_actuator_span_pa"
+value = 21000.0
+unit = "Pa"
+range = [10000.0, 40000.0]
+kind = "assumed"
+statement = "Pressure rise over which the wastegate actuator travels from closed to fully open; the opening pressure is the fact (D8)"
+basis = "One point of travel only is printed for the Series 60 actuator (1.016 mm at 210.29-217.19 kPa) [ddc-6se483-series-60-service-manual-2004 p.1400]; engine 1's figure is a test band in which the rod must move [deere-ctm104-base-engine-2014 p.476]. Neither prints the closed-to-open span: value and range are unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'actuator' with 'travel', 'psi'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "stored engine documents: deere-ctm104-base-engine-2014 p.476 prints a functional test, 'Vary pressure to wastegate actuator from 62-83 kPa ... Actuator rod (B) should move in and out freely'; this is a test band, not the pressure span from closed to fully open",
+  "stored engine documents: ddc-6se483-series-60-service-manual-2004 p.1400 (Table 6-1) prints one setting point, can pressure 210.29-217.19 kPa at 1.016 mm rod travel for the Garrett 12.7 L units; a tolerance at one travel, no span",
+  "stored turbocharger documents (borgwarner-airwerks-s300sx-e-super-core-sheet, garrett-turbo-tech-103-compressor-mapping, garrett-gt4294-731376-1-catalog-sheet-2005)",
+  "no academic source: actuator characteristics are part data; maker calibration sheets by actuator part number are the engine slices' lead",
+]
+
+[[assumption]]
+id = "E16"
+name = "smoke_constraint_speed_rad_per_s"
+value = 125.66370614359172
+unit = "rad/s"
+kind = "assumed"
+statement = "The published full-load torque is at or above the smoke-limited air-fuel ratio: at 1200 rpm, the peak-torque speed of every rating, the reference rating's published fuel (code 1167, 1450 lb-ft) must not exceed the controller's smoke-limited fuel; checked, not fitted"
+basis = "A calibration premise that no document confirms or contradicts: diesel full-load curves are set at or above the smoke-limited air-fuel ratio. Checked as an inequality since the wastegate opening is a fact (D8)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'smoke', 'peak torque'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Models Info)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "D1"
+name = "test_conditions"
+value = [298.15, 99000.0, 313.15]
+unit = "K, Pa, K"
+range = [298.15, 302.15]
+kind = "literature"
+statement = "The CARB fuel rates and the M915A3 rating are SAE J1995 gross values at 25 degC and 99 kPa dry air, fuel at 40 degC; the range applies to the air temperature"
+basis = "A Detroit Diesel/MTU sheet for the 12.7 L industrial sibling 6063MK33 prints intake air 25 degC and ambient pressure 1000 mbar and ties the ratings to SAE J1995 [mtu-ddc-series-60-industrial-spec-sheets-2005 p.6]; 99 kPa is that standard's dry-air share of 100 kPa. The CARB and EPA summaries print 'SAE Gross' without conditions. The fuel temperature and the dry-air figure are in the standard, which was not obtained."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'SAE Gross', 'J1995', 'J1349', '29.31', 'test condition'",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005 p.6 (12.7 L industrial sibling 6063MK33)",
+]
+
+[[assumption]]
+id = "D2"
+name = "test_restrictions"
+value = 1.0
+unit = "1"
+range = [0.0, 1.0]
+kind = "assumed"
+statement = "Test intake restriction and exhaust back pressure equal the published maxima at full load (clean air cleaner 3.0 kPa, exhaust 10.1 kPa); the range scales both"
+basis = "No test restriction is printed; the published installation maxima (clean air cleaner 3.0 kPa, exhaust 10.1 kPa at full load) [ddc-6se483-series-60-service-manual-2004 p.1681] are an upper bound, since a gross rating is taken with laboratory intake and exhaust. The standard that settles it (SAE J1995) was not obtained; the range runs down to 0."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'restriction', 'back pressure'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "D3"
+name = "compression_ratio"
+value = 16.5
+unit = "1"
+range = [15.0, 16.5]
+kind = "estimated"
+statement = "Compression ratio 16.5 for the 2000 model year M915A3 DDEC IV build; 15.0 in the sensitivity study"
+basis = "Detroit Diesel prints '15.0:1 or 16.5:1' for the 12.7 L family without saying which ratings use which [ddc-6se483-series-60-service-manual-2004 p.29]; that is the range. The evidence found points to 16.5 for this build and none to 15.0: the M915A3 cylinder kit 23524596 [army-tm-9-2320-302-24p-m915a3-repair-parts p.41] is replaced by R23532554 on the manufacturer's parts site [dtna-excelerator-dde-23524596 p.1], which also supersedes kit 23532562 to it [dtna-excelerator-dde-23532562 p.1], and two aftermarket makers print 16.5:1 for that kit [dsg-series-60-parts-catalog-2025 p.8]; that the original kit had the ratio of its replacement is an inference. The sensitivity study runs the 15.0 end."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'compression ratio', '15.0', '16.5'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.41",
+  "manufacturer's parts site: dtna-excelerator-dde-23524596 (23524596 superseded to 23529171, replaced by R23532554, 'KIT - CYLINDER, BUSHLESS, 3MM RING, LINER S60'); dtna-excelerator-dde-23532562",
+  "aftermarket makers: dsg-series-60-parts-catalog-2025 p.8, 'Cylinder kit CR",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.43",
+  "web queries '\"R23532554\" \"16.5\"', '\"23532554\" Detroit Diesel cylinder kit \"16.5:1\" reliabilt', 'Detroit Diesel Series 60 12.7L DDEC IV 430 hp specification sheet \"compression ratio\" 16.5:1'",
+]
+
+[[assumption]]
+id = "D5"
+name = "valve_geometry"
+value = [0.044, 0.0395, 0.0135, 0.013]
+unit = "m"
+range = [0.9, 1.1]
+kind = "literature"
+statement = "Four valves per cylinder (geometry.valves_per_cylinder): intake head 44.0 mm, exhaust 39.5 mm, peak lifts 13.5 and 13.0 mm; the crank-angle level's single valve per side has diameter and lift sqrt(2) times one valve's, which reproduces the pair's curtain and port areas exactly at every lift; the range scales all four"
+basis = "Head diameters from replacement-valve dimensions: intake 1.732 in (44.0 mm) [usseal-v01567-series-60-intake-valve p.1], exhaust 1.556 in (39.5 mm) [usseal-v01566-series-60-exhaust-valve p.1]; an aftermarket maker's parts, the exhaust valve cross-referenced to the M915A3 part number. Peak lifts 13.5 and 13.0 mm are not printed (they need the cam profile and rocker ratio) and stay unsourced, with the range."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'valve head', 'head diameter', 'seat', 'valve lift'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.45",
+  "usseal-v01566-series-60-exhaust-valve (aftermarket valve maker's catalogue)",
+  "web query 'Detroit Diesel Series 60 camshaft 23524912 lobe lift duration'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "D6"
+name = "friction_a0_pa"
+value = -130000.0
+unit = "Pa"
+range = [-160000.0, -100000.0]
+kind = "assumed"
+statement = "Friction constant a0 of the Chen-Flynn form (heavy-duty diesel slopes, A37): -130 kPa, which puts fired friction at the reference rated point (2100 rpm, v_p = 11.2 m/s) at ~7 % of brake plus friction power, the lower end of the 7-15 % band of large truck diesels; higher values push the fitted efficiency factor eta_cal toward its physical bound 1"
+basis = "No friction or motoring figure exists for any Series 60 in the documents reached (the generator-set sheet leaves friction horsepower blank). The value places fired friction at the lower end of the 7-15 % band of large truck diesels [krishnan-2014-chalmers-friction-strip-test]; unsourced for this engine. The J1939 friction-torque broadcast of a real engine is the only route found to an engine-specific value."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'friction', 'motoring'",
+  "epa-420-r-08-005-pems-measurement-allowance-2008 p.378-379",
+  "ddc-6sa303 brochure (2005, on the mirror, not stored): the one-piece piston of the later engine 'reduces friction', no number",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+]
+
+[[assumption]]
+id = "D7"
+name = "oil_viscosity_m2_per_s"
+value = [0.000105, 1.44e-05]
+unit = "m2/s"
+kind = "literature"
+statement = "Kinematic viscosity of the SAE 15W-40 oil at 40 and 100 degC: 105 and 14.4 cSt, the centres of the manufacturer's typical bands 95-115 and 12.5-16.3 cSt (the sensitivity study runs the band ends)"
+basis = "The manufacturer's table of typical new SAE 15W-40 CH-4/CI-4 Plus oil: 95-115 cSt at 40 degC and 12.5-16.3 cSt at 100 degC [ddc-7se270-lubricating-oil-fuel-filters-2007 p.16]; the values are the band centres. Typical, not a specification, hence literature."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'cSt', 'viscosity'",
+]
+
+[[assumption]]
+id = "D8"
+name = "wastegate_opening"
+value = 1.0
+unit = "1"
+kind = "estimated"
+statement = "The wastegate opens at the centre of the Garrett 12.7 L actuator calibration, 210.29-217.19 kPa gauge (rod travel 1.016 mm), sensed at the compressor outlet against ambient; the Garrett row applies (330-500 hp)"
+basis = "The actuator setting is a fact for this engine: 210.29-217.19 kPa for 1.016 mm rod travel [ddc-6se483-series-60-service-manual-2004 p.1400], 31 psi for 0.040 in. in the M915A3 manual [army-tm-9-2320-302-34-m915a3 p.400]. That the valve starts to open at that pressure, rather than somewhat below (the calibration is a pressure for 1 mm of travel), is an inference the documents bound but do not state."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'wastegate', 'actuator', 'psi'",
+  "turbocharger identity: army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 lists DDC 23522188 in a Garrett and a Warner version with Garrett parts 451911-27 and 447844-17; ddc-6se483-series-60-service-manual-2004 p.1453",
+]
+
+[[assumption]]
+id = "D9"
+name = "rated_design_point"
+value = [16.7, 0.0]
+unit = "K, 1"
+kind = "estimated"
+statement = "Rated design point of the coolers and of the air-flow calibration: intake manifold temperature at the published maximum rise over ambient (16.7 K, air.inlet_temp_rise.max read as cooler outlet over ambient); compressor outlet pressure at the wastegate opening plus a share of the actuator span (0: at the opening); air flow at the generator-set sibling's volumetric efficiency, from its air flow, boost and displacement at the same manifold temperature rule (sibling data, scaling only); the sibling's volumetric flows refer to the test conditions (D1). Boost and compressor outlet temperature are no calibration targets: the turbocharger maps give them"
+basis = "No boost or air flow is published for a 12.7 L rating (the dealer network holds it). The air flow is the 14.0 L generator-set sibling's volumetric efficiency (1105 cfm at 62 in. Hg) [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2]; the manifold temperature is the published maximum rise of 16.7 degC [ddc-6se483-series-60-service-manual-2004 p.1681]. Against the maker's map of the fitted compressor wheel the point lies at the choke end, just above the highest printed speed line (docs/reports/audit-ddc-s60.md)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'air flow', 'boost', 'manifold pressure', 'cfm'",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005 p.5-6 (12.7 L 6063MK33)",
+  "epa-420-r-08-005-pems-measurement-allowance-2008",
+  "nuszkowski-2008-wvu-fuel-additives-diesel-emissions",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+]
+
+[[assumption]]
+id = "D10"
+name = "compressor_efficiency_transfer"
+value = 1.0
+unit = "1"
+range = [0.96, 1.02]
+kind = "estimated"
+statement = "Compressor efficiency factor s_eta on the maker's map of the same wheel (1: the map as read); not calibrated"
+basis = "The efficiency is the maker's map of the same compressor wheel [garrett-gt4294-731376-1-catalog-sheet-2005 p.1], a part-level value: the islands (65 to 78 %) were measured in the catalogue cover (0.60 A/R, ported shroud), not the fitted cover 447844. The factor's range is a judgement without a printed magnitude: a plain cover can be slightly better than a ported-shroud cover [garrett-turbo-tech-103-compressor-mapping p.4], a cover of other A/R worse. The 14 L sibling's larger turbocharger [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2] is not the basis."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'compressor' with 'efficiency', 'outlet temperature'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+]
+
+[[assumption]]
+id = "D11"
+name = "heat_rejection_fraction"
+value = 1.0
+unit = "1"
+kind = "estimated"
+statement = "Heat rejection to coolant at rated is the sibling's fraction of fuel energy (sibling data, scaling only); it sizes the radiator and cooling air, it is not a target"
+basis = "No 12.7 L heat balance is public. The fraction is the 14.0 L generator-set sibling's heat to coolant over fuel energy at 490 bhp [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2]; it sizes the radiator and is not a target."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'heat rejection', 'Btu/min'",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+]
+
+[[assumption]]
+id = "D12"
+name = "air_to_boil_k"
+value = 323.15
+unit = "K"
+range = [316.15, 325.15]
+kind = "estimated"
+statement = "Cooling system sized to an air-to-boil ambient of 50 degC"
+basis = "Not printed for the M915A3. The only printed figure is the 40 degC full-power design ambient of the industrial sibling's radiator [mtu-ddc-series-60-industrial-spec-sheets-2005 p.6], a lower bound for a truck installation and not an air-to-boil value. The M915A3 operator's manual (TM 9-2320-302-10) is not stored."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'ambient' with 'cooling', 'air-to-boil'",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005 p.6 (industrial sibling)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+]
+
+[[assumption]]
+id = "D13"
+name = "high_idle_rad_per_s"
+value = 233.0014553
+unit = "rad/s"
+range = [219.9114858, 235.619449]
+kind = "literature"
+statement = "No-load governed speed 2225 rpm: rated 2100 rpm plus the 125 rpm droop of the typical on-highway limiting-speed governor setting"
+basis = "Rated 2100 rpm plus the 125 rpm droop of the manufacturer's typical on-highway setting for the standard-power base group (370-430 hp), printed in a verification report whose rating is 400 hp at 1800 rpm [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.652]; droop is a customer-set parameter, and the droop ordered for the M915A3 is not printed. Range: droop 0 to the group's 150 rpm maximum; the limiting-speed governor is described on [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.479]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'droop', 'high idle', 'no load'",
+]
+
+[[assumption]]
+id = "D14"
+name = "envelope_m"
+value = [1.455, 1.0, 1.28]
+unit = "m"
+range = [0.8, 1.2]
+kind = "literature"
+statement = "Engine envelope length, width and height for the surface heat loss"
+basis = "The 12.7 L industrial sibling's sheet prints 1455 x 1000 x 1280 mm, 'all dimensions are approximate' [mtu-ddc-series-60-industrial-spec-sheets-2005 p.6]; the range is the uncertainty of an approximate catalogue envelope of a sibling."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'length', 'width', 'height', 'dimensions'",
+  "mtu-ddc-series-60-industrial-spec-sheets-2005 p.6 (12.7 L industrial sibling 6063MK33)",
+  "web page barringtondieselclub.co.za/detroit/series60-detroit-diesel-engines.html (unsourced summary)",
+]
+
+[[assumption]]
+id = "D15"
+name = "rated_calibration"
+value = 1.0
+unit = "1"
+kind = "setting"
+statement = "The plant represents the reference rating's hardware and injection calibration (M915A3, code 1167); the 1800 rpm calibration point is code 1164 (430 hp at 1800 rpm) of the same standard-power group"
+basis = "A choice of scenario. Three premises behind it are not established: the M915A3 engine has the floating-pin piston with closed-end rods that the service manual assigns to premium engines; the 1800 rpm calibration rating 1164 is certified with injector 5236977 and the 2100 rpm reference rating 1167 with 5237045, so the two points are not one hardware build, while the M915A3 parts manual lists R5236977; and if the M915A3 engine is a 1998-family engine (code 878), its peak-torque fuel is 3 % below the 2000 figure used [epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 p.1]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for '1167', '1164', 'M915A3'",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Models Info)",
+  "the same data, sheet Parts Info: codes 1167 and 1164 share turbochargers and sensors but not the injector (5237045 for the 2100 rpm codes, 5236977 for the 1800 rpm codes)",
+  "army-tm-9-2320-302-34-m915a3 p.376 and army-tm-9-2320-302-24p-m915a3-repair-parts p.41 and p.77",
+]
+
+[[assumption]]
+id = "D16"
+name = "compressor_flow_transfer"
+value = 1.0
+unit = "1"
+range = [0.97, 1.03]
+kind = "estimated"
+statement = "Compressor flow factor s_W on the maker's map of the same wheel (1: the map as read at 545 degR and 13.95 psi)"
+basis = "The map is the maker's for the catalogue turbocharger 731376-1 [garrett-gt4294-731376-1-catalog-sheet-2005 p.1], with the same compressor wheel part number as the Garrett GTA4294 714788 fitted under Detroit Diesel 23522188 [turbomaster-garrett-714788-5001s p.1] [turbomaster-garrett-731376-5001s p.1], read at the reference conditions of the maker's catalogue [garrett-performance-products-catalog-2002 p.42]. Part-level: the fitted compressor cover 447844 is not the catalogue's 0.60 A/R ported-shroud cover, and a different cover shifts the flow near surge and choke. The range is a judgement without a printed magnitude (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/transfer.toml)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'compressor map', 'turbocharger' with 'speed', 'flow'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'TMF', 'GT42', 'GTA', 'compressor wheel', 'trim'",
+]
+
+[[assumption]]
+id = "D17"
+name = "compressor_pressure_ratio_transfer"
+value = 1.0
+unit = "1"
+range = [0.98, 1.02]
+kind = "estimated"
+statement = "Compressor pressure-ratio factor s_Pi (on pressure ratio minus 1) on the maker's map of the same wheel (1: the map as read)"
+basis = "Same map and transfer as D16 [garrett-gt4294-731376-1-catalog-sheet-2005 p.1] [turbomaster-garrett-714788-5001s p.1]: same wheel and speed; cover losses change the delivered pressure ratio slightly. The range is a judgement without a printed magnitude (transfer.toml)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'compressor map', 'turbocharger' with 'speed', 'flow'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'TMF', 'GT42', 'GTA', 'compressor wheel', 'trim'",
+]
+
+[[assumption]]
+id = "D18"
+name = "turbine_flow_transfer"
+value = 1.0
+unit = "1"
+range = [0.95, 1.06]
+kind = "estimated"
+statement = "Turbine flow factor s_W,t on the maker's flow curve of the 82 mm, 84 trim wheel in the 1.28 A/R catalogue housing (1: the curve as read at 519 degR and 14.7 psi); not calibrated"
+basis = "The maker's flow curve of the catalogue turbocharger [garrett-gt4294-731376-1-catalog-sheet-2005 p.1] at its reference conditions [garrett-performance-products-catalog-2002 p.41], a part-level curve: the catalogue housings are free-float, the fitted housing 451911-27 is wastegated [army-tm-9-2320-302-24p-m915a3-repair-parts p.91], and its 1.28 A/R is one seller's word [turbochargersdirect-garrett-714788-5001s p.1]. The range is the ratio of the neighbouring 1.15 and 1.44 A/R curves to the 1.28 curve; the smallest catalogue housing would give 0.83-0.87 (transfer.toml)."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'turbine' with 'efficiency', 'flow', 'A/R'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.91-92 (parts list) and p.89-90 (Figure 34, read on the rendered pages)",
+  "ddc-6se483-series-60-service-manual-2004 p.1400",
+  "turbomaster-garrett-702015-5001s, turbomaster-garrett-714788-5001s, turbomaster-garrett-731376-5001s, turbomaster-borgwarner-5331-988-7101, turbomaster-borgwarner-172743",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info)",
+  "garrett-gt4294-731376-1-catalog-sheet-2005 p.1 (maker's sheet)",
+  "sellers, leads only (turboturbos-garrett-714788-5001, turbochargersdirect-garrett-714788-5001s)",
+  "further attempts at a maker's document that closes the chain: garrettmotion.com, site search for '714788-5001S' (no product page or parts list); the manufacturer's parts site, part pages of 23522188 and 23528065 (supersession only, no maker printed); the stored Detroit Diesel documents, text search",
+]
+
+[[assumption]]
+id = "DQ1"
+name = "thermistor_curve"
+value = [2490.0, 233.15, 4.75, 423.15, 0.25]
+unit = "ohm, K, V, K, V"
+kind = "assumed"
+statement = "CTS, OTS, FTS and ATS are one NTC with a constant Beta through the printed 95 % and 5 % fault thresholds: 4.75 V at -40 degC and 0.25 V at 150 degC behind a 2.49 kOhm pull-up to the 5 V reference, i.e. 47.3 kOhm at -40 degC, 131 Ohm at 150 degC, Beta 3058 K; tabulated every 10 K"
+basis = "No characteristic is printed. The part numbers are settled by the EPA certification data and the Army parts manual [epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 p.1] [army-tm-9-2320-302-24p-m915a3-repair-parts p.205], but no document names the sensors' maker and neither Detroit Diesel's guides nor sellers print a curve; only the 5 % and 95 % fault thresholds are printed. The curve through those thresholds is unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'ohm', 'resistance', 'thermistor', 'volts' near the temperature sensors",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.205 (Figure 84, ECM sensors)",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info, Sensor Assemblies, rows 128955-128961 for 2000, 141839-141844 for 1999, 149465-149472 and 149498 for 1998)",
+  "fortpro-f238810-coolant-temperature-sensor-23514708 (seller)",
+  "movinout-ddec-iii-iv-temperature-sensor-mismatch-2018 (record, not stored)",
+  "maker's documents on the mirror generator-info.com/Secure Files/Detroit Diesel/Detroit Diesel Series 60",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ2"
+name = "pressure_sensors"
+value = [0.1, 0.8, 344737.86, 99000.0]
+unit = "1, 1, Pa, Pa"
+kind = "assumed"
+statement = "Oil and boost pressure sensors linear from 0.5 V to 4.5 V of the 5 V supply (low fraction 0.1, span 0.8); oil pressure over 0-65 psi gauge (sensor.oil_pressure.signal_range.max); boost over 0-50 psi gauge, vented to the 99 kPa test barometer"
+basis = "No range or characteristic is printed. The oil pressure sensor 23511176 was superseded by 23532797, a 3-pin sensor on a 5 V supply [dtna-excelerator-dde-23511176 p.1] [dtna-excelerator-dde-23532797 p.1], which agrees with a ratiometric 5 V sensor; for the boost sensor, sellers give '3 bar absolute' against the assumed 0-50 psi gauge. No maker's datasheet was reached for any part number [epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 p.1] [army-tm-9-2320-302-24p-m915a3-repair-parts p.205]."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'Turbo Boost Sensor', 'Oil Pressure Sensor', 'kPa', 'psi', 'range'",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.205 (Figure 84, ECM sensors)",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info, Sensor Assemblies, rows 128955-128961 for 2000, 141839-141844 for 1999, 149465-149472 and 149498 for 1998)",
+  "oil pressure sensor successor: dtna-excelerator-dde-23511176 (manufacturer's parts site)",
+  "truckspring-577-23513-turbo-map-sensor (seller)",
+  "web queries '16070629 MAP sensor 3 bar Delphi', '16070629 sensor GM Delco manifold absolute pressure cross reference 23528418', 'Kavlico pressure sensor Detroit Diesel DDEC oil pressure sensor 23511176 turbo boost 23522322 specifications range psi'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ3"
+name = "maturation_s"
+value = [2.0, 2.0]
+unit = "s"
+kind = "assumed"
+statement = "Range codes mature after 2 s out of range and become inactive after 2 s in range"
+basis = "Only the two protection delays are printed (oil pressure 7 s, oil temperature 2 s); the maturation of range codes is unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'seconds' near fault descriptions, 'maturation', 'logged after'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ4"
+name = "protection_thresholds"
+value = [372.15, 386.15, 0.5, 2.0]
+unit = "K, K, 1, s"
+kind = "estimated"
+statement = "Engine protection: coolant above 99 degC (top-tank maximum, cooling.coolant_temp.max), oil above 113 degC (pan maximum, lube.oil_temp.max), oil pressure below 0.5 times the published minimum line (290 kPa at idle, 345 kPa at rated, linear in speed); the coolant delay is 2 s like the printed oil temperature delay"
+basis = "Bounded for coolant: 212 degF (100 degC) is the check-engine value of an industrial Series 60 group [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.688], 1 K above the 99 degC used, and a 250 degF test signal must trip the stop logic [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.637], so the stop threshold lies between. Oil temperature and oil pressure thresholds are not printed."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'check engine code value', 'stop engine code value', degrees F near protection",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+]
+
+[[assumption]]
+id = "DQ5"
+name = "rampdown"
+value = [0.4, 1.0]
+unit = "1, 1"
+kind = "setting"
+statement = "Protection option Rampdown (1; 0 warning only, 2 shutdown): after the SEL the full-load fuel falls linearly over the printed 30 s to 0.4 of its value at the SEL"
+basis = "The protection option is a customer setting; the manufacturer's typical on-highway order uses shutdown [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.652], so rampdown is a scenario choice. The rampdown end level is 'factory set' and not printed: 0.4 is unsourced within this setting."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'rampdown', 'ramp down'",
+  "army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.144",
+]
+
+[[assumption]]
+id = "DQ6"
+name = "warm_enable_k"
+value = 333.15
+unit = "K"
+kind = "estimated"
+statement = "Thermistor high-voltage codes (FMI 3, 'logged only during warm engine operation') are enabled while the other engine temperature reads above 60 degC (oil for the coolant sensor, coolant for the others)"
+basis = "60 degC coincides with the 140 degF oil temperature at which DDEC IV switches to hot idle, the one warm-engine threshold the manual prints [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.479]; that the code enable uses the same threshold is not stated."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'warm engine', 'logged only'",
+]
+
+[[assumption]]
+id = "DQ7"
+name = "flash_timing_s"
+value = [0.3, 0.3]
+unit = "s"
+kind = "assumed"
+statement = "One flash of a flash-code digit: lamp on 0.3 s, off 0.3 s; digits 0.5 s apart and codes 3 s apart (facts ecu.flash_code.short_pause, long_pause); active codes on the SEL first, then inactive codes on the CEL"
+basis = "A cosmetic timing without a printed value: the manual's figure prints the pauses, not the flash length."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'flash', 'pause'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ8"
+name = "unit_injector"
+value = [0.00048, 0.0014, 0.0025, 0.0005]
+unit = "kg/rad, s, s, s"
+kind = "assumed"
+statement = "Electronic unit injector: fuel delivered proportional to the crank angle the spill valve is closed after its solenoid response (0.48 g per rad, 8.4 mg per degree, so that the premium 1650 lb-ft fuel of 253 mg takes 30 deg; cam-driven plunger, delivery rate proportional to engine speed); nominal solenoid response time 1.4 ms, measured by the ECM at each injection and added to the pulse; response time long above 2.5 ms (FMI 0, flash 61), short below 0.5 ms (FMI 1, flash 71)"
+basis = "The injector part number per rating group is a fact (5237045 for the reference rating in the certification data, R5236977 in the M915A3 parts manual) [epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 p.1] [army-tm-9-2320-302-24p-m915a3-repair-parts p.77]; neither number comes with a maker's delivery curve, response time or code limits. The values are unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'response time', 'injector' with 'mm3', 'flow', 'pressure'",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info, Injector, rows 128955-128986 for 2000, 141839 and following for 1999, 149465 and following for 1998)",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.77",
+  "web query 'Detroit 5236977 injector Series 60 nozzle holes spray angle'",
+  "carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3-4 and the EPA data",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ10"
+name = "substitutes"
+value = [363.15, 323.15, 313.15, 363.15]
+unit = "K"
+kind = "estimated"
+statement = "Values the ECM uses while a sensor code is active: coolant 90 degC, intake air 50 degC, fuel 40 degC, oil 90 degC; a failed boost sensor leaves the smoke limit on the barometer"
+basis = "The manufacturer confirms that a failed sensor is replaced by a default within 'the normal operating range' [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.691]; the numbers themselves are not printed."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'default value', 'substitute', 'sensor failure'",
+  "ddc-6se497-section-4-basic-knowledge-2003 (record, not stored)",
+]
+
+[[assumption]]
+id = "DQ11"
+name = "j1587_node"
+value = [1.0, 8.0]
+unit = "s, 1"
+kind = "assumed"
+statement = "PID 194 is sent once a second while codes are active (the period is not printed); every DDEC message carries J1708 priority 8 ('all other messages')"
+basis = "The manual contradicts itself on the same page (PID 194 on request only, and periodically while active) and prints no period; the period is in SAE J1587, which was not obtained. 1 s is unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'PID 194', 'transmitted periodically', 'priority'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ12"
+name = "j1939_node"
+value = [20.0, 0.0]
+unit = "ms, 1"
+kind = "assumed"
+statement = "EEC1 every 20 ms (printed as 'engine speed dependent'); source address 0; NAME and address claim as engine 1 (J2, J3, J16); no DM1 or DM2 (DDEC IV prints none)"
+basis = "The rate behind 'engine speed dependent' and the preferred address of an engine controller are defined in SAE J1939-71, which was not obtained. Unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'EEC1', 'engine speed dependent', 'source address', 'DM1'",
+  "epa-420-r-08-005-pems-measurement-allowance-2008 p.378",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ13"
+name = "adc"
+value = [12.0, 5.0, 0.125, 1.0, 0.1, 0.3, 0.1, 10.0, 0.1, 0.001, 100000.0]
+unit = "bit, V, 1, ohm, A, V, ohm, ohm, ohm, ohm, ohm"
+kind = "assumed"
+statement = "ECM analog inputs: 12-bit ADC on a 5.000 V reference, battery monitor divider 1/8; sensor supply behind 1 Ohm, current limited at 0.1 A; input clamp 0.3 V; signal wire 0.1 Ohm, sensor output 10 Ohm, supply wire 0.1 Ohm, a short 1 mOhm; 100 kOhm pull-down on voltage inputs"
+basis = "The converter of the DDEC IV ECM (23519307) is described in no document reached; engine 1's values, unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'analog to digital', 'A/D', 'pull-up', 'bit'",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ14"
+name = "oil_pressure_model"
+value = 373.15
+unit = "K"
+kind = "estimated"
+statement = "Oil gallery pressure min(345 kPa, K n nu(T_oil)) (engine 1's Q15 form): K from the published idle minimum, 290 kPa at 600 rpm, at 100 degC oil; the cap at the published rated-speed pressure, 345 kPa"
+basis = "The printed pressures stand in the normal-operating table next to a 110 degC gallery maximum [ddc-6se483-series-60-service-manual-2004 p.1680], so a hot-oil condition just below that limit is the only reading the table allows; the temperature itself is not printed."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'oil pressure' with 'temperature'",
+]
+
+[[assumption]]
+id = "DQ15"
+name = "element_lags_and_noise"
+value = [15.0, 15.0, 0.0006827, 0.001]
+unit = "s, s, s, V"
+kind = "assumed"
+statement = "Sensor element time constants: thermistor in liquid 15 s, in air 15 s, pressure sensors 0.68 ms; pin noise standard deviation 1 mV"
+basis = "The sensor part numbers are known but their maker and datasheets were not found; generic element lags and noise, unsourced."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'time constant', 'response' near sensors",
+  "army-tm-9-2320-302-24p-m915a3-repair-parts p.205 (Figure 84, ECM sensors)",
+  "epa-hd-highway-certification-archive-ddc-series-60-12-7l-1998-2003 (sheet Parts Info, Sensor Assemblies, rows 128955-128961 for 2000, 141839-141844 for 1999, 149465-149472 and 149498 for 1998)",
+  "sellers' pages of the part numbers (fortpro-f238810-coolant-temperature-sensor-23514708, bigrigworld-sensor-assembly-23522322, truckspring-577-23513-turbo-map-sensor)",
+  "Detroit Diesel and MTU documents not stored: mirror generator-info.com (Series 60 service manual editions, DDEC IV and marine application manuals, spec sheets 2005-2007, brochure 6SA303, Turbocharger Technician's Guide 7SE374), listing read 2026-12-06",
+  "open-access academic indexes, queries 'Detroit Diesel Series 60 valve timing intake valve closing simulation', 'Detroit Diesel Series 60 friction mean effective pressure motoring', 'Detroit Diesel Series 60 12.7 L cylinder pressure heat release injection timing'",
+]
+
+[[assumption]]
+id = "DQ16"
+name = "overspeed_fraction"
+value = 1.0382
+unit = "1"
+range = [1.0382, 1.1236]
+kind = "literature"
+statement = "Engine overspeed (PID 190 FMI 0, flash 85) above 2310 rpm, expressed as the fraction 1.0382 of the no-load governed speed (D13)"
+basis = "The one printed Series 60 setting is 2310 rpm, 110 % of the 2100 rpm rated speed, for an industrial group [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.688]; a sibling's setting, hence literature. The parameter build multiplies the fraction by the no-load speed (D13, 2225 rpm): 2310/2225 = 1.0382. Upper end 2500 rpm, which the operator's guide forbids exceeding: 2500/2225 = 1.1236."
+searched = [
+  "stored Series 60 documents (Detroit Diesel, Army, CARB, sibling sheets), text search for 'overspeed'",
+]
+
+[[assumption]]
+id = "SDG1"
+name = "oil_new_properties"
+value = [879.5, 0.0105, 1.56e-05, 0.000128]
+unit = "kg/m3, 1, m2/s, m2/s"
+kind = "literature"
+statement = "Fresh SAE 15W-40 heavy-duty oil: density 879.5 kg/m3, TBN 10.5 mg KOH/g (kg KOH/kg), kinematic viscosity 15.6 cSt at 100 degC and 128 cSt at 40 degC"
+basis = "All four values from one printed oil of the class (Plus-50 II 15W-40: 128 and 15.6 cSt, TBN 10.5, 0.8795 kg/l) [deere-plus-50-ii-product-specification-sheet p.1] [chevron-deere-plus-50-ii-15w-40-sds-2017 p.4]; a second maker's 15W-40 prints 120 cSt, 15.5 cSt, TBN 10.1 and 0.879 kg/l [shell-rotella-t-triple-protection-15w-40-cj4-tds-2015 p.2]. Detroit prints no product data, only the oil class [ddc-7se270-lubricating-oil-fuel-filters-2007 p.12]; its typical 40 degC band is 95-115 cSt (D7)."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1323-1336 and ddc-7se270-lubricating-oil-fuel-filters-2007 p.12, 47 (searched 'TBN', '15W-40')",
+  "New document shell-rotella-t-triple-protection-15w-40-cj4-tds-2015 p.2",
+  "New document chevron-deere-plus-50-ii-15w-40-sds-2017 p.4 and stored deere-plus-50-ii-product-specification-sheet p.1",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 (searched 'MIL-PRF-2104', '15W-40')",
+  "Stored deere-plus-50-ii-product-specification-sheet p.1",
+]
+
+[[assumption]]
+id = "SDG2"
+name = "oil_ageing_targets"
+value = [0.0004, 0.008, 3.0, 0.005, 180000.0, 15.0, 0.012]
+unit = "1, 1, 1, 1, s, K, kg"
+kind = "estimated"
+statement = "Oil ageing model: consumption 0.04 % of fuel, 0.8 % soot at 500 h rated, soot phi exponent 3, 0.5 % rated equilibrium fuel dilution, evaporation tau 50 h and t_e 15 K, 12 g fuel per cold start (scaled by displacement from engine 1)"
+basis = "Oil consumption 0.04 % of fuel (range 0.03-0.10 %) from a government fleet study of Series 60 trucks of the same rating: make-up oil 0.0002-0.0003 quarts per mile at 6.47-6.68 mpg [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.19] [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37] [froelund-swri-oil-consumption-diesel-emissions-nrel-workshop p.4]. Soot, dilution, evaporation and cold-start values are engine 1's and unsourced for the Series 60."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "Stored ddc-svc-man-0039-series-60-on-highway-operators-guide-2006 p.68, Figure 11 (searched '\"oil consumption\"')",
+  "Stored fact lube.oil_consumption of the 14 L generator-set sibling",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1336 and ddc-svc-bro-0001-lubricating-oil-fuel-filters-2021 p.16",
+  "New document froelund-swri-oil-consumption-diesel-emissions-nrel-workshop (read as page images)",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR'",
+  "Web query 'fuel dilution engine oil evaporation rate diesel fuel from sump temperature time constant measurement'",
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear')",
+]
+
+[[assumption]]
+id = "SDG3"
+name = "oil_viscosity_model"
+value = [0.08, 360000.0, 1.28e-06, 5.0]
+unit = "1, s, m2/s, 1"
+kind = "estimated"
+statement = "Viscosity shear asymptote 8 %, shear tau 100 h, diesel fuel nu100 1.28 cSt, soot thickening 5 % per mass percent soot"
+basis = "Fuel viscosity 1.28 cSt is a printed measurement [taylor-2021-lubricants-fuel-lubricant-interactions p.2]. The shear loss is bounded: Detroit condemns Series 60 oil at a 15 % fall in 40 degC viscosity [ddc-6se483-series-60-service-manual-2004 p.1336], so the normal loss lies below that (range to 15 %, time constant down to 30 h). Soot thickening is bounded at 13 % per percent by the T-11 limit [api-1509-24th-edition-eolcs p.195] [api-1509-24th-edition-eolcs p.213]."
+searched = [
+  "New document api-1509-24th-edition-eolcs (searched 'T-11', 'T-8E', 'soot', 'shear')",
+  "Stored taylor-2021-lubricants-fuel-lubricant-interactions p.2",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1336",
+  "Web query 'soot in oil accumulation rate heavy-duty diesel field \"% soot\" per 10,000 miles OR \"per 100 hours\" used oil analysis fleet study EGR non-EGR'",
+  "New documents deere-cf-wear-metals-contaminants-reference-guidelines-2012 p.1 and deere-cf-wear-metals-contaminants-reference-guidelines-2010 p.1",
+  "Web query 'permanent shear viscosity loss engine oil field service hours viscosity modifier degradation heavy-duty diesel \"viscosity loss\" early drain interval study'",
+  "Web query 'used oil viscosity decrease first hours operation polymer shear diesel engine kinematic viscosity 100 °C versus operating hours measurement open access'",
+  "Web query 'Kurt Orbahn 30 cycles 90 cycles correlation field shear heavy-duty diesel miles \"permanent shear stability index\" truck fleet' and the open Infineum article 'Shear stability up close' (infineuminsight.com/en-gb/articles/shear-stability-up-close/)",
+]
+
+[[assumption]]
+id = "SDG4"
+name = "filter_element"
+value = [8.5, 0.999]
+unit = "m2, 1"
+kind = "assumed"
+statement = "Primary air cleaner paper area 8.5 m2 (scaled for 12.7 L rated air flow) and 99.9 % mass efficiency"
+basis = "The air cleaner of the M915A3 is identified by part number [army-tm-9-2320-302-24p-m915a3-repair-parts p.85], but its maker's catalogue prints neither area, dust capacity nor efficiency [donaldson-f110027-ecg-konepac-air-cleaner-catalog p.2]. Both values are unsourced."
+searched = [
+  "Stored army-tm-9-2320-302-24p-m915a3-repair-parts p.85 (searched 'AIR CLEANER')",
+  "New document donaldson-f110027-ecg-konepac-air-cleaner-catalog (part-number search 'Donaldson P526746 air filter primary element specifications ECG11-2530')",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1365, 1786 and ddc-svc-man-0039-series-60-on-highway-operators-guide-2006 p.118",
+  "Stored dziubak-2021-separations-two-stage-air-filter p.7",
+  "Academic search: the Dziubak papers above are the only open source of paper dust capacity found",
+]
+
+[[assumption]]
+id = "SDG5"
+name = "fouling_rates"
+value = [0.3, 10800000.0, 1e-06, 14400000.0, 0.01, 14400000.0]
+unit = "1, s, kg/m3, s, 1, s"
+kind = "assumed"
+statement = "Fouling asymptotes and time constants: CAC loss 30 % with tau 3000 h at 1 mg/m3 dust; turbocharger tau 4000 h; injector spray loss 1 % with tau 4000 h"
+basis = "Nothing specific to the Series 60 or to on-highway engines was found; engine 1's six constants, unsourced."
+searched = [
+  "Stored documents of all three engines and their siblings, full-text search for 'foul', 'deposit', 'coking'",
+  "Stored ddc-6se483-series-60-service-manual-2004 and army-tm-9-2320-302-34-m915a3",
+  "Web query 'charge air cooler fouling effectiveness loss field study diesel truck'",
+  "Web query 'turbocharger compressor fouling efficiency loss truck diesel closed crankcase ventilation oil deposits hours'",
+  "Web query 'injector nozzle coking field heavy-duty diesel flow loss percent after hours unit injector deposits power loss study'",
+]
+
+[[assumption]]
+id = "SDG6"
+name = "liner_wear_scaling"
+value = [13.89, 0.6, 2.5, 0.0045, 2e-07, 1.0]
+unit = "m/s, 1, 1, m3/s, kg/m3, 1"
+kind = "estimated"
+statement = "Liner wear model: Koszalka truck reference speed 50 km/h and ring load 0.6; blow-by limit 2.5x run-in at 270 L/min (0.0045 m3/s, scaled to 12.7 L); abrasive dust reference 0.2 mg/m3; oil wear factor 1.0"
+basis = "The framework values are printed for another truck engine [koszalka-2011-ein-prc-durability-prediction p.4] [wvu-jayasinghe-2006-duty-cycles-component-life p.62]. The 270 L/min blow-by limit is scaled by displacement and has no Series 60 source: Detroit limits crankcase pressure, not flow [ddc-6se483-series-60-service-manual-2004 p.1681]."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1681 and facts limit.crankcase_pressure.max",
+  "Stored ddc-6063hv35-series-60-14l-genset-performance-data-2007",
+  "Stored army-tm-9-2320-302-34-m915a3 and facts limit.cylinder_liner.bore.max, limit.piston_ring.*",
+  "Stored koszalka-2011-ein-prc-durability-prediction p.4-5, dziubak-2022-energies-inlet-dust-engine-wear p.20, agocs-2024-lubricants-soot-oil-condition p.19",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere')",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul'",
+]
+
+[[assumption]]
+id = "SDG7"
+name = "bearing_wear_model"
+value = [1.2, 1.0]
+unit = "1, 1"
+kind = "assumed"
+statement = "Rod bearing life ratio 1.2x liner life on OEM duty and viscosity film exponent 1.0"
+basis = "No source; the wear limit itself is printed for this variant and is a fact. Published bearing wear studies found are paywalled."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 and facts limit.rod_bearing.clearance.*",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843)",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere')",
+  "Web query 'connecting rod bearing wear rate diesel engine field measurement micrometres per 1000 hours overlay life'",
+]
+
+[[assumption]]
+id = "SDG8"
+name = "valve_seat_model"
+value = [5e-05, 1.0, 10.0, 1.5]
+unit = "m, 1, 1, 1"
+kind = "assumed"
+statement = "Valve lash checking band 0.05 mm below nominal cold setting; Lewis cast seat exponents n=1, j=10; exhaust-to-intake rate ratio 1.5"
+basis = "The seat angle (31 degrees) and the seat width (middle of the printed diesel intake band 0.48-2.14 mm) are facts [ddc-6se483-series-60-service-manual-2004 p.167] [ddc-6se483-series-60-service-manual-2004 p.771]. The rest has no Series 60 source: the service manual prints single cold lash settings without a checking band; the Lewis exponents are printed for a small car engine's cast seats [lewis-2004-valve-recession-predictive-model p.13]; sources describe exhaust seats as hotter and more worn without a ratio."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.167 (searched '\"seat angle\"')",
+  "Stored ddc-6se483-series-60-service-manual-2004 and facts geometry.valve_lash.*",
+  "Stored lewis-2004-valve-recession-predictive-model p.13",
+  "New document ornl-tm-2009-259-wear-model-diesel-exhaust-valves (searched 'recession', 'angle', 'rate', 'hours')",
+  "Web query 'exhaust valve seat recession rate heavy-duty diesel engine mm per 1000 hours test'",
+]
+
+[[assumption]]
+id = "SDG9"
+name = "coolant_model"
+value = [0.5, 14.4, 0.5, 7200000.0]
+unit = "1, K, 1, s"
+kind = "estimated"
+statement = "Coolant inhibitor depletion: 50 % calendar share, Arrhenius t_e 14.4 K, condemning fraction 0.5, cavitation perforation tau 2000 h"
+basis = "Detroit's nitrite band puts the recharge point at 0.28 of the upper level (the model uses 0.5 as a scale tied to the drain interval), and the calendar share follows from paired mile, hour and year limits [ddc-7se298-coolant-requirements-2007 p.16] [ddc-7se298-coolant-requirements-2007 p.23]. The temperature rule and the 2000 h cavitation constant have no source."
+searched = [
+  "Stored ddc-7se298-coolant-requirements-2007 p.16-17, 23 and facts maintenance.coolant_test.nitrite.*",
+  "Stored ddc-svc-bro-0002-coolant-requirements-2020 p.7-12 and ddc-svc-man-0039-series-60-on-highway-operators-guide-2006 p.109-116",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.466, 473",
+  "New document cummins-3666132-coolant-requirements-maintenance-2004 (searched 'deplet', 'pitting', 'units per')",
+  "Web query 'supplemental coolant additive nitrite depletion rate heavy duty diesel field test ppm per 1000 hours OR miles liner cavitation pitting rate study'",
+]
+
+[[assumption]]
+id = "SDG10"
+name = "highway_mean_speed_m_per_s"
+value = 22.2222
+unit = "m/s"
+range = [8.94, 26.82]
+kind = "estimated"
+statement = "Mean on-highway truck road speed 80 km/h (50 mph), converting printed mileage intervals (15,000 mi oil, 60,000 mi lash, 20,000 mi coolant test, 300,000 mi coolant drain) to operating hours (300 h, 1200 h, 400 h, 6000 h); the lower bound is the printed stop-and-go pair, 20 mph"
+basis = "An estimate: the only clean mile-hour pair Detroit prints is for stop-and-go service (20 mph) [ddc-6se483-series-60-service-manual-2004 p.1333], the lower bound; for highway service no hours are printed."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1333, Table 5-5",
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1789",
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "New document fhwa-highway-statistics-2024-table-vm-1",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.19-20",
+]
+
+[[assumption]]
+id = "SDG11"
+name = "oem_oil_schedule_extras"
+value = [15778800.0, 189345600.0, 0.0005, 0.005, 0.5]
+unit = "s, s, 1, 1, 1"
+kind = "estimated"
+statement = "Calendar limits (6 months oil, 6 years SCA coolant), base ULSD/low-sulfur band 500 ppm vs high-sulfur 5000 ppm band halving oil drain interval (factor 0.5)"
+basis = "The 6-month oil limit and the 0.5 % sulfur threshold are printed for this variant [ddc-6se483-series-60-service-manual-2004 p.1737] [ddc-6se483-series-60-service-manual-2004 p.1333]; the halving factor is printed in no stored Detroit document (the 1999 edition of 7SE270 was not found) and stays an estimate."
+searched = [
+  "Stored ddc-6se483-series-60-service-manual-2004 p.1737",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.29 (searched 'sulfur')",
+  "Stored cat-sebu6250-32-machine-fluids-recommendations-2023 p.74",
+  "Stored ddc-7se298-coolant-requirements-2007 and facts maintenance.coolant_change.interval",
+]
+
+[[assumption]]
+id = "SDG12"
+name = "duty_c1"
+value = [[1.0, 1.0, 0.15], [1.0, 0.75, 0.15], [1.0, 0.5, 0.15], [1.0, 0.1, 0.1], [2.0, 1.0, 0.1], [2.0, 0.75, 0.1], [2.0, 0.5, 0.1], [3.0, 0.0, 0.15]]
+unit = "1"
+kind = "setting"
+statement = "Variable-speed vocational/heavy-truck duty: ISO 8178 C1 mode weights at rated (2100 rpm), peak torque (1200 rpm) and low idle (600 rpm)"
+basis = "A scenario: ISO 8178 C1 weights [dieselnet-iso-8178-4-test-cycles p.1], an off-road cycle applied to a truck engine by choice."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+
+[[assumption]]
+id = "SDG13"
+name = "duty_d2"
+value = [[4.0, 1.0, 0.05], [4.0, 0.75, 0.25], [4.0, 0.5, 0.3], [4.0, 0.25, 0.3], [4.0, 0.1, 0.1]]
+unit = "1"
+kind = "setting"
+statement = "Constant-speed 1800 rpm generator/cruise duty: ISO 8178 D2 mode weights"
+basis = "A scenario: ISO 8178 D2 weights [dieselnet-iso-8178-4-test-cycles p.1]."
+searched = [
+  "Stored dieselnet-iso-8178-4-test-cycles p.1",
+  "Not an engine property: a duty scenario chosen for the study",
+]
+
+[[assumption]]
+id = "SDG14"
+name = "duty_environments"
+value = [[2000.0, 2500.0, 4000.0], [5e-07, 5e-06, 5e-07], [0.0, 2.78e-05, 2.78e-06]]
+unit = "h/yr, kg/m3, 1/s"
+kind = "setting"
+statement = "Duty environments [OEM, C1, D2]: utilisation (h/yr), ambient dust (kg/m3), cold starts per operating second"
+basis = "Scenario inputs. Published mileages span 55,000 (national average) to 110,000 miles per year (a two-shift fleet), about 1100 to 2200 h at 50 mph, so 2000-2500 h per year is the high-use end [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37] [fhwa-highway-statistics-2024-table-vm-1 p.1] [ddc-7se270-lubricating-oil-fuel-filters-2007 p.19]."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "New document fhwa-highway-statistics-2024-table-vm-1",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.19-20 and ddc-svc-bro-0002-coolant-requirements-2020 p.8",
+  "Stored dziubak-2022-energies-inlet-dust-engine-wear p.4-5",
+  "Not an engine property: scenario inputs",
+]
+
+[[assumption]]
+id = "SDG15"
+name = "field_fuel_sulfur"
+value = 1.5e-05
+unit = "1"
+kind = "setting"
+statement = "Field duty fuel sulfur mass fraction (15 ppm ULSD)"
+basis = "A scenario input: 15 ppm is today's highway fuel [ddc-7se270-lubricating-oil-fuel-filters-2007 p.26]; in the engine's own years (1999-2002) highway fuel held up to 500 ppm, which belongs in a period scenario."
+searched = [
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.26, 29",
+  "Not an engine property: a scenario input fixed by fuel regulation",
+]
+
+[[assumption]]
+id = "SDG16"
+name = "unit_cv"
+value = [0.15, 0.5, 0.3, 0.3, 0.3, 0.25, 0.3, 0.3, 0.2]
+unit = "1"
+kind = "assumed"
+statement = "Unit-to-unit coefficients of variation across the 9 degradation factors"
+basis = "No source; engine 1's coefficients of variation."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere')",
+  "Web query 'Weibull shape parameter diesel engine cylinder liner piston ring wear life distribution field data trucks'",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul'",
+  "Stored Series 60 documents: no life distribution or B-life figure",
+]
+
+[[assumption]]
+id = "SDG17"
+name = "slow_step_s"
+value = 36000.0
+unit = "s"
+kind = "setting"
+statement = "Slow-clock Heun integration step (10 h)"
+basis = "Numerical setting of the slow clock."
+searched = [
+  "docs/reports/m8-degradation-and-maintenance.md",
+  "Not an engine property: a numerical setting",
+]
+
+[[assumption]]
+id = "SMC1"
+name = "labour_and_downtime"
+value = [0.03333, 0.02222]
+unit = "1/s, 1/s"
+kind = "setting"
+statement = "Heavy-duty truck shop labour 120 CU/h and downtime 80 CU/h"
+basis = "Scenario inputs in abstract currency. A published fleet figure is $50.00 per labour hour (2000-2001) [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37]; downtime cost has no source."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843)",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price')",
+  "Not an engine property: cost inputs in abstract currency units",
+]
+
+[[assumption]]
+id = "SMC2"
+name = "routine_service_costs"
+value = [[280.0], [160.0], [0.0, 5400.0], [320.0, 7200.0], [45.0, 10800.0]]
+unit = "1, s"
+kind = "setting"
+statement = "Routine service: parts cost (CU) of the oil change (36 L + 2 filters) and of the air filter; [parts CU, time s] for CAC clean, coolant change, and overhead valve/injector tune-up"
+basis = "Scenario inputs: parts costs in abstract currency, and the durations of the three tasks the M915A3 maintenance allocation chart does not list (charge air cooler cleaning, coolant change, valve and injector adjustment). The durations of the oil change (engine service, 2.0 h) and of the air cleaner replacement (0.3 h) are facts [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841] [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1842]."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843)",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price')",
+  "Not an engine property: cost inputs in abstract currency units",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1837-1838",
+]
+
+[[assumption]]
+id = "SMC3"
+name = "sampling_and_energy_costs"
+value = [30.0, 15.0, 1.2, 2.778e-08]
+unit = "1, 1, 1, 1"
+kind = "setting"
+statement = "Oil analysis sample (30 CU), coolant test (15 CU), fuel price (1.2 CU/kg), lost output value (0.1 CU/kWh)"
+basis = "Scenario inputs in abstract currency; dated fleet prices exist for fuel ($1.53 per gallon) and oil ($0.85 per quart) in 2000-2001 [nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 p.37]."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843)",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price')",
+  "Not an engine property: cost inputs in abstract currency units",
+  "Stored ddc-7se270-lubricating-oil-fuel-filters-2007 p.39",
+]
+
+[[assumption]]
+id = "SMC4"
+name = "overhaul_and_failure_costs"
+value = [[24000.0, 216000.0], [2.0, 576000.0], [4500.0, 86400.0], [7000.0, 115200.0]]
+unit = "1, s"
+kind = "setting"
+statement = "Major events [parts/factor, downtime s]: planned in-frame overhaul (24000 CU, 60 h), forced overhaul multiplier (2x, 160 h), valve failure (4500 CU, 24 h), liner cavitation failure (7000 CU, 32 h)"
+basis = "Scenario inputs: costs in abstract currency and downtimes. The maintenance allocation chart prints active man-hours for this variant (overhaul 30.0, pistons and rods 18.0, cylinder head repair 10.4, engine replace 17.0) [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1841], a different quantity that bounds each downtime from below for one mechanic; the content of an in-frame overhaul is as a service-centre survey reports it [wvu-jayasinghe-2006-duty-cycles-component-life p.62]."
+searched = [
+  "New document nrel-br-540-31363-ralphs-ec-diesel-truck-fleet-2003 (searched 'oil', 'miles', 'labor', 'cost')",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001, maintenance allocation chart (file p.1841-1843)",
+  "Stored ddc-6se483-series-60-service-manual-2004 and ddc-7se270-lubricating-oil-fuel-filters-2007 (searched 'labor', 'flat rate', 'price')",
+  "Not an engine property: cost inputs in abstract currency units",
+  "New document wvu-jayasinghe-2006-duty-cycles-component-life (the lead; searched 'overhaul', 'life', 'miles', 'Series 60', 'DT466', 'Deere')",
+  "Web queries 'International DT466 \"B50\" life miles brochure \"B10\" MaxxForce DT' and 'Detroit Diesel Series 60 \"B50\" life \"1,000,000 miles\" OR \"one million miles\" overhaul'",
+  "Stored army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.1837-1838",
+]
+
+[[assumption]]
+id = "F2"
+name = "cac_leak_orifice_area_m2"
+value = 1.0e-4
+unit = "m2"
+kind = "setting"
+statement = "Maximum charge-air-cooler leak orifice area in the fault-injection catalogue (100 mm2, about an 11 mm hole, opened via the normally closed cac_leak fault edge)"
+basis = "Fault-injection catalogue setting (faults and harness design, Section 3.1); not an engine property."
+searched = [
+  "Not an engine property: fault-injection severity bound in *.fault-edges.toml",
+]

@@ -1,0 +1,407 @@
+# Labelled assumptions of the Interim Tier 4 PWX parameter set (deere-4045-it4-below-130kw),
+# in SI, on top of engine 1's assumptions (assumptions.toml), which the IT4 build reuses
+# wherever the IT4 facts give no value (I1).
+#
+# One table per assumption: `id` (I: the IT4 build), `value`, `unit`, `range` for the
+# one-at-a-time sensitivity study (`[low, high]`, same unit; absent where structural),
+# the statement and its basis. `uv run esim-params build deere-4045-it4-below-130kw` reads
+# this file; no assumed number of the IT4 build appears anywhere else.
+
+[[assumption]]
+id = "I1"
+name = "sibling_borrowing"
+value = 1.0
+unit = "1"
+kind = "estimated"
+statement = "Every parameter the IT4 documents (CTM114619, the twelve 4045HFC92 performance curves, the 4045HFC92 spec sheet) do not give is taken from engine 1 (4045HF285), except: reciprocating mass and inertia (printed for the 4045HFC92), 4-valve head diameters, peak lifts and seat throat bores (printed in CTM114619 p.1930, scaled by sqrt(2) for the pair), valve lift profile and exhaust flow coefficient (4-valve sibling 4045HF485), the wastegate (I25, I26), and the LiU turbocharger scaling base point (I27). Friction calibration borrows engine 1's 22 kW at 2200 rpm (86 kW calibration-twin curve) rather than the 4045HFC92 sheet's printed 33 kW, which as rubbing friction forces eta_cal > 1 and overpredicts rated heat rejection by 18 %. What remains borrowed: turbocharger map shapes, friction slopes, thermal and controller assumptions"
+basis = "Mass and inertia are printed for the 4045HFC92 [deere-ag26-mass-elastic-spreadsheet-2019 p.1]; 4-valve head diameters (36.50 / 35.50 mm), peak lifts (9.57 / 9.98 mm) and seat throat IDs (30.50 / 28.50 mm) are printed for this engine [deere-ctm114619-4045-it4-below-130kw-2015 p.1930]; valve lift profile and throat-referenced flow curve come from the 4-valve sibling [zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 p.28] [zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 p.92]; and the IT4 engine has a wastegate by declaration [epa-nonroad-ci-certification-2011-present-deere-4045 p.1]. Across the twelve 4045HFC92 curves, Willans-line regression gives zero-load loss of 11.3 kW at 2200 rpm, ruling out the printed 33 kW [deere-4045hfc92-performance-curve-c-2016 p.4] as rubbing friction; borrowing the 86 kW / 2200 rpm sibling's 22 kW [deere-4045hf285-performance-curve-86kw-2006 p.2] gives a positive Chen-Flynn constant term (12.5 kPa) and eta_cal < 1. The turbocharger map shapes, friction slopes, thermal and controller values remain engine 1's, by sibling."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'valve timing', 'turbocharger', 'manifold', 'inertia'",
+  "Deere engine application CD, not stored before this audit, read for IT4-specific data",
+  "epa-nonroad-ci-certification-2011-present-deere-4045 (EPA certification rows of the Deere 4.5 L families, registered in this audit), read for IT4 declarations",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I2"
+name = "filter_in_test_backpressure"
+value = 1.0
+unit = "1"
+range = [0.0, 1.0]
+kind = "estimated"
+statement = "The 7.5 kPa test exhaust back pressure of the IT4 curves is measured at the turbine outlet and includes the clean exhaust filter (1); at 0 the filter drop comes on top of it. The tailpipe restriction takes the remainder: test back pressure x I2 + (1 - I2) x (test back pressure + filter drop), less the filter and exhaust throttle drops"
+basis = "AG-17 p.8 defines the installation limit (allowable restriction includes the clean filter) [deere-ag17-exhaust-system-2016 p.8], and the introduction says the clean filter drop is used to standardize restriction [deere-engine-performance-curves-intro-2015 p.15]; both make 'filter included' the likelier reading of the 7.5 kPa test condition, but neither states it, so the value carries both scenarios."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'Exhaust Back Pressure', 'Exhaust Filter Pressure Drop', 'Max. Allowable Exhaust Restriction'",
+  "Deere engine application CD, not stored before this audit, read for the definition",
+  "deere-engine-performance-curves-intro-2015 (registered in the third pass) p.15",
+]
+
+[[assumption]]
+id = "I3"
+name = "exhaust_throttle_open_dp_pa"
+value = 900.0
+unit = "Pa"
+range = [300.0, 1500.0]
+kind = "estimated"
+statement = "Pressure drop of the fully open exhaust throttle at the rated exhaust flow of the calibration rating; its area is derived from it"
+basis = "With the sibling's open coefficient of 0.9 [mazanec-2024-uw-msc-eboost-hybrid-jd4045 p.68] on a 76.2 mm bore (the exhaust filter inlet size; the throttle bore itself is not printed) [deere-option-drawings-6100-exhaust-filter p.29] and the printed rated exhaust flow of the IT4 ratings (about 14 to 16 m3/min at 410 to 430 degC), the open throttle drops about 0.8 to 1.1 kPa, three times 0.3 kPa; hence 900 Pa with a range of 300 to 1500 Pa, from sibling data and on that bore."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'exhaust throttle'",
+  "Deere engine application CD, not stored before this audit, read for throttle geometry",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I4"
+name = "exhaust_throttle_closed_area_fraction"
+value = 0.05
+unit = "1"
+range = [0.0, 0.1]
+kind = "estimated"
+statement = "Effective area of the exhaust throttle at its most closed commanded position as a fraction of its open area; between open and that position the area follows the sibling's measured characteristic (fact air.exhaust_throttle.discharge_coefficient of the 4045HFC04), not a straight line"
+basis = "The sibling's measured characteristic is strongly non-linear, not linear in command: at 20 % opening the effective area is about 4 % of open, going to zero at the stop [mazanec-2024-uw-msc-eboost-hybrid-jd4045 p.68]. The sibling curve gives the shape, and 0.05 with a range of 0 to 0.1 is the most closed commanded position, whose actual lower limit in the controller is not published."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'exhaust throttle' position, 'closed'",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I5"
+name = "egr_valve_area_m2"
+value = 4.2e-4
+unit = "m2"
+range = [2.0e-4, 8.0e-4]
+kind = "assumed"
+statement = "EGR valve maximum effective area (discharge coefficient 1)"
+basis = "The sibling gives the coefficient (0.40 fully open) but not the bore, so the area itself has no source [mazanec-2024-uw-msc-eboost-hybrid-jd4045 p.68]; a discharge coefficient of 1 on the geometric area would overstate a butterfly EGR valve by a factor of about 2.5."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'EGR valve'",
+  "Deere engine application CD, not stored before this audit, read for valve geometry",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+  "Part search: the EGR valve maker and part number were not identified from the stored manual",
+]
+
+[[assumption]]
+id = "I6"
+name = "egr_fraction_full_load"
+value = [0.20, 0.0, 104.72]
+unit = "1"
+range = [0.05, 0.25]
+kind = "estimated"
+statement = "EGR fraction (EGR over air plus EGR) at full load: 0.20 at rated speed (2200 rpm) and above (clamped at 0.20 at 2400 rpm), 0.0 at 1000 rpm smoke-limited lug (104.72 rad/s), linear in speed between them; split-range EGR valve and exhaust throttle (CTM114619 p.504) hold it at every full-load point. I6 was revised 0.15 -> 0.22 -> 0.20 while checking the five 2400 rpm curves, so the 2400 rpm curves (A, B, F, G, H) were used in model selection for the 2200 rpm clamp; the six 1800-2200 rpm curves (D, E, I, J, K, L) remain cross-curve checks; the range applies to the rated value"
+basis = "The SCR sibling runs up to about 8 % near full load at twice the engine-out NOx [mazanec-2024-uw-msc-eboost-hybrid-jd4045 p.94] [epa-nonroad-ci-certification-2011-present-deere-4045 p.1] [swri-2022-carb-18rd006-offroad-low-nox-stage1 p.45], so the IT4 engine without SCR needs roughly 20 % EGR at rated load. On calibration curve C, evaluating ideal displacement mass flow at the mixed intake manifold temperature (345 K, CAC outlet mixed with cooled EGR) gives 660 kg/h at 221 kPa absolute, so the published fresh air (466 kg/h) is 70.6 % of ideal flow; at 4-valve volumetric efficiency 0.88 that implies 19.8 % EGR (0.20) at 2200 rpm [deere-4045hfc92-performance-curve-c-2016 p.2]. Holding 0.20 above 2200 rpm (clamped at rated) matches the five 2400 rpm curves' fresh air flow within 1.5 % (unclamped linear extrapolation to 0.233 underpredicts 2400 rpm air flow by 7-8 %). No EGR rate is printed directly for the IT4 engine."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'EGR' rate, 'EGR flow'",
+  "epa-nonroad-ci-certification-2011-present-deere-4045 (EPA certification rows of the Deere 4.5 L families, registered in this audit), read for the emission level the EGR has to deliver",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I7"
+name = "egr_valve_reference_rated"
+value = 1.0
+unit = "1"
+range = [0.5, 1.0]
+kind = "estimated"
+statement = "Split-range EGR and exhaust throttle control: the EGR valve opens first (0 to 1) and the exhaust throttle closes thereafter (0 to 1) to supply any additional exhaust back pressure needed for the full-load EGR fraction (CTM114619 p.504); the turbine is sized for the calibration curve's rated boost while the wastegate protects against the PWX overboost limit (I25)"
+basis = "The service manual states that 'The position of the exhaust throttle is also used as a source to increase back pressure for EGR flow' [deere-ctm114619-4045-it4-below-130kw-2015 p.504] and places the PWX wastegate overboost fault (000102.16) at 160 kPa gauge [deere-ctm114619-4045-it4-below-130kw-2015 p.862] [deere-ctm114619-4045-it4-below-130kw-2015 p.1985]. Sizing the turbine on boost with the wastegate set to reach full travel at the 160 kPa gauge overboost limit lets boost vary naturally across the 63-102 kW rating family."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'EGR valve position'",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+  "Third pass, application guidelines searched by name for 'EGR valve', 'EGR rate', 'EGR flow', 'valve position', 'percent'",
+  "Third pass: epa-nonroad-ci-certification-2011-present-deere-4045, rows of family CJDXL04.5211, read for an EGR rate or valve declaration",
+]
+
+[[assumption]]
+id = "I8"
+name = "actuator_tau_s"
+value = [0.05, 0.1]
+unit = "s"
+range = [0.02, 0.3]
+kind = "assumed"
+statement = "First-order time constants of the EGR valve (motor-driven butterfly) and of the CAN exhaust throttle actuator"
+basis = "The actuator part numbers and the makers' datasheets have not been identified. No source found; see searched."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'actuator' response, 'EGR valve' test",
+  "Deere engine application CD, not stored before this audit, read for actuator data",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+  "Part search: actuator makers and part numbers were not identified, so no component datasheet could be looked up",
+]
+
+[[assumption]]
+id = "I9"
+name = "exhaust_filter_volumes_m3"
+value = [0.012, 0.010]
+unit = "m3"
+range = [0.5, 2.0]
+kind = "estimated"
+statement = "Gas volumes from the exhaust throttle to the DPF inlet face (pipe, inlet cone, DOC, inlet channels) and from the DPF outlet face to the tailpipe restriction; the range scales both"
+basis = "The drawing fixes the sections (about 0.20 m of 0.26 m canister ahead of the DPF, about 0.12 m behind it), which are consistent with 12 L and 10 L once the connecting pipe is added [deere-option-drawings-6100-exhaust-filter p.29] [deere-4045hfc92-spec-sheet-2016 p.2]. The pipe length is installation-dependent."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'exhaust filter' dimensions",
+  "Deere engine application CD, not stored before this audit, read for the internal layout",
+]
+
+[[assumption]]
+id = "I10"
+name = "egr_cooler"
+value = [0.93, 0.1]
+unit = "1"
+range = [0.85, 0.98]
+kind = "estimated"
+statement = "EGR cooler design effectiveness (0.93) and its coolant flow as a fraction of the pump flow (0.1, nothing printed); the range applies to the effectiveness"
+basis = "The sibling's cooler brings the gas to within 30 K of coolant temperature over the whole map, which corresponds to an effectiveness of 0.93 or more [mazanec-2024-uw-msc-eboost-hybrid-jd4045 p.68]; hence 0.93 with a range of 0.85 to 0.98, from sibling data (the inlet gas temperature in that derivation is itself assumed). The coolant share has no printed source."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'EGR cooler'",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I11"
+name = "dpf_substrate_m"
+value = [0.2413, 0.2032]
+unit = "m"
+range = [0.9, 1.1]
+kind = "estimated"
+statement = "DPF substrate diameter (9.5 in) and length (8 in) in the size 2 canister; the range scales both"
+basis = "A 12 in (305 mm) substrate does not fit between the sensor planes that the maker's drawing puts 253.5 mm apart; with the sensor gaps the DPF can be at most about 0.21 to 0.23 m long, so the length is 0.203 m (8 in, the standard length that fits with gaps), and the 9.5 in diameter fits the 261 mm canister [deere-option-drawings-6100-exhaust-filter p.29]. Both are bounded by the drawing."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'substrate', 'Diesel Particulate Filter' dimensions",
+  "Deere engine application CD, not stored before this audit, read for the space available",
+  "Part search by exhaust filter numbers RE548100, RE548101, RE548102, RE549597 and kit RE548114",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I12"
+name = "dpf_cells"
+value = [3.1e5, 3.05e-4, 1.49e-3]
+unit = "m"
+kind = "literature"
+statement = "DPF cell density 3.1e5 cells per m2 (200 cpsi), wall thickness 0.305 mm and cell width 1.49 mm: the cordierite CPF of the Cummins ISL line; the first value is in 1/m2"
+basis = "200 cells per square inch with 0.305 mm walls is printed in the cited thesis for a production cordierite filter of the same generation and is the common geometry of that product class [mahadevan-2017-mtu-cpf-model-ekf p.61]; nothing is published for the Deere part."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'substrate', 'cell', 'cordierite'",
+  "Deere engine application CD, not stored before this audit, read for substrate data",
+  "Part search by exhaust filter numbers RE548100 to RE548102 and RE549597",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I13"
+name = "channel_friction_factor"
+value = 28.454
+unit = "1"
+range = [24.0, 33.0]
+kind = "estimated"
+statement = "Laminar friction factor F of the square inlet and outlet channels in the axial momentum equations of the wall-flow filter"
+basis = "The cited page does not print the number [mahadevan-2017-mtu-cpf-model-ekf p.81]. The value is derived: for fully developed laminar flow in a square duct the product of Fanning friction factor and Reynolds number is 14.227, and the filter models write the channel friction as F = 2 f Re = 28.454. No stored page prints either constant; the listed sources are not obtained."
+searched = [
+  "mahadevan-2017-mtu-cpf-model-ekf p.81",
+  "No engine document applies",
+  "Third pass: mahadevan-2017-mtu-cpf-model-ekf p.81 re-read",
+]
+
+[[assumption]]
+id = "I14"
+name = "soot_cake"
+value = [7.01e-15, 104.0, 5.5e7]
+unit = "1"
+range = [0.5, 2.0]
+kind = "literature"
+statement = "Soot cake permeability 7.01e-15 m2, soot (PM) packing density 104 kg/m3 and specific surface area 5.5e7 1/m; the range scales the permeability"
+basis = "Printed values from a calibrated model of a comparable production filter [mahadevan-2017-mtu-cpf-model-ekf p.104] [mahadevan-2017-mtu-cpf-model-ekf p.108]; soot properties depend on the engine's combustion, so the transfer is by class, hence the range."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'soot'",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+  "mahadevan-2017-mtu-cpf-model-ekf p.104 and p.108",
+]
+
+[[assumption]]
+id = "I15"
+name = "soot_kinetics"
+value = [0.090, 139.0e3, 0.0070, 60.8e3, 0.8, 1.75]
+unit = "1"
+range = [0.5, 2.0]
+kind = "literature"
+statement = "Soot oxidation, first order in soot mass and in the oxidant mass fraction: thermal (O2) pre-exponential 0.090 m/(K s) and activation energy 139.0 kJ/mol, NO2-assisted 0.0070 m/(K s) and 60.8 kJ/mol, O2 and NO2 partial factors 0.8 and 1.75 (ULSD); the range scales both pre-exponentials"
+basis = "Printed kinetics of the standard two-path soot oxidation model [mahadevan-2017-mtu-cpf-model-ekf p.105]; they are properties of diesel soot and catalyst class, not of this engine. The 30 minute duration of an automatic cleaning printed by Deere is a check the kinetics must reproduce [deere-ag17-exhaust-system-2016 p.15]."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'regeneration', 'passive'",
+  "Deere engine application CD, not stored before this audit, read for regeneration data",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+  "mahadevan-2017-mtu-cpf-model-ekf p.105",
+]
+
+[[assumption]]
+id = "I16"
+name = "engine_out_soot_per_fuel"
+value = 6.0e-4
+unit = "1"
+range = [2.0e-4, 1.5e-3]
+kind = "estimated"
+statement = "Engine-out soot (PM) per fuel mass, 0.6 g per kg of fuel, at every mode; about 0.13 g/kWh at the rated BSFC"
+basis = "0.6 g/kg equals the certified level of the Tier 3 sibling family [epa-nonroad-ci-certification-2011-present-deere-4045 p.1], and the DPF-less Final Tier 4 sibling marks the low end (about 0.03 to 0.08 g/kg) [swri-2022-carb-18rd006-offroad-low-nox-stage1 p.45]; an EGR engine with a filter and lower NOx than either may emit more soot than the Tier 3 engine, so the upper end of the range is open. No measurement of the IT4 engine upstream of its filter was found."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'particulate', 'soot' rate",
+  "epa-nonroad-ci-certification-2011-present-deere-4045 (EPA certification rows of the Deere 4.5 L families, registered in this audit), read for certified particulate",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I18"
+name = "doc_no2_fraction"
+value = [0.3, 200.0, 300.0, 450.0, 600.0]
+unit = "1"
+range = [0.1, 0.5]
+kind = "assumed"
+statement = "NO2 share of NOx leaving the DOC: zero below 200 degC, rising linearly to 0.3 at 300 degC, flat to 450 degC, falling linearly to zero at 600 degC (equilibrium limit); the range applies to the plateau; temperatures in degC"
+basis = "The shape (light-off near 200 degC, a plateau, equilibrium limit above 450 degC) is general catalyst behaviour without a cited literature source; no data exist for the Deere catalyst. No source found; see searched."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'oxidation catalyst', 'NO2'",
+  "Deere engine application CD, not stored before this audit, read for catalyst data",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I19"
+name = "regeneration_schedule"
+value = [4.0, 0.5, 0.0, 600.0, 0.95, 1800.0]
+unit = "1"
+range = [3.0, 6.0]
+kind = "estimated"
+statement = "Active regeneration starts when the controller's soot estimate reaches 4 g/L or, failing that, 103 h after the last one (time-based backstop, fact aftertreatment.regeneration.max_interval); it ends at 0.5 g/L (deep clean: 0 g/L) or after 1800 s; target DPF inlet temperature 600 degC; dosing efficiency 0.95"
+basis = "The maker names the soot states but prints no g/L, so the trigger and end loads have no source. Printed for this engine and part of the schedule: the 30 minute duration of a cleaning (the 1800 s limit), a 103 hour time-based backstop, and the 310 degC DOC inlet target before dosing [deere-ag17-exhaust-system-2016 p.15] [deere-ag17-exhaust-system-2016 p.16] [deere-ag17-exhaust-system-2016 p.22] [deere-ctm114619-4045-it4-below-130kw-2015 p.508]."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'regeneration', 'soot level'",
+  "Deere engine application CD, not stored before this audit, read for regeneration data",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I20"
+name = "soot_estimator"
+value = 1.0
+unit = "1"
+kind = "estimated"
+statement = "The controller's soot estimate is the larger of a model estimate (accurate in the simulation) and the soot load inverted from the differential pressure; the time-based backstop of I19 is the third trigger"
+basis = "The maker's wording (either the differential pressure or the model can indicate a level) is consistent with the larger-of rule without stating it [deere-ag17-exhaust-system-2016 p.16]. A time-based backstop is printed as a third trigger [deere-ctm114619-4045-it4-below-130kw-2015 p.705]."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'soot model', 'Calculated Soot Level'",
+  "Deere engine application CD, not stored before this audit, read for the logic",
+  "Patent search not done for Deere soot load estimation",
+]
+
+[[assumption]]
+id = "I21"
+name = "ash_input"
+value = [0.5, 0.0, 0.3]
+unit = "1"
+range = [0.3, 1.0]
+kind = "assumed"
+statement = "Fraction of the sulfated ash of the consumed oil retained in the DPF (0.5), fuel ash per fuel mass (0), and the unit-to-unit coefficient of variation of the oil consumption (0.3, lognormal); the range applies to the retained fraction"
+basis = "Capture fraction and oil-consumption spread are not published for this engine [deere-ag17-exhaust-system-2016 p.16]; the ash literature (below, paywalled) holds measured capture fractions."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'ash'",
+  "Deere engine application CD, not stored before this audit, read for ash data",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+]
+
+[[assumption]]
+id = "I22"
+name = "ash_deposit"
+value = [400.0, 2.0e-14, 0.7]
+unit = "1"
+range = [200.0, 600.0]
+kind = "assumed"
+statement = "Ash packing density 400 kg/m3, permeability of the ash wall layer 2e-14 m2, share of the ash packed into end plugs 0.7 (the rest lines the inlet channel walls); the range applies to the packing density"
+basis = "A second paywalled paper (SAE 2015-01-1063) is a lead; the freely reachable copy is not a legitimate one, so its ranges were neither read nor recorded. No source found; see searched."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'ash'",
+  "Scholarly-index and web queries '\"4045HFC92\"', '\"4045HFC04\" GT-Power', 'John Deere exhaust filter RE548100 DPF substrate cordierite silicon carbide cpsi 4045HFC92', 'John Deere 4045 PowerTech DPF substrate supplier Interim Tier 4 exhaust filter'",
+  "sappok-deer-dpf-ash-formation-regeneration p.8 (stored)",
+  "Third pass, reviewer's lead",
+]
+
+[[assumption]]
+id = "I23"
+name = "dpf_costs"
+value = [600.0, 14400.0, 3.0, 86400.0]
+unit = "1"
+range = [300.0, 1200.0]
+kind = "setting"
+statement = "Planned DPF ash cleaning (filter removed, cleaned in a machine and refitted): 600 CU service and 4 h labour and downtime; a filter found full in service (service only, derate until cleaned) costs 3 times the service and 24 h downtime; the range applies to the service cost"
+basis = "Setting: a cost input of the scenario, not a property of the engine or its parts."
+searched = [
+  "No document search applies",
+]
+
+[[assumption]]
+id = "I24"
+name = "exhaust_viscosity"
+value = [3.58e-05, 750.0, 0.7]
+unit = "1"
+range = [0.6, 0.8]
+kind = "literature"
+statement = "Exhaust gas dynamic viscosity in the filter: 3.58e-5 Pa s at 750 K (engine 1's A13, air's), proportional to T^0.7"
+basis = "A property of the gas: the reference value is engine 1's exhaust transport properties (A13), with a power-law form [mahadevan-2017-mtu-cpf-model-ekf p.80]."
+searched = [
+  "No engine document prints gas properties (same search as engine 1's A13)",
+  "mahadevan-2017-mtu-cpf-model-ekf p.80-81",
+]
+
+[[assumption]]
+id = "I25"
+name = "wastegate"
+value = 1.0
+unit = "1"
+range = [0.5, 2.0]
+kind = "assumed"
+statement = "The turbine of the 4045HFC92 is wastegated: a bypass from the exhaust manifold to the turbine outlet opened by a pneumatic actuator on compressor outlet pressure, bypass area 1.0 times the scaled LiU wastegate area; the actuator reaches full opening at the PWX overboost fault threshold (160 kPa gauge manifold pressure + rated CAC drop, CTM114619 p.862, p.1985), so its opening pressure is 160 kPa + dp_cac - I26"
+basis = "The wastegate itself is declared: the regulator's record lists the 4045HFC92 codes as Waste Gate Turbocharger [epa-nonroad-ci-certification-2011-present-deere-4045 p.1]. Its bypass area is printed nowhere. Engine 1 has no wastegate, so the entry belongs to this engine."
+searched = [
+  "Stored Deere 4045 documents, full-text search for 'wastegate'",
+  "Turbocharger part search: deere-option-drawings-6500-turbocharger (Deere drawings R523117 for options 65QA/65RU/65RV and R523034 for 65QP/65QQ/65RY), the stored reseller pages turbochargersdirect-garrett-471049-5004s and turbomaster-garrett-471049-5004s",
+  "epa-nonroad-ci-certification-2011-present-deere-4045 (EPA certification rows of the Deere 4.5 L families, registered in this audit), read for the declared turbocharger type",
+  "Sibling evidence: swri-2022-carb-18rd006-offroad-low-nox-stage1 p.26 and mazanec-2024-uw-msc-eboost-hybrid-jd4045 p.65 describe the wastegate of the Tier 4 4045HFC04, a different turbocharger",
+  "Turbocharger component search, second pass",
+  "Third pass, question (a), what the regulator's records cover. epa-nonroad-ci-certification-2011-present-deere-4045 re-read in full for every 4045HF285 row of the workbook",
+  "Third pass, question (b), the turbocharger options and their parts. Option list of the 4045HF285 in the parts catalogue: 65RU, 65RX, 65WG, 65WH carry RE***71 with remanufactured unit SE***18; 65RW carries RE***73 with SE***95 printed as 'REMAN FOR",
+  "Third pass, wastegate status by part. deere-shop-turbocharger-product-images",
+  "Third pass, question (c), which option the 86 kW, 2200 rpm rating carries",
+  "Third pass, reviewer's points weighed. Accepted",
+]
+
+[[assumption]]
+id = "I26"
+name = "wastegate_actuator_span_pa"
+value = 21000.0
+unit = "Pa"
+range = [10000.0, 40000.0]
+kind = "assumed"
+statement = "Pressure rise over which the wastegate actuator travels from closed to fully open"
+basis = "The Deere figure it was taken from is a test band in which the rod must move, not the actuator's travel [deere-ctm104-base-engine-2014 p.476], and the Series 60 table gives one point [ddc-6se483-series-60-service-manual-2004 p.1400]; neither prints the closed-to-open span."
+searched = [
+  "Stored Deere 4045 documents, full-text search for 'wastegate actuator'",
+  "epa-nonroad-ci-certification-2011-present-deere-4045 (EPA certification rows of the Deere 4.5 L families, registered in this audit), read for turbocharger type: 'Fixed Turbocharger' for the 4045HF285 (see E14)",
+  "Third pass: deere-ctm104-base-engine-2014 p.476 re-read",
+  "stored engine documents: deere-ctm104-base-engine-2014 p.476 prints a functional test, 'Vary pressure to wastegate actuator from 62-83 kPa ... Actuator rod (B) should move in and out freely'; this is a test band, not the pressure span from closed to fully open",
+  "stored engine documents: ddc-6se483-series-60-service-manual-2004 p.1400 (Table 6-1) prints one setting point, can pressure 210.29-217.19 kPa at 1.016 mm rod travel for the Garrett 12.7 L units; a tolerance at one travel, no span",
+  "stored turbocharger documents",
+  "no academic source: actuator characteristics are part data; maker calibration sheets by actuator part number are the engine slices' lead",
+]
+
+[[assumption]]
+id = "I27"
+name = "scaling_base_point_b"
+value = [0.434, 268.6e3, 9580.0, 668.0]
+unit = "1"
+kind = "assumed"
+statement = "Base point of the IT4 turbocharger map scaling: LiU Diesel 2 steady state at point B (1500 rpm, 150 mg, wastegate closed): compressor flow (kg/s), compressor outlet pressure (Pa), shaft speed (rad/s), exhaust manifold temperature (K), at LiU's ambient 100 320 Pa and 298 K"
+basis = "Calibration curve C (86 kW, 2200 rpm) sits in the middle of the twelve-curve 4045HFC92 rating family (63-102 kW, 2200-2400 rpm, air flow 394-516 kg/h). Scaling against LiU point B (inside the LiU compressor's high-efficiency island, rather than engine 1's point C near choke) keeps the higher-flow 91-102 kW and 2400 rpm ratings inside the compressor efficiency island and brings the compressor efficiency scale factor down from 1.35 to 1.14 [liu-diesel2-software-2018 p.1]. No compressor map of the fitted 4045HFC92 turbocharger is published."
+searched = [
+  "Stored Interim Tier 4 documents, full-text search for 'compressor map', 'turbine map', 'turbocharger'",
+  "Deere engine application CD, not stored before this audit, read for turbocharger maps",
+  "liu-diesel2-software-2018 steady-state operating points (point B: 1500 rpm, 150 mg)",
+]

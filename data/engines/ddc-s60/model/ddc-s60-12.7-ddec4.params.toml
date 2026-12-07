@@ -1,0 +1,2010 @@
+[meta]
+assumptions = "data/engines/ddc-s60/model/assumptions.toml"
+builder = "esim_params 0.1.0"
+facts_digest = "sha256:8ce5e03e5d7555e75e1dafa167977225464c81f82b0bbf152f13c10551c1c1a8"
+references = "data/engines/ddc-s60/model/ddc-s60-12.7-ddec4.liu-reference.params.toml"
+turbocharger_map = "Compressor map and turbine flow curve of the Garrett GT4294 catalogue turbocharger 731376-1 (CHRA 712402-7) [garrett-gt4294-731376-1-catalog-sheet-2005 p.1], fitted with the kernel's Ellipse compressor and nozzle turbine models. Established: the rating's turbocharger is Detroit Diesel 23522188, a number filled by Garrett and by BorgWarner; the Garrett unit was the GT4294JNS 702015 until April 2000 and the GTA4294 714788 after; 714788 has the same rotating assembly (CHRA 712402, both wheel part numbers) as the catalogue unit. Different: the fitted compressor cover (447844, A/R and shroud not printed) is not the catalogue's 0.60 A/R ported-shroud cover, and the fitted turbine housing 451911-27 is wastegated (1.28 A/R by one seller's statement) where the catalogue housings are free-float. Two other units are possible on an engine of this rating: for the GT4294JNS 702015 the map applies by family only, for a BorgWarner K31 not at all. Transfer factors and their ranges: assumptions D10, D16, D17, D18, S3 (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/transfer.toml). Rotor inertia is not printed and stays scaled (S1)."
+variant = "ddc-s60-12.7-ddec4"
+
+[groups.air_filter]
+type = "orifice"
+
+[groups.air_filter.cd]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["E5"]
+
+[groups.air_filter.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.ca]
+type = "crank_angle"
+
+[groups.ca.cd_ev]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["K12"]
+
+[groups.ca.cetane]
+value = 47.0
+unit = "1"
+class = "literature"
+assumptions = ["C9"]
+
+[groups.ca.crown_factor]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["C5"]
+
+[groups.ca.d_ev_m]
+value = 0.05586143571373726
+unit = "m"
+class = "derived"
+facts = ["geometry.valves_per_cylinder [ddc-6se483-series-60-service-manual-2004 p.24]"]
+assumptions = ["D5", "C2"]
+derivation = "sqrt(2) x one valve's exhaust head: the equivalent single valve of a pair (D5)"
+
+[groups.ca.d_iv_m]
+value = 0.062225396744416184
+unit = "m"
+class = "derived"
+facts = ["geometry.valves_per_cylinder [ddc-6se483-series-60-service-manual-2004 p.24]"]
+assumptions = ["D5", "C2"]
+derivation = "sqrt(2) x one valve's intake head: the equivalent single valve of a pair (D5)"
+
+[groups.ca.evc_deg]
+value = 370.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.evo_deg]
+value = 140.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.ivc_deg]
+value = 580.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.ivo_deg]
+value = 350.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.l_ev_m]
+value = 0.018384776310850236
+unit = "m"
+class = "derived"
+facts = ["geometry.valves_per_cylinder [ddc-6se483-series-60-service-manual-2004 p.24]"]
+assumptions = ["D5", "C2"]
+derivation = "sqrt(2) x one valve's exhaust lift: the equivalent single valve of a pair (D5)"
+
+[groups.ca.l_iv_m]
+value = 0.019091883092036785
+unit = "m"
+class = "derived"
+facts = ["geometry.valves_per_cylinder [ddc-6se483-series-60-service-manual-2004 p.24]"]
+assumptions = ["D5", "C2"]
+derivation = "sqrt(2) x one valve's intake lift: the equivalent single valve of a pair (D5)"
+
+[groups.ca.m_rec_kg]
+value = 3.5
+unit = "kg"
+class = "assumed"
+assumptions = ["C10"]
+
+[groups.ca.soi_deg]
+value = -2.5
+unit = "deg"
+class = "estimated"
+assumptions = ["C8"]
+
+[groups.ca.step_deg]
+value = 0.5
+unit = "deg"
+class = "setting"
+assumptions = ["C11"]
+
+[groups.ca.tdc_deg]
+value = [0.0, 480.0, 240.0, 600.0, 120.0, 360.0]
+unit = "deg"
+class = "derived"
+facts = ["general.firing_order [ddc-6se483-series-60-service-manual-2004 p.29]"]
+derivation = "firing top dead centre of each cylinder by number, equal intervals of 720/z deg in the firing order"
+
+[groups.ca.wiebe_beta]
+value = 0.1
+unit = "1"
+class = "literature"
+assumptions = ["C7"]
+
+[groups.ca.wiebe_dur_p_deg]
+value = 7.0
+unit = "deg"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.wiebe_m_d]
+value = 0.9
+unit = "1"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.wiebe_m_p]
+value = 3.0
+unit = "1"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.woschni_c1]
+value = 3.26
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c2_cv]
+value = 2.28
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c2_ge]
+value = 6.18
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c3_m_per_s_k]
+value = 0.00324
+unit = "m/(s K)"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_eps_pa]
+value = 1000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C4"]
+
+[groups.ca.woschni_lift_blend_m]
+value = 0.0005
+unit = "m"
+class = "setting"
+assumptions = ["C4"]
+
+[groups.ca.woschni_n]
+value = 1.32
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_scale]
+value = 1.0
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.cac]
+type = "orifice"
+
+[groups.cac.cd]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["E5"]
+
+[groups.cac.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.cac_design]
+type = "design"
+
+[groups.cac_design.cooling_air_dt_k]
+value = 25.0
+unit = "K"
+class = "setting"
+assumptions = ["A2"]
+
+[groups.cac_hx]
+type = "heat_exchanger"
+
+[groups.cac_hx.beta_hot]
+value = 0.5
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.cac_hx.mixed_hot]
+value = 0.0
+unit = "1"
+class = "setting"
+assumptions = ["A3"]
+note = "0: crossflow with the cooling air (cold side) mixed"
+
+[groups.cac_hx.n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.cac_hx.n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.cal_points]
+type = "table"
+
+[groups.cal_points.air_constraint]
+value = [0.0, 0.0, 1.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+assumptions = ["E16"]
+derivation = "1 at the smoke-constraint speed 1200 rpm (E16)"
+
+[groups.cal_points.bsfc_kg_per_j]
+value = [5.7448419962832976e-08, 5.316532982880508e-08, 5.2735677947590246e-08]
+unit = "kg/J"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "fuel mass rate (lb/h) over the point's power: torque x speed; codes 1167 at 2100 and 1200 rpm, 1164 at 1800 rpm (D15)"
+
+[groups.cal_points.calibration]
+value = [1.0, 1.0, 1.0]
+unit = "1"
+class = "derived"
+assumptions = ["D15"]
+derivation = "the calibration points of D15"
+
+[groups.cal_points.omega_rad_per_s]
+value = [219.9114857512855, 188.49555921538757, 125.66370614359172]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+
+[groups.cal_points.torque_n_m]
+value = [1458.0909391109503, 1701.1060956294423, 1965.9360250805307]
+unit = "N m"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "peak torque as printed (lbf ft assumed, fact note), or rated power over its speed"
+
+[groups.comp]
+type = "compressor"
+
+[groups.comp.c_a]
+value = [0.3428687479579103, 0.0, 1.0]
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse work coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the isentropic efficiency at the 531 points of the efficiency contours (65-78 %), speed of each point from the fitted speed lines, dry air with ratio of specific heats 1.4; rms error 0.0109, largest 0.0417 in efficiency (part-level map: meta turbocharger_map); the speed term of the flow coefficient is not used"
+
+[groups.comp.c_b]
+value = [0.9605693130587725, 0.13890223672023344]
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse work coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the isentropic efficiency at the 531 points of the efficiency contours (65-78 %), speed of each point from the fitted speed lines, dry air with ratio of specific heats 1.4; rms error 0.0109, largest 0.0417 in efficiency (part-level map: meta turbocharger_map)"
+
+[groups.comp.c_cur]
+value = [1.0000000000007518, 1.7813750813681506, 0.8782048430514111]
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.comp.c_loss]
+value = 0.014976975995763957
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse work coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the isentropic efficiency at the 531 points of the efficiency contours (65-78 %), speed of each point from the fitted speed lines, dry air with ratio of specific heats 1.4; rms error 0.0109, largest 0.0417 in efficiency (part-level map: meta turbocharger_map)"
+
+[groups.comp.c_pich]
+value = [0.10422709459916736, 0.27608080195181606, 1.0]
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map); the chart's speed lines end far above the choke-line pressure ratio: its two factors are kept non-negative and its exponent is fixed at 1"
+
+[groups.comp.c_pizs]
+value = [0.9967508237119785, 2.465508725930205]
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.comp.c_wch]
+value = [0.7624976275482812, 0.23466274736025786, 5.695141709360801, 3.924050913247477]
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.comp.c_wzs1_kg_per_s]
+value = 0.6788271187094947
+unit = "kg/s"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.comp.c_wzs2]
+value = 1.8042808444163039
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.comp.d2_m]
+value = 0.094
+unit = "m"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "compressor wheel exducer diameter of the catalogue rotating assembly, 94 mm (S1)"
+
+[groups.comp.delta_h_max_j_per_kg]
+value = 211530.94203896052
+unit = "J/kg"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "largest corrected actual work over the stored efficiency-contour points (a normalization of the work coefficients)"
+
+[groups.comp.duct_length_m]
+value = 1.0
+unit = "m"
+class = "setting"
+assumptions = ["E3"]
+
+[groups.comp.k_reverse_0]
+value = 0.3
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.comp.k_reverse_t]
+value = 2.0
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.comp.omega_corr_max_rad_per_s]
+value = 11430.370710821102
+unit = "rad/s"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "highest speed line of the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]), 109152 rpm"
+
+[groups.comp.p_ref_pa]
+value = 96181.86423969863
+unit = "Pa"
+class = "fact"
+facts = ["air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]"]
+note = "reference pressure of the maker's corrected flow"
+
+[groups.comp.pi_max]
+value = 4.048
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "largest pressure ratio of the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1])"
+
+[groups.comp.rho_ref_kg_per_m3]
+value = 1.107304563869077
+unit = "kg/m3"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "dry air at the map's reference pressure and temperature"
+
+[groups.comp.s_eta]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["D10"]
+
+[groups.comp.s_n]
+value = 1.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "the map's own speed lines: same compressor wheel, no speed scaling (S1)"
+
+[groups.comp.s_pi]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["D17"]
+
+[groups.comp.s_w]
+value = 1.0
+unit = "W"
+class = "estimated"
+assumptions = ["D16"]
+note = "dimensionless factor"
+
+[groups.comp.t_ref_k]
+value = 302.59444444444443
+unit = "K"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]"]
+derivation = "545 in the maker's corrected-flow term sqrt([air temperature in degF + 460]/545): 85 degF; used for corrected speed too, for which the maker prints no formula"
+
+[groups.comp.u_cap]
+value = 0.95
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.comp.w_corr_max_kg_per_s]
+value = 0.637070483665
+unit = "kg/s"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "largest corrected flow of the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]), 84.27 lb/min"
+
+[groups.comp.x_sw]
+value = 0.99
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.conditions]
+type = "conditions"
+
+[groups.conditions.dp_exhaust_pa]
+value = 10100.0
+unit = "Pa"
+class = "derived"
+facts = ["air.exhaust_backpressure.max [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+assumptions = ["D2"]
+derivation = "published maximum at full load (D2)"
+
+[groups.conditions.dp_intake_pa]
+value = 3000.0
+unit = "Pa"
+class = "derived"
+facts = ["air.intake_restriction.max [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+assumptions = ["D2"]
+derivation = "published maximum, clean air cleaner (D2)"
+
+[groups.conditions.p_amb_pa]
+value = 99000.0
+unit = "Pa"
+class = "literature"
+assumptions = ["D1"]
+
+[groups.conditions.t_amb_k]
+value = 298.15
+unit = "K"
+class = "literature"
+assumptions = ["D1"]
+
+[groups.conditions.t_fuel_k]
+value = 313.15
+unit = "K"
+class = "literature"
+assumptions = ["D1"]
+
+[groups.controller]
+type = "controller"
+
+[groups.controller.ki_per_s]
+value = 2.0
+unit = "1/s"
+class = "setting"
+assumptions = ["E10"]
+
+[groups.controller.kp_kg_s_per_rad]
+value = 2e-06
+unit = "kg s/rad"
+class = "setting"
+assumptions = ["E10"]
+
+[groups.controller.lambda_smoke]
+value = 1.3
+unit = "1"
+class = "literature"
+assumptions = ["K8"]
+
+[groups.controller.low_bsfc_kg_per_j]
+value = 5.2735677947590246e-08
+unit = "kg/J"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+assumptions = ["E12"]
+derivation = "reference rating's BSFC at peak torque (E12)"
+
+[groups.controller.low_omega_rad_per_s]
+value = 62.83185307179586
+unit = "rad/s"
+class = "derived"
+facts = ["rating.low_idle_speed [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.10]"]
+assumptions = ["E12"]
+derivation = "low idle (E12)"
+
+[groups.controller.low_torque_n_m]
+value = 1965.9360250805307
+unit = "N m"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+assumptions = ["E12"]
+derivation = "reference rating's peak torque held below 1200 rpm (E12)"
+
+[groups.controller.omega_high_idle_rad_per_s]
+value = 233.0014553
+unit = "rad/s"
+class = "literature"
+assumptions = ["D13"]
+
+[groups.controller.omega_low_idle_rad_per_s]
+value = 62.83185307179586
+unit = "rad/s"
+class = "fact"
+facts = ["rating.low_idle_speed [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.10]"]
+
+[groups.crank]
+type = "crank"
+
+[groups.crank.a0_pa]
+value = -130000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["D6"]
+
+[groups.crank.a_c_pa_s_per_m]
+value = 16200.0
+unit = "Pa s/m"
+class = "derived"
+assumptions = ["A37"]
+derivation = "Chen-Flynn heavy-duty diesel slope on mean piston speed (Larsen Eq. 2.31, A37)"
+
+[groups.crank.a_cc_pa_s2_per_m2]
+value = 0.0
+unit = "Pa s2/m2"
+class = "derived"
+assumptions = ["A37"]
+derivation = "Chen-Flynn heavy-duty diesel quadratic speed term (Larsen Eq. 2.31, A37)"
+
+[groups.crank.a_p]
+value = 0.005
+unit = "1"
+class = "derived"
+assumptions = ["A37"]
+derivation = "Chen-Flynn heavy-duty diesel slope on peak cylinder pressure (Larsen Eq. 2.31, A37)"
+
+[groups.crank.fmep_floor_eps_pa]
+value = 5000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C12"]
+
+[groups.crank.fmep_floor_pa]
+value = 0.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C12"]
+
+[groups.crank.j_kg_m2]
+value = 3.0
+unit = "kg m2"
+class = "assumed"
+assumptions = ["K15"]
+
+[groups.crank.n_v]
+value = 0.3
+unit = "1"
+class = "literature"
+assumptions = ["A39"]
+
+[groups.crank.nu_a_m2_per_s]
+value = 0.000105
+unit = "m2/s"
+class = "literature"
+assumptions = ["D7"]
+note = "lube.oil_viscosity [ddc-6se483-series-60-service-manual-2004 p.1331]"
+
+[groups.crank.nu_b_m2_per_s]
+value = 1.44e-05
+unit = "m2/s"
+class = "literature"
+assumptions = ["D7"]
+note = "lube.oil_viscosity [ddc-6se483-series-60-service-manual-2004 p.1331]"
+
+[groups.crank.omega_eps_rad_per_s]
+value = 2.0
+unit = "rad/s"
+class = "setting"
+assumptions = ["K17"]
+
+[groups.crank.omega_high_idle_rad_per_s]
+value = 233.0014553
+unit = "rad/s"
+class = "literature"
+assumptions = ["D13"]
+
+[groups.crank.t_a_k]
+value = 313.15
+unit = "K"
+class = "derived"
+assumptions = ["D7"]
+derivation = "40 degC (D7)"
+
+[groups.crank.t_b_k]
+value = 373.15
+unit = "K"
+class = "derived"
+assumptions = ["D7"]
+derivation = "100 degC (D7)"
+
+[groups.crank.t_ref_k]
+value = 373.15
+unit = "K"
+class = "estimated"
+assumptions = ["A41"]
+
+[groups.cyl]
+type = "cylinders"
+
+[groups.cyl.beta_per_k]
+value = 0.00083
+unit = "1/K"
+class = "literature"
+assumptions = ["K4"]
+
+[groups.cyl.bore_m]
+value = 0.13
+unit = "m"
+class = "fact"
+facts = ["geometry.bore [ddc-6se483-series-60-service-manual-2004 p.29]"]
+
+[groups.cyl.c_p1]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "ideal gas-exchange loop (cylinder design P1)"
+
+[groups.cyl.c_q1]
+value = [0.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "no fuel parabola (cylinder design, I4)"
+
+[groups.cyl.c_q2]
+value = [0.0, 0.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "no fuel parabola (cylinder design, I4)"
+
+[groups.cyl.comb_a_c]
+value = 0.05
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.comb_b_c]
+value = 0.12
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.comb_p]
+value = 20.0
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.cp_liquid_j_per_kg_k]
+value = 2000.0
+unit = "J/(kg K)"
+class = "assumed"
+assumptions = ["K3"]
+
+[groups.cyl.dt_charge_k]
+value = 15.0
+unit = "K"
+class = "assumed"
+assumptions = ["K5"]
+
+[groups.cyl.k_theta_per_deg2]
+value = 0.001
+unit = "1/deg2"
+class = "assumed"
+assumptions = ["K10"]
+
+[groups.cyl.lambda_smoke]
+value = 1.3
+unit = "1"
+class = "literature"
+assumptions = ["K8"]
+
+[groups.cyl.lhv_j_per_kg]
+value = 42870000.0
+unit = "J/kg"
+class = "literature"
+assumptions = ["K2"]
+
+[groups.cyl.n_c]
+value = 1.35
+unit = "1"
+class = "estimated"
+assumptions = ["K11"]
+
+[groups.cyl.n_cyl]
+value = 6.0
+unit = "1"
+class = "fact"
+facts = ["general.cylinders [ddc-6se483-series-60-service-manual-2004 p.29]"]
+
+[groups.cyl.omega_eps_rad_per_s]
+value = 2.0
+unit = "rad/s"
+class = "setting"
+assumptions = ["K17"]
+
+[groups.cyl.r_c]
+value = 16.5
+unit = "1"
+class = "estimated"
+assumptions = ["D3"]
+
+[groups.cyl.residual_correction]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "residual-gas factor (A4) of the cylinder design applied (flag)"
+
+[groups.cyl.rho_ref_kg_per_m3]
+value = 844.155
+unit = "kg/m3"
+class = "derived"
+facts = ["fuel.specific_gravity.min [ddc-6se483-series-60-service-manual-2004 p.1322]", "fuel.specific_gravity.max [ddc-6se483-series-60-service-manual-2004 p.1322]"]
+derivation = "centre of the No. 2-D specific gravity range x 999.0 kg/m3, water at 15.5 degC"
+
+[groups.cyl.rod_m]
+value = 0.2693
+unit = "m"
+class = "derived"
+facts = ["geometry.connecting_rod_length.min [ddc-6se483-series-60-service-manual-2004 p.460]", "geometry.connecting_rod_length.max [ddc-6se483-series-60-service-manual-2004 p.460]"]
+derivation = "centre of the acceptable connecting-rod length 269.25-269.35 mm (centre distance of the pin and crankpin bores)"
+
+[groups.cyl.stroke_m]
+value = 0.16
+unit = "m"
+class = "fact"
+facts = ["geometry.stroke [ddc-6se483-series-60-service-manual-2004 p.29]"]
+
+[groups.cyl.t_rho_ref_k]
+value = 288.65
+unit = "K"
+class = "derived"
+facts = ["fuel.specific_gravity.min [ddc-6se483-series-60-service-manual-2004 p.1322]"]
+derivation = "60 degF reference of the specific gravity (fact condition)"
+
+[groups.ddec]
+type = "ddec"
+
+[groups.ddec.adc_bits]
+value = 12.0
+unit = "1"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.battery_ratio]
+value = 0.125
+unit = "1"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.boost_range_pa]
+value = [99000.0, 443737.86]
+unit = "Pa"
+class = "assumed"
+assumptions = ["DQ2"]
+note = "absolute, vented to the test barometer"
+
+[groups.ddec.bulb_check_s]
+value = 5.0
+unit = "s"
+class = "fact"
+facts = ["ecu.lamps.bulb_check [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.201]"]
+
+[groups.ddec.clamp_volt]
+value = 0.3
+unit = "V"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.coolant_delay_s]
+value = 2.0
+unit = "s"
+class = "estimated"
+assumptions = ["DQ4"]
+
+[groups.ddec.coolant_limit_k]
+value = 372.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ4"]
+note = "cooling.coolant_temp.max [ddc-6se483-series-60-service-manual-2004 p.1681]"
+
+[groups.ddec.eui_enable_oil_k]
+value = 303.15
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.61.enable_oil_temp.min [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.649]"]
+
+[groups.ddec.eui_kg_per_rad]
+value = 0.00048
+unit = "kg/rad"
+class = "assumed"
+assumptions = ["DQ8"]
+
+[groups.ddec.eui_response_long_s]
+value = 0.0025
+unit = "s"
+class = "assumed"
+assumptions = ["DQ8"]
+
+[groups.ddec.eui_response_s]
+value = 0.0014
+unit = "s"
+class = "assumed"
+assumptions = ["DQ8"]
+
+[groups.ddec.eui_response_short_s]
+value = 0.0005
+unit = "s"
+class = "assumed"
+assumptions = ["DQ8"]
+
+[groups.ddec.fault_high_volt]
+value = 4.75
+unit = "V"
+class = "fact"
+facts = ["sensor.coolant_temp.fault_high_voltage [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.295]"]
+note = "95 % of the 5 V supply, every analog input"
+
+[groups.ddec.fault_low_volt]
+value = 0.25
+unit = "V"
+class = "fact"
+facts = ["sensor.coolant_temp.fault_low_voltage [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.307]"]
+note = "5 % of the 5 V supply, every analog input"
+
+[groups.ddec.flash_code_pause_s]
+value = 3.0
+unit = "s"
+class = "fact"
+facts = ["ecu.flash_code.long_pause [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.289]"]
+
+[groups.ddec.flash_digit_pause_s]
+value = 0.5
+unit = "s"
+class = "fact"
+facts = ["ecu.flash_code.short_pause [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.289]"]
+
+[groups.ddec.flash_off_s]
+value = 0.3
+unit = "s"
+class = "assumed"
+assumptions = ["DQ7"]
+
+[groups.ddec.flash_on_s]
+value = 0.3
+unit = "s"
+class = "assumed"
+assumptions = ["DQ7"]
+
+[groups.ddec.heal_s]
+value = 2.0
+unit = "s"
+class = "assumed"
+assumptions = ["DQ3"]
+
+[groups.ddec.injector_enable_rad_per_s]
+value = 12.566370614359172
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.injector_enable_speed.min [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.88]"]
+
+[groups.ddec.mature_s]
+value = 2.0
+unit = "s"
+class = "assumed"
+assumptions = ["DQ3"]
+
+[groups.ddec.noise_volt]
+value = 0.001
+unit = "V"
+class = "assumed"
+assumptions = ["DQ15"]
+
+[groups.ddec.oil_omega_ref_rad_per_s]
+value = 62.83185307179586
+unit = "rad/s"
+class = "fact"
+facts = ["rating.low_idle_speed [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.10]"]
+
+[groups.ddec.oil_p_cap_pa]
+value = 345000.0
+unit = "Pa"
+class = "derived"
+facts = ["lube.oil_pressure [ddc-6se483-series-60-service-manual-2004 p.1680]"]
+assumptions = ["DQ14"]
+derivation = "published rated-speed pressure, gauge (DQ14)"
+
+[groups.ddec.oil_p_delay_s]
+value = 7.0
+unit = "s"
+class = "fact"
+facts = ["sensor.oil_pressure.fault_delay [ddc-6se483-series-60-service-manual-2004 p.995]"]
+
+[groups.ddec.oil_p_limit_omega_rad_per_s]
+value = [62.83185307179586, 219.9114857512855]
+unit = "rad/s"
+class = "derived"
+facts = ["rating.low_idle_speed [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.10]", "rating.rated_speed [army-tm-9-2320-302-34-m915a3 p.41]"]
+derivation = "low idle and rated speed"
+
+[groups.ddec.oil_p_limit_pa]
+value = [145000.0, 172500.0]
+unit = "Pa"
+class = "derived"
+facts = ["lube.oil_pressure.min [ddc-6se483-series-60-service-manual-2004 p.1680]", "lube.oil_pressure [ddc-6se483-series-60-service-manual-2004 p.1680]"]
+assumptions = ["DQ4"]
+derivation = "0.5 x the published idle minimum and rated pressure, gauge (DQ4)"
+
+[groups.ddec.oil_p_ref_pa]
+value = 290000.0
+unit = "Pa"
+class = "derived"
+facts = ["lube.oil_pressure.min [ddc-6se483-series-60-service-manual-2004 p.1680]"]
+assumptions = ["DQ14"]
+derivation = "published idle minimum, gauge, at low idle (DQ14)"
+
+[groups.ddec.oil_range_pa]
+value = [0.0, 448159.2240559434]
+unit = "Pa"
+class = "derived"
+facts = ["sensor.oil_pressure.signal_range.max [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.539]"]
+assumptions = ["DQ2"]
+derivation = "0 to the J1587 sensor range, gauge (DQ2)"
+
+[groups.ddec.oil_t_delay_s]
+value = 2.0
+unit = "s"
+class = "fact"
+facts = ["sensor.oil_temp.fault_delay [ddc-6se483-series-60-service-manual-2004 p.997]"]
+
+[groups.ddec.oil_t_limit_k]
+value = 386.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ4"]
+note = "lube.oil_temp.max [ddc-6se483-series-60-service-manual-2004 p.1680]"
+
+[groups.ddec.oil_t_ref_k]
+value = 373.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ14"]
+
+[groups.ddec.overspeed_rad_per_s]
+value = 241.90211089246
+unit = "rad/s"
+class = "derived"
+assumptions = ["DQ16", "D13"]
+derivation = "the fraction DQ16 x the no-load governed speed D13: 2310 rpm, the one printed Series 60 overspeed setting (ecu.overspeed.enable_speed, an industrial group)"
+
+[groups.ddec.pressure_lo]
+value = 0.1
+unit = "1"
+class = "assumed"
+assumptions = ["DQ2"]
+
+[groups.ddec.pressure_span]
+value = 0.8
+unit = "1"
+class = "assumed"
+assumptions = ["DQ2"]
+
+[groups.ddec.protection_option]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["DQ5"]
+
+[groups.ddec.r_pull_down_ohm]
+value = 100000.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.r_pull_up_ohm]
+value = 2490.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ1"]
+
+[groups.ddec.r_series_ohm]
+value = 0.1
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.r_short_ohm]
+value = 0.001
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.r_source_ohm]
+value = 10.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.r_supply_wire_ohm]
+value = 0.1
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.rampdown_fraction]
+value = 0.4
+unit = "1"
+class = "setting"
+assumptions = ["DQ5"]
+
+[groups.ddec.rampdown_s]
+value = 30.0
+unit = "s"
+class = "fact"
+facts = ["ecu.protection.rampdown_time [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.309]"]
+
+[groups.ddec.srs_btdc_rad]
+value = 0.7853981633974483
+unit = "rad"
+class = "derived"
+facts = ["sensor.cam_position.signal_position [ddc-6se483-series-60-service-manual-2004 p.1008]"]
+derivation = "45 deg crank before TDC of cylinder 1"
+
+[groups.ddec.sub_air_k]
+value = 323.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ10"]
+
+[groups.ddec.sub_coolant_k]
+value = 363.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ10"]
+
+[groups.ddec.sub_fuel_k]
+value = 313.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ10"]
+
+[groups.ddec.sub_oil_k]
+value = 363.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ10"]
+
+[groups.ddec.supply_i_limit_amp]
+value = 0.1
+unit = "A"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.supply_r_out_ohm]
+value = 1.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.supply_volt]
+value = 5.0
+unit = "V"
+class = "fact"
+facts = ["sensor.supply_voltage [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.107]"]
+
+[groups.ddec.tau_air_s]
+value = 15.0
+unit = "s"
+class = "assumed"
+assumptions = ["DQ15"]
+
+[groups.ddec.tau_liquid_s]
+value = 15.0
+unit = "s"
+class = "assumed"
+assumptions = ["DQ15"]
+
+[groups.ddec.tau_pressure_s]
+value = 0.0006827
+unit = "s"
+class = "assumed"
+assumptions = ["DQ15"]
+
+[groups.ddec.thermistor_r_ohm]
+value = [47310.0, 27586.775005188825, 16786.335194085135, 10607.376015440097, 6931.963403764257, 4668.252075151014, 3229.7329185545987, 2289.4646344020634, 1658.9951193951472, 1226.3490638144715, 923.1266579567199, 706.4768268381539, 548.925300413354, 432.4777854120666, 345.1154307176445, 278.663707691032, 227.46865546364614, 187.5582669304803, 156.10139728523995]
+unit = "ohm"
+class = "derived"
+facts = ["sensor.coolant_temp.fault_high_voltage [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.295]", "sensor.coolant_temp.fault_low_voltage [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.307]"]
+assumptions = ["DQ1"]
+derivation = "constant-Beta NTC through 4.75 V at -40 degC and 0.25 V at 150 degC behind the pull-up, Beta 3057.8 K (DQ1)"
+
+[groups.ddec.thermistor_t_k]
+value = [233.15, 243.15, 253.15, 263.15, 273.15, 283.15, 293.15, 303.15, 313.15, 323.15, 333.15, 343.15, 353.15, 363.15, 373.15, 383.15, 393.15, 403.15, 413.15]
+unit = "K"
+class = "derived"
+facts = ["sensor.coolant_temp.fault_high_voltage [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.295]", "sensor.coolant_temp.fault_low_voltage [army-tm-9-2320-302-20-m915a3-unit-maintenance-2001 p.307]"]
+assumptions = ["DQ1"]
+derivation = "every 10 K from -40 to 150 degC (DQ1)"
+
+[groups.ddec.throttle_lo]
+value = 0.1
+unit = "1"
+class = "derived"
+facts = ["sensor.accelerator_pedal.signal_range.min [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.147]", "sensor.supply_voltage [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.107]"]
+derivation = "0.5 V of the 5 V supply"
+
+[groups.ddec.throttle_span]
+value = 0.8
+unit = "1"
+class = "derived"
+facts = ["sensor.accelerator_pedal.signal_range.min [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.147]", "sensor.accelerator_pedal.signal_range.max [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.147]", "sensor.supply_voltage [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.107]"]
+derivation = "(4.5 - 0.5) V of the 5 V supply"
+
+[groups.ddec.trs_teeth]
+value = 36.0
+unit = "1"
+class = "fact"
+facts = ["sensor.crank_position.pulses_per_revolution [ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000 p.30]"]
+note = "36 pulses per crankshaft revolution; no missing tooth is mentioned"
+
+[groups.ddec.v_ref_volt]
+value = 5.0
+unit = "V"
+class = "assumed"
+assumptions = ["DQ13"]
+
+[groups.ddec.warm_enable_k]
+value = 333.15
+unit = "K"
+class = "estimated"
+assumptions = ["DQ6"]
+
+[groups.dyno]
+type = "dyno"
+
+[groups.dyno.j_kg_m2]
+value = 1.5
+unit = "kg m2"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.ki_n_m_per_rad]
+value = 750.0
+unit = "N m/rad"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.kp_n_m_s_per_rad]
+value = 150.0
+unit = "N m s/rad"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.tau_aw_s]
+value = 0.05
+unit = "s"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.tq_max_n_m]
+value = 4000.0
+unit = "N m"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.exhaust]
+type = "orifice"
+
+[groups.exhaust.cd]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["E5"]
+
+[groups.exhaust.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.full_load]
+type = "table"
+
+[groups.full_load.air_constraint]
+value = [0.0, 1.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+assumptions = ["E16"]
+derivation = "1 at the smoke-constraint speed 1200 rpm (E16)"
+
+[groups.full_load.bsfc_kg_per_j]
+value = [5.7448419962832976e-08, 5.2735677947590246e-08]
+unit = "kg/J"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "fuel mass rate (lb/h) over the point's power: torque x speed; reference rating, code 1167 (M915A3)"
+
+[groups.full_load.calibration]
+value = [1.0, 1.0]
+unit = "1"
+class = "derived"
+assumptions = ["D15"]
+derivation = "both reference-rating points calibrate (D15)"
+
+[groups.full_load.omega_rad_per_s]
+value = [219.9114857512855, 125.66370614359172]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+
+[groups.full_load.torque_n_m]
+value = [1458.0909391109503, 1965.9360250805307]
+unit = "N m"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "peak torque as printed (lbf ft assumed, fact note), or rated power over its speed"
+
+[groups.gas]
+type = "gas"
+
+[groups.gas.fuel_h_per_c]
+value = 1.8
+unit = "1"
+class = "literature"
+assumptions = ["K1"]
+
+[groups.gas.fuel_o_per_c]
+value = 0.0
+unit = "1"
+class = "literature"
+assumptions = ["K1"]
+note = "no oxygen in the fuel"
+
+[groups.manifold_design]
+type = "design"
+
+[groups.manifold_design.d_m]
+value = 0.065
+unit = "m"
+class = "assumed"
+assumptions = ["A19"]
+
+[groups.manifold_design.k_w_per_m_k]
+value = 0.0545
+unit = "W/(m K)"
+class = "literature"
+assumptions = ["A13"]
+
+[groups.manifold_design.l_m]
+value = 1.0
+unit = "m"
+class = "assumed"
+assumptions = ["A19"]
+
+[groups.manifold_design.mu_pa_s]
+value = 3.58e-05
+unit = "Pa s"
+class = "literature"
+assumptions = ["A13"]
+
+[groups.rated]
+type = "targets"
+
+[groups.rated.dp_cac_pa]
+value = 10100.0
+unit = "Pa"
+class = "derived"
+facts = ["air.cac.pressure_drop.max [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+derivation = "published maximum cooler drop used as the rated drop"
+
+[groups.rated.mdot_fuel_kg_per_s]
+value = 0.018420890137222222
+unit = "kg/s"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "reference rating's fuel at peak power, code 1167"
+
+[groups.rated.omega_rad_per_s]
+value = 219.9114857512855
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [army-tm-9-2320-302-34-m915a3 p.41]"]
+
+[groups.rated.p_im_pa]
+value = 302640.0
+unit = "Pa"
+class = "derived"
+facts = ["air.turbocharger.wastegate_calibration [ddc-6se483-series-60-service-manual-2004 p.1400]", "air.cac.pressure_drop.max [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+assumptions = ["D1", "D8", "D9", "E15"]
+derivation = "ambient + wastegate opening + half the actuator span, less the cooler drop (D9)"
+
+[groups.rated.power_w]
+value = 320650.9447803763
+unit = "W"
+class = "fact"
+facts = ["rating.power [army-tm-9-2320-302-34-m915a3 p.41]"]
+
+[groups.rated.q_cac_w]
+value = 106412.56154859209
+unit = "W"
+class = "derived"
+assumptions = ["D9", "D10"]
+derivation = "design air flow x 1010 J/(kg K) x (compressor outlet - manifold temperature) (D9)"
+
+[groups.rated.q_rej_w]
+value = 115143.7433748075
+unit = "W"
+class = "derived"
+facts = ["cooling.heat_rejection [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2]", "fuel.consumption [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+assumptions = ["D11", "K2"]
+derivation = "sibling heat rejection over fuel energy, 0.1458, x the reference rating's fuel energy at rated (D11; sibling data, scaling only); sizes the radiator, not a target"
+
+[groups.rated.t_air_to_boil_k]
+value = 323.15
+unit = "K"
+class = "estimated"
+assumptions = ["D12"]
+
+[groups.rated.t_cac_out_max_k]
+value = 314.84999999999997
+unit = "K"
+class = "derived"
+facts = ["air.inlet_temp_rise.max [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+assumptions = ["D9"]
+derivation = "ambient + the published maximum rise (D9)"
+
+[groups.rated.t_co_k]
+value = 483.563449072092
+unit = "K"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+assumptions = ["D1", "D2", "D9", "D10", "D16", "D17"]
+derivation = "isentropic efficiency 0.6454 of the maker's compressor map (fitted model, D10) at the design point: corrected flow 0.6211 kg/s at pressure ratio 3.258, which lies at 1.013 of the map's highest speed line; ratio of specific heats 1.4. Sizes the charge air cooler; not a calibration target"
+
+[groups.rated.t_coolant_range_k]
+value = [359.15, 372.15]
+unit = "K"
+class = "fact"
+facts = ["cooling.coolant_temp.normal.min [ddc-6se483-series-60-service-manual-2004 p.1256]", "cooling.coolant_temp.normal.max [ddc-6se483-series-60-service-manual-2004 p.1256]"]
+note = "reported: the rated coolant temperature against the normal range"
+
+[groups.rated.t_top_tank_max_k]
+value = 372.15
+unit = "K"
+class = "fact"
+facts = ["cooling.coolant_temp.max [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+
+[groups.rated.vdot_air_m3_per_s]
+value = 0.5398667610606934
+unit = "m3/s"
+class = "derived"
+facts = ["geometry.displacement [ddc-6se483-series-60-service-manual-2004 p.29]", "air.turbocharger.wastegate_calibration [ddc-6se483-series-60-service-manual-2004 p.1400]", "air.intake_flow [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2]", "air.intake_manifold_pressure [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.2]", "rating.bmep [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.3]", "rating.part_load_bsfc [ddc-6063hv35-series-60-14l-genset-performance-data-2007 p.1]"]
+assumptions = ["D1", "D8", "D9", "E15"]
+derivation = "sibling volumetric efficiency 0.8391 (air flow, boost and displacement from BMEP of the 6063HV35 at 490 bhp, manifold at ambient + 16.7 K) at the design manifold density, 12.7 L at 2100 rpm, as a volume flow at the test conditions (D9; sibling data, scaling only)"
+
+[groups.rated.vdot_coolant_m3_per_s]
+value = 0.005683333333333334
+unit = "m3/s"
+class = "fact"
+facts = ["cooling.coolant_flow [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+
+[groups.ratings]
+type = "table"
+
+[groups.ratings.bsfc_kg_per_j]
+value = [6.466787380842963e-08, 5.561216947200426e-08, 6.208291434638926e-08, 5.5730493236838305e-08, 6.26710035958178e-08, 5.488907979801839e-08, 6.48346453866258e-08, 5.582033165087898e-08, 5.9138079373504543e-08, 5.324569417532323e-08, 5.9138079373504543e-08, 5.4052447117373574e-08, 5.8311224768282286e-08, 5.4052447117373574e-08, 5.811642484612174e-08, 5.4052447117373574e-08, 5.8311224768282286e-08, 5.405678449878245e-08, 5.9138079373504543e-08, 5.405678449878245e-08, 5.316532982880508e-08, 5.2735677947590246e-08, 5.301306400982013e-08, 5.2735677947590246e-08, 5.283610643640522e-08, 5.2735677947590246e-08, 5.7448419962832976e-08, 5.2735677947590246e-08, 5.7237212536499035e-08, 5.2735677947590246e-08, 5.712875466892215e-08, 5.2735677947590246e-08, 5.28018565834862e-08, 5.2735677947590246e-08, 5.301306400982013e-08, 5.2864004611342414e-08, 5.28018565834862e-08, 5.2864004611342414e-08, 5.316532982880508e-08, 5.2864004611342414e-08, 5.283610643640522e-08, 5.2864004611342414e-08, 5.780206960692703e-08, 5.2864004611342414e-08, 5.7237212536499035e-08, 5.2864004611342414e-08, 5.712875466892215e-08, 5.2864004611342414e-08, 5.762817096396826e-08, 5.2864004611342414e-08, 5.342199753740288e-08, 5.2864004611342414e-08, 5.8715664520836655e-08, 5.2735677947590246e-08, 5.8715664520836655e-08, 5.2864004611342414e-08]
+unit = "kg/J"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "fuel mass rate (lb/h) over the point's power: torque x speed"
+
+[groups.ratings.code]
+value = [1132.0, 1132.0, 1133.0, 1133.0, 1135.0, 1135.0, 1136.0, 1136.0, 1152.0, 1152.0, 1157.0, 1157.0, 1158.0, 1158.0, 1159.0, 1159.0, 1160.0, 1160.0, 1161.0, 1161.0, 1164.0, 1164.0, 1165.0, 1165.0, 1166.0, 1166.0, 1167.0, 1167.0, 1168.0, 1168.0, 1169.0, 1169.0, 1170.0, 1170.0, 1171.0, 1171.0, 1172.0, 1172.0, 1173.0, 1173.0, 1174.0, 1174.0, 1175.0, 1175.0, 1176.0, 1176.0, 1177.0, 1177.0, 1178.0, 1178.0, 1179.0, 1179.0, 1190.0, 1190.0, 1191.0, 1191.0]
+unit = "1"
+class = "fact"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+
+[groups.ratings.group]
+value = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "0 low power (codes 1132-1136), 1 standard power (1164-1191), 2 premium (1152-1161), as the summary heads them"
+
+[groups.ratings.kind]
+value = [0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "0 at peak power, 1 at peak torque"
+
+[groups.ratings.omega_rad_per_s]
+value = [219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 188.49555921538757, 125.66370614359172, 188.49555921538757, 125.66370614359172, 188.49555921538757, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 188.49555921538757, 125.66370614359172, 188.49555921538757, 125.66370614359172, 188.49555921538757, 125.66370614359172, 188.49555921538757, 125.66370614359172, 188.49555921538757, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172, 188.49555921538757, 125.66370614359172, 219.9114857512855, 125.66370614359172, 219.9114857512855, 125.66370614359172]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+
+[groups.ratings.role]
+value = [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+assumptions = ["D15"]
+derivation = "1 calibration (equal to a point of cal_points), 0 held out, 2 reported only (low-power group, another injector and turbocharger list; premium sibling ddc-s60-12.7-ddec4-premium, certified with another injector and other turbochargers: fuel.injector.part_number, air.turbocharger.certified_part_numbers; docs/validation.md)"
+
+[groups.ratings.torque_n_m]
+value = [1119.0000230386363, 1694.7724354142508, 1186.818206253099, 1694.7724354142508, 1119.0000230386363, 1830.3542302473907, 1186.818206253099, 1830.3542302473907, 1695.4545803615702, 1965.9360250805307, 1695.4545803615702, 2237.099614746811, 1593.727305539876, 2237.099614746811, 1458.0909391109503, 2237.099614746811, 1593.727305539876, 2101.517819913671, 1695.4545803615702, 2101.517819913671, 1701.1060956294423, 1965.9360250805307, 1582.4242750041324, 1965.9360250805307, 1463.7424543788222, 1965.9360250805307, 1458.0909391109503, 1965.9360250805307, 1356.3636642892561, 1965.9360250805307, 1254.6363894675617, 1965.9360250805307, 1424.181847503719, 1965.9360250805307, 1582.4242750041324, 2101.517819913671, 1424.181847503719, 2101.517819913671, 1701.1060956294423, 2101.517819913671, 1463.7424543788222, 2101.517819913671, 1458.0909391109503, 2101.517819913671, 1356.3636642892561, 2101.517819913671, 1254.6363894675617, 2101.517819913671, 1593.727305539876, 2101.517819913671, 1859.3485231298553, 2101.517819913671, 1220.7272978603303, 1965.9360250805307, 1220.7272978603303, 2101.517819913671]
+unit = "N m"
+class = "derived"
+facts = ["rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.4]", "rating.full_load_points [carb-eo-a-290-82-ddc-series-60-12-7l-2000 p.3]"]
+derivation = "peak torque as printed (lbf ft assumed, fact note), or rated power over its speed"
+
+[groups.tc]
+type = "shaft"
+
+[groups.tc.c_visc_n_m_s]
+value = 3.23e-06
+unit = "N m s"
+class = "literature"
+assumptions = ["E2"]
+
+[groups.thermal]
+type = "thermal"
+
+[groups.thermal.area_engine_m2]
+value = 9.1948
+unit = "m2"
+class = "derived"
+assumptions = ["D14"]
+derivation = "envelope area 2 (LW + LH + WH) (D14)"
+
+[groups.thermal.c_metal_j_per_k]
+value = 407212.55016750004
+unit = "J/K"
+class = "derived"
+facts = ["general.dry_weight [army-tm-9-2320-302-34-m915a3 p.108]"]
+assumptions = ["A23"]
+derivation = "phi_m x engine mass x 420 J/(kg K) (thermal design, Nodes)"
+
+[groups.thermal.c_oil_j_per_k]
+value = 61200.00000000001
+unit = "J/K"
+class = "derived"
+facts = ["lube.oil_capacity [ddc-6se483-series-60-service-manual-2004 p.1680]"]
+assumptions = ["A15"]
+derivation = "oil density x specific heat x total fill with two filters"
+
+[groups.thermal.coolant_enthalpy_state]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "coolant node holds its energy (thermal network option, flag)"
+
+[groups.thermal.coolant_volume_m3]
+value = 0.061512941489999994
+unit = "m3"
+class = "fact"
+facts = ["cooling.coolant_capacity [army-tm-9-2320-302-34-m915a3 p.40]"]
+note = "engine and radiator (M915A3)"
+
+[groups.thermal.emissivity]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["A20"]
+
+[groups.thermal.fan_drive_ratio]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["A36"]
+note = "direct drive"
+
+[groups.thermal.fan_omega_ref_rad_per_s]
+value = 219.9114857512855
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [army-tm-9-2320-302-34-m915a3 p.41]"]
+note = "fan power at rated speed (A36)"
+
+[groups.thermal.fan_p_ref_w]
+value = 15000.0
+unit = "W"
+class = "assumed"
+assumptions = ["A36"]
+
+[groups.thermal.g_mo_w_per_k]
+value = 50.0
+unit = "W/K"
+class = "assumed"
+assumptions = ["A30"]
+
+[groups.thermal.g_sa_w_per_k]
+value = 45.974000000000004
+unit = "W/K"
+class = "derived"
+assumptions = ["A21", "D14"]
+derivation = "natural convection coefficient x envelope area"
+
+[groups.thermal.glycol_mass_percent]
+value = 52.7
+unit = "1"
+class = "derived"
+facts = ["cooling.coolant_glycol_concentration [ddc-7se298-coolant-requirements-2007 p.13]"]
+derivation = "the recommended 50 % antifreeze by volume as ethylene glycol by mass at 20 degC: linear between 52 wt % = 49.27 vol % and 53 wt % = 50.27 vol % [meglobal-2024-ethylene-glycol-product-guide p.12], to 0.1 %"
+
+[groups.thermal.hysteresis_k]
+value = 2.0
+unit = "K"
+class = "assumed"
+assumptions = ["A32"]
+
+[groups.thermal.leak_fraction]
+value = 0.02
+unit = "1"
+class = "assumed"
+assumptions = ["A33"]
+
+[groups.thermal.manifold_to_coolant]
+value = 0.0
+unit = "1"
+class = "derived"
+derivation = "dry exhaust manifold on the truck engine (thermal design, Wall node)"
+
+[groups.thermal.pump_omega_ref_rad_per_s]
+value = 219.9114857512855
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [army-tm-9-2320-302-34-m915a3 p.41]"]
+
+[groups.thermal.pump_p_ref_w]
+value = 1136.6666666666667
+unit = "W"
+class = "derived"
+facts = ["cooling.coolant_flow [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+assumptions = ["A31"]
+derivation = "dp_ref x rated coolant volume flow / eta_wp (thermal design, Coolant pump)"
+
+[groups.thermal.rad_beta_hot]
+value = 0.15
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.thermal.rad_mixed_hot]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "crossflow radiator, coolant mixed (thermal design, Radiator and fan)"
+
+[groups.thermal.rad_n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.thermal.rad_n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.thermal.t_full_k]
+value = 369.15
+unit = "K"
+class = "fact"
+facts = ["cooling.thermostat.full_open [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+
+[groups.thermal.t_open_k]
+value = 361.15
+unit = "K"
+class = "fact"
+facts = ["cooling.thermostat.start_open [ddc-6se483-series-60-service-manual-2004 p.1681]"]
+
+[groups.thermal.tau_wax_s]
+value = 10.0
+unit = "s"
+class = "assumed"
+assumptions = ["A25"]
+
+[groups.thermal.x_fo]
+value = 0.5
+unit = "1"
+class = "literature"
+assumptions = ["A28"]
+
+[groups.thermal.x_pc]
+value = 0.1
+unit = "1"
+class = "estimated"
+assumptions = ["A27"]
+
+[groups.thermal_design]
+type = "design"
+
+[groups.thermal_design.dt_metal_k]
+value = 35.0
+unit = "K"
+class = "assumed"
+assumptions = ["A29"]
+
+[groups.thermal_design.dt_oil_k]
+value = 15.0
+unit = "K"
+class = "assumed"
+assumptions = ["A29"]
+
+[groups.thermal_design.radiator_oversize]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["A35"]
+
+[groups.turb]
+type = "turbine"
+
+[groups.turb.bsr_opt0]
+value = 0.7071067811865476
+unit = "1"
+class = "literature"
+assumptions = ["E9"]
+note = "radial-turbine optimal blade speed ratio 1/sqrt(2) (E9)"
+
+[groups.turb.bsr_opt1]
+value = 0.0
+unit = "1"
+class = "derived"
+assumptions = ["E9"]
+derivation = "constant optimal blade speed ratio across turbine speeds (E9)"
+
+[groups.turb.bsr_opt2]
+value = 0.0
+unit = "1"
+class = "derived"
+assumptions = ["E9"]
+derivation = "constant optimal blade speed ratio across turbine speeds (E9)"
+
+[groups.turb.c00]
+value = 5.5198821090023056e-05
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "nozzle flow law fitted to the 41 stored points of the 1.28 A/R flow curve (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the relative flow, corrected flow at 519 degR and 14.7 psi as reduced flow W sqrt(T3)/p3; rms error 0.0098, largest 0.0287 (part-level curve of a free-float catalogue housing: meta turbocharger_map, D18); in kg K^0.5/(s Pa)"
+
+[groups.turb.c02]
+value = 0.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "the maker prints one flow curve per housing, no speed lines: no speed term"
+
+[groups.turb.c10]
+value = 4.074194266903245
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "nozzle flow law fitted to the 41 stored points of the 1.28 A/R flow curve (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the relative flow, corrected flow at 519 degR and 14.7 psi as reduced flow W sqrt(T3)/p3; rms error 0.0098, largest 0.0287 (part-level curve of a free-float catalogue housing: meta turbocharger_map, D18)"
+
+[groups.turb.c11]
+value = 0.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "the maker prints one flow curve per housing, no speed lines: no speed term"
+
+[groups.turb.c20]
+value = 0.6315671384738701
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "nozzle flow law fitted to the 41 stored points of the 1.28 A/R flow curve (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the relative flow, corrected flow at 519 degR and 14.7 psi as reduced flow W sqrt(T3)/p3; rms error 0.0098, largest 0.0287 (part-level curve of a free-float catalogue housing: meta turbocharger_map, D18)"
+
+[groups.turb.c21]
+value = 0.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "the maker prints one flow curve per housing, no speed lines: no speed term"
+
+[groups.turb.c22]
+value = 0.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "the maker prints one flow curve per housing, no speed lines: no speed term"
+
+[groups.turb.eta_max0]
+value = 0.74
+unit = "1"
+class = "fact"
+facts = ["air.turbocharger.turbine_efficiency.max [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+note = "the maker's maximum turbine efficiency at every speed (E9; range in S3)"
+
+[groups.turb.eta_max1]
+value = 0.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_efficiency.max [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+assumptions = ["E9"]
+derivation = "the maker prints one maximum efficiency, no dependence on speed (E9)"
+
+[groups.turb.eta_max2]
+value = 0.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.turbine_efficiency.max [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+assumptions = ["E9"]
+derivation = "the maker prints one maximum efficiency, no dependence on speed (E9)"
+
+[groups.turb.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.turb.r0]
+value = 2.0
+unit = "1"
+class = "literature"
+assumptions = ["E9"]
+note = "symmetric parabolic efficiency shape g(r) = 2r - r^2 (Form Z with r0 = 2, E9)"
+
+[groups.turb.r_t_m]
+value = 0.041
+unit = "m"
+class = "derived"
+facts = ["air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+assumptions = ["S1"]
+derivation = "half the turbine wheel diameter of the catalogue rotating assembly, 82 mm (S1)"
+
+[groups.turb.s_eta_t]
+value = 1.0
+unit = "1"
+class = "literature"
+assumptions = ["S3"]
+
+[groups.turb.s_n_t]
+value = 1.0
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.wheels [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]"]
+derivation = "the compressor's s_N on the common shaft: no speed scaling (S1)"
+
+[groups.turb.s_pi_t]
+value = 1.0
+unit = "1"
+class = "literature"
+assumptions = ["S3"]
+
+[groups.turb.s_w_t]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["D18"]
+
+[groups.turbo_base]
+type = "design"
+
+[groups.turbo_base.omega_rad_per_s]
+value = 11153.0
+unit = "rad/s"
+class = "literature"
+assumptions = ["E1"]
+
+[groups.turbo_base.p_out_pa]
+value = 297700.0
+unit = "Pa"
+class = "literature"
+assumptions = ["E1"]
+
+[groups.turbo_base.t_em_k]
+value = 802.0
+unit = "K"
+class = "literature"
+assumptions = ["E1"]
+
+[groups.turbo_base.w_kg_per_s]
+value = 0.572
+unit = "kg/s"
+class = "literature"
+assumptions = ["E1"]
+
+[groups.turbo_base.wg_area_factor]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["E14"]
+note = "factor on the scaled LiU wastegate area"
+
+[groups.turbo_fit]
+type = "design"
+
+[groups.turbo_fit.efficiency_error_max]
+value = 0.041727220188343295
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "Ellipse work coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the isentropic efficiency at the 531 points of the efficiency contours (65-78 %), speed of each point from the fitted speed lines, dry air with ratio of specific heats 1.4; rms error 0.0109, largest 0.0417 in efficiency (part-level map: meta turbocharger_map)"
+
+[groups.turbo_fit.efficiency_error_rms]
+value = 0.01091179911924519
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "Ellipse work coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the isentropic efficiency at the 531 points of the efficiency contours (65-78 %), speed of each point from the fitted speed lines, dry air with ratio of specific heats 1.4; rms error 0.0109, largest 0.0417 in efficiency (part-level map: meta turbocharger_map)"
+
+[groups.turbo_fit.speed_line_distance_max]
+value = 0.01612315966064909
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.turbo_fit.speed_line_distance_rms]
+value = 0.006355844694556246
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "Ellipse speed-line coefficient fitted to the stored chart points (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the first-order orthogonal distance of the 219 speed-line points in the plane (W/W_max, (Pi - 1)/(Pi_max - 1)); rms distance 0.0064, largest 0.0161 (part-level map: meta turbocharger_map)"
+
+[groups.turbo_fit.turbine_flow_error_max]
+value = 0.028680292739384994
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "nozzle flow law fitted to the 41 stored points of the 1.28 A/R flow curve (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the relative flow, corrected flow at 519 degR and 14.7 psi as reduced flow W sqrt(T3)/p3; rms error 0.0098, largest 0.0287 (part-level curve of a free-float catalogue housing: meta turbocharger_map, D18)"
+
+[groups.turbo_fit.turbine_flow_error_rms]
+value = 0.009836414448416972
+unit = "1"
+class = "derived"
+facts = ["air.turbocharger.compressor_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.compressor_map.reference_pressure [garrett-performance-products-catalog-2002 p.42]", "air.turbocharger.turbine_map.corrected_flow_temperature_term [garrett-performance-products-catalog-2002 p.41]", "air.turbocharger.turbine_map.reference_pressure [garrett-performance-products-catalog-2002 p.41]"]
+derivation = "nozzle flow law fitted to the 41 stored points of the 1.28 A/R flow curve (data/reference/garrett-gt4294-731376-1-catalog-sheet-2005/maps.toml [garrett-gt4294-731376-1-catalog-sheet-2005 p.1]): least squares on the relative flow, corrected flow at 519 degR and 14.7 psi as reduced flow W sqrt(T3)/p3; rms error 0.0098, largest 0.0287 (part-level curve of a free-float catalogue housing: meta turbocharger_map, D18)"
+
+[groups.vol_ci]
+type = "volume"
+
+[groups.vol_ci.v_m3]
+value = 0.0085
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_co]
+type = "volume"
+
+[groups.vol_co.v_m3]
+value = 0.014
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_em]
+type = "volume"
+
+[groups.vol_em.v_m3]
+value = 0.0113
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_im]
+type = "volume"
+
+[groups.vol_im.v_m3]
+value = 0.0225
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_to]
+type = "volume"
+
+[groups.vol_to.v_m3]
+value = 0.028
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.wall_em]
+type = "wall"
+
+[groups.wall_em.area_out_m2]
+value = 0.3
+unit = "m2"
+class = "assumed"
+assumptions = ["A19"]
+
+[groups.wall_em.c_j_per_k]
+value = 11430.527724000001
+unit = "J/K"
+class = "derived"
+facts = ["general.exhaust_manifold_mass [army-tm-9-2320-302-34-m915a3 p.127]"]
+derivation = "casting mass x 420 J/(kg K), cast iron (thermal design, Wall node)"
+
+[groups.wall_em.emissivity]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["A20"]
+
+[groups.wall_em.exponent]
+value = 0.8
+unit = "1"
+class = "derived"
+derivation = "turbulent pipe flow, Nu proportional to Re^0.8, thermal design (W1)"
+
+[groups.wall_em.ha_out_w_per_k]
+value = 1.5
+unit = "W/K"
+class = "derived"
+assumptions = ["A21", "A19"]
+derivation = "natural convection coefficient x outer area"
+
+[groups.wg]
+type = "orifice"
+
+[groups.wg.cd]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["E14"]
+note = "LiU's wastegate C_d"
+
+[groups.wg.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.wg_reg]
+type = "regulator"
+
+[groups.wg_reg.p_crack_pa]
+value = 213740.0
+unit = "Pa"
+class = "derived"
+facts = ["air.turbocharger.wastegate_calibration [ddc-6se483-series-60-service-manual-2004 p.1400]"]
+assumptions = ["D8"]
+derivation = "centre of the Garrett 12.7 L actuator calibration 210.29-217.19 kPa gauge, as a difference compressor outlet less ambient (D8)"
+
+[groups.wg_reg.p_span_pa]
+value = 21000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["E15"]

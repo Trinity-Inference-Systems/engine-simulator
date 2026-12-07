@@ -1,0 +1,211 @@
+# J1587 message set of engine 2, Series 60 12.7 L DDEC IV, MID 128 (design
+# docs/design/ddec-iv-eui-j1587.md, Section 5). PIDs, update rates, resolutions and data
+# types are DDEC IV's printed definitions (fact datalink.j1587.pids,
+# [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.532-556]); the PIDs sent are
+# those with a source on this engine model. Priorities and the PID 194 period are DQ11.
+# A value the controller does not have (NaN) is not sent ("data is transmitted only if
+# the source has been configured", p.528).
+
+[node]
+mid = 128
+broadcast_priority = 8
+diagnostic_priority = 8
+response_priority = 8
+diagnostic_period_ms = 1000
+assumptions = ["DQ11"]
+
+[[pid]]
+pid = 91
+name = "Percent Throttle"
+value = "throttle"
+period_ms = 100
+bytes = 1
+signed = false
+resolution = 0.4
+unit = "percent"
+basis = "p.538: 10 times/s, 0.4 %/bit (Uns/SI)"
+
+[[pid]]
+pid = 92
+name = "Percent Engine Load"
+value = "load"
+period_ms = 100
+bytes = 1
+signed = false
+resolution = 0.5
+unit = "percent"
+basis = "p.539: 10 times/s, 0.5 %/bit (Uns/SI)"
+
+[[pid]]
+pid = 190
+name = "Engine Speed"
+value = "engine_speed"
+period_ms = 100
+bytes = 2
+signed = false
+resolution = 0.25
+unit = "rpm"
+basis = "p.547: 10 times/s, 0.25 rpm/bit (Uns/I)"
+
+[[pid]]
+pid = 183
+name = "Fuel Rate"
+value = "fuel_rate"
+period_ms = 200
+phase_ms = 1
+bytes = 2
+signed = false
+resolution = 0.015625
+unit = "gal_per_h"
+basis = "p.546: 5 times/s, 1/64 gal/h per bit (Uns/I)"
+
+[[pid]]
+pid = 102
+name = "Turbo Boost Pressure (Gage)"
+value = "boost_pressure"
+period_ms = 500
+phase_ms = 3
+bytes = 1
+signed = false
+resolution = 0.125
+unit = "psi"
+basis = "p.540: 2 times/s, 0.125 psig/bit (Uns/SI)"
+
+[[pid]]
+pid = 100
+name = "Engine Oil Pressure"
+value = "oil_pressure"
+period_ms = 1000
+phase_ms = 7
+bytes = 1
+signed = false
+resolution = 0.5
+unit = "psi"
+basis = "p.539: 1 time/s, 0.5 psi/bit (Uns/SI)"
+
+[[pid]]
+pid = 110
+name = "Coolant Temperature"
+value = "coolant_temperature"
+period_ms = 1000
+phase_ms = 7
+bytes = 1
+signed = false
+resolution = 1.0
+unit = "deg_f"
+basis = "p.541: 1 time/s, 1 F/bit (Uns/SI)"
+
+[[pid]]
+pid = 168
+name = "Battery Voltage"
+value = "battery"
+period_ms = 1000
+phase_ms = 7
+bytes = 2
+signed = false
+resolution = 0.05
+unit = "volt"
+basis = "p.545: 1 time/s, 0.05 V/bit (Uns/I)"
+
+[[pid]]
+pid = 172
+name = "Air Inlet Temperature"
+value = "air_temperature"
+period_ms = 1000
+phase_ms = 11
+bytes = 2
+signed = true
+resolution = 0.25
+unit = "deg_f"
+basis = "p.546: 1 time/s, 0.25 F/bit (S/I)"
+
+[[pid]]
+pid = 174
+name = "Fuel Temperature"
+value = "fuel_temperature"
+period_ms = 1000
+phase_ms = 11
+bytes = 2
+signed = true
+resolution = 0.25
+unit = "deg_f"
+basis = "p.546: 1 time/s, 0.25 F/bit (S/I)"
+
+[[pid]]
+pid = 175
+name = "Engine Oil Temperature"
+value = "oil_temperature"
+period_ms = 1000
+phase_ms = 11
+bytes = 2
+signed = true
+resolution = 0.25
+unit = "deg_f"
+basis = "p.546: 1 time/s, 0.25 F/bit (S/I)"
+
+[[pid]]
+pid = 108
+name = "Barometric Pressure"
+value = "barometric_pressure"
+period_ms = 1000
+phase_ms = 13
+bytes = 1
+signed = false
+resolution = 0.0625
+unit = "psi"
+basis = "p.540: 1 time/s, 0.0625 psi/bit (Uns/SI); no barometric sensor configured, not sent"
+
+[[pid]]
+pid = 166
+name = "Engine Horsepower Rating"
+value = "rated_power"
+period_ms = 0
+bytes = 2
+signed = false
+resolution = 1.0
+unit = "hp"
+basis = "p.545: on request, 1 bhp/bit (Uns/I)"
+
+[[pid]]
+pid = 189
+name = "Rated Engine Speed"
+value = "rated_speed"
+period_ms = 0
+bytes = 2
+signed = false
+resolution = 0.25
+unit = "rpm"
+basis = "p.547: on request, 0.25 rpm/bit (Uns/I)"
+
+[[pid]]
+pid = 247
+name = "Total Engine Hours"
+value = "engine_hours"
+period_ms = 0
+bytes = 4
+signed = false
+resolution = 0.05
+unit = "hour"
+basis = "p.555: on request, 0.05 h/bit (Uns/LI)"
+
+[[pid]]
+pid = 249
+name = "Total Engine Revolutions"
+value = "engine_revolutions"
+period_ms = 0
+bytes = 4
+signed = false
+resolution = 1000.0
+unit = "rev"
+basis = "p.555: on request, 1000 rev/bit"
+
+[[pid]]
+pid = 250
+name = "Total Fuel Used"
+value = "total_fuel"
+period_ms = 0
+bytes = 4
+signed = false
+resolution = 0.125
+unit = "gallon"
+basis = "p.556: on request, 0.125 gal/bit (Uns/LI)"

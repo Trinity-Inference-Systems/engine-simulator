@@ -1,0 +1,1939 @@
+# Audit ledger of the dt466 slice: the 95 entries of data/engines/navistar-dt466/model/assumptions.toml
+# outside the degradation prefixes. One [[item]] per entry.
+#
+# Short names used in `searched`:
+#   SVC  = navistar-eges-265-2-dt466-dt570-ht570-service-manual (stored, 520 pages)
+#   DIAG = navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual (stored, 658 pages)
+#   CIRC = navistar-s08315-electrical-circuit-diagrams-2005-2007 (stored)
+#   BWX  = borgwarner-s300v-bv63-navistar-dt-epa04-epa07-cross-reference-2017 (stored)
+#   CARB = carb-eo-a-004-0290-navistar-dt466-2004 and carb-eo-a-004-0297-navistar-dt466-2005 (stored)
+#   BRO  = international-cge-533-2-dt466-dt530-brochure-2002 (stored; sibling DT 466E of 2002-2003)
+#   OMM  = navistar-1171809r5-dt466-dt570-ht570-operation-maintenance-manual-2005 (no stored file; its facts are unverified)
+#   TMT  = navistar-tmt-120703-2007-maxxforce-dt-9-10-engine-overview (no stored file)
+#   EPA  = epa-hd-highway-engine-certification-archive-1996-2011 (registered and stored in this audit)
+#   "engine set" = SVC, DIAG, CIRC, BWX and CARB, searched together page by page for the quoted words (case ignored).
+#   "corpus" = full-text search over every stored document of the project.
+#   ACAD = the academic search of this audit for a test-bench study of the engine: OpenAlex queries
+#          'Navistar DT466 engine dynamometer EGR' and 'MaxxForce DT engine EGR'; OSTI queries '"DT466" EGR 2004',
+#          '"DT 466" EGR', '"VT365" diesel EGR' and 'International 2004 "DT466" engine VGT'; academic-catalogue web
+#          queries 'International DT 466 EGR variable geometry turbocharger 2004 engine experimental' and
+#          'Navistar 6.0L V8 diesel engine EGR rate VGT engine-in-the-loop transient'. Result: no bench study of a
+#          2004-2006 DT 466 or a MaxxForce DT with engine tables; the hits are chassis emission tests of earlier
+#          DT 466E trucks (nrel-cp-540-36363-gtl-cdpf-class-6-trucks-2004, nrel-mp-540-40554-biodiesel-blends-vehicle-emissions-2006),
+#          the 1992 methanol DT-466 EGR report (fev-dt466-methanol-egr-final-report-1992, sold by NTIS) and one thesis on
+#          the maker's 6.0 L V-8 (hagena-2008-umich-phd-in-cylinder-composition-transients, registered and stored in this audit).
+#   MAKER = the maker's documents for the variant: SVC and DIAG are the service and diagnostic manuals; OMM is sold by the
+#          maker (not bought); web queries 'International DT 466 2004 brochure 210 hp torque curve specifications dimensions
+#          length width height pdf' and 'International DT 466 DT 570 brochure 2004 2005 "EVRT" "Diamond Logic II" performance
+#          curves pdf "CGE"' found no brochure, specification sheet, application or installation manual for the 2004-2006 engine.
+# Shared entries with `defer = true` take the result of data/audit/literature.toml (item of the same name); their
+# `outcome` and `kind` repeat that result and `searched` lists what this engine's own documents gave.
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A2"
+name = "cooling_air_dt_k"
+shared = true
+defer = true
+quantity = "Temperature rise of the cooling air across the radiator and charge air cooler stack of the truck at the design point."
+searched = [
+  "engine set, searched 'radiator', 'cooling air', 'fan': DIAG p.602 prints the radiator water temperature differential 3-7 degC at full load above 26.7 degC ambient (cooling.radiator_delta_temp.*) and SVC p.204-205 the fan drive ratios (new fact cooling.fan_drive.ratio); no cooling-air temperature rise, air flow or radiator size",
+  "MAKER: the cooling stack belongs to the chassis; no installation manual for the 2004-2006 engine found",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item cooling_air_dt_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A3"
+name = "cac_mixed_hot"
+shared = true
+defer = false
+quantity = "Flow arrangement of the charge air cooler and EGR cooler cores (which streams cross, run parallel or run counter) used in the effectiveness formula."
+searched = [
+  "SVC p.98, Figure 88 'EGR system' with its legend (page image read; found by reading the EGR cooler chapter p.94-103 of the manual): the cooler lies along the exhaust manifold; the hot-side gasket (13) is at the manifold end towards the rear, the cool-side gasket (14) and the EGR tube to the valve at the front; the coolant supply tube (11) runs from the front cover to the front of the cooler and the return tube (6) leaves at the rear. New fact air.egr.cooler.flow_arrangement (visual)",
+  "DIAG p.45: 'Coolant flows from the front of the cooler and exits the rear of the cooler' (already in air.egr.cooler); with the gas path of Figure 88 the two streams run in opposite directions",
+  "SVC p.99, Table 9: three cooler lengths, 11.5 in for the DT 466 up to 225 bhp and 17.0 in from 245 bhp (new facts air.egr.cooler.length); no core drawing, tube count or passes",
+  "engine set, searched 'charge air cooler': a chassis-mounted air-to-air cooler (air.cac.type); no core arrangement or drawing, the core is a chassis part",
+  "data/audit/literature.toml, item cac_mixed_hot: lienhard-2024-a-heat-transfer-textbook-6e p.139 and p.148, the two crossflow formulas differ by one to two percent",
+]
+outcome = "engine"
+kind = "assumed"
+facts = [
+  "air.egr.cooler.flow_arrangement [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.98]",
+  "air.egr.cooler.length [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.99]",
+]
+citations = [
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.98",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.45",
+]
+paywalled = []
+decision = "Reviewer's finding accepted: the arrangement is a physical property of the coolers, not a setting, and the earlier search had missed the EGR cooler chapter. The EGR cooler is a counterflow exchanger by the manual's drawing and coolant description, so the next wave should use the counterflow formula for it (the difference is small while the coolant's capacity rate far exceeds the gas's). The charge air cooler stays an assumption: it is a chassis part with no published core, and air-to-air coolers are crossflow by construction."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A4"
+name = "film_exponent"
+shared = true
+defer = true
+quantity = "Reynolds-number exponent of the film conductance of the charge air cooler, EGR cooler and radiator cores."
+searched = [
+  "engine set, searched 'effectiveness', 'pressure drop', 'heat rejection': no heat-exchanger performance data of any kind",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item film_exponent): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A6"
+name = "hot_side_share"
+quantity = "Share of the clean thermal resistance that sits on the hot side of the charge air cooler (charge air), the radiator (coolant) and the EGR cooler (exhaust gas)."
+searched = [
+  "engine set, searched 'charge air cooler', 'radiator', 'EGR cooler', 'effectiveness', 'fins': the coolers are described and serviced (three EGR cooler versions, air.egr.cooler); no core geometry, fin data or performance",
+  "EPA sheet Parts Info, row 94522: EGR cooler part number 1842353C2 (new fact air.egr.cooler.part_number)",
+  "SVC p.99, Table 9 'EGR Cooler - Applications': cooler length 11.5 in for the DT 466 at 225 bhp and below, 17.0 in at 245 bhp and above (new facts air.egr.cooler.length); SVC p.98, Figure 88: the cooler runs counterflow (new fact air.egr.cooler.flow_arrangement); still no core geometry",
+  "web query '1842353C2 OR 1842837C2 EGR cooler DT466 Modine OR Behr OR Dana': no maker's sheet; web query 'DT466 EGR cooler outlet temperature effectiveness 2004 International': aftermarket replacement coolers only (replacing 1871733C95, 1842590C94, 1842590C93), no performance",
+  "corpus, searched 'gas side', 'air side resistance', 'cooler effectiveness': passenger-car oil-cooler and exhaust heat exchanger theses only; no resistance split for a truck cooler",
+  "ACAD: nothing on the engine's coolers",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption: no core data exist for the chassis charge air cooler, the radiator or the EGR cooler, and the search found no class value for the split."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A10"
+name = "egr_coolant_fraction"
+quantity = "Coolant flow through the EGR cooler as a fraction of the coolant pump flow."
+searched = [
+  "engine set, searched 'EGR cooler', 'coolant flow', 'coolant supply': DIAG p.45-46 describes the coolant path through crankcase, oil module, EGR cooler and head; no flow rate or split",
+  "EPA sheet Parts Info: EGR cooler part numbers only (1842353C2 in 2004; 1842837C2, 1842839C2 and 1848248C1 later)",
+  "web queries as for A6: no data",
+  "ACAD: nothing",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption; no coolant flow of any kind is printed for the engine."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A13"
+name = "exhaust_transport_properties"
+shared = true
+defer = true
+quantity = "Dynamic viscosity and thermal conductivity of exhaust gas at 750 K, a gas property."
+searched = [
+  "engine set, searched 'viscosity', 'conductivity': oil viscosity grades only; no gas property (none expected in an engine manual)",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item exhaust_transport_properties): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A14"
+name = "glycol_mass_percent"
+shared = true
+defer = true
+quantity = "Ethylene glycol mass fraction of the engine coolant."
+searched = [
+  "engine set, searched 'glycol', 'antifreeze', 'coolant': DIAG p.599 gives the freeze protection of the coolant (cooling.coolant_freeze_protection); OMM (unverified text) recommends a 50/50 mixture (maintenance.coolant_change.specification)",
+  "OMM: no stored file, so the 50/50 statement stays unverified; the manual is sold by the maker",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = [
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+]
+decision = "Defer to the literature slice (item glycol_mass_percent): nothing specific to the DT 466 is printed. The engine's own recommendation agrees with the literature value within its range."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A15"
+name = "oil_properties"
+shared = true
+defer = true
+quantity = "Density and specific heat of the engine oil in the thermal network."
+searched = [
+  "engine set, searched 'specific heat', 'density', '15W-40': the oil grade and API category only (lube.oil_viscosity, DIAG p.599); no density or specific heat",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item oil_properties): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A17"
+name = "egr_cooler_effectiveness"
+quantity = "Thermal effectiveness of the EGR cooler at the rated point of the base rating."
+searched = [
+  "engine set, searched 'EGR cooler', 'outlet temperature', 'effectiveness': no EGR temperature anywhere; the EGR system has no temperature sensor (controller inputs BAP, EBP, MAT, MAP, APS, EOT, ECT, DIAG p.418)",
+  "SVC p.99, Table 9 'EGR Cooler - Applications' (found by reading the EGR cooler chapter): the 210-225 hp ratings have an 11.5 in cooler and the 245-300 hp ratings a 17.0 in cooler (new facts air.egr.cooler.length); SVC p.98, Figure 88: counterflow (new fact air.egr.cooler.flow_arrangement); no temperatures or effectiveness",
+  "EPA sheet Parts Info: cooler part numbers only",
+  "web queries as for A6: no data",
+  "corpus, searched 'EGR cooler' with 'effectiveness': the stored fouling papers (styles-2010-deer-egr-cooler-fouling-factors, lance-2018-ijhmt-egr-cooler-fouling-operating-conditions) were not re-read in this slice; the degradation slice owns them",
+  "ACAD: nothing on this engine's cooler",
+]
+outcome = "none"
+kind = "assumed"
+facts = [
+  "air.egr.cooler.length [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.99]",
+]
+citations = []
+paywalled = []
+decision = "Keep as an assumption with its range 0.70-0.95; not found for the engine or its cooler part numbers. The published intake manifold temperature tables give no full-load value from which it could be derived. New: the two variants carry coolers of different length (11.5 and 17.0 in), so one effectiveness for both is itself part of the assumption."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A20"
+name = "emissivity"
+shared = true
+defer = true
+quantity = "Emittance of the hot cast-iron and steel outer surfaces of the engine and manifolds."
+searched = [
+  "engine set, searched 'emissivity', 'radiation', 'heat shield': nothing printed",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item emissivity): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A21"
+name = "h_natural_w_per_m2_k"
+shared = true
+defer = true
+quantity = "Natural-convection heat transfer coefficient on the outer surfaces of the engine and manifolds."
+searched = [
+  "engine set, searched 'convection', 'heat rejection', 'BTU': no heat rejection data",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item h_natural_w_per_m2_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A23"
+name = "metal_fraction"
+shared = true
+defer = true
+quantity = "Share of the engine's dry mass that takes part in warm-up as cast-iron thermal mass."
+searched = [
+  "engine set, searched 'weight', 'kg)': dry weight 671 kg without accessories (general.dry_weight, SVC p.13); no mass breakdown by material or component",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item metal_fraction): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A24"
+name = "external_coolant_ratio"
+shared = true
+defer = true
+quantity = "Coolant volume outside the engine (radiator, hoses, heater) relative to the engine's own coolant volume."
+searched = [
+  "engine set, searched 'coolant capacity', 'system capacity': 12.8 L engine only (cooling.coolant_capacity); the system capacity depends on the chassis and is not printed",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item external_coolant_ratio): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A25"
+name = "tau_wax_s"
+shared = true
+defer = true
+quantity = "Response time of the thermostat's wax element to a change in coolant temperature."
+searched = [
+  "engine set, searched 'thermostat': type, start-to-open 86-88 degC and full-open 96 degC with strokes (cooling.thermostat.*, DIAG p.599); no response time; no thermostat part number in the manuals or in EPA sheet Parts Info, so no part-number search was possible",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item tau_wax_s): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A27"
+name = "x_pc"
+shared = true
+defer = true
+quantity = "Fraction of the cylinder wall heat that goes to the oil (piston cooling) rather than to the coolant."
+searched = [
+  "engine set, searched 'piston cooling', 'oil cooler', 'heat': piston cooling jets (SVC p.41-43) and a 23-plate oil cooler (SVC p.445) are described; no heat split",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item x_pc): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A28"
+name = "x_fo"
+shared = true
+defer = true
+quantity = "Fraction of the friction heat that is released into the oil."
+searched = [
+  "engine set, searched 'friction', 'heat rejection': nothing printed",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item x_fo): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A29"
+name = "design_dt_k"
+shared = true
+defer = true
+quantity = "Temperature differences at rated power between metal and coolant and between oil and coolant."
+searched = [
+  "engine set, searched 'oil temperature', 'coolant temperature': maximum oil gallery temperature 118 degC (DIAG p.602), oil thermal valve opening 111 degC (SVC p.445), thermostat 86-96 degC; no metal temperature and no rated oil temperature",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item design_dt_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A30"
+name = "g_mo_w_per_k"
+shared = true
+defer = true
+quantity = "Thermal conductance between the engine metal and the oil."
+searched = [
+  "engine set, searched 'oil cooler', 'conductance': oil cooler plate count only",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item g_mo_w_per_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A31"
+name = "water_pump"
+shared = true
+defer = true
+quantity = "Pressure rise and efficiency of the engine's coolant pump at rated speed."
+searched = [
+  "engine set, searched 'water pump', 'coolant flow', 'gpm', 'L/min': the pump and its pulley are described and torqued; no flow, pressure rise, curve or drive ratio",
+  "web query 'International DT 466 water pump flow gpm 2004': seller listings of the pump (Navistar 1842664C91/C92, 1842665C93) without flow data",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item water_pump): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A32"
+name = "hysteresis_k"
+shared = true
+defer = true
+quantity = "Width of the opening and closing hysteresis of the thermostat."
+searched = [
+  "engine set, searched 'thermostat': opening temperatures and strokes only (DIAG p.599); no hysteresis",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item hysteresis_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A33"
+name = "leak_fraction"
+shared = true
+defer = true
+quantity = "Coolant flow that passes the closed thermostat to the radiator, as a fraction of the pump flow."
+searched = [
+  "engine set, searched 'thermostat', 'bypass': coolant path description (DIAG p.45-46); no leakage or bypass flow",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item leak_fraction): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A37"
+name = "torino_slopes"
+shared = true
+defer = true
+quantity = "Transfer of the friction model's slopes on peak pressure and speed from a 3 L engine through mean piston speed."
+searched = [
+  "engine set, searched 'friction', 'motoring': no friction or motoring data",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item torino_slopes): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A39"
+name = "viscosity_exponent"
+shared = true
+defer = true
+quantity = "Exponent of oil viscosity in the friction model."
+searched = [
+  "engine set, searched 'friction', 'viscosity': oil grade recommendations by ambient temperature only",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item viscosity_exponent): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A41"
+name = "t_oil_ref_k"
+shared = true
+defer = true
+quantity = "Oil temperature at which the friction constant applies."
+searched = [
+  "engine set, searched 'oil temperature': maximum oil gallery temperature 118 degC and the oil thermal valve at 111 degC; no rated or reference oil temperature",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item t_oil_ref_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A44"
+name = "fmep_transfer"
+quantity = "Transfer of the friction constant from engine 1 to the DT 466 at equal mean piston speed."
+searched = [
+  "engine set, searched 'friction', 'motoring', 'mechanical efficiency': nothing printed",
+  "EPA sheet Models Info: fuel rates at rated power and peak torque for every rating (new facts rating.certification_fuel_rate): brake specific fuel consumption is now known at 20 points, which bounds friction together with the combustion model",
+  "ACAD: no friction or motoring measurement of the engine",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = [
+  "epa-hd-highway-engine-certification-archive-1996-2011 p.1",
+]
+paywalled = []
+decision = "Keep the transfer as an assumption; no friction data exist. The newly recorded fuel rates should be used in the next wave to check the friction level against the engine's own fuel consumption instead of leaving it untested."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C1"
+name = "valve_timing_deg"
+shared = true
+defer = false
+quantity = "Crank angles at which the intake and exhaust valves of the 4-valve head open and close."
+searched = [
+  "SVC p.166, 'Checking Gear Train Timing without Removing Front Cover', DT 466 engines only (found by searching the engine set for 'timing'): with the No. 1 intake lash set to 0.48 mm and a 0.28 mm feeler gauge under the rocker, the gauge becomes tight when a mark 82.5 mm of rim clockwise from the damper notch reaches the TDC arrow, within 3.5 crankshaft degrees (6.8 mm of rim); with the same gauge the rocker tip has moved 0.13-0.25 mm one revolution after TDC compression. New facts geometry.gear_train_timing_check.* and the derived geometry.valve_timing.intake_lash_takeup_angle",
+  "SVC p.166, angle of the Method One mark (checked after review): the page prints the rim scale twice, 6.8 mm per 3.5 degrees and 21.4 mm per 11 degrees, both 1.94 mm per degree, so 82.5 mm of rim is 42.5 degrees; the chord for that angle on the implied 111 mm radius is 80.6 mm, against the printed 81 mm (3.188 in, a sixteenth-inch figure). Taking the angle from the printed arc and chord alone gives 38-39 degrees but rests on the 1.5 mm difference of two rounded numbers. SVC p.167, the same check for the DT 570: 100.0 mm arc, 97.8 mm chord and 8.1 mm per 3.5 degrees agree at 42-43 degrees",
+  "SVC p.166, Method Two (the basis of the bound, separate from Method One): lash 0.48 mm, 0.28 mm gauge installed, indicator on the No. 1 intake rocker tip zeroed at TDC compression; one revolution later the reading is 0.13-0.25 mm. If the reading includes the 0.20 mm of free lash the rocker travel at gas-exchange TDC is 0.13-0.25 mm; if the tip rested on the gauge it is 0.33-0.45 mm. Both are below 0.48 mm",
+  "engine set, searched 'valve timing', 'BTDC', 'ATDC', 'before top dead', 'after top dead', 'duration': no valve event angles for intake closing, exhaust opening or exhaust closing; SVC p.166 also states that one tooth early makes the pistons strike the intake valves and one tooth late may make the exhaust valves contact the pistons",
+  "web queries '\"DT466\" valve timing \"intake opens\" \"exhaust opens\" degrees camshaft specifications', 'DT466 camshaft specifications duration degrees lift \"intake\" \"exhaust\" lobe centerline DT466E cam card', '\"DT-466\" service manual \"intake valve opens\" \"BTDC\"': no valve timing for any DT 466; a document-sharing copy of the 1993-1999 manual EGES-105 appears in the results (subscription site, not opened)",
+  "ACAD: no engine table with valve timing",
+]
+outcome = "engine"
+kind = "estimated"
+value = [360.0, 580.0, 140.0, 370.0]
+facts = [
+  "geometry.gear_train_timing_check.scribe_arc_distance [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.gear_train_timing_check.feeler_gauge [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.gear_train_timing_check.tolerance [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.gear_train_timing_check.arc_per_tolerance [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.gear_train_timing_check.one_tooth [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.gear_train_timing_check.dial_indicator_reading.min [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.gear_train_timing_check.dial_indicator_reading.max [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+  "geometry.valve_timing.intake_lash_takeup_angle [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166]",
+]
+citations = [
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166",
+]
+paywalled = [
+  "Navistar service manuals of the earlier DT 466 generations (EGES-105 for DT 408/466/530 of 1993-1999, EGES-210-1 for DT 466E of 2000-2003), sold through the maker's manual shop, https://manuals-navistar.mybrightsites.com/",
+]
+decision = "Reviewer's finding accepted in part. Accepted: Method One gives a point on the opening ramp (0.20 mm of take-up), not the valve opening, and the earlier proposal of 10 degrees after top dead centre extrapolated the ramp and ignored that the warm running lash is not printed; it is withdrawn, and the take-up point stands as its own fact. Rebutted: the take-up angle is 42.5 degrees by the page's twice-printed scale (the 38-39 degrees come from the difference of two rounded lengths), and the bound never rested on Method One: Method Two shows less than 0.48 mm of rocker travel at gas-exchange top dead centre under either reading, so at the cold lash, which is the lash the model's lift formula uses, the intake valve is still seated there. The present 10 degrees before top dead centre contradicts that. Proposed instead: intake opening at top dead centre, the one value that satisfies both this bound and the class range of the literature slice (15 to 0 degrees before); the other three events keep the literature slice's result. A printed cam timing would replace this."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C2"
+name = "lift_profile"
+shared = true
+defer = true
+quantity = "Shape of the valve lift curve between opening and closing."
+searched = [
+  "engine set, searched 'valve lift', 'lobe lift', 'lift': cam lobe lift 6.68 mm intake and 6.91 mm exhaust (SVC p.158, geometry.cam_lobe_lift facts) and two points on the intake opening ramp from the gear-train timing check (SVC p.166, new facts geometry.gear_train_timing_check.*); no lift curve",
+  "web query 'DT466 camshaft specifications duration degrees lift \"intake\" \"exhaust\" lobe centerline DT466E cam card': nothing for the engine",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item lift_profile): nothing specific to the DT 466 is printed. The two ramp points of the timing check are the only printed points of the curve."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C3"
+name = "woschni"
+shared = true
+defer = true
+quantity = "Constants of the Woschni wall heat transfer correlation, a published correlation."
+searched = [
+  "engine set, searched 'heat transfer', 'heat rejection': nothing printed (none expected)",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item woschni): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C4"
+name = "woschni_rounding"
+shared = true
+defer = true
+quantity = "Numerical smoothing widths inside the wall heat transfer formula."
+searched = [
+  "not an engine property; engine set not searched beyond the heat transfer search of C3",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item woschni_rounding): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C5"
+name = "crown_factor"
+shared = true
+defer = true
+quantity = "Combustion-chamber surface of head and piston crown relative to flat discs of the bore (piston bowl not drawn)."
+searched = [
+  "engine set, searched 'piston', 'bowl', 'crown': one-piece aluminium pistons, ring and skirt dimensions, compression ratio 16.5; no bowl geometry or drawing",
+  "EPA sheet Parts Info, rows 94522 and 94546: piston part numbers 1842228C1 (245-300 hp) and 1842227C1 (210-225 hp); no dimensions",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item crown_factor): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C6"
+name = "wiebe_shapes"
+shared = true
+defer = true
+quantity = "Shape factors of the two Wiebe functions of the heat-release model."
+searched = [
+  "engine set, searched 'combustion', 'heat release': no combustion data",
+  "ACAD: no cylinder-pressure study of the engine",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item wiebe_shapes): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C7"
+name = "premixed_fraction"
+shared = true
+defer = true
+quantity = "Share of the fuel that burns in the premixed phase."
+searched = [
+  "engine set, searched 'pilot', 'split', 'injection': no injection-rate or pilot-injection description for the 2004 injector",
+  "ACAD: no cylinder-pressure study of the engine",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item premixed_fraction): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C8"
+name = "soi_deg"
+shared = true
+defer = false
+quantity = "Crank angle at which fuel injection starts."
+searched = [
+  "DIAG p.27 (found by searching the engine set for 'top-dead-center'): 'Combustion starts when fuel is injected into the cylinder before or slightly after the piston reaches top-dead-center.' New fact combustion.injection_event.description",
+  "engine set, searched 'injection timing', 'start of injection', 'SOI': DIAG p.601 and the other rating pages print 'Injection timing Nonadjustable'; DIAG p.53 and p.504 say the controller sets timing from MAP, BAP and other inputs; no angle",
+  "EPA sheets Family Info and Parts Info: no timing data for the family",
+  "ACAD: no injection timing for the engine; the thesis on the maker's 6.0 L V-8 plots controller start of injection at two part-load points only",
+]
+outcome = "engine"
+kind = "estimated"
+range = [-9.0, 2.0]
+facts = [
+  "combustion.injection_event.description [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.27]",
+]
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.27",
+]
+paywalled = []
+decision = "Keep -2.5 degrees. The manual's only statement places injection before or slightly after top dead centre, which supports a value near top dead centre and means the range must reach past it; propose the literature slice's lower bound with an upper bound of 2 degrees after."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C9"
+name = "cetane"
+shared = true
+defer = true
+quantity = "Cetane number of the fuel used for the ignition delay."
+searched = [
+  "engine set, searched 'cetane': DIAG p.599 prints the minimum fuel requirement 42 cetane (fuel.cetane.min); no typical value",
+  "EPA sheet Family Info, row 7112: the certification fuel is named 'Diesel (Part 86.1313-94(b)-Table N94-2)' without its cetane number",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item cetane): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C11"
+name = "step_deg"
+shared = true
+defer = true
+quantity = "Largest crank-angle substep of the numerical integration."
+searched = [
+  "not an engine property; no document search applies",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item step_deg): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C12"
+name = "fmep_floor"
+shared = true
+defer = true
+quantity = "Numerical floor that keeps friction mean effective pressure non-negative."
+searched = [
+  "not an engine property; no document search applies",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item fmep_floor): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K1"
+name = "fuel_h_per_c"
+shared = true
+defer = true
+quantity = "Hydrogen-to-carbon ratio of the diesel fuel."
+searched = [
+  "engine set, searched 'fuel', 'specification': minimum cetane and fuel grade only",
+  "EPA sheet Family Info, row 7112: certification fuel named by its regulation table, no composition",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item fuel_h_per_c): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K2"
+name = "lhv_j_per_kg"
+shared = true
+defer = true
+quantity = "Lower heating value of the diesel fuel."
+searched = [
+  "engine set, searched 'heating value', 'BTU': nothing printed",
+  "EPA sheets Models Info and Family Info: fuel rates in volume and mass (implied density 844 kg/m3, new fact fuel.certification_density); no heating value",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item lhv_j_per_kg): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K3"
+name = "cp_liquid_j_per_kg_k"
+shared = true
+defer = true
+quantity = "Specific heat of liquid diesel fuel."
+searched = [
+  "engine set, searched 'specific heat': nothing printed",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item cp_liquid_j_per_kg_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K4"
+name = "beta_per_k"
+shared = true
+defer = true
+quantity = "Thermal expansion coefficient of liquid diesel fuel."
+searched = [
+  "engine set, searched 'expansion', 'fuel temperature': nothing printed",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item beta_per_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K5"
+name = "dt_charge_k"
+shared = true
+defer = true
+quantity = "Heating of the fresh charge between intake manifold and cylinder at intake valve closing."
+searched = [
+  "engine set, searched 'intake manifold temperature', 'MAT': the MAT sensor table and its use by the controller; no charge heating or volumetric efficiency",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item dt_charge_k): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K7"
+name = "combustion_efficiency"
+shared = true
+defer = true
+quantity = "Fall of combustion efficiency as the mixture approaches the smoke limit."
+searched = [
+  "engine set, searched 'smoke', 'combustion': smoke diagnosis by colour only",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item combustion_efficiency): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K8"
+name = "lambda_smoke"
+shared = true
+defer = true
+quantity = "Lowest air excess ratio the controller allows at full load (smoke limit)."
+searched = [
+  "engine set, searched 'smoke', 'fuel rate', 'MAP': DIAG p.53: the controller uses the MAP signal 'to control fuel rate and injection timing'; no limit value, no air-fuel ratio",
+  "web query '\"MaxxForce DT\" \"EGR rate\" engine test': a maker's bulletin for the later MaxxForce engines (filed with NHTSA as MC-10142849) names smoke-limited fuelling among the uses of a sensor; seen in the result list, not opened, no value in the snippet",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item lambda_smoke): nothing specific to the DT 466 is printed. The certification fuel rates now printed for every rating (rating.certification_fuel_rate) fix the full-load fuel, so the air excess ratio at the published boost points can be computed in the next wave instead of assumed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K9"
+name = "c_gamma_transfer"
+shared = true
+defer = true
+quantity = "Ratio of specific heats of the cylinder gas as a function of mixture strength (gas property fit)."
+searched = [
+  "engine set, searched 'combustion': nothing printed (none expected)",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item c_gamma_transfer): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K10"
+name = "k_theta_per_deg2"
+shared = true
+defer = true
+quantity = "Sensitivity of indicated efficiency to injection timing."
+searched = [
+  "engine set, searched 'injection timing', 'start of injection': timing is 'Nonadjustable' (DIAG p.601) and described only as before or slightly after top dead centre (DIAG p.27); no efficiency data",
+  "ACAD: no timing sweep on the engine",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item k_theta_per_deg2): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K11"
+name = "peak_pressure"
+shared = true
+defer = true
+quantity = "Polytropic exponent of compression used for peak pressure and the ignition-delay state."
+searched = [
+  "engine set, searched 'compression pressure', 'peak': no cylinder pressure data",
+  "ACAD: no cylinder-pressure study of the engine",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item peak_pressure): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K12"
+name = "valve_flow"
+shared = true
+defer = true
+quantity = "Discharge coefficient of the exhaust valve."
+searched = [
+  "engine set, searched 'flow', 'port': no port flow data",
+  "ACAD: no flow-bench data for the 4-valve head",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item valve_flow): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K17"
+name = "omega_eps_rad_per_s"
+shared = true
+defer = true
+quantity = "Numerical regularization speed of the torque terms near standstill."
+searched = [
+  "not an engine property; no document search applies",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item omega_eps_rad_per_s): nothing specific to the DT 466 is printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N1"
+name = "test_conditions"
+quantity = "Ambient pressure, air temperature and fuel temperature of the simulated test at which the published full-load values are compared."
+searched = [
+  "DIAG p.602 (and the other nine rating pages): 'Data taken at full load, rated speed on chassis dynamometer or highway, stabilized operating temperature'; no barometer, air or fuel temperature is printed (facts rating.performance_spec)",
+  "DIAG p.321: the barometric sensor table calls 100 kPa (29.5 in Hg) 'Normal atmospheric pressure at sea level'",
+  "SVC p.427-432 and DIAG p.589-594 (glossary): SAE J1995 JUN90 and SAE J1349 JUN90 are quoted for definitions of gross and net power only",
+  "EPA sheet Family Info, row 7112: certification test fuel 'Diesel (Part 86.1313-94(b)-Table N94-2)', procedure 'On-Hwy Diesel'; no ambient conditions in the sheet",
+  "OMM (unverified text): 'SAE J1995 Horsepower' note (rating.power_standard)",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321",
+]
+paywalled = [
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+  "SAE J1995_201401, Engine Power Test Code - Spark Ignition and Compression Ignition - Gross Power and Torque Rating, https://saemobilus.sae.org/standards/j1995_201401-engine-power-test-code-spark-ignition-compression-ignition-gross-power-torque-rating",
+]
+decision = "Treat as a setting of the simulated test: the appendix values are service checks taken in a truck with no stated ambient, so the conditions are a choice of the rig, and the sea-level barometer agrees with the manual's sensor table."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N2"
+name = "fuel_density_kg_per_m3"
+quantity = "Density of the diesel fuel at 15.5 degC."
+searched = [
+  "EPA sheet Models Info, rows 88491-88500: the maker's declared fuel rates in mm3/stroke and in lb/h agree at 844.0-844.4 kg/m3 for the rows checked (D210 at both points, D300 at rated); new facts rating.certification_fuel_rate and the derived fuel.certification_density",
+  "engine set, searched 'specific gravity', 'API gravity', 'density': nothing printed",
+  "OMM (unverified text): fuel grade ASTM D975 1-D/2-D only",
+]
+outcome = "engine"
+kind = "fact"
+value = 844.0
+facts = [
+  "rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "fuel.certification_density [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+]
+citations = [
+  "epa-hd-highway-engine-certification-archive-1996-2011 p.1",
+]
+paywalled = []
+decision = "Adopt 844 kg/m3: it is the density implied by the manufacturer's own certification fuel rates for this engine family (government-published), where the present 850 was a typical value. The temperature of the conversion is not stated; the range stays."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N3"
+name = "valve_head_diameter_m"
+quantity = "Head diameters of the intake and exhaust valves of the 4-valve cylinder head."
+searched = [
+  "SVC p.158-159 and p.438 (Table 15 / Table 62, found by searching the engine set for 'seat'): intake valve seat insert outside diameter 40.20 mm, exhaust 37.56 mm, seat width 1.91-2.16 mm, face angles 60 and 45 degrees; no valve head diameter. New facts geometry.valve_seat_insert.outside_diameter.intake and .exhaust",
+  "engine set, searched 'head diameter', 'valve head': no head diameter",
+  "first web queries 'DT466 2004 4 valve intake valve \"head diameter\" exhaust valve \"head diameter\" 1842078 OR 1830769 OR 1823328' and 'International DT466E 4-valve head intake valve exhaust valve dimensions head diameter stem length Maxiforce OR \"FP Diesel\" OR \"Interstate McBee\"': nothing; they guessed the part numbers",
+  "interstate-mcbee-navistar-replacement-parts-catalog-2024 p.26 (registered and stored after review; found by web query 'highwayandheavyparts Navistar Maxxforce DT/9/10/DT466E/570E Exhaust Valve part number'): a parts maker's catalogue lists, for the DT466E/570E of model years 2004-2006, intake valve 1839968C1 and exhaust valve 1839970C1 (new number 1842145C2), 12 of each; no dimensions. New facts geometry.valve.part_number.intake and .exhaust",
+  "heavy-duty-pros-navistar-intake-valve-1839968c1 and heavy-duty-pros-navistar-exhaust-valve-1842145c2 (registered and stored after review; found by web queries '\"1839968\" intake valve DT466 head diameter stem diameter overall length' and 'Navistar exhaust valve 1842145C1 OR 1839969C1 OR 1842578C1 Maxxforce DT DT466E 570E exhaust valve head diameter'): seller listings of replacement valves print head diameter 1.564 (intake) and 1.439 (exhaust), stem diameters 0.3121 and 0.3113 and seat angles 30 and 45; the stem diameters are the service manual's (SVC p.158), which shows the figures are inches for these valves. New facts geometry.valve_head_diameter.intake and .exhaust (grade D)",
+  "valve makers' catalogues: the application look-up of one valve maker (sbintl.com) appeared in the results and was not opened; a federal supply listing of 1839968C1 (stem length and diameter in the result summary) refused to open",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1930 (the present basis): head diameters of another maker's 4-valve head",
+  "ACAD: no engine table",
+]
+outcome = "part"
+kind = "estimated"
+value = [0.03973, 0.03655]
+range = [0.97, 1.01]
+facts = [
+  "geometry.valve_head_diameter.intake [heavy-duty-pros-navistar-intake-valve-1839968c1 p.1]",
+  "geometry.valve_head_diameter.exhaust [heavy-duty-pros-navistar-exhaust-valve-1842145c2 p.1]",
+  "geometry.valve.part_number.intake [interstate-mcbee-navistar-replacement-parts-catalog-2024 p.26]",
+  "geometry.valve.part_number.exhaust [interstate-mcbee-navistar-replacement-parts-catalog-2024 p.26]",
+  "geometry.valve_seat_insert.outside_diameter.intake [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.159]",
+  "geometry.valve_seat_insert.outside_diameter.exhaust [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.158]",
+]
+citations = [
+  "heavy-duty-pros-navistar-intake-valve-1839968c1 p.1",
+  "heavy-duty-pros-navistar-exhaust-valve-1842145c2 p.1",
+  "interstate-mcbee-navistar-replacement-parts-catalog-2024 p.26",
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.158",
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.159",
+]
+paywalled = []
+decision = "Reviewer's finding accepted on the remedy, not on the geometry. Accepted: the insert-less-2-mm values had no source for the 2 mm and are withdrawn, and 'impossible' was too strong for a bound read from the insert alone; the part numbers were then found in a parts maker's catalogue and the head diameters in listings of replacement valves. Not borne out: the heads do not overhang the inserts; the listed 39.7 mm intake and 36.6 mm exhaust heads are 0.5 and 1.0 mm smaller than the printed insert diameters, and the present exhaust value of 39.05 mm is 2.5 mm too large. Proposed: 39.7 and 36.6 mm. The listings are low grade, but they are not the only basis: their stem diameters and seat angles reproduce the service manual's and the manual's insert diameters bound them from above (the range's upper end keeps both below their inserts). A valve maker's catalogue entry would raise the grade."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N4"
+name = "rocker_ratio"
+quantity = "Ratio of valve lift to cam lobe lift given by the rocker arms."
+searched = [
+  "engine set, searched 'rocker', 'ratio', 'valve lift': cam lobe lifts 6.68 and 6.91 mm and the lash 0.48 mm are printed (SVC p.158); neither a rocker ratio nor a valve lift",
+  "SVC p.166: the timing check gives rocker-tip travel on the opening ramp only, which does not fix the ratio",
+  "web query 'DT466 rocker arm ratio \"1.6\" OR \"1.5\" OR \"1.7\" International rocker ratio': an aftermarket roller-rocker maker's page for older DT 466 engines without a ratio; no value",
+  "ACAD: no engine table",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = [
+  "Navistar service manuals of the earlier DT 466 generations (EGES-105 for DT 408/466/530 of 1993-1999, EGES-210-1 for DT 466E of 2000-2003), sold through the maker's manual shop, https://manuals-navistar.mybrightsites.com/",
+]
+decision = "Keep 1.5 with its range 1.3-1.7; not printed for the engine. The earlier-generation service manuals may print valve lift for the sibling."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N5"
+name = "manifold_geometry"
+quantity = "Runner diameter, length, mass and outer area of the cast exhaust manifold of the inline six."
+searched = [
+  "engine set, searched 'exhaust manifold': SVC p.437 Table 59: allowable warpage 0.10 mm and minimum flange thickness 21.59 mm; no runner size, mass or area",
+  "web query 'International DT 466 exhaust manifold part number 2004 EGR runner': a dealer parts listing names exhaust manifold assembly 1845004C92 (low mount) for the 2004 DT 466 and gives 25.05 lb (11.4 kg); a seller's figure, seen in the result list, not registered",
+  "ACAD: nothing",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption, but note the lead: a dealer listing puts the manifold assembly at about 11 kg, less than half of the assumed 25 kg. A listing alone is no basis for a value; the parts catalogue should be checked in the next wave."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N6"
+name = "air_filter_dp_pa"
+quantity = "Pressure drop of the clean air cleaner at the rated point of the base rating."
+searched = [
+  "DIAG p.602: 'Air cleaner restriction, maximum 6.2 kPa (25 in H2O)' at full load and 3.1 kPa at high idle (air.intake_restriction.max); these are service limits, no clean-element value",
+  "deere-4045hfc92-performance-curve-a-2016 p.4 (corpus, searched 'restriction clean'): another maker allows 3.75 kPa for a clean air cleaner at rated speed",
+  "MAKER: the air cleaner belongs to the chassis; no value found",
+]
+outcome = "engine"
+kind = "estimated"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602",
+  "deere-4045hfc92-performance-curve-a-2016 p.4",
+]
+paywalled = []
+decision = "Keep 3.1 kPa: it lies below the engine's printed service limit of 6.2 kPa, which bounds it, and is close to the clean-element allowance another engine maker prints. The range 1.5-6.2 kPa stays."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N7"
+name = "cac_design"
+quantity = "Effectiveness and pressure drop of the truck's air-to-air charge air cooler at the rated point of the base rating."
+searched = [
+  "engine set, searched 'charge air cooler', 'effectiveness', 'pressure drop', 'intercooler': the cooler is named as chassis-mounted (air.cac.type); DIAG's intake manifold temperature table gives sensor points only; no temperature or pressure across the cooler",
+  "web query 'International 4300 DT 466 charge air cooler pressure drop effectiveness specification': manuals already stored, nothing on the cooler",
+  "corpus, searched 'aftercooler effectiveness', 'intercooler effectiveness', '\"pressure drop\" \"charge air\"': no hit",
+  "ACAD: nothing",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption with its range; the cooler is a chassis part without published data, and no class value was found in the stored documents. The literature slice or a later wave should look for a truck maker's cooler specification."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N8"
+name = "exhaust_dp_pa"
+quantity = "Pressure drops of the oxidation catalyst and of the exhaust pipe and muffler after the turbine at the rated point of the base rating."
+searched = [
+  "DIAG p.602: 'Exhaust restriction (after turbocharger), maximum 16.1 kPa (4.75 in Hg) @ 2300 rpm' (air.exhaust_backpressure.max): a limit, not a new-system value",
+  "CARB: the certified family lists an oxidation catalyst; DIAG p.24 calls it dependent on application; no catalyst pressure drop",
+  "deere-ag17-exhaust-system-2016 p.10-13 (corpus, searched 'muffler back pressure'): another maker's method for adding muffler and pipe restriction; no value for this truck",
+]
+outcome = "engine"
+kind = "estimated"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602",
+]
+paywalled = []
+decision = "Keep 3 and 5 kPa: their sum is half of the printed limit, which bounds it from above; the split between catalyst and muffler is not printed."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N9"
+name = "egr_valve_area_scaling"
+quantity = "Largest effective flow area of the EGR valve (part 1845018C1), a DC-motor poppet valve with two heads on one shaft."
+searched = [
+  "DIAG p.27: the valve has 'two valve heads on a common shaft' driven directly by a DC motor; no diameter, lift or flow",
+  "EPA sheet Parts Info, row 94522: EGR valve 1845018C1 for all models, unchanged 2004-2006 (new fact air.egr.valve.part_number)",
+  "web query '1845018C1 EGR valve International DT466 manufacturer Siemens OR Delphi OR Continental': dealer and seller listings; the valve's maker is not named and no flow data are given",
+  "ACAD: nothing on the valve",
+]
+outcome = "none"
+kind = "assumed"
+facts = [
+  "air.egr.valve.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+]
+citations = []
+paywalled = []
+decision = "Keep the scaled LiU area as an assumption. The part number is now recorded, so a maker's drawing or a measured valve can be looked for; the steady results depend on the solved position, not on this area."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N10"
+name = "vgt_position_range"
+quantity = "Portion of the borrowed turbine-area function's vane signal that the model's vane travel (closed to open) spans."
+searched = [
+  "SVC p.437 Table 58: the linkage shaft must strike the open and closed stops, 90 degrees of rotation; DIAG p.601: key-on duty cycle 65 %; no relation between duty cycle, vane angle and flow area",
+  "wahlstrom-eriksson-2011-vgt-egr-mvem p.14: the area function was fitted on 20-100 % of the signal",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = [
+  "wahlstrom-eriksson-2011-vgt-egr-mvem p.14",
+]
+paywalled = []
+decision = "Treat as a setting of the borrowed turbine model: it only says which part of that model's fitted range is used, and no vane-position data exist for the S300V."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N11"
+name = "egr_actuator_tau_s"
+quantity = "Response time of the EGR valve's position loop (DC motor, three Hall sensors, EGR drive module)."
+searched = [
+  "DIAG p.418-419: closed-loop position control by the drive module is described; no response time",
+  "liu-tcdi-egr-vgt-software-2011 (parameter file under data/reference/liu-tcdi-egr-vgt): EGR actuator time constants of a heavy-duty engine, the present basis",
+  "wahlstrom-eriksson-2011-vgt-egr-mvem p.27, Table 6: the EGR position sensor of that engine is faster than 50 ms",
+  "hagena-2008-umich-phd-in-cylinder-composition-transients p.61 and p.250: on the maker's 6.0 L V-8 the EGR valve 'closes rapidly' at a load step and stays fully closed through hard accelerations; no time constant",
+  "web query by part number as for N9: no actuator data",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = [
+  "liu-tcdi-egr-vgt-software-2011",
+  "wahlstrom-eriksson-2011-vgt-egr-mvem p.27",
+]
+paywalled = []
+decision = "Keep 0.05 s with its range: the value is printed for the EGR actuator of a heavy-duty engine of the same class and nothing is printed for this valve."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N12"
+name = "icp_hydraulics"
+quantity = "Hydraulic constants of the injection control pressure system: oil volume, bulk modulus, pump speed ratio, pump losses, regulator valve coefficients and relief valve."
+searched = [
+  "engine set, searched 'high-pressure pump', 'IPR', 'relief', 'displacement': DIAG p.31: gear-driven pump, IPR-controlled pressure 5 to 28 MPa, relief at about 32 MPa (fuel facts); SVC p.204: pump end play and gear backlash; no displacement, gear ratio, volume or valve data",
+  "EPA sheet Parts Info, rows 94522, 94531 and 94546: high-pressure pump 1842425C91 for the 300 hp model and 1842423C91 for all others, IPR valve 1842428C91 (new facts fuel.high_pressure_pump.part_number, fuel.ipr_valve.part_number)",
+  "oregon-fuel-injection-ap63692-hpop-dt466-2004-2006 (registered in this audit; found by web query 'DT466 2004-2007 high pressure oil pump \"cc\" displacement per revolution G2 HPOP swash plate 7 piston'): a remanufacturer's listing calls the 2004-2006 pump, cross-referenced to 1842423 and 1842424, a 12cc pump (new fact fuel.high_pressure_pump.displacement, grade D)",
+  "web query '1842425C91 OR 1842423C91 high pressure oil pump DT466 displacement cc Bosch OR Rexroth': seller listings only; no maker's sheet, no drive ratio",
+  "corpus, searched 'bulk modulus': fuel bulk modulus in two theses, nothing for aerated engine oil",
+  "ACAD: nothing on the 2004 system",
+]
+outcome = "part"
+kind = "assumed"
+facts = [
+  "fuel.high_pressure_pump.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "fuel.ipr_valve.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "fuel.high_pressure_pump.displacement [oregon-fuel-injection-ap63692-hpop-dt466-2004-2006 p.1]",
+]
+citations = []
+paywalled = []
+decision = "Keep the ten constants as assumptions. One lead is new: a seller lists the pump of the ratings up to 285 hp as 12 cm3, and the 300 hp model has a different pump. A seller's listing cannot carry a value, and the pump's gear ratio is still unknown, so nothing changes yet."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N13"
+name = "icp_pump_margin"
+quantity = "Ratio of the high-pressure oil pump's delivery at rated speed to the oil the injectors and the regulator need."
+searched = [
+  "searches as for N12: pump part numbers and a seller's 12cc figure; no delivery, no gear ratio",
+  "engine set, searched 'pump': no pump output in the low-ICP diagnostics either (the tests give pressures, not flows)",
+]
+outcome = "part"
+kind = "assumed"
+facts = [
+  "fuel.high_pressure_pump.displacement [oregon-fuel-injection-ap63692-hpop-dt466-2004-2006 p.1]",
+]
+citations = []
+paywalled = []
+decision = "Keep as a sizing assumption. It becomes a derived quantity once the pump displacement is confirmed by a maker's document and the gear ratio is read from a parts catalogue."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N14"
+name = "ipr_open_pressure_pa"
+quantity = "Pressure at which the fully open injection pressure regulator (part 1842428C91) passes the pump's whole delivery at low idle."
+searched = [
+  "engine set, searched 'IPR', 'regulator': the regulator is described and its circuit tested; ICP 4.5 MPa at low idle and 5 MPa minimum to start are printed; no valve flow data",
+  "EPA sheet Parts Info, row 94522: IPR valve 1842428C91 (later 1842428C94)",
+  "web queries by pump and system as for N12: no regulator flow data",
+  "ACAD: nothing",
+]
+outcome = "none"
+kind = "assumed"
+facts = [
+  "fuel.ipr_valve.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+]
+citations = []
+paywalled = []
+decision = "Keep as a sizing assumption bounded by the printed low-idle ICP; no regulator data are published."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N15"
+name = "icp_start_pressure_pa"
+quantity = "Injection control pressure the controller waits for before it enables injection while cranking."
+searched = [
+  "DIAG p.601 (and each rating page): 'Minimum ICP pressure/voltage 5 MPa (725 psi) / 1.0 V' under engine cranking (fuel.injection_control_pressure.min)",
+  "engine set, searched 'ICP' with 'crank': the hard-start diagnostics use the same 5 MPa minimum",
+]
+outcome = "engine"
+kind = "fact"
+facts = [
+  "fuel.injection_control_pressure.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601]",
+]
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.601",
+]
+paywalled = []
+decision = "Keep: the value is the engine's printed cranking minimum; only its reading as an enabling threshold is the model's."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N16"
+name = "full_load_curve"
+quantity = "Shape of the full-load torque curve: torque at low idle relative to peak torque, and the interpolation between the two published points."
+searched = [
+  "BRO p.3 (sibling DT 466E of 2002-2003): the performance table prints 'Clutch Engagement Torque @ 800 rpm' for seven ratings: 390 lb-ft for the 520 lb-ft rating (0.75 of peak torque) down to 420 lb-ft for the 800 lb-ft rating (0.53); new fact rating.clutch_engagement_torque. The same page draws the full-load torque curves of each rating: flat or gently falling from 1400 to about 1800 rpm, then falling to rated (graphics, not read into facts)",
+  "EPA sheet Models Info: rated power and peak torque of all ten 2004 models with their fuel rates (new facts rating.certification_fuel_rate); two points per rating, no curve",
+  "engine set, searched 'torque curve', 'lug', 'fuel map': DIAG Appendix A gives the two full-load points per rating and the high idle speeds; no curve",
+  "MAKER: no brochure or performance curve for the 2004-2006 engine found",
+  "ACAD: no full-load curve",
+]
+outcome = "sibling"
+kind = "literature"
+range = [0.5, 0.8]
+facts = [
+  "rating.clutch_engagement_torque [international-cge-533-2-dt466-dt530-brochure-2002 p.3]",
+  "rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+]
+citations = [
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.3",
+]
+paywalled = []
+decision = "Keep 0.7 at low idle for the base rating: the sibling's 520 lb-ft rating prints 0.75 of peak torque at 800 rpm, which continues to about 0.71 at 700 rpm. Widen the range to 0.5-0.8, because the sibling's high-torque ratings print 0.53-0.68. The sibling has a wastegated turbocharger, so the transfer to the VGT engine is approximate. The basis sentence 'no fuel data are published' no longer holds."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N17"
+name = "controller_maps"
+quantity = "Structure of the controller's maps: exhaust back pressure and ICP targets and EGR valve position as functions of speed and fuel."
+searched = [
+  "DIAG p.26, p.53 and p.418: the VGT is in closed loop on the exhaust back pressure sensor and the EGR position is computed from BAP, EBP, MAT, MAP, APS, EOT, ECT and VGT control (air.vgt.control, air.egr.inputs); DIAG p.601: 'EGRP starting 0%' (air.egr.position); the maps are not printed",
+  "us6418719b2-vgt-control-by-exhaust-pressure-2002 p.1 (registered in this audit; the maker's patent of 2002): 'determines a desired exhaust back pressure based on engine Speed and engine load', compared with the measured pressure to set the turbocharger duty cycle, optionally as a correction to a base duty cycle from speed and load; no map values",
+  "Google Patents pages of US 6,427,445 (variable nozzle turbine control with a feed-forward table and proportional, conditional-integral and derivative terms on boost) and US 6,401,700 (EGR valve control on position and EGR-rate error), same assignee, opened: structure only, no values; not registered",
+  "DIAG Appendix A (p.601-648): exhaust back pressure and ICP at rated speed and peak torque for each of the ten ratings, the only map points",
+  "ACAD: no controller maps",
+]
+outcome = "literature"
+kind = "assumed"
+facts = []
+citations = [
+  "us6418719b2-vgt-control-by-exhaust-pressure-2002 p.1",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.418",
+]
+paywalled = []
+decision = "Keep: the look-up of the back-pressure target from speed and load is the maker's patented scheme and matches the manual, and the map values at the two published points are facts; everything between them remains an interpolation assumption."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N18"
+name = "loop_gains"
+quantity = "Gains and integral times of the control loops for the VGT, the injection pressure regulator and the speed governor."
+searched = [
+  "engine set, searched 'gain', 'governor', 'droop', 'response time': DTC 333 and 334 are named ICP response-time faults without numbers; no governor description, no gains",
+  "us6418719b2-vgt-control-by-exhaust-pressure-2002 p.1 and the two patent pages named under N17: loop structure without gains",
+  "wahlstrom-2005-ifac-pid-egr-vgt (stored): PID tuning for the EGR and VGT loops of another heavy-duty engine, not this controller",
+  "ACAD: nothing",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as assumptions chosen for a stable response; production gains are never published and the patents give structure only."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N19"
+name = "j_engine_kg_m2"
+quantity = "Rotating inertia of the engine: flywheel, crankshaft with pistons and rods, damper and gear train."
+searched = [
+  "engine set, searched 'inertia', 'flywheel': flywheel minimum thickness and runout only; no inertia or mass",
+  "deere-ag26-mass-elastic-spreadsheet-2019 p.1 (corpus, searched 'flywheel inertia'): another maker's inline sixes of the same class: 6.8 L crankshaft with pistons about 0.24 kg m2 and flywheels 0.47-2.04 kg m2; 9.0 L crankshaft about 0.45 kg m2 and flywheels 0.22-2.12 kg m2",
+  "web query 'International DT 466 flywheel inertia kg m2 engine rotating inertia': data sheets of the pre-1994 DT466 without inertia; nothing for the engine",
+  "ACAD: nothing",
+]
+outcome = "literature"
+kind = "estimated"
+range = [0.9, 2.6]
+facts = []
+citations = [
+  "deere-ag26-mass-elastic-spreadsheet-2019 p.1",
+]
+paywalled = []
+decision = "Keep 1.8 kg m2 and widen the range to 0.9-2.6: printed inertias of 6.8 L and 9.0 L inline sixes bracket a 7.6 L six between about 0.9 and 2.6 kg m2 depending on the flywheel, which is a chassis option here too."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N20"
+name = "m_rec_kg"
+quantity = "Reciprocating mass per cylinder: one-piece aluminium piston, rings, pin and the small end of the connecting rod."
+searched = [
+  "engine set, searched 'piston', 'weight', 'mass': piston, pin and rod dimensions and clearances; no masses",
+  "deere-ag26-mass-elastic-spreadsheet-2019 p.1 (corpus, searched 'reciprocating mass'): reciprocating mass per cylinder 2.687-2.884 kg for 106.5 mm bore engines (4045 and 6068, including 4045HF285 at 2.687 kg) and 4.971 kg for the 118.4 mm bore 6090",
+  "EPA sheet Parts Info, rows 94522 and 94546: piston part numbers 1842228C1 (245-300 hp) and 1842227C1 (210-225 hp)",
+  "interstate-mcbee-navistar-replacement-parts-catalog-2024 p.24 (registered and stored after review): the cylinder kit of piston 1842227C1 holds ring set 1830724C92, piston pin 1874253C1 and pin retainers 1818702C1 (new fact geometry.piston_pin.part_number); no masses; the catalogue lists no connecting rod",
+  "web queries after review '1842227C1 piston Navistar International I313 2004 DT466 weight lbs', '1874253C1 piston pin Navistar International weight lbs', '1830724C92 ring set Navistar International piston ring weight', 'International DT466 2004 2005 2006 connecting rod part number I313 \"connecting rod\" 1842 weight lbs', 'DT466E 2004 piston 1842227C1 weight grams OR kg aluminum piston 4.59 bore': seller pages only. gt-engine-parts-navistar-piston-1842227c1 (registered, no stored file): piston 4.76 lb (2.16 kg) as shipped, the figure the reviewer quotes from a dealer site that asks for a human check and was not opened; gt-engine-parts-navistar-piston-pin-1874253c1 (registered, no stored file): pin 2 lb (0.91 kg) as shipped; result summaries of the dealer site: ring kit 0.28 lb. Other sellers list aftermarket versions of the same piston at 3.6-4.8 lb and of the pin at 0.8 lb. Connecting rod: a used-part listing of casting 1841534C1 without a weight; no rod mass found. New facts geometry.piston.package_weight and geometry.piston_pin.package_weight (grade D, unverified)",
+  "ACAD: nothing",
+]
+outcome = "literature"
+kind = "estimated"
+value = 3.2
+range = [2.7, 5.0]
+facts = [
+  "geometry.piston_pin.part_number [interstate-mcbee-navistar-replacement-parts-catalog-2024 p.24]",
+  "geometry.piston.package_weight [gt-engine-parts-navistar-piston-1842227c1]",
+  "geometry.piston_pin.package_weight [gt-engine-parts-navistar-piston-pin-1874253c1]",
+]
+citations = [
+  "deere-ag26-mass-elastic-spreadsheet-2019 p.1",
+]
+paywalled = []
+decision = "Reviewer's finding accepted (the part-number search was missing) and the proposal stands after it. Same-class engines print 2.69-2.88 kg at 106.5 mm bore and 4.97 kg at 118.4 mm, and the DT 466 has 116.6 mm; 2.687 kg scaled with bore squared gives 3.2 kg. The seller weights point the same way: the 2.16 kg the reviewer cites is the piston alone as shipped; with the pin (0.91 kg) and rings (0.13 kg) the listed parts come to about 3.2 kg before any share of the connecting rod, for which no mass was found. Seller package weights disagree among themselves and cannot carry the value, so the class estimate remains the basis, 3.2 kg with range 2.7-5.0; they do show that the present 2.2 kg is too low."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N21"
+name = "envelope_area_m2"
+quantity = "Outer surface area of the engine for natural convection."
+searched = [
+  "BRO p.3 (sibling DT 466E of 2002-2003): 'Dimensions 45.1\" L x 29.3\" W x 40.8\" H (1146 mm x 744 mm x 1036 mm)'; a box of that size has 5.6 m2; new fact general.envelope_dimensions",
+  "engine set, searched 'length', 'width', 'height', 'dimensions': no overall dimensions of the 2004 engine",
+  "MAKER: no specification sheet for the 2004-2006 engine found",
+]
+outcome = "sibling"
+kind = "estimated"
+value = 5.6
+facts = [
+  "general.envelope_dimensions [international-cge-533-2-dt466-dt530-brochure-2002 p.3]",
+]
+citations = [
+  "international-cge-533-2-dt466-dt530-brochure-2002 p.3",
+]
+paywalled = []
+decision = "Reviewer's finding accepted: the brochure prints the envelope, not an area, so this is an estimate. Adopt 5.6 m2, the surface of a box with the printed dimensions of the sibling, which shares the crankcase; the present 5.4 m2 was a guess of the same box. A box overstates a real engine's convex surface and ignores the EGR cooler and VGT the 2004 engine adds, so the range 4-7 m2 stays."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N22"
+name = "radiator_design"
+quantity = "Coolant temperature drop across the radiator at the rated point and the sizing of the radiator of the simulated truck."
+searched = [
+  "DIAG p.602: radiator water temperature differential 3-7 degC at full load on a chassis dynamometer above 26.7 degC ambient (cooling.radiator_delta_temp.min/max); DIAG p.599: thermostat full open at 96 degC (cooling.thermostat.full_open)",
+  "engine set, searched 'radiator': no radiator size, coolant flow or heat rejection",
+]
+outcome = "engine"
+kind = "estimated"
+facts = [
+  "cooling.radiator_delta_temp.min [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]",
+  "cooling.radiator_delta_temp.max [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602]",
+]
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602",
+]
+paywalled = []
+decision = "Keep 5 K: the midpoint of the range the manual prints for this engine at full load. The sizing factor is a choice of the simulated truck."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N23"
+name = "fan_power_w"
+quantity = "Power absorbed by the engine-driven cooling fan at rated speed when fully engaged."
+searched = [
+  "SVC p.204-205, Table 19 (found by searching the engine set for 'fan drive'): fan drive pulley diameters and drive ratios for the DT 466, 0.894 : 1 to 1.2 : 1 (new fact cooling.fan_drive.ratio); no fan diameter, blade or power",
+  "web query 'International DT 466 2004 fan horsepower Horton DriveMaster fan power draw': the fan-drive maker's installation instructions, no power",
+  "deere-acc04-engine-fan-performance-2017 p.7 and p.9 (corpus, searched 'fan power', then read after review): another maker's fan tables for the same engine class: a 24 in suction fan absorbs 2.8-5.4 kW and a 26 in suction fan 7.4-14.4 kW at 2200 engine rpm with fan ratios 0.82-1.02; the 26 in fan reaches 18.7 kW at 2400 rpm. deere-ag09-cooling-system-2015 p.6 tells the installer to determine fan power at rated speed for the application",
+  "academic search after review: OpenAlex queries 'medium-duty truck engine cooling fan power consumption kW rated speed' and 'heavy-duty truck cooling fan parasitic power engine-driven fan', OSTI queries 'truck engine cooling fan parasitic power kW \"fan power\"' and '\"DT466\" fan': one report on a medium-duty truck with another maker's engine (Truck Essential Power Systems Efficiency Improvements for Medium-Duty Trucks, OSTI 940168, opened, not registered) measured only the average draw of the fan with its viscous clutch slipping, 1.8 kW; a real-world duty-cycle report on medium trucks (OSTI 1081995, opened, not registered) has no fan power; nothing for a DT 466 fan",
+  "MAKER: the fan is a chassis option",
+]
+outcome = "literature"
+kind = "estimated"
+facts = [
+  "cooling.fan_drive.ratio [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.204]",
+]
+citations = [
+  "deere-acc04-engine-fan-performance-2017 p.7",
+  "deere-acc04-engine-fan-performance-2017 p.9",
+]
+paywalled = []
+decision = "Reviewer's finding accepted: the search lacked an academic query and had not read the stored fan tables. Keep 10 kW with its range 5-20 kW, now as an estimate: no power is printed for the DT 466 fan, which is a chassis option, but another maker's tables for 24 and 26 in fans of this engine class give 3-14 kW at 2200 rpm and up to 19 kW at 2400 rpm for the drive ratios this engine also uses (0.894-1.2). It does not load the crankshaft in the gross comparison."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N24"
+name = "oil_viscosity"
+quantity = "Viscosity at 40 and 100 degC of the 15W-40 oil in the DT 466."
+searched = [
+  "DIAG p.599: API CI-4 oil, SAE 15W-40 preferred above -6 degC (lube.oil_viscosity); no viscosity values",
+  "navistar-ik1200776-understanding-used-oil-analysis-2014 p.2: the maker's used-oil limits for 15W-40 give a minimum viscosity at 100 degC, not a fresh-oil value",
+  "deere-plus-50-ii-product-specification-sheet p.1 (stored; the data sheet behind engine 1's values, which this entry copies): 'Viscosity @ 40°C 128 cSt' and 'Viscosity @ 100°C 15.6 cSt' for another maker's SAE 15W-40 oil",
+  "engine set and OMM, searched 'cSt', 'viscosity': grades only; no oil brand with a data sheet is named for the DT 466",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = [
+  "deere-plus-50-ii-product-specification-sheet p.1",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.599",
+]
+paywalled = []
+decision = "Reviewer's finding accepted: the earlier citation gave only the grade. Keep: the grade is printed for the engine (diagnostic manual p.599) and the two viscosities are printed on the data sheet of an oil of that grade, now cited; the grade confines the value at 100 degC to a narrow band, so the transfer from one 15W-40 to another is close."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N25"
+name = "combustion_transfer"
+quantity = "Transfer of the intake discharge coefficient and of the mixing-controlled burn duration from engine 1's crank-angle calibration."
+searched = [
+  "EPA sheet Models Info, rows 88491-88500 (found through the EPA certification data page; the sheet was located by its engine family name 4NVXH0466AEA): fuel rate in mm3/stroke and lb/h at rated power and at peak torque for each of the ten ratings, for example D210: 107.7 mm3 and 83.0 lb/h at 210 hp, 110.9 mm3 and 52.0 lb/h at 520 lb-ft; new facts rating.certification_fuel_rate for both variants",
+  "CARB: the California orders print rated power only (the earlier quick pass stopped here)",
+  "engine set, searched 'air flow', 'fuel rate', 'lb/hr': nothing in the manuals",
+  "ACAD: no cylinder pressure or air flow for the engine",
+]
+outcome = "engine"
+kind = "estimated"
+facts = [
+  "rating.certification_fuel_rate [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+]
+citations = [
+  "epa-hd-highway-engine-certification-archive-1996-2011 p.1",
+]
+paywalled = []
+decision = "Change the basis: fuel rates are published for this exact engine family, so the burn-duration scale no longer has to be transferred blind; it can be fitted so that the model's fuel at the published torque matches the 20 printed fuel rates. Air flow remains unpublished, so the discharge coefficient stays transferred."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N26"
+name = "dynamometer"
+quantity = "Controller gains, torque limit and inertia of the simulated dynamometer."
+searched = [
+  "not an engine property: the test bench of the simulation; no document search applies",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Treat as a setting of the simulated test bench."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N27"
+name = "turbine_form_z"
+quantity = "Form of the turbine efficiency curve against blade speed ratio and its independence of vane position."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption: no turbine map of the S300V110 or S300V111 was found from the maker, by part number or in the literature."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N28"
+name = "turbo_base"
+quantity = "Base point and secondary constants of the turbocharger model carried over from engine 1 and the LiU model (bearing friction, duct length, map extensions)."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as assumptions; the turbocharger's maker and model are identified but no data beyond the part cross-reference are published."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N29"
+name = "gross_rating"
+quantity = "Whether the published full-load values are gross (SAE J1995): water pump and high-pressure oil pump driven, fan not."
+searched = [
+  "SVC p.430-431 (glossary, found by searching the engine set for 'J1995'): 'Gross brake horsepower - The power of a complete basic engine, with air cleaner, without fan, and alternator and air compressor not charging' and 'Rated gross horsepower ... (SAE J1995 JUN90)'; definitions, not a statement about the ratings",
+  "OMM (unverified text): 'NOTE: SAE J1995 Horsepower' in the specification table (rating.power_standard)",
+  "DIAG p.602: the full-load checks are taken 'on chassis dynamometer or highway', so in a truck",
+  "EPA sheet Models Info: the column is headed 'BHP@RPM' with advertised values; no rating standard named",
+]
+outcome = "engine"
+kind = "assumed"
+facts = []
+citations = [
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.430",
+]
+paywalled = [
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+  "SAE J1995_201401, Engine Power Test Code - Spark Ignition and Compression Ignition - Gross Power and Torque Rating, https://saemobilus.sae.org/standards/j1995_201401-engine-power-test-code-spark-ignition-compression-ignition-gross-power-torque-rating",
+]
+decision = "Keep, still as an assumption: the only statement that the ratings are SAE J1995 gross sits in the operation manual, of which no file is stored; buying the maker's copy would turn this into a fact. The manual's own definition of gross power (without fan) agrees with the entry."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N30"
+name = "vgt_rated_position"
+quantity = "Vane position of the variable geometry turbine at the rated point of the base rating (how the turbine housing is sized)."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+  "us6418719b2-vgt-control-by-exhaust-pressure-2002 p.19: the maker's patent describes boost rising with duty cycle up to about 60 % and falling beyond as the nozzles over-close; an illustration, not this turbocharger",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption with its range: no vane position at any operating point is printed (only the key-on duty cycle), and no housing size is published."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N31"
+name = "equivalent_valve"
+quantity = "Representation of the two intake and two exhaust valves per cylinder by one equivalent valve of each kind."
+searched = [
+  "SVC p.13 and DIAG p.13: four valves per cylinder (geometry.valves_per_cylinder)",
+  "SVC p.166: the lash is measured 'between the rocker arm and the valve bridge', so one rocker opens both valves of a pair through a bridge and the two lift together",
+  "no further search: how two neighbouring valves share the flow (interference between the two curtains and with the cylinder wall) is not a manual topic; ACAD found no flow-bench data for the head (see K12)",
+]
+outcome = "engine"
+kind = "assumed"
+facts = [
+  "geometry.valves_per_cylinder [navistar-eges-265-2-dt466-dt570-ht570-service-manual p.13]",
+]
+citations = [
+  "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.166",
+]
+paywalled = []
+decision = "Reviewer's finding accepted: this is a model assumption about the engine, not a setting. Keep it: the manual supports the equal lift of the two valves (one bridge per pair) and their number; that two valves pass exactly the flow of one valve with the same total curtain area is assumed, and the discharge coefficient (K12) carries any difference."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N32"
+name = "egr_fraction_full_load"
+quantity = "Mass fraction of recirculated exhaust in the cylinder charge at full load, at rated speed and at peak torque."
+searched = [
+  "engine set, searched 'EGR rate', 'EGR flow', 'percent EGR', '% EGR', 'EGR fraction': no EGR rate, flow or fraction; DIAG p.27 and p.418 describe the path and the controller inputs; DIAG p.86-87 (air management test) checks only that exhaust back pressure moves when the valve opens; DIAG p.420 '100 percent EGR position' is a display value on loss of communication",
+  "DIAG Appendix A (p.601-648): boost and exhaust back pressure at both full-load points of every rating; the back pressure exceeds the boost by 15-34 kPa at rated speed and by 0-26 kPa at peak torque (0 for 12NPR, 5 for 12NPL and 12NPN), which limits EGR flow at peak torque but gives no fraction",
+  "EPA sheets Family Info, Models Info and Parts Info for families 4NVXH0466AEA, 5NVXH0466AEA and 6NVXH0466AEA: emission control 'Catalyst EGR Electronic Control', fuel rates, part numbers; no EGR rate (the certification application itself was not found online)",
+  "CARB: emission levels only",
+  "epa-420-r-02-021-ncp-2004-hdde-technical-support-2002 p.14-15 (registered in this audit): the agency's description of 2004 engines: without a variable geometry turbocharger 'the intake manifold pressure is greater than the exhaust pressure, and therefore no EGR will flow'; no rate by load. The 2000 regulatory impact analysis EPA420-R-00-010 was opened from the web archive and searched for 'EGR rate', 'percent': no rate either (not registered)",
+  "hagena-2008-umich-phd-in-cylinder-composition-transients p.184 and p.250 (registered in this audit): on the maker's 6.0 L V-8 of the same generation with the production controller, at 2000 rpm and 9 bar BMEP 'the EGR valve is opened just slightly', and 'During the most intense portions of the accelerations, the EGR valve remains completely closed'; no steady full-load fraction",
+  "us6418719b2-vgt-control-by-exhaust-pressure-2002 p.1 and the patent pages named under N17: control structure, no EGR rate",
+  "DieselNet Technology Guide pages 'Exhaust Gas Recirculation', 'EGR Systems & Components', 'EGR Control Strategy' and 'Effect of EGR on Emissions and Engine Performance' (open parts read): no full-load rate for 2004 engines in the open text",
+  "web queries 'International DT 466 2004 EGR rate percent full load VGT \"DT 466\" EGR fraction engine test', '\"DT 466\" 2004 \"EGR rate\" OR \"EGR rates\" Navistar International I6 SAE paper', '\"DT466\" 2004 EGR engine dynamometer thesis \"EGR rate\"', '\"DT 466\" \"EGR fraction\" OR \"EGR rate\" 2005 International engine emissions study', '\"MaxxForce DT\" \"EGR rate\" engine test', 'International VT365 6.0L EGR rate map percent speed load engine dynamometer study', 'EPA 2004 heavy-duty diesel cooled EGR \"EGR rates\" \"full load\" percent regulatory impact analysis highway diesel progress review 2002', 'US 2004 heavy-duty diesel engines cooled EGR \"EGR rates\" rated power \"10 to 15\" OR \"10-15%\" OR \"15-20%\" full load', 'Navistar International 2004 I6 engine EGR VGT SAE paper \"DT 466\" development \"cooled EGR\"': manuals, seller and forum pages and unrelated papers; no EGR fraction for the engine or its class at full load",
+  "ACAD: no bench study of the engine; corpus, searched 'EGR rate', 'EGR fraction': nothing for a 2004 on-highway engine at full load (the LiU model's engine and two passenger-car theses)",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602",
+  "epa-420-r-02-021-ncp-2004-hdde-technical-support-2002 p.14",
+  "hagena-2008-umich-phd-in-cylinder-composition-transients p.250",
+]
+paywalled = [
+  "Laboratory Benchmarking of Seven Model Year 2003-2004 Heavy-Duty Diesel Engines Using a CI-4 Lubricant, SAE Technical Paper 2005-01-3715, https://saemobilus.sae.org/papers/laboratory-benchmarking-seven-model-year-2003-2004-heavy-duty-diesel-engines-using-a-ci-4-lubricant-2005-01-3715",
+  "EGR Systems & Components, DieselNet Technology Guide (subscription), https://dieselnet.com/tech/engine_egr_sys.php",
+  "EGR Control Strategy, DieselNet Technology Guide (subscription), https://dieselnet.com/tech/engine_egr_control.php",
+  "Effect of EGR on Emissions and Engine Performance, DieselNet Technology Guide (subscription), https://dieselnet.com/tech/engine_egr_emissions.php",
+  "The paper the DieselNet page cites as [Simescu 2002] for cooled and uncooled EGR data typical of the development of an EPA 2004 heavy-duty engine (SAE International; number not shown in the open text), https://dieselnet.com/tech/engine_egr_emissions.php",
+]
+decision = "Keep 0.15 and 0.03 as an uncited assumption with the range 0-0.25, and keep reporting the validation across that range: after the manuals, the federal and California certification records, the maker's patents, a bench thesis on the maker's sister engine and the open literature, no full-load EGR fraction exists in print for this engine. Two things are firmer than before: the peak-torque value is bounded by the printed pressure differences (none at 12NPR), and the sister engine's production controller shut the valve at high demand, so zero must stay inside the range. The certification fuel rates recorded in this audit fix the fuel at every validation point, which the next wave can use to test the assumed fraction against the engine's own fuel consumption."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N33"
+name = "turbo_flow_match"
+quantity = "Position of the rated point on the compressor map relative to the borrowed map's base point (flow matching of the compressor)."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption with its range: without a compressor map of the S300V the match cannot be read from data."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N34"
+name = "vgt_closed_vane_loss_max"
+quantity = "Loss of turbine efficiency as the vanes close."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as a calibrated assumption; no turbine efficiency against vane position is published for the S300V, and the sensitivity table of the M7 report shows the result does not depend on its upper bound."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N35"
+name = "egr_pressure_difference_band"
+quantity = "Width of the pressure-difference band over which the controller fades the EGR valve command when exhaust back pressure barely exceeds boost."
+searched = [
+  "DIAG p.418: the EGR position is computed from EBP and MAP among other inputs; DIAG p.364: the valve closes on an exhaust back pressure sensor fault; no pressure-difference rule is printed",
+  "epa-420-r-02-021-ncp-2004-hdde-technical-support-2002 p.14: EGR flows only where the exhaust pressure exceeds the intake manifold pressure",
+  "us6418719b2-vgt-control-by-exhaust-pressure-2002 p.1: the maker's patent holds the exhaust pressure at a target to drive EGR; no band",
+  "ACAD: nothing on the controller",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = [
+  "epa-420-r-02-021-ncp-2004-hdde-technical-support-2002 p.14",
+]
+paywalled = []
+decision = "Keep as an assumption: that EGR needs the exhaust side higher is documented, but the form and width of the controller's check are the model's own."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N36"
+name = "ecm_analog_inputs"
+quantity = "Electrical properties of the controller's analog inputs: converter resolution, sensor supply source resistance and current limit, input clamp, pull-down and noise."
+searched = [
+  "engine set, searched 'analog to digital', 'A/D', 'pull-up', 'pull-down', 'VREF': DIAG p.545-546: VREF 5 V plus or minus 0.5 V on two supplies; DIAG p.386: battery voltage code limits 7 V and 23 V; DIAG p.589: a glossary definition of the converter; no resolution, input impedance or current limit",
+  "CIRC p.22: chassis connector pins of the controller; no input circuits",
+  "EPA sheet Parts Info: controller part number 1839368C1 and calibration codes; web query 'International Diamond Logic II ECM analog input 10-bit sensor reference pull-up': the truck maker's marketing pages on the body electrical system, nothing on the engine controller",
+  "ACAD: nothing",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as assumptions shared with the other engines' controllers; input circuits of this controller are not published."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N37"
+name = "sensor_element_lags"
+quantity = "Response times of the sensor elements: thermistors in liquid and in air, and the pressure sensors."
+searched = [
+  "engine set, searched 'response time', 'time constant': nothing for any sensor",
+  "EPA sheet Parts Info, rows 94522-94530: sensor part numbers (intake manifold pressure 1839416C91, exhaust pressure 1845891C91, rail oil pressure 1845536C91, oil temperature 1836537C91, intake manifold temperature 1836539C91 and others; new facts sensor.*.part_number)",
+  "web queries '1839416C91 manifold absolute pressure sensor International', '1845891C91 OR 1855177C91 exhaust back pressure sensor International DT466', '1845536C91 injection control pressure sensor ICP DT466': dealer and aftermarket listings (thread, connector, cross-references); no maker's datasheet and no response time",
+  "wahlstrom-eriksson-2011-vgt-egr-mvem p.27, Table 6: sensor time constants from the data sheets of a heavy-duty engine's sensors: intake manifold pressure 15 ms, exhaust manifold pressure 20 ms at most",
+  "bosch-motorsport-pss-10-datasheet p.1: a pressure sensor with 1.5 ms response; bosch-motorsport-ntc-m12-datasheet p.1: a threaded thermistor with tau 63 below 15 s in still water",
+]
+outcome = "literature"
+kind = "estimated"
+facts = [
+  "sensor.intake_manifold_pressure.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.exhaust_backpressure.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.injection_control_pressure.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.oil_temp.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.intake_manifold_temp.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.intake_air_temp.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.barometric_pressure.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.crank_position.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+  "sensor.cam_position.part_number [epa-hd-highway-engine-certification-archive-1996-2011 p.1]",
+]
+citations = [
+  "wahlstrom-eriksson-2011-vgt-egr-mvem p.27",
+  "bosch-motorsport-pss-10-datasheet p.1",
+  "bosch-motorsport-ntc-m12-datasheet p.1",
+]
+paywalled = []
+decision = "Keep 10 ms for the pressure sensors: data-sheet values for the same kind of sensor lie between 1.5 and 20 ms. Keep 1 s for the thermistors but note that the only printed bound for a comparable sensor is below 15 s in still water, so sensitivity runs should reach 15 s."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N38"
+name = "maturation_and_healing"
+quantity = "Time a fault condition must last before its code is set, for the codes whose time is not printed, and the time after which a code becomes inactive."
+searched = [
+  "DIAG section 7, the pages that print times (facts of this engine): circuit codes 0.1 s for the ICP sensor (p.471-472), 0.35 s for the temperature, oil and fuel pressure and pedal sensors (p.312, 397, 415, 436, 443, 460, 517), 0.4 s for MAP (p.511), 0.5 s for BAP, EBP and battery voltage (p.321, 369, 386); in-range and system codes 1.5 s (DTC 331, p.478), 2.0 s (coolant level, p.375), 2.5 s (DTC 343, p.300), 3 s (brake control pressure, p.334; DTC 334, p.480), 7 s (DTC 333, p.479), 8 s (DTC 225, p.436), 30 and 60 s (fuel pressure DTC 372 and 371, p.415)",
+  "DIAG p.446-447: the warning and protection codes 313, 314, 315, 321, 322, 325 are set and cleared at thresholds without a time; DTC 365 (p.419) and the in-range MAP code have no time",
+  "engine set, searched 'seconds' near the codes 313, 314, 315, 321, 322, 325, 123, 365: no times",
+]
+outcome = "engine"
+kind = "estimated"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.471",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.321",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.375",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.300",
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.415",
+]
+paywalled = []
+decision = "Reviewer's finding accepted: the cited page held the codes without times; the pages that print times are now cited, and the earlier '0.1 to 2.5 s' understated the spread. Keep 1 s: the same manual prints 0.1-0.5 s for circuit codes and 1.5-60 s for in-range and system codes (existing sensor and ecu facts), and 1 s lies between the two groups."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N39"
+name = "can2_link"
+quantity = "Bit rate, message identifiers, message rates and time-outs of the private CAN 2 link between the controller, the injector drive module and the EGR drive module."
+searched = [
+  "DIAG p.378: 'CAN 2 datalink is a J1939 high speed private communication datalink between the ECM, IDM, and EGR drive module' (datalink.private_can); DIAG p.420: DTC 368 when no message arrives from the EGR drive module (ecu.dtc.368.threshold, more than 1 s) and 'the ECM sends 100 percent EGR position' to the service tool in that case; no bit rate, identifier or rate",
+  "CIRC (searched 'J1939', '250', 'baud', 'source address'): wiring of the public J1939 and J1708 links only",
+  "kvaser-j1939-introduction p.1 (corpus, searched '250 kbit'): J1939 networks run at 250 kbit/s, later also 500 kbit/s",
+  "web query 'International DT 466 2004 J1939 CAN 2 private datalink 250 kbps IDM EGR drive module': the manual text already stored; no message catalogue",
+  "ACAD: nothing",
+]
+outcome = "literature"
+kind = "assumed"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.378",
+  "kvaser-j1939-introduction p.1",
+]
+paywalled = [
+  "SAE J1939-11, Physical Layer, 250 Kbps, Twisted Shielded Pair, SAE International, https://www.sae.org/standards/content/j1939/11_201612/",
+]
+decision = "Keep: the bit rate follows the J1939 standard the manual names, and the 1 s time-out is the manual's for the EGR module; identifiers, rates and the modules' behaviour on loss of the link are proprietary and remain assumptions."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N40"
+name = "ewps_option"
+quantity = "Which engine warning and protection option the simulated truck is programmed with."
+searched = [
+  "DIAG p.444-445: four options (standard, 2-way warning, 3-way warning, 3-way protection), the option being a programmable parameter of the truck",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.444",
+]
+paywalled = []
+decision = "Treat as a scenario setting: the manual lists the options and leaves the choice to the truck's programming."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N41"
+name = "egr_position_monitor"
+quantity = "Position error and duration after which the code for the EGR valve not following its command (DTC 365) is set."
+searched = [
+  "DIAG p.419: 'DTC 365 is set by the ECM when the EGR drive module detects an EGR actuator fault', caused by motor circuit faults, a failed motor or a stuck valve; DIAG Appendix C lists the code without threshold or time",
+  "engine set, searched '365': no threshold or time",
+  "web query by valve part number as for N9: no monitor data",
+]
+outcome = "engine"
+kind = "assumed"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.419",
+]
+paywalled = []
+decision = "Keep the two numbers as assumptions, but correct the description in the next wave: the manual places the detection in the EGR drive module, which reports it to the controller, not in a comparison made by the controller."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N42"
+name = "datalink_identity"
+quantity = "Identity of the engine on the public data links: J1587 message identifier, J1939 source address, and the set and rates of the J1939 messages it sends."
+searched = [
+  "engine set, searched 'MID', 'source address', 'PGN', 'SPN': DIAG Appendix C gives J1587 PID, SID and FMI for each code; DIAG p.352-354 names the J1939 link and the instrument cluster's use of it; no MID, source address, message list or rate",
+  "CIRC: wiring only",
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.14 and p.49 (corpus, searched 'Engine #1'): MID 0x80 (128) is engine number 1 on J1587 and source address 0 is engine number 1 on J1939; ddc-7sa742-ddec-iv-application-installation-manual-2002 p.625: MID 128 engine",
+  "web query 'International truck \"DT 466\" J1939 \"source address\" engine ECM PGN broadcast \"Diamond Logic\" body builder datalink': nothing on the engine's message list",
+  "ACAD: nothing",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = [
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.14",
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.49",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+]
+decision = "Keep: MID 128 and source address 0 are the standard identities of the first engine, printed in a cited industry text; the message set at the standard's default rates remains the model's choice because the maker publishes no list."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N43"
+name = "oil_pressure_stand_in"
+quantity = "Oil temperature at which the published high-idle minimum oil pressure is taken to apply."
+searched = [
+  "DIAG p.602: 'Data taken at high idle, no load, stabilized operating temperature ... Oil pressure/voltage, minimum 480 kPa (70 psi)' without an oil temperature; maximum oil gallery temperature 118 degC; SVC p.445: oil thermal valve opens at 111 degC",
+  "engine set, searched 'stabilized operating temperature': never defined as a number",
+]
+outcome = "engine"
+kind = "estimated"
+facts = []
+citations = [
+  "navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.602",
+]
+paywalled = []
+decision = "Keep 100 degC: the manual says only stabilized operating temperature, and its own limits (thermal valve 111 degC, maximum 118 degC) bound the oil temperature from above."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N44"
+name = "oil_pressure_cap_pa"
+quantity = "Upper limit of the oil gallery pressure (regulated pressure at high idle)."
+searched = [
+  "OMM (unverified text): 689 kPa (100 psi) as the upper bound at high idle; no stored file",
+  "engine set, searched '689', '100 psi', 'regulator': the 689 kPa hits are air and fuel test pressures; SVC p.445 and DIAG print the oil pressure regulator opening at 380 kPa (379 kPa) at 38 degC, and the oil pressure sensor table ends at 414 kPa; no upper oil pressure at operating temperature",
+  "EPA sheets: no lubrication data",
+]
+outcome = "engine"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = [
+  "International DT 466, DT 570 and HT 570 Engine Operation and Maintenance Manual, 1171809R5, Navistar digital copy, https://manuals-navistar.mybrightsites.com/products/1311171",
+]
+decision = "Keep as a labelled assumption until the operation manual is stored: the value was read from that manual's text, which the maker sells and no free file carries."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "P1"
+name = "volumes_m3"
+quantity = "Gas volumes of the air path: compressor inlet, compressor outlet and charge air cooler, intake manifold with EGR mixer, exhaust manifold, turbine outlet, and oxidation catalyst with tailpipe."
+searched = [
+  "engine set, searched 'volume', 'manifold', 'liter': no volume of any air-path part; the exhaust manifold table (SVC p.437) gives warpage and flange thickness only",
+  "MAKER: charge air cooler, piping and exhaust belong to the chassis; no installation data found",
+  "web query 'International DT 466 exhaust manifold part number 2004 EGR runner': dealer listing of exhaust manifold assembly 1845004C92 (low mount) with a shipping weight, no volume",
+  "ACAD: no model of the engine with volumes",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep as an assumption with its factor-of-two range; volumes are not printed for the engine or the chassis."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "S1"
+name = "geometric_similarity"
+shared = true
+defer = true
+quantity = "Assumption that the DT 466 turbocharger's compressor and turbine wheels are geometrically similar to the LiU model's wheels, scaled by flow."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+]
+outcome = "literature"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item geometric_similarity): nothing specific to the DT 466 is printed. Seller listings give wheel diameters for the S300V (turbine 70.0 mm, compressor 77.3 mm); they are leads only. If BorgWarner or a teardown confirms them, the scale factor can be checked against real diameters."
+
+[[item]]
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "S3"
+name = "turbine_secondary_factors"
+shared = true
+defer = true
+quantity = "Secondary scale factors of the turbine map (pressure ratio and efficiency) taken as one."
+searched = [
+  "BWX p.2: the maker's cross-reference gives S300V111 for 1842216C92/1842218C92/1842219C92 and S300V110 for 1842337C92/1842338C92/1842339C92 (facts air.turbocharger.model); no wheel size, housing size or map",
+  "borgwarner-airwerks-s300sx-e-super-core-sheet p.1 (stored): frame dimensions and wheel diameters of the fixed-geometry S300SX-E of the same frame; no map, not the S300V",
+  "engine set, searched 'compressor map', 'compressor wheel', 'turbine housing', 'A/R', 'vane position', 'overspeed': SVC p.437 prints shaft end play and radial movement and a 90 degree linkage rotation between the stops; DIAG p.601 prints the key-on VGT duty cycle 65 %; DTC 355 (VGT overspeed) has no threshold; no map, wheel, housing or vane-position data",
+  "EPA sheet Parts Info, rows 94522-94524 and 94546-94548: the certification parts list repeats the six turbocharger numbers with suffix C91; no turbocharger data",
+  "web queries 'BorgWarner S300V110 S300V111 turbocharger 1842216C92 compressor wheel turbine specifications', '\"S300V111\" OR \"S300V110\" compressor map', '\"S300V\" turbocharger compressor wheel inducer exducer mm \"DT466\" turbine wheel VGT specifications', 'Melett S300V compressor wheel turbine wheel dimensions inducer exducer International DT466': the BorgWarner folder already stored, the BorgWarner catalogue site (part look-up only) and seller listings of the aftermarket numbers 179030, 179032 and 179033; no compressor or turbine map and no vane-position data for the S300V",
+  "web query 'S300V turbine wheel 70mm 62.7mm compressor wheel 77.26 55.81 International DT466 rotor': seller listings only (a replacement rotor for the S300V of the DT 466 advertised with turbine wheel 70.0/62.7 mm, 11 blades, and compressor wheel 77.26/55.81 mm, 7+7 blades; a generic S300 turbine wheel 70/62.66 mm): leads for the wheel diameters, not registered, not a basis for a value",
+  "ACAD: no paper or thesis with a map of this turbocharger",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Defer to the literature slice (item turbine_secondary_factors): nothing specific to the DT 466 is printed."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C10"
+facts = []
+note = "deere-ag26-mass-elastic-spreadsheet-2019 p.1 (stored) prints the reciprocating mass per cylinder of the 4045HF285 as 2.687 kg and its rotating mass as 1.771 kg, against the 1.6 kg assumed; found while searching class values for the DT 466 piston."

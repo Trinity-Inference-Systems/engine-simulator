@@ -1,0 +1,295 @@
+# Fault catalogue of engine 2, Detroit Diesel Series 60 12.7 L DDEC IV, and the operating
+# points of its isolability matrix (faults and harness design, Sections 3 and 6; report
+# `docs/reports/ops-s60-io.md`).
+#
+# Same form as engine 1's catalogue: one table per fault with `id`, the hook it drives
+# (`layer`, `target`, `hook` and the hook's extra fields, as a scenario's [[fault]] table
+# names them), the magnitude range `range` in the hook's unit (absent for hooks without a
+# magnitude), the sound value `sound`, the matrix magnitude `matrix`, and `basis`: the
+# physical basis with its source, or the assumption id. Engine 1's assumptions F2, F5, F6
+# and F7 (faults and harness design, Section 9) carry over where named; the hooks of engine
+# 2 (`injector` layer, DDEC IV code targets `p<PID>.<FMI>` / `s<SID>.<FMI>`) are in
+# `crates/esim-run/src/s60.rs`.
+
+variant = "ddc-s60-12.7-ddec4"
+
+# ---- Operating points --------------------------------------------------------------------
+# DDEC IV's limiting-speed governor: the pedal sets the fuel; the dynamometer holds speed at
+# load, or holds zero torque at low idle (600 rpm, rating.low_idle_speed).
+
+[[point]]
+id = "rated"
+label = "2100 rpm, full load (pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 2100.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 2100.0
+
+[[point]]
+id = "peak"
+label = "1200 rpm, full load (pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 1200.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 1200.0
+
+[[point]]
+id = "part"
+label = "1500 rpm, pedal 50 % (speed-controlled dynamometer)"
+speed_rpm = 1500.0
+fuel_fraction = 0.5
+governor = "pedal"
+lever = 0.5
+dyno = "speed"
+dyno_setpoint = 1500.0
+
+[[point]]
+id = "idle"
+label = "600 rpm low idle, no load"
+speed_rpm = 600.0
+fuel_fraction = 0.1
+governor = "pedal"
+lever = 0.0
+dyno = "torque"
+dyno_setpoint = 0.0
+
+# ---- Plant ---------------------------------------------------------------------------------
+
+[[fault]]
+id = "air_filter_restriction"
+layer = "plant"
+target = "air_filter"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.775
+basis = "Filter loading. At fixed flow the drop scales with 1/A^2; 0.775 raises it by the ratio of the Series 60's dirty-cleaner limit 5.0 kPa to its clean-cleaner limit 3.0 kPa at full load [src:ddc-6se483-series-60-service-manual-2004 p.1681]."
+
+[[fault]]
+id = "charge_air_leak"
+layer = "plant"
+target = "cac_leak"
+hook = "area_factor"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 1.0
+basis = "Boost leak between cooler and manifold (loose clamp, split hose); leak area up to 100 mm2 as engine 1 (F2)."
+
+[[fault]]
+id = "exhaust_restriction"
+layer = "plant"
+target = "exhaust"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.58
+basis = "Blocked muffler or crushed pipe: 0.58 triples the exhaust system's drop at the same flow; the Series 60 limit is 10.1 kPa at full load [src:ddc-6se483-series-60-service-manual-2004 p.1681]."
+
+[[fault]]
+id = "turbine_efficiency"
+layer = "plant"
+target = "turb"
+hook = "eta_factor"
+range = [0.97, 1.0]
+sound = 1.0
+matrix = 0.97
+basis = "Turbine fouling: about 2.8 % efficiency recovered by cleaning, 3 % in severe cases [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.29]."
+
+[[fault]]
+id = "compressor_efficiency"
+layer = "plant"
+target = "comp"
+hook = "eta_factor"
+range = [0.973, 1.0]
+sound = 1.0
+matrix = 0.973
+basis = "Compressor fouling: 2.7 % efficiency loss in severe cases [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.30]."
+
+[[fault]]
+id = "injector_deposits"
+layer = "plant"
+target = "injector"
+hook = "flow_factor"
+range = [0.90, 1.0]
+sound = 1.0
+matrix = 0.95
+basis = "Nozzle deposits reduce delivered fuel per command; the DW10B test loses at least 5 % power [src:mcgilvery-imperial-diesel-injector-nozzle-deposits p.4]; down to 0.90 (F5)."
+
+[[fault]]
+id = "thermostat_stuck_open"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 1.0
+basis = "Valves held at full lift: all pump flow through the radiator; sound, the thermostats start to open at 88 degC and are fully open at 96 degC [src:ddc-6se483-series-60-service-manual-2004 p.1681]."
+
+[[fault]]
+id = "thermostat_stuck_closed"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.0
+basis = "Valves held shut: only the leak path reaches the radiator [src:ddc-6se483-series-60-service-manual-2004 p.1681]."
+
+[[fault]]
+id = "coolant_pump_wear"
+layer = "plant"
+target = "coolant_pump"
+hook = "flow_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Impeller erosion or belt slip lowers coolant flow; no open rate (F6)."
+
+[[fault]]
+id = "oil_viscosity_loss"
+layer = "plant"
+target = "oil"
+hook = "viscosity_factor"
+range = [0.70, 1.0]
+sound = 1.0
+matrix = 0.77
+basis = "Fuel dilution or shear of a 15W-40 oil: the 12 cSt abnormal (0.77 of a new oil's 15.6 cSt at 100 degC) and 11 cSt critical (0.70) limits [src:navistar-ik1200776-understanding-used-oil-analysis-2014 p.2] [src:deere-plus-50-ii-product-specification-sheet p.1]."
+
+# ---- Unit injectors (DDEC IV design, Section 2) ---------------------------------------------
+
+[[fault]]
+id = "injector3_slow"
+layer = "injector"
+target = "3"
+hook = "response_factor"
+range = [0.25, 2.5]
+sound = 1.0
+matrix = 2.0
+basis = "Solenoid response time 2.8 ms (twice the 1.4 ms nominal), beyond the 2.5 ms limit: SID 3 FMI 0 (flash 61) and cylinder 3 loses the fuel of the excess (DQ8)."
+
+[[fault]]
+id = "injector5_fast"
+layer = "injector"
+target = "5"
+hook = "response_factor"
+range = [0.25, 2.5]
+sound = 1.0
+matrix = 0.3
+basis = "Solenoid response time 0.42 ms, below the 0.5 ms limit: SID 5 FMI 1 (flash 71); the compensation holds at the limit and cylinder 5 delivers more (DQ8)."
+
+# ---- Sensor chain ------------------------------------------------------------------------------
+
+[[fault]]
+id = "cts_open"
+layer = "sensor"
+target = "cts"
+hook = "open_signal"
+basis = "Wiring stage: open signal wire; the pin goes to the pull-up above 95 % of the supply: PID 110 FMI 3 (flash 14) [src:ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000 p.252]."
+
+[[fault]]
+id = "cts_bias"
+layer = "sensor"
+target = "cts"
+hook = "bias"
+range = [-15.0, 15.0]
+sound = 0.0
+matrix = 15.0
+basis = "Element stage, offset (K); four times the 3.4 K tolerance of a generic NTC at 100 degC [src:bosch-motorsport-ntc-m12-datasheet p.1]: the reading crosses the 99 degC protection threshold (DQ4) at full load."
+
+[[fault]]
+id = "ats_bias"
+layer = "sensor"
+target = "ats"
+hook = "bias"
+range = [-15.0, 15.0]
+sound = 0.0
+matrix = 15.0
+basis = "Element stage, offset (K), as cts_bias [src:bosch-motorsport-ntc-m12-datasheet p.1]; the smoke limit reads the air temperature."
+
+[[fault]]
+id = "ots_stuck"
+layer = "sensor"
+target = "ots"
+hook = "stuck"
+basis = "Element stage: output frozen at its value at onset."
+
+[[fault]]
+id = "tbs_gain"
+layer = "sensor"
+target = "tbs"
+hook = "gain"
+range = [0.8, 1.2]
+sound = 1.0
+matrix = 0.8
+basis = "Element stage, span error of the turbo boost sensor (F7); the smoke limit reads the boost."
+
+[[fault]]
+id = "tbs_series_resistance"
+layer = "sensor"
+target = "tbs"
+hook = "series_resistance"
+range = [0.0, 5000.0]
+sound = 0.0
+matrix = 5000.0
+basis = "Wiring stage: corroded connector, series resistance (ohm) against the pull-down (F7)."
+
+[[fault]]
+id = "ops_short_ground"
+layer = "sensor"
+target = "ops"
+hook = "short_ground"
+basis = "Wiring stage: signal shorted to ground, below 5 % of the supply: PID 100 FMI 4 (flash 36) [src:ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000 p.252]."
+
+[[fault]]
+id = "fts_short_supply"
+layer = "sensor"
+target = "fts"
+hook = "short_supply"
+basis = "Wiring stage: signal shorted to the 5 V supply, above 95 %: PID 174 FMI 3 (flash 23) once the engine is warm (DQ6) [src:ddc-6se497-ddec-iii-iv-single-ecm-troubleshooting-guide-2000 p.252]."
+
+# ---- Controller ----------------------------------------------------------------------------------
+
+[[fault]]
+id = "spurious_s1_0"
+layer = "ecu"
+target = "s1.0"
+hook = "force"
+basis = "Controller: injector 1 response time long (flash 61) set without a cause (diagnostic software fault)."
+
+# ---- J1939 datalink ------------------------------------------------------------------------------
+
+[[fault]]
+id = "et1_stop"
+layer = "datalink"
+target = "65262"
+hook = "stop"
+basis = "ET1 no longer broadcast."
+
+[[fault]]
+id = "eec1_drop"
+layer = "datalink"
+target = "61444"
+hook = "drop"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 0.5
+basis = "Half the EEC1 instances lost."
+
+[[fault]]
+id = "eec1_corrupt"
+layer = "datalink"
+target = "61444"
+hook = "corrupt"
+byte = 4
+mask = 1
+basis = "EEC1 byte 5 (speed high byte) bit 1 flipped: +32 rpm on SPN 190."
+
+# ---- Combinations --------------------------------------------------------------------------------
+
+[[combination]]
+id = "charge_air_leak+tbs_gain"
+faults = ["charge_air_leak", "tbs_gain"]

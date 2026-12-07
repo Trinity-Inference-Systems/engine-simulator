@@ -1,0 +1,38 @@
+# Normally closed fault edges of engine 3 (245-300 hp variant), DT 466 EPA04
+# (faults and harness design, Section 3.1), matching navistar-dt466-epa04.fault-edges.toml:
+# every composed run appends the restriction below to the topology and the group to the
+# parameter set; a closed edge carries no flow, so the sound engine is unchanged. The
+# plant fault `cac_leak` `area_factor` opens it (0 closed, 1 the full area).
+
+# Charge air leak downstream of the cooler: intake manifold to ambient (a split hose or a
+# loose clamp between the cooler outlet and the manifold).
+[[restriction]]
+id = "cac_leak"
+from = "im"
+to = "amb"
+params = "cac_leak"
+normally_closed = true
+
+[groups.cac_leak]
+type = "orifice"
+
+[groups.cac_leak.area_m2]
+value = 1.0e-4
+unit = "m2"
+class = "assumed"
+assumptions = ["F2"]
+note = "largest leak of the catalogue, engine 1's: 100 mm2, an 11 mm hole"
+
+[groups.cac_leak.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "the effective area carries the discharge coefficient, as for the engine's other restrictions (engine 1's E5)"
+
+[groups.cac_leak.pi_lin]
+value = 0.99
+unit = "1"
+class = "assumed"
+assumptions = ["N28"]
+note = "engine 1's E6, as the engine's other restrictions"

@@ -1,0 +1,142 @@
+# Topology of engine 3, Navistar DT 466 EPA04 (plant assembly design, section 2.2; VGT, EGR
+# and ICP design docs/design/vgt-egr-icp.md): variable-geometry turbine whose vane position
+# is a first-order actuator, air-to-air charge air cooler, high-pressure cooled EGR from the
+# exhaust manifold through a coolant-cooled cooler and the EGR valve into the intake
+# manifold after the cooler, oxidation catalyst after the turbine. Every number lives in the
+# parameter set (navistar-dt466-epa04.params.toml and its calibration overlay); this file
+# names components, ports and parameter groups only. The actuator order is the order of the
+# controller's command vector: VGT position (0 closed, 1 open), EGR valve position.
+
+[model]
+variant = "navistar-dt466-epa04"
+gas = "gas"
+
+[[boundary]]
+id = "amb"
+kind = "ambient"
+
+[[actuator]]
+id = "vgt"
+params = "act_vgt"
+
+[[actuator]]
+id = "egr_valve"
+params = "act_egr"
+
+[[volume]]
+id = "ci"            # compressor inlet, after the air cleaner
+params = "vol_ci"
+
+[[volume]]
+id = "co"            # compressor outlet, before the charge air cooler
+params = "vol_co"
+
+[[volume]]
+id = "im"            # intake manifold with the EGR mixer duct
+params = "vol_im"
+
+[[volume]]
+id = "em"
+params = "vol_em"
+wall = "wall_em"
+
+[[volume]]
+id = "to"            # turbine outlet, before the oxidation catalyst
+params = "vol_to"
+
+[[volume]]
+id = "dco"           # oxidation catalyst outlet and tailpipe
+params = "vol_dco"
+
+[[restriction]]
+id = "air_filter"
+from = "amb"
+to = "ci"
+params = "air_filter"
+
+[[compressor]]
+id = "comp"
+from = "ci"
+to = "co"
+shaft = "tc"
+causality = "backward"
+params = "comp"
+
+[[restriction]]
+id = "cac"
+from = "co"
+to = "im"
+params = "cac"
+[restriction.cooler]
+params = "cac_hx"
+cold = "cooling_air"
+
+[[restriction]]
+id = "egr"           # EGR cooler and valve in series, mixed after the charge air cooler
+from = "em"
+to = "im"
+params = "egr"
+actuator = "egr_valve"
+[restriction.cooler]
+params = "egr_hx"
+cold = "coolant"
+
+[[cylinders]]
+id = "cyl"
+intake = "im"
+exhaust = "em"
+crank = "crank"
+params = "cyl"
+
+[[turbine]]
+id = "turb"
+from = "em"
+to = "to"
+shaft = "tc"
+params = "turb"
+vgt = "vgt"
+
+[[restriction]]
+id = "doc"           # oxidation catalyst
+from = "to"
+to = "dco"
+params = "doc"
+
+[[restriction]]
+id = "exhaust"
+from = "dco"
+to = "amb"
+params = "exhaust"
+
+[[shaft]]
+id = "tc"
+params = "tc"
+
+[crank]
+mode = "free"
+params = "crank"
+
+[thermal]
+params = "thermal"
+
+[[sensor_location]]
+id = "imt"
+signal = "im.t_k"             # MAT sits in the intake manifold, after the EGR mixer
+
+[[sensor_location]]
+id = "map"
+signal = "im.p_pa"
+
+[[sensor_location]]
+id = "ebp"
+signal = "em.p_pa"            # EBP reads the exhaust manifold through its tube
+
+[integration]
+tick_s = 0.001
+air_path = "sdirk3"
+substeps = 1
+newton_tol = 1e-10
+newton_max_iter = 8
+newton_reuse = 0.01
+truth_every_ticks = 10
+measured_every_ticks = 10

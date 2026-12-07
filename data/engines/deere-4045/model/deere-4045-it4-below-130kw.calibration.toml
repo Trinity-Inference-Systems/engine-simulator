@@ -1,0 +1,426 @@
+# Calibration overlay: values the parameter build cannot compute without the
+# kernel's equations (class derived) and fitted values (class calibrated).
+# Written by `cargo run --release -p esim-bench --bin esim-calibrate`; do not edit.
+
+[calibration]
+base_params_hash = "sha256:657320d9fb7caa1a198d7d7cbb42055f6281e91c7b8d0e688a179cd40ce753bb"
+iterations = 31
+max_relative_change = 1.2359316006183008e-5
+rated_air_flow_kg_per_s = [0.1295600793292263, 0.12945378908498603]
+rated_p_im_pa = [220999.9975031767, 221000.0]
+rated_t_co_k = [421.1613878318427, 421.15]
+smoke_fuel_over_full_load_fuel = 1.069651959701092
+rated_q_rej_w = [63864.5618256138, 63000.0]
+calibration_torque_n_m = [[373.24115474822185, 374.0], [446.4629026724387, 445.0], [482.1676412743441, 480.0], [456.0954146138221, 462.0], [453.2178925648858, 450.0]]
+motored_pmep_pa = 68173.59975437596
+motored_p_max_pa = 4361628.148375356
+egr_valve_and_fraction = [[1.110412184732958, 0.199999999997937], [1.2060632620511866, 0.1333332034192498], [1.3103221716464242, 0.08333310598420016], [1.3484212499334258, 0.033333008549069454], [0.0, 0.0]]
+smoke_constraint_check = 1.069651959701092
+
+[groups.air_filter]
+type = "orifice"
+
+[groups.air_filter.area_m2]
+value = 0.001579679984527968
+unit = "m2"
+class = "derived"
+derivation = "orifice law inverted for the area that passes the rated air flow (air.intake_flow at the test conditions, A1) with the test intake restriction (rating.test_intake_restriction)"
+
+[groups.ca]
+type = "crank_angle"
+
+[groups.ca.cd_iv]
+value = 0.381954847202971
+unit = "1"
+class = "calibrated"
+calibration = "rated air flow air.intake_flow (A1) at the target charge density, crank-angle level (crank-angle design, Section 10)"
+
+[groups.ca.dur_d0_deg]
+value = 34.4654972989989
+unit = "deg"
+class = "calibrated"
+calibration = "least-squares quadratic in n/1000 rpm through the mixing-controlled burn durations at which the crank-angle brake torque equals the published torque at 2200, 1800, 1500 and 1200 rpm (rating.full_load_curve), crank-angle design, Section 10"
+
+[groups.ca.dur_d1_deg]
+value = 9.351817303857189
+unit = "deg"
+class = "calibrated"
+calibration = "least-squares quadratic in n/1000 rpm through the mixing-controlled burn durations at which the crank-angle brake torque equals the published torque at 2200, 1800, 1500 and 1200 rpm (rating.full_load_curve), crank-angle design, Section 10"
+
+[groups.ca.dur_d2_deg]
+value = -0.9060613053250262
+unit = "deg"
+class = "calibrated"
+calibration = "least-squares quadratic in n/1000 rpm through the mixing-controlled burn durations at which the crank-angle brake torque equals the published torque at 2200, 1800, 1500 and 1200 rpm (rating.full_load_curve), crank-angle design, Section 10"
+
+[groups.cac]
+type = "orifice"
+
+[groups.cac.area_m2]
+value = 0.0006781835272755966
+unit = "m2"
+class = "derived"
+derivation = "effective area for the rated drop (air.cac.pressure_drop.max, A9) at the rated air flow into the intake manifold pressure, upstream at the compressor outlet temperature (thermal design, Charge air cooler P1)"
+
+[groups.cac_hx]
+type = "heat_exchanger"
+
+[groups.cac_hx.c_cold_w_per_k]
+value = 3000.0
+unit = "W/K"
+class = "derived"
+derivation = "cooling-air capacity rate (Q_rej + Q_cac) / cooling-air temperature rise (A2)"
+
+[groups.cac_hx.c_hot_w_per_k]
+value = 131.04252058825233
+unit = "W/K"
+class = "derived"
+derivation = "rated air flow x mean c_p over the cooler"
+
+[groups.cac_hx.eps]
+value = 0.7444986190116235
+unit = "1"
+class = "derived"
+derivation = "(T_in - T_out)/(T_in - T_amb) with h(T_out) = h(T_in) - Q_cac/W: compressor outlet temperature, cooler heat rejection and air flow at rated (thermal design)"
+
+[groups.cac_hx.mdot_cold_ref_kg_per_s]
+value = 2.990235489660584
+unit = "kg/s"
+class = "derived"
+derivation = "cooling-air capacity rate / c_p of air at ambient"
+
+[groups.cac_hx.mdot_hot_ref_kg_per_s]
+value = 0.12945378908498603
+unit = "kg/s"
+class = "derived"
+derivation = "rated air flow (air.intake_flow at the test conditions, A1)"
+
+[groups.comp]
+type = "compressor"
+
+[groups.comp.duct_area_m2]
+value = 0.0021636957447386026
+unit = "m2"
+class = "derived"
+derivation = "duct of the scaled impeller diameter D2_b sqrt(s_W) (S1, E3)"
+
+[groups.comp.s_eta]
+value = 0.8697445016952907
+unit = "1"
+class = "calibrated"
+calibration = "rated compressor outlet temperature air.compressor_outlet_temp (turbomachinery design 10, step 2)"
+
+[groups.comp.s_n]
+value = 1.790913865341668
+unit = "1"
+class = "derived"
+derivation = "1/sqrt(s_W), geometric similarity S1 (step 3)"
+
+[groups.comp.s_pi]
+value = 0.8383349179938198
+unit = "1"
+class = "derived"
+derivation = "(Pi_target - 1)/(Pi_base - 1): rated compressor pressure ratio from the intake manifold pressure plus the cooler drop over ambient less the intake restriction (step 2)"
+
+[groups.comp.s_w]
+value = 0.31178168684658075
+unit = "W"
+class = "derived"
+derivation = "corrected rated air flow over the LiU base point's (E1) (turbomachinery design 10, step 2)"
+
+[groups.crank]
+type = "crank"
+
+[groups.crank.a0_pa]
+value = 14573.871012085005
+unit = "Pa"
+class = "calibrated"
+calibration = "4045TF285 friction power 13 kW at 2200 rpm (sibling) less its water pump (A40), motored plant state, thermal design (F5), step 2"
+
+[groups.cyl]
+type = "cylinders"
+
+[groups.cyl.c_0]
+value = 0.8209687996114198
+unit = "1"
+class = "calibrated"
+calibration = "least squares on brake torque at 2200, 1800, 1500, 1200 rpm (rating.full_load_curve), step 3"
+
+[groups.cyl.c_e]
+value = 98.91094316379414
+unit = "1"
+class = "derived"
+derivation = "c_i times the squared ratio of the intake to the exhaust valve's effective area at peak lift (crank-angle design, Section 8)"
+
+[groups.cyl.c_i]
+value = 262.661222847372
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level with c_p0_pa (crank-angle design, Section 8)"
+
+[groups.cyl.c_n1]
+value = 0.17804772118287376
+unit = "1"
+class = "calibrated"
+calibration = "as c_0"
+
+[groups.cyl.c_n2]
+value = -0.04693445966169851
+unit = "1"
+class = "calibrated"
+calibration = "as c_0"
+
+[groups.cyl.c_p0_pa]
+value = 1108.5952143731797
+unit = "Pa"
+class = "derived"
+derivation = "generated from the crank-angle level: least squares of (P1) with c_p1 = 1 on its pumping mean effective pressure at the calibration points 2200, 1800, 1500, 1200 and 1000 rpm and motored at 2200 rpm (crank-angle design, Section 8)"
+
+[groups.cyl.c_v0]
+value = 0.9954406025929567
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares quadratic in n/1000 rpm through its volumetric efficiency over the factors (A4) and (A5) at the calibration points 2200, 1800, 1500, 1200 and 1000 rpm, at the plant's manifold states (crank-angle design, Section 8)"
+
+[groups.cyl.c_v1]
+value = 0.04406116328063185
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares quadratic in n/1000 rpm through its volumetric efficiency over the factors (A4) and (A5) at the calibration points 2200, 1800, 1500, 1200 and 1000 rpm, at the plant's manifold states (crank-angle design, Section 8)"
+
+[groups.cyl.c_v2]
+value = -0.03609441695618461
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares quadratic in n/1000 rpm through its volumetric efficiency over the factors (A4) and (A5) at the calibration points 2200, 1800, 1500, 1200 and 1000 rpm, at the plant's manifold states (crank-angle design, Section 8)"
+
+[groups.cyl.ha_ref_w_per_k]
+value = 32.802341369732986
+unit = "W/K"
+class = "derived"
+derivation = "generated from the crank-angle level: least-squares level of (W1)-(W2) on its Woschni wall heat across the calibration speeds and rated-speed part loads (crank-angle design, Section 8); heat rejection is held out"
+
+[groups.cyl.mdot_ref_kg_per_s]
+value = 0.13483900249201453
+unit = "kg/s"
+class = "derived"
+derivation = "reference flow of the wall-heat scaling (W1): rated exhaust flow, air (A1) plus fuel"
+
+[groups.cyl.theta_g]
+value = 0.9999999965729316
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: with wall_exponent and (hA)_ref, least squares of (W1)-(W2) on its wall heat at the calibration points 2200, 1800, 1500, 1200 and 1000 rpm and rated-speed part loads 0.85, 0.70 and 0.55 of rated fuel (grid 0.005, exponent 0.5-0.8, theta_g 0.3-1.0; crank-angle design, Section 8)"
+
+[groups.cyl.wall_exponent]
+value = 0.6395389839266928
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level with theta_g (crank-angle design, Section 8)"
+
+[groups.cyl.x_cv]
+value = 0.2102760591986375
+unit = "1"
+class = "derived"
+derivation = "generated from the crank-angle level: least squares of (P2) on its peak pressure at the calibration points 2200, 1800, 1500, 1200 and 1000 rpm (crank-angle design, Section 8)"
+
+[groups.dpf]
+type = "orifice"
+
+[groups.dpf.area_m2]
+value = 0.0017611703759126253
+unit = "m2"
+class = "derived"
+derivation = "orifice law inverted for the area that passes the rated exhaust flow with the clean exhaust filter drop (aftertreatment.exhaust_filter.pressure_drop_clean) into the tailpipe pressure, at the turbine outlet temperature (I2)"
+
+[groups.egr_hx]
+type = "heat_exchanger"
+
+[groups.egr_hx.c_cold_w_per_k]
+value = 1873.9941372026155
+unit = "W/K"
+class = "derived"
+derivation = "coolant flow through the cooler x c_p"
+
+[groups.egr_hx.c_hot_w_per_k]
+value = 36.66250611005424
+unit = "W/K"
+class = "derived"
+derivation = "reference EGR flow (rated full-load EGR flow W_air * f_rated / (1 - f_rated) (I6)) x c_p of exhaust at the published exhaust temperature"
+
+[groups.egr_hx.eps]
+value = 0.93
+unit = "1"
+class = "derived"
+derivation = "the design effectiveness I10"
+
+[groups.egr_hx.mdot_cold_ref_kg_per_s]
+value = 0.5110854450810632
+unit = "kg/s"
+class = "derived"
+derivation = "coolant fraction I10 x rated pump flow"
+
+[groups.egr_hx.mdot_hot_ref_kg_per_s]
+value = 0.03236344727124651
+unit = "kg/s"
+class = "derived"
+derivation = "reference EGR flow: rated full-load EGR flow W_air * f_rated / (1 - f_rated) (I6)"
+
+[groups.exh_throttle]
+type = "orifice"
+
+[groups.exh_throttle.area_m2]
+value = 0.004400346475744117
+unit = "m2"
+class = "derived"
+derivation = "orifice law inverted for the area that passes the rated exhaust flow with the open throttle drop (I3) into the filter inlet pressure"
+
+[groups.exhaust]
+type = "orifice"
+
+[groups.exhaust.area_m2]
+value = 0.004868230053649798
+unit = "m2"
+class = "derived"
+derivation = "orifice law inverted for the test back pressure rating.test_exhaust_backpressure at the plant's rated exhaust flow and turbine outlet temperature"
+
+[groups.tc]
+type = "shaft"
+
+[groups.tc.inertia_kg_m2]
+value = 1.8997416764107726e-5
+unit = "kg m2"
+class = "derived"
+derivation = "LiU J_tc x s_W^2.5 (S1, step 3)"
+
+[groups.tc.omega_max_rad_per_s]
+value = 23066.524226717927
+unit = "rad/s"
+class = "derived"
+derivation = "scaled map maximum corrected speed (range check bound)"
+
+[groups.thermal]
+type = "thermal"
+
+[groups.thermal.c_coolant_j_per_k]
+value = 63258.88968736473
+unit = "J/K"
+class = "derived"
+derivation = "rho c_p of the coolant at 90 degC x coolant volume (used by the energy check only: the coolant node holds its energy)"
+
+[groups.thermal.cp_air_j_per_kg_k]
+value = 1003.2654653364857
+unit = "J/(kg K)"
+class = "derived"
+derivation = "c_p of dry air at the test ambient temperature"
+
+[groups.thermal.fan_rho_ref_kg_per_m3]
+value = 1.1568221118950128
+unit = "kg/m3"
+class = "derived"
+derivation = "dry air at the test conditions (rating.test_barometer, rating.test_air_temp)"
+
+[groups.thermal.fan_vdot_ref_m3_per_s]
+value = 2.584870620049111
+unit = "m3/s"
+class = "derived"
+derivation = "cooling-air flow of the rated design point (A2) at the test density, scaled to the fan reference speed 2024 rpm by the fan law (flow proportional to speed), the fan turning at 0.92 times the engine speed"
+
+[groups.thermal.g_mc_w_per_k]
+value = 997.3580314308981
+unit = "W/K"
+class = "derived"
+derivation = "((1 - x_pc) Q_wall + (1 - x_fo) P_fric - Q_surf) / 35 K at the plant's rated state (A29)"
+
+[groups.thermal.g_oc_w_per_k]
+value = 913.6847029630787
+unit = "W/K"
+class = "derived"
+derivation = "(x_pc Q_wall + x_fo P_fric + P_bearing) / 15 K at the plant's rated state (A29)"
+
+[groups.thermal.pump_mdot_ref_kg_per_s]
+value = 5.110854450810632
+unit = "kg/s"
+class = "derived"
+derivation = "rated coolant flow x coolant density at 95 degC"
+
+[groups.thermal.rad_c_cold_w_per_k]
+value = 3000.0
+unit = "W/K"
+class = "derived"
+derivation = "cooling-air capacity rate of the charge air cooler (same cooling air, A2, A7)"
+
+[groups.thermal.rad_c_hot_w_per_k]
+value = 18739.941372026155
+unit = "W/K"
+class = "derived"
+derivation = "rated coolant flow (cooling.coolant_flow) x rho c_p of the coolant at 95 degC"
+
+[groups.thermal.rad_eps]
+value = 0.3387096774193548
+unit = "1"
+class = "derived"
+derivation = "limit-sized radiator (A35): rated heat rejection at the minimum air-to-boil ambient (cooling.air_to_boil.min) and the maximum top tank temperature (cooling.coolant_temp.max), air inlet raised by the charge air cooler (A7)"
+
+[groups.thermal.rad_mdot_cold_ref_kg_per_s]
+value = 2.990235489660584
+unit = "kg/s"
+class = "derived"
+derivation = "cooling-air capacity rate / c_p of air at ambient"
+
+[groups.thermal.rad_mdot_hot_ref_kg_per_s]
+value = 5.110854450810632
+unit = "kg/s"
+class = "derived"
+derivation = "rated coolant flow x coolant density at 95 degC"
+
+[groups.turb]
+type = "turbine"
+
+[groups.turb.r0]
+value = 1.55
+unit = "1"
+class = "derived"
+derivation = "upper zero of Form Z: least squares against LiU's Form Q over BSR 0.7-0.95 and 0.8-1.2 x the base point's speed parameter, clamped to [1.55, 2] (turbomachinery design 6.3, E9); the least-squares optimum 1.5000 on (1.5, 2] is clamped to the design bound"
+
+[groups.turb.r_t_m]
+value = 0.024289275348092255
+unit = "m"
+class = "derived"
+derivation = "LiU tip radius x sqrt(s_W) (S1): blade speed ratio unchanged at scaled points"
+
+[groups.turb.s_n_t]
+value = 1.790913865341668
+unit = "1"
+class = "derived"
+derivation = "the compressor's s_N on the common shaft (S1)"
+
+[groups.turb.s_w_t]
+value = 0.388719377251237
+unit = "1"
+class = "calibrated"
+calibration = "rated intake manifold pressure air.intake_manifold_pressure with the wastegate set to the PWX overboost limit (I25) and split-range EGR valve + exhaust throttle supplying full-load EGR (I6, I7; CTM114619 p.504); the smoke constraint at 1000 rpm is a check (record)"
+
+[groups.wall_em]
+type = "wall"
+
+[groups.wall_em.ha_ref_w_per_k]
+value = 17.967225148987946
+unit = "W/K"
+class = "derived"
+derivation = "Gnielinski with the Filonenko friction factor on the runner (A19) at the rated exhaust flow, air transport properties at 750 K (A13) (thermal design, Wall node)"
+
+[groups.wall_em.mdot_ref_kg_per_s]
+value = 0.13483900249201453
+unit = "kg/s"
+class = "derived"
+derivation = "rated exhaust flow: air flow (A1) plus fuel flow from the full-load table at rated"
+
+[groups.wg]
+type = "orifice"
+
+[groups.wg.area_m2]
+value = 0.0002938473170763155
+unit = "m2"
+class = "derived"
+derivation = "LiU wastegate area x s_W x the area factor (E14): the turbine housing and its bypass port scaled with the compressor flow (S1)"

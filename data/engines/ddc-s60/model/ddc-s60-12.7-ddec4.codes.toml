@@ -1,0 +1,220 @@
+# Diagnostic codes the DDEC IV controller model of the Series 60 12.7 L implements
+# (design docs/design/ddec-iv-eui-j1587.md, Section 4). Code, flash code and text are the
+# fact ecu.dtc_list (DDEC III/IV single ECM list in TM 9-2320-302-20, file pages 122-125),
+# checked by tools/params/tests/test_ddc_s60.py; the condition names what the controller
+# evaluates, its thresholds are leaves of the parameter set's `ddec` group.
+#
+# code: J1587 PID ("p") or SID ("s") number and FMI, as the fact writes it.
+# kind: "electronic" (CEL), "protection" (CEL and SEL, engine protection).
+# condition: high/low <channel> (pin above the 95 % or below the 5 % fault voltage),
+#   protect_coolant, protect_oil_t, protect_oil_p, overspeed, eui_long, eui_short.
+
+[[code]]
+code = "p091 3"
+flash = 21
+text = "Throttle position sensor input voltage high"
+kind = "electronic"
+condition = "high tps"
+
+[[code]]
+code = "p091 4"
+flash = 22
+text = "Throttle position sensor input voltage low"
+kind = "electronic"
+condition = "low tps"
+
+[[code]]
+code = "p100 1"
+flash = 45
+text = "Oil pressure low"
+kind = "protection"
+condition = "protect_oil_p"
+
+[[code]]
+code = "p100 3"
+flash = 35
+text = "Oil pressure sensor input voltage high"
+kind = "electronic"
+condition = "high ops"
+
+[[code]]
+code = "p100 4"
+flash = 36
+text = "Oil pressure sensor input voltage low"
+kind = "electronic"
+condition = "low ops"
+
+[[code]]
+code = "p102 3"
+flash = 33
+text = "Turbo boost pressure sensor input voltage high"
+kind = "electronic"
+condition = "high tbs"
+
+[[code]]
+code = "p102 4"
+flash = 34
+text = "Turbo boost pressure sensor input voltage low"
+kind = "electronic"
+condition = "low tbs"
+
+[[code]]
+code = "p110 0"
+flash = 44
+text = "Coolant temperature high"
+kind = "protection"
+condition = "protect_coolant"
+
+[[code]]
+code = "p110 3"
+flash = 14
+text = "Coolant temperature sensor input voltage high"
+kind = "electronic"
+condition = "high cts"
+
+[[code]]
+code = "p110 4"
+flash = 15
+text = "Coolant temperature sensor input voltage low"
+kind = "electronic"
+condition = "low cts"
+
+[[code]]
+code = "p172 3"
+flash = 27
+text = "Air temperature sensor input voltage high"
+kind = "electronic"
+condition = "high ats"
+
+[[code]]
+code = "p172 4"
+flash = 28
+text = "Air temperature sensor input voltage low"
+kind = "electronic"
+condition = "low ats"
+
+[[code]]
+code = "p174 3"
+flash = 23
+text = "Fuel temperature sensor input voltage high"
+kind = "electronic"
+condition = "high fts"
+
+[[code]]
+code = "p174 4"
+flash = 24
+text = "Fuel temperature sensor input voltage low"
+kind = "electronic"
+condition = "low fts"
+
+[[code]]
+code = "p175 0"
+flash = 44
+text = "Oil temperature high"
+kind = "protection"
+condition = "protect_oil_t"
+
+[[code]]
+code = "p175 3"
+flash = 14
+text = "Oil temperature sensor input voltage high"
+kind = "electronic"
+condition = "high ots"
+
+[[code]]
+code = "p175 4"
+flash = 15
+text = "Oil temperature sensor input voltage low"
+kind = "electronic"
+condition = "low ots"
+
+[[code]]
+code = "p190 0"
+flash = 85
+text = "Engine overspeed"
+kind = "electronic"
+condition = "overspeed"
+
+[[code]]
+code = "s001 0"
+flash = 61
+text = "Injector #1 response time long"
+kind = "electronic"
+condition = "eui_long 1"
+
+[[code]]
+code = "s001 1"
+flash = 71
+text = "Injector #1 response time short"
+kind = "electronic"
+condition = "eui_short 1"
+
+[[code]]
+code = "s002 0"
+flash = 61
+text = "Injector #2 response time long"
+kind = "electronic"
+condition = "eui_long 2"
+
+[[code]]
+code = "s002 1"
+flash = 71
+text = "Injector #2 response time short"
+kind = "electronic"
+condition = "eui_short 2"
+
+[[code]]
+code = "s003 0"
+flash = 61
+text = "Injector #3 response time long"
+kind = "electronic"
+condition = "eui_long 3"
+
+[[code]]
+code = "s003 1"
+flash = 71
+text = "Injector #3 response time short"
+kind = "electronic"
+condition = "eui_short 3"
+
+[[code]]
+code = "s004 0"
+flash = 61
+text = "Injector #4 response time long"
+kind = "electronic"
+condition = "eui_long 4"
+
+[[code]]
+code = "s004 1"
+flash = 71
+text = "Injector #4 response time short"
+kind = "electronic"
+condition = "eui_short 4"
+
+[[code]]
+code = "s005 0"
+flash = 61
+text = "Injector #5 response time long"
+kind = "electronic"
+condition = "eui_long 5"
+
+[[code]]
+code = "s005 1"
+flash = 71
+text = "Injector #5 response time short"
+kind = "electronic"
+condition = "eui_short 5"
+
+[[code]]
+code = "s006 0"
+flash = 61
+text = "Injector #6 response time long"
+kind = "electronic"
+condition = "eui_long 6"
+
+[[code]]
+code = "s006 1"
+flash = 71
+text = "Injector #6 response time short"
+kind = "electronic"
+condition = "eui_short 6"

@@ -1,0 +1,1043 @@
+# Audit ledger of the literature slice: one item per shared quantity of data/audit/slices.toml.
+# scope: general (one value serves every engine), engine (a property of each engine; the value here is the
+# class fallback), setting (numerical setting or property of the simulated test rig).
+
+[[item]]
+name = "beta_per_k"
+scope = "general"
+quantity = "Volumetric thermal expansion coefficient of liquid diesel fuel, used to correct fuel density with fuel temperature."
+searched = [
+  "stored documents, full-text search 'thermal expansion fuel coefficient': chevron-diesel-fuels-technical-review-2007 p.40 prints a typical value of 0.00083 per degree Celsius for diesel fuel",
+  "stored engine documents of all three engines, same search: no value printed",
+  "not searched further: ASTM D1250 / API MPMS 11.1 volume correction tables give the coefficient as a function of density (paywalled)",
+]
+outcome = "literature"
+kind = "literature"
+value = 0.00083
+facts = []
+citations = ["chevron-diesel-fuels-technical-review-2007 p.40"]
+paywalled = [
+  "ASTM D1250-19e1, Standard Guide for the Use of the Joint API and ASTM Adjunct for Temperature and Pressure Volume Correction Factors for Generalized Crude Oils, Refined Products, and Lubricating Oils (API MPMS Chapter 11.1), https://www.astm.org/d1250-19e01.html",
+]
+decision = "Adopt 0.00083 1/K, the value a fuel maker prints for diesel fuel; the present 0.0008 was a rounded guess of the same quantity and the range 0.0007-0.0009 stays."
+
+[[item]]
+name = "c_gamma_transfer"
+scope = "general"
+quantity = "Coefficients of the cycle-mean ratio of specific heats of the cylinder gas as a function of fuel-air equivalence ratio, taken from the LiU Diesel 2 model; a property of diesel combustion products, not of one engine."
+searched = [
+  "stored documents: liu-diesel2-software-2018 (parameter file under data/reference/liu-diesel2) holds the fitted coefficients for a 12.7 L heavy-duty diesel",
+  "stored documents, mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.2 (added in this audit): charts of gamma of unburned and burned hydrocarbon-air mixtures against temperature and lambda (1.25-1.36 over 300-1800 K), as figures only",
+  "stored documents, cantera-gri30-yaml: species thermodynamic data from which gamma of any burned-gas composition can be computed; no ready gamma(phi) for diesel products",
+  "web query 'A Temperature-dependent Model of Ratio of Specific Heats Applying in Diesel Engine' (hdl.handle.net/11250/2452262) seen in results, not opened",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["liu-diesel2-software-2018", "mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.2"]
+paywalled = []
+decision = "Keep: the coefficients are a fit to gas properties and to a heavy-duty diesel of the same class, and gas composition at a given equivalence ratio does not depend on the engine. The +/-50 % range on c_gamma1 is wider than the spread of the charts in the lecture notes and can stay as the sensitivity range."
+
+[[item]]
+name = "c_visc_n_m_s"
+scope = "engine"
+quantity = "Viscous friction coefficient of the turbocharger shaft bearings (friction torque per unit shaft speed), a property of each engine's turbocharger bearing system."
+searched = [
+  "stored documents, leufven-2013-liu-diss-1516-centrifugal-compressors p.46: k_f = 3.23e-6 kg m2/s for a Garrett GT1749MV passenger-car turbocharger, the only printed value",
+  "stored documents, full-text search 'bearing friction turbocharger': marelli-2020-sae-2020-01-1010-turbocharger-heat-transfer and soler-2020-upv-thesis-radial-turbochargers-unsteady discuss mechanical losses of small automotive turbochargers without a coefficient for a heavy-duty unit",
+  "stored turbocharger documents of the three engines (parts listings, service manuals): no bearing friction data",
+  "web: no dedicated query for bearing friction of the specific turbocharger models; the engine slices search by turbocharger part number",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["leufven-2013-liu-diss-1516-centrifugal-compressors p.46"]
+paywalled = []
+decision = "Keep the value with its range 0 to 1e-5: it is printed, but for a turbocharger several times smaller than the ones modelled, so it transfers only in order of magnitude. Each engine slice should replace it if the turbocharger maker publishes mechanical efficiency for the actual unit."
+
+[[item]]
+name = "cac_mixed_hot"
+scope = "setting"
+quantity = "Choice of effectiveness formula for the charge air cooler (and EGR cooler): single-pass crossflow with the cooling air treated as the mixed stream."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.139: effectiveness formulas for crossflow with one stream mixed and with both unmixed; p.148 problem 3.26: a both-unmixed exchanger differs by -1.8 % in area from a one-unmixed exchanger in the worked case",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit): air-to-air aftercoolers described, no flow-arrangement data",
+  "no engine document search: the cooler core belongs to the installation, not to the engine",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.139", "lienhard-2024-a-heat-transfer-textbook-6e p.148"]
+paywalled = []
+decision = "Keep: this is a modelling choice between two textbook formulas whose results differ by one to two percent, which the cited textbook case confirms."
+
+[[item]]
+name = "cetane"
+scope = "general"
+quantity = "Cetane number of the diesel fuel burned, which sets the ignition delay; a property of the fuel in the tank, bounded by each engine maker's fuel specification."
+searched = [
+  "stored documents, chevron-diesel-fuels-technical-review-2007 p.47 (Table 4.7): typical ULSD cetane number 44; p.105: United States minimum 40, European Union minimum 51",
+  "stored engine documents, full-text search 'cetane number': ddc-7se270-lubricating-oil-fuel-filters-2007 p.26 and ddc-6se483-series-60-service-manual-2004 p.1827 print the Detroit Diesel minimum; navistar-eges-265-2 p.428 discusses cetane; the engine slices record those limits",
+  "not searched: fuel survey reports with measured distributions of cetane number of retail US diesel",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["chevron-diesel-fuels-technical-review-2007 p.47", "chevron-diesel-fuels-technical-review-2007 p.105"]
+paywalled = [
+  "ASTM D975, Standard Specification for Diesel Fuel, https://www.astm.org/d0975-23a.html",
+]
+decision = "Keep 44 with 40-55: the value is the typical ULSD figure a fuel maker prints and the lower bound is the US legal minimum. It is a property of the test fuel, so the entry should be labelled a fuel property with a source, not an assumption."
+
+[[item]]
+name = "combustion_efficiency"
+scope = "general"
+quantity = "Shape of combustion efficiency against lambda: a_c is the shortfall at stoichiometric mixture, b_c the width in lambda over which it recovers, p the sharpness of the rich-side limit eta_c <= lambda."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.4 (added in this audit): diesel engines have very little unburned gas, combustion efficiency about 99 %",
+  "stored documents, mit-ocw-2-61-2017-lec4-combustion-thermochemistry p.4: rich-side combustion efficiency falls in proportion to available oxygen (chart)",
+  "stored documents, full-text search 'combustion efficiency': no source prints diesel combustion efficiency against lambda near the smoke limit",
+  "web/academic: no dedicated query returned a measured eta_c(lambda) curve for a diesel; Heywood's Figure 3-9 is the usual reference (paywalled)",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.4", "mit-ocw-2-61-2017-lec4-combustion-thermochemistry p.4"]
+paywalled = [
+  "Heywood, Internal Combustion Engine Fundamentals, 2nd ed., McGraw-Hill 2018, ISBN 9781260116106, https://www.mheducation.com/highered/product/internal-combustion-engine-fundamentals-heywood/M9781260116106.html (Figure 3-9, combustion efficiency against equivalence ratio)",
+]
+decision = "Keep the form and values. The lean limit is bounded by the printed 99 % (the model's form tends to 100 %, a 1 % difference absorbed by the efficiency calibration); the 5 % shortfall at lambda = 1 and the width 0.12 have no printed source and stay estimates with the range 0.02-0.1."
+
+[[item]]
+name = "compressor_extension"
+scope = "engine"
+quantity = "Extension of the fitted compressor map outside its measured region: reverse-flow exponent Kt and scale K0 of the CPgui model, and two switching constants of this model (beyond-choke switch, reverse-branch cap)."
+searched = [
+  "stored documents, llamas-eriksson-2018-lith-isy-r-3102-cpgui p.10-11: reverse-flow model with parameters K0 and Kt, 'as a rule of thumb' Kt about 2 and K0 about 0.3, because that region is not measured",
+  "stored documents, leufven-eriksson-2011-ifac-surge-choke-compressor p.3: reverse flow modelled 'with a turbine like behavior'",
+  "no engine or part search: no turbocharger maker publishes reverse-flow or deep-choke data for these units",
+  "stored part documents: garrett-gt4294-731376-1-catalog-sheet-2005 p.1, the maker's compressor map for the Series 60 turbocharger family, covers the measured region only (speed lines and efficiency islands), not reverse flow or deep choke",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["llamas-eriksson-2018-lith-isy-r-3102-cpgui p.10", "llamas-eriksson-2018-lith-isy-r-3102-cpgui p.11"]
+paywalled = []
+decision = "Keep. It stands in for the unmeasured reverse-flow and deep-choke behaviour of each engine's compressor, so it is an estimate, not a setting: Kt = 2 and K0 = 0.3 are the rule-of-thumb values the model's authors print for compressors in general; x_sw and u_cap are switching constants of this implementation."
+
+[[item]]
+name = "controller_air_estimate"
+scope = "engine"
+quantity = "Structure of the simulated controller's air-mass estimate for the smoke limiter: speed-density from boost pressure, manifold temperature and the plant's own volumetric efficiency."
+searched = [
+  "stored engine documents: the sensor lists of the engines show boost pressure and manifold air temperature and no mass air flow sensor on the non-EGR variants (recorded by the engine slices)",
+  "stored documents, wahlstrom-eriksson-2011-vgt-egr-mvem p.7: speed-density cylinder air flow with a volumetric efficiency map as the standard model",
+  "new document ddc-us7063076b1-method-of-smoke-limiting-engine-2006 (Detroit Diesel patent, filed 2005): maximum fuelling from a minimum smoke-limiting air-fuel ratio and the air mass flow, the air mass flow from engine speed, intake charge density and cylinder volumetric efficiency, the density from a speed-density model using intake manifold boost and temperature; the earlier boost-based smoke control is described as the method for engines without EGR",
+  "web query 'patent Detroit Diesel Corporation electronic engine control fuel limiting boost pressure air temperature smoke control air/fuel ratio' and academic query 'smoke limiter air mass estimation speed-density boost pressure diesel engine control fuel limitation lambda': the patent above; no Deere or Navistar patent on the air estimate was found",
+]
+outcome = "sibling"
+kind = "literature"
+facts = []
+citations = ["ddc-us7063076b1-method-of-smoke-limiting-engine-2006 p.1", "wahlstrom-eriksson-2011-vgt-egr-mvem p.7"]
+paywalled = []
+decision = "Keep. The structure is now the one a maker's patent prints for Detroit Diesel engines of the next generation (speed-density air mass with volumetric efficiency from boost and manifold temperature); for the Deere it remains an assumption by analogy. That the controller's volumetric efficiency equals the plant's is still a simplification, to be stated in the entry."
+
+[[item]]
+name = "cooling_air_dt_k"
+scope = "setting"
+quantity = "Temperature rise of the cooling air across the charge air cooler and radiator stack at the design point; a property of the simulated installation (fan, core and shroud), not of the engine."
+searched = [
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit), search 'temperature rise', 'air flow': describes radiator air flow qualitatively, prints no design air temperature rise",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit) p.369, p.401, p.431: the air rise follows from heat rejection and airflow; air reaches the radiator at least 10 F above ambient by recirculation; no typical core rise printed",
+  "stored engine documents, full-text search 'charge air cooler ambient': Deere performance curves print charge-air-cooler outlet temperature at 25 C ambient, which bounds the cooler effectiveness, not the air rise",
+  "academic query 'radiator cooling air temperature rise design truck cooling package': results listed under the final batch, no printed design value found",
+  "stored engine documents: deere-t3-cooling-system-performance-spreadsheet-2008 (stored by another slice) prints, for Deere cooling packages on the 4045HF285, air-to-boil, charge-air-cooler outlet temperature and core and fan pressure drops, and an observed 10 C air temperature rise ahead of the package; the air rise across the core is not printed",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = ["amcp-706-361-military-vehicle-power-plant-cooling-1975 p.401"]
+paywalled = []
+decision = "Keep 25 K with 15-35 K as a stated property of the simulated test rig. No source prints a design air rise; it follows from the installation's fan flow, which each engine's installation data (fan power, heat rejection) can bound in the engine slices."
+
+[[item]]
+name = "cp_liquid_j_per_kg_k"
+scope = "general"
+quantity = "Specific heat capacity of liquid diesel fuel, used for the enthalpy of the injected fuel."
+searched = [
+  "stored documents, full-text search 'specific heat diesel fuel liquid': chevron-diesel-fuels-technical-review-2007 prints density, heating value and expansion but no specific heat; no other stored source prints it",
+  "web query 'diesel fuel liquid specific heat capacity measured J/kg K temperature ULSD NIST thermophysical properties report': a calculator page quoting about 1.91 kJ/(kg K) at 20 C rising 0.2 %/K (not a citable source) and the paywalled paper below",
+  "new document glen-2016-inrim-preprint-diesel-blends-density-viscosity-heat-capacity, obtained on retry (static fetch answered 502, the stealth browser returned the file): the open submitted version has no figures or tables; it states that heat capacity of mineral diesel and blends was derived at 20-60 C with 2 % uncertainty (p.8) but prints no value; the values are in the published article's tables (paywalled)",
+  "MDPI Energies 15(18) 6622 (thermal analysis review) opened: no specific heat of petroleum diesel printed",
+  "second academic query 'isobaric heat capacity petroleum diesel fuel calorimetry temperature dependence kJ/kg K': the Fuel 2008 paper below (paywalled), nothing open with a value",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = ["glen-2016-inrim-preprint-diesel-blends-density-viscosity-heat-capacity p.8"]
+paywalled = [
+  "Thermophysical properties of Diesel fuel over a wide range of temperatures and pressures, Fuel 216 (2018), https://www.sciencedirect.com/science/article/abs/pii/S0016236117315399",
+  "API Technical Data Book - Petroleum Refining, chapter 7 (liquid heat capacity of petroleum fractions), https://www.api.org/products-and-services/standards",
+  "Glen et al., Density, viscosity and specific heat capacity of diesel blends with rapeseed and soybean oil methyl ester, Biomass and Bioenergy 96 (2017) 87-95, https://doi.org/10.1016/j.biombioe.2016.11.009 (tables with the values)",
+  "Dzida and Prusakiewicz, The effect of temperature and pressure on the physicochemical properties of petroleum diesel oil and biodiesel fuel, Fuel 87 (2008), https://doi.org/10.1016/j.fuel.2007.10.010",
+]
+decision = "Keep 2000 J/(kg K) with 1800-2200 as assumed. The open preprint was obtained but its tables are missing, so no citable value exists yet; two named journal articles hold measured values behind a paywall."
+
+[[item]]
+name = "crown_factor"
+scope = "engine"
+quantity = "Ratio of the gas-side area of piston crown (including the combustion bowl) to the bore cross-section, used for the wall heat transfer area; a property of each engine's piston."
+searched = [
+  "stored documents: sandia-ecn-piston-bowl-geometry-study and busch-2018-sae-2018-01-0228-bowl-geometry are registered without stored files; no stored source prints a bowl surface area for a medium- or heavy-duty piston",
+  "stored engine documents of the three engines: piston drawings with bowl dimensions are not printed (the engine slices re-check parts catalogues and service manuals)",
+  "stored documents, binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 (added in this audit) p.2: a heavy-duty 'Mexican hat' bowl is named, no area given",
+  "academic query 'piston bowl surface area ratio bore area direct injection diesel combustion chamber surface area': results listed under the final batch, no printed ratio found",
+  "second academic query 'piston bowl geometry combustion chamber surface-to-volume ratio heavy-duty diesel wall heat loss area': MDPI Applied Sciences 12(24) 13012 (bowl geometry of a heavy-duty marine diesel) opened, no surface area printed; SAE 2016-01-0732 and 2018-01-0230 on bowl heat losses are light-duty and the first is paywalled",
+  "stored parts documents (dsg-series-60-parts-catalog-2025, ipd-tb0020-detroit-diesel-series-60-parts-guide-2009, deere-4045hf285-replacement-part-guide-2023, army-tm-9-2320-302-24p-m915a3-repair-parts): piston types and kits named (Series 60 steel or iron crown, articulated), no bowl dimensions; navistar-eges-265-2 p.219 says only that the bowl is centred in the crown",
+  "part searches on the web, 'Navistar DT466E piston combustion bowl diameter depth' and 'John Deere 4045 PowerTech piston combustion bowl diameter depth': service manuals and seller pages without bowl dimensions",
+  "the two registered bowl-geometry sources opened as accepted manuscripts at osti.gov (purl 1513728 for busch-2018-sae-2018-01-0228-bowl-geometry, purl 1429449 for a companion study): a light-duty 1.9 L engine, bowl-to-bore ratio 0.55 and 0.73, stepped-lip bowl surface about 10 % smaller than the re-entrant bowl; no area relative to the bore, so not stored",
+  "stored documents, sun-2014-tamu-phd-dual-fuel-jd4045hf485 p.100: heat flux referred to head, piston crown and exposed wall area of a 4045, areas not printed",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep 1.0 with 1.0-1.3 as an engine-specific geometric assumption; the part and piston searches now done found no bowl dimension for any of the three engines and no printed crown-to-bore area ratio for the class."
+
+[[item]]
+name = "design_dt_k"
+scope = "engine"
+quantity = "Temperature differences at rated power that size the thermal network: mean engine metal above coolant (35 K) and sump oil above coolant (15 K)."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec18-engine-heat-transfer p.6 (figure read from the rendered page): gas-side wall temperature about 480 K and mean coolant temperature about 360 K, so the hot face of the chamber wall is some 120 K above the coolant; the coolant-side wall temperature is not printed",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction p.20, p.77: thermostat opening near 90 C and bulk coolant-oil behaviour of a light-duty diesel, no rated-power metal or oil offsets printed",
+  "stored engine documents, full-text search 'oil temperature': each engine's maximum and normal oil and coolant temperatures are printed and recorded by the engine slices; their difference bounds the oil offset per engine",
+  "no academic query found a printed mean metal-coolant difference for a lumped engine metal node",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = ["mit-ocw-2-61-2017-lec18-engine-heat-transfer p.6"]
+paywalled = []
+decision = "Keep 35 K and 15 K as assumptions. The lecture figure only caps the metal offset from above (the hottest wall face is about 120 K over the coolant); it does not bound a lumped mean of 35 K, and the earlier wording that it did was wrong. The oil offset should be replaced per engine from printed normal oil and coolant temperatures."
+
+[[item]]
+name = "dt_charge_k"
+scope = "engine"
+quantity = "Temperature rise of the fresh charge between intake manifold and intake valve closing caused by hot ports, valves and cylinder walls; it lowers volumetric efficiency."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.6: heat transfer lowers volumetric efficiency because the intake charge is heated by the hot walls, prominent at low speed; no magnitude",
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel and wahlstrom-eriksson-2011-vgt-egr-mvem p.7: volumetric efficiency fitted to measured air flow, charge heating not separated",
+  "stored engine documents: rated air flow, boost and manifold temperature are printed for the Deere and Series 60, which fix the product of volumetric efficiency and charge heating but not each one",
+  "academic query 'intake charge heating temperature rise during induction diesel engine volumetric efficiency wall heat transfer': results listed under the final batch, no printed value found",
+  "second academic query 'volumetric efficiency charge temperature increase intake port heat transfer turbocharged diesel mean value model': no relevant result",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = ["mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.6"]
+paywalled = [
+  "Heywood, Internal Combustion Engine Fundamentals, 2nd ed., McGraw-Hill 2018, ISBN 9781260116106, https://www.mheducation.com/highered/product/internal-combustion-engine-fundamentals-heywood/M9781260116106.html (section 6.2, charge heating and volumetric efficiency)",
+]
+decision = "Keep 15 K with 5-25 K. It cannot be separated from volumetric efficiency by published engine data, and the model calibrates the intake coefficient to rated air flow, so the split is a modelling convention; the entry should say that."
+
+[[item]]
+name = "duct_length_m"
+scope = "setting"
+quantity = "Equivalent duct length of the Moore-Greitzer compressor flow state, which sets the inertia of the air column and only matters in surge."
+searched = [
+  "stored documents, leufven-2013-liu-diss-1516-centrifugal-compressors p.50-51 and leufven-eriksson-2011-ifac-surge-choke-compressor p.3: the flow state dW/dt = pi d^2/(4 L) (p_hat - p) with compressor diameter and duct length as constants",
+  "stored documents, liu-diesel2-software-2018: the base model's own duct length is a tuning constant of that installation",
+  "stored documents, mit-ocw-2-61-2017-lec20-turbocharging p.9 (added in this audit): surge as a resonance of flow inertia, resistance and system volume",
+  "no engine search: the charge-air piping length belongs to the installation",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = ["leufven-2013-liu-diss-1516-centrifugal-compressors p.50", "leufven-eriksson-2011-ifac-surge-choke-compressor p.3"]
+paywalled = [
+  "Greitzer, Surge and Rotating Stall in Axial Flow Compressors, Part I, ASME J. Eng. Power 98(2), 1976, https://doi.org/10.1115/1.3446138",
+]
+decision = "Keep 1 m with 0.3-3 m as a property of the simulated installation's piping; it affects surge frequency only and no published engine datum depends on it."
+
+[[item]]
+name = "emissivity"
+scope = "general"
+quantity = "Total hemispherical emittance of the hot external cast-iron and steel surfaces of engine and exhaust manifold, for radiation to the surroundings."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.560 (Table 10.1, layout text): cast iron, oxidized, 40-260 C, 0.57-0.66; iron, rusted, 0.61-0.85; sheet steel with strong rough oxide 0.80; stainless after repeated heating 0.50-0.70",
+  "stored engine documents: no surface emittance or paint data",
+  "no further web search: the textbook table is the class value",
+]
+outcome = "literature"
+kind = "literature"
+range = [0.57, 0.85]
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.560"]
+paywalled = []
+decision = "Keep 0.6 and narrow the range to 0.57-0.85, the printed span for oxidized cast iron and rusted iron; the present lower bound 0.4 is below every printed value for an oxidized ferrous surface."
+
+[[item]]
+name = "exhaust_transport_properties"
+scope = "general"
+quantity = "Dynamic viscosity and thermal conductivity of exhaust gas at 750 K, taken equal to air's, for the exhaust manifold heat transfer coefficient."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.769 (Table A.6, air at 1 atm, layout text): at 750 K viscosity 3.580e-5 kg/(m s), conductivity 0.0545 W/(m K); stated uncertainty of the table 0.3-3 % in viscosity and 2-5 % in conductivity (p.748)",
+  "stored documents, cantera-gri30-yaml: transport data from which lean diesel exhaust properties could be computed; not evaluated in this wave",
+  "no engine search: a gas property",
+]
+outcome = "literature"
+kind = "literature"
+value = [3.58e-05, 0.0545]
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.769", "lienhard-2024-a-heat-transfer-textbook-6e p.748"]
+paywalled = []
+decision = "Adopt the printed air values 3.58e-5 Pa s and 0.0545 W/(m K) (the present 3.57e-5 and 0.0544 differ in the last digit and have no cited table). Lean diesel exhaust differs from air by a few percent, inside the +/-10 % sensitivity."
+
+[[item]]
+name = "external_coolant_ratio"
+scope = "setting"
+quantity = "Coolant volume outside the engine (radiator, hoses, expansion tank) as a multiple of the engine's own coolant capacity; a property of the simulated installation."
+searched = [
+  "stored engine documents: engine-only coolant capacity is printed (for example deere-omrg37407-powertech-e-operators-manual-2018 p.146); total system capacity is printed only for specific vehicles (army-tm-9-2320-302 manuals for the Series 60 truck), which the engine slices record",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit), search 'external volume', 'expansion tank': expansion tank sizing rules, no typical external volume",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit), search 'coolant volume', 'coolant capacity': none printed",
+  "academic query 'engine structure thermal mass lumped capacity ... coolant volume': results listed under the final batch, nothing printed",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep 1.0 with 0.5-2 as a stated property of the simulated rig. Where a vehicle manual prints total system capacity for an engine, the engine slice should use that instead."
+
+[[item]]
+name = "film_exponent"
+scope = "general"
+quantity = "Exponent with which the film conductance of the cooler cores scales with mass flow (h proportional to flow to the power n) on the air side and the tube side."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.382: turbulent pipe flow Nu = 0.023 Re^0.8 Pr^(1/3) (Colburn, Dittus-Boelter); p.320: laminar boundary layer Nu_x = 0.332 Re_x^(1/2) Pr^(1/3)",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit): no core correlations",
+  "not obtained: louvered-fin correlations (Chang and Wang 1997, j factor proportional to Re^-0.49, that is h proportional to flow^0.51) are paywalled",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.382", "lienhard-2024-a-heat-transfer-textbook-6e p.320"]
+paywalled = [
+  "Chang and Wang, A generalized heat transfer correlation for louver fin geometry, Int. J. Heat Mass Transfer 40(3), 1997, https://doi.org/10.1016/0017-9310(96)00116-0",
+  "Kays and London, Compact Heat Exchangers, 3rd ed., McGraw-Hill 1984",
+]
+decision = "Keep 0.8 with 0.5-0.8: the two bounds are the printed exponents for turbulent duct flow and for laminar developing flow, and louvered fins lie near the lower one. The air side of a louvered core is better represented near 0.5; the later wave may split air-side and tube-side exponents."
+
+[[item]]
+name = "fmep_floor"
+scope = "setting"
+quantity = "Lower bound of zero on friction mean effective pressure and the 5 kPa width of the smooth maximum that enforces it."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec19 (opened, not stored) and finesso-2025-heat-release-from-testbed-data p.1: friction correlations are polynomials in speed and peak pressure fitted over the operating range, with no statement about extrapolation below it",
+  "no engine or part search: a numerical safeguard of the model",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep: a structural constraint (friction dissipates) with a numerical smoothing width; label it a numerical setting."
+
+[[item]]
+name = "fuel_h_per_c"
+scope = "general"
+quantity = "Molar hydrogen-to-carbon ratio of the diesel fuel (composition C H_y without oxygen), which sets stoichiometric air-fuel ratio and exhaust composition."
+searched = [
+  "new document epa-40cfr-1065-655-2010 p.7 (Table 1 of 40 CFR 1065.655): default composition #2 Diesel CH1.80 with carbon mass fraction 0.869, #1 Diesel CH1.93 with 0.861",
+  "stored documents, mit-ocw-2-61-2017-lec15-diesel-combustion p.4: diesel fuel CH1.80, stoichiometric A/F 14.5",
+  "stored documents, full-text search 'hydrogen carbon ratio diesel': lebedevas-2023-wiebe-identification-1z-tdi p.1 prints H/C 1.85 and 1.907 for its test fuels; chevron-diesel-fuels-technical-review-2007 p.36 describes hydrocarbon classes without a fuel-average ratio",
+  "web query '40 CFR 1065.655 table default values #2 Diesel hydrogen-to-carbon ratio'",
+]
+outcome = "literature"
+kind = "literature"
+range = [1.8, 1.93]
+facts = []
+citations = ["epa-40cfr-1065-655-2010 p.7", "mit-ocw-2-61-2017-lec15-diesel-combustion p.4"]
+paywalled = []
+decision = "Keep 1.80: it is the regulatory default for #2 diesel and the textbook value. Change the range to 1.80-1.93 (#2 to #1 diesel); the present lower bound 1.75 has no source."
+
+[[item]]
+name = "g_mo_w_per_k"
+scope = "engine"
+quantity = "Thermal conductance between the lumped engine metal node and the oil node (oil wetting block, head and crankcase surfaces), separate from the oil cooler."
+searched = [
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction (added in this audit) p.92, p.112: element-level heat exchange between structure and oil (underside coefficient 50 W/(m2 K), oil mist and gallery flows) in a many-element model; no lumped conductance printed",
+  "stored documents, burke-2011-bath-phd-thermal-lubrication-control: measured oil and metal temperatures during warm-up, no conductance",
+  "stored engine documents: none print internal oil-to-structure heat transfer",
+  "academic query 'lumped thermal model diesel engine warm-up friction heat fraction oil coolant': theses of Nottingham, Bath and Oxford opened; none prints a two-node metal-oil conductance",
+  "second academic query 'engine thermal network oil to block heat transfer coefficient crankcase warm-up simulation conductance': no result",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = ["zammit-2012-nottingham-phd-thermal-state-friction p.92"]
+paywalled = []
+decision = "Keep 50 W/K with 0-200 W/K. No source prints a lumped value; it could be derived per engine from wetted area times the 50 W/(m2 K) crankcase coefficient cited by Zammit, which is work for the parameter wave."
+
+[[item]]
+name = "geometric_similarity"
+scope = "engine"
+quantity = "Rule that scales the LiU base turbocharger to each engine: wheels geometrically similar, diameter scale the square root of the flow scale, equal tip speed, inertia with diameter to the fifth power."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec20-turbocharging p.8 (added in this audit): compressor pressure ratio as a function of corrected flow, corrected speed, Reynolds number, gamma and geometric ratios, with weak Reynolds dependence at high Reynolds number; p.6: rotor speed limited by tip velocity near sonic",
+  "stored documents, leufven-2013-liu-diss-1516-centrifugal-compressors: dimensionless flow and energy coefficients used for map fitting; nasa-tm-2007-214690-npss-cycle-analysis: map scaling by flow, pressure ratio and efficiency factors",
+  "stored turbocharger documents of the engines (parts listings, frame data sheets such as borgwarner-airwerks-s300sx-e-super-core-sheet): wheel diameters where printed are facts for the engine slices and test this rule directly",
+  "not obtained: Watson and Janota, Turbocharging the Internal Combustion Engine (paywalled) for size effects on efficiency",
+  "stored part documents: garrett-gt4294-731376-1-catalog-sheet-2005 p.1 prints the compressor and turbine wheel diameters and the maps of the Series 60 turbocharger family, so for that engine the similarity rule can be tested or dropped; academic query 'turbocharger map scaling similarity mean value engine model unknown turbocharger compressor map scaling method': no printed accuracy of similarity scaling between a 12.7 L and a 4.5 L turbocharger",
+]
+outcome = "literature"
+kind = "assumed"
+facts = []
+citations = ["mit-ocw-2-61-2017-lec20-turbocharging p.8", "mit-ocw-2-61-2017-lec20-turbocharging p.6"]
+paywalled = [
+  "Watson and Janota, Turbocharging the Internal Combustion Engine, Macmillan 1982, https://doi.org/10.1007/978-1-349-04024-7",
+]
+decision = "Keep as the scaling method, but it is an assumption about each engine's turbocharger, not a setting: it stands in for unknown wheel sizes and maps. The similarity laws are cited; nothing bounds how well the fitted turbochargers follow them. It goes away for an engine once wheel diameters or a maker's map are recorded. For the Series 60 a maker's map of the same rotating assembly is stored and makes the rule unnecessary."
+
+[[item]]
+name = "glycol_mass_percent"
+scope = "general"
+quantity = "Ethylene glycol content of the coolant in percent by mass, which sets coolant density, specific heat and boiling point."
+searched = [
+  "stored documents, meglobal-2024-ethylene-glycol-product-guide p.12 (Table 6, volume against weight percent at 20 C): 52 wt % = 49.27 vol %, 53 wt % = 50.27 vol %; 50 wt % = 47.27 vol %",
+  "stored documents, cat-sebu6250-32-machine-fluids-recommendations-2023 p.127: 50 volume percent glycol recommended; cat-lebw4978-16-cooling-systems-ai-guide (added in this audit) p.38, p.111: 50 % water and 50 % ethylene glycol as the reference coolant",
+  "stored engine documents: each engine's manual recommends a 50/50 mixture by volume (recorded by the engine slices, for example maintenance.coolant_change.specification for the DT 466)",
+  "no further web search needed",
+]
+outcome = "literature"
+kind = "literature"
+value = 52.7
+facts = []
+citations = ["meglobal-2024-ethylene-glycol-product-guide p.12", "cat-sebu6250-32-machine-fluids-recommendations-2023 p.127", "cat-lebw4978-16-cooling-systems-ai-guide p.38"]
+paywalled = []
+decision = "Change to 52.7 % by mass: manuals specify 50/50 by volume, which the glycol maker's table converts to 52.7 % by mass (interpolated between 52 and 53 wt %). The present 50 % by mass is 47.3 % by volume. Keep the range 40-60."
+
+[[item]]
+name = "gross_rating_fan_off_crank"
+scope = "engine"
+quantity = "Test condition of the published gross power curve and energy balance: which accessories load the crankshaft (fan not driven, water pump driven), per SAE J1995 gross rating."
+searched = [
+  "stored engine documents, full-text search 'without fan gross': deere-ctm502-level16-hpcr-2015 p.25 (the fuel-system manual of the 4045HF285) and deere-ctm114619-4045-it4-below-130kw-2015 p.30 print that the label rating is 'the gross engine hp/kW, which is flywheel power without fan'; deere-ctm104-base-engine-2014 p.578 lists the 4045HF285 dynamometer ratings for a bare engine (rating.power)",
+  "stored engine documents, ddc-6se483-series-60-service-manual-2004 p.1688 (section 11.8.1): the basic engine of the dynamometer figures excludes engine-driven accessories, 'the fan and battery-charging alternator typify accessories not considered on the basic engine'",
+  "stored engine documents, navistar-eges-265-2-dt466-dt570-ht570-service-manual p.430: gross brake horsepower is 'the power of a complete basic engine, with air cleaner, without fan, and alternator and air compressor not charging' (the DT 466 has no entry of this name, recorded for completeness)",
+  "stored engine documents, full-text search 'J1995': deere-4045hf285-genset-spec-sheet-2016 p.1 and the Deere performance curves state conformance to SAE J1995 and ISO 3046",
+  "web query 'SAE J1995 gross power definition accessories fan not included engine power test code summary' and academic query 'gross versus net engine power rating fan power SAE J1995 J1349 difference accessories diesel': only the standard's catalogue pages; nothing further needed",
+]
+outcome = "engine"
+kind = "fact"
+facts = ["rating.gross_power.definition [deere-ctm502-level16-hpcr-2015 p.25]", "rating.basic_engine.excluded_accessories [ddc-6se483-series-60-service-manual-2004 p.1688]"]
+citations = ["deere-ctm502-level16-hpcr-2015 p.25", "deere-ctm114619-4045-it4-below-130kw-2015 p.30", "ddc-6se483-series-60-service-manual-2004 p.1688", "navistar-eges-265-2-dt466-dt570-ht570-service-manual p.430"]
+paywalled = [
+  "SAE J1995_201401, Engine Power Test Code - Spark Ignition and Compression Ignition - Gross Power and Torque Rating, https://saemobilus.sae.org/standards/j1995_201401-engine-power-test-code-spark-ignition-compression-ignition-gross-power-torque-rating",
+  "ISO 3046-1:2002, Reciprocating internal combustion engines - Performance - Part 1, https://www.iso.org/standard/28330.html",
+]
+decision = "Replace the assumption by the two facts added: both makers print that the gross (basic engine) power excludes the fan. That the water pump is driven is not printed in those sentences and remains implied by 'basic engine'. The earlier outcome 'none' missed these pages."
+
+[[item]]
+name = "h_natural_w_per_m2_k"
+scope = "general"
+quantity = "Natural convection heat transfer coefficient from the outer engine and manifold surfaces to still air."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.35 (Table 1.1): natural convection in gases, 0.3 m vertical wall in air at a 30 K difference, 4.2 W/(m2 K); chapter 8 (p.431-436) gives the correlations with h rising as the temperature difference to the 1/4 power",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction (added in this audit) p.112: sump heat loss to ambient under natural convection modelled, no coefficient printed on that page",
+  "no engine search: a physical coefficient; under a running fan the surfaces see forced convection, which the rig setting should state",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.35"]
+paywalled = []
+decision = "Keep 5 W/(m2 K) with 3-10: the printed textbook value for a wall of engine height at a 30 K difference is 4.2, and the quarter-power law gives 5-8 for the 60-300 K differences of block and manifold."
+
+[[item]]
+name = "hysteresis_k"
+scope = "engine"
+quantity = "Width of the temperature hysteresis between the opening and closing curves of the wax thermostat; a property of each engine's thermostat part."
+searched = [
+  "stored documents, palm-2016-chalmers-real-time-coolant-temperature-model (added in this audit) p.37, p.39: a wax thermostat follows separate opening and closing curves, read from a measured chart for a passenger-car unit; no number printed",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide p.21-22 and amcp-706-361-military-vehicle-power-plant-cooling-1975 p.320 (both added in this audit): opening and full-open temperatures, no hysteresis",
+  "stored engine documents, full-text search 'thermostat hysteresis': no hit; the service manuals print start-to-open and fully-open temperatures only",
+  "web query 'wax thermostat engine cooling model hysteresis time constant': SAE Int. J. Engines paper 'Modeling of Phase Change within a Wax Element Thermostat Embedded in an Automotive Cooling System' and SAE 2021-26-0407 model the hysteresis (paywalled)",
+  "part-number search not done here: thermostat makers' sheets by part number are the engine slices' lead",
+]
+outcome = "literature"
+kind = "assumed"
+facts = []
+citations = ["palm-2016-chalmers-real-time-coolant-temperature-model p.37"]
+paywalled = [
+  "Modeling of Phase Change within a Wax Element Thermostat Embedded in an Automotive Cooling System, SAE Int. J. Engines 10(2), 2017, https://www.jstor.org/stable/26285026",
+  "3D CFD Coolant System Simulation for Vehicle Drive-Cycle, SAE 2021-26-0407, https://saemobilus.sae.org/papers/3d-cfd-coolant-system-simulation-vehicle-drive-cycle-2021-26-0407",
+]
+decision = "Keep 2 K with 0-4 K as an assumption: the sources establish that the hysteresis exists and print no width, so the range is not a cited bound and the earlier label 'estimated' was wrong. A maker's lift curve for the actual thermostat part would replace it."
+
+[[item]]
+name = "k_theta_per_deg2"
+scope = "engine"
+quantity = "Sensitivity of indicated efficiency to injection timing away from the calibrated timing, as a quadratic loss per degree squared (0.001 means 2.4 % at 5 degrees)."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.1 (added in this audit): best-torque injection start about 20 deg before top dead centre, late injection near top dead centre for NOx control; no efficiency-against-timing curve",
+  "stored documents, finesso-2025-heat-release-from-testbed-data p.1: start-of-injection sweeps of +/-6 deg were run on a 3 L diesel, results shown as model accuracy only",
+  "stored engine documents: no timing sweep data",
+  "academic query 'diesel engine injection timing retard indicated efficiency loss per degree crank angle sensitivity': results listed under the final batch, no printed sensitivity found",
+  "second academic query 'start of injection sweep brake thermal efficiency heavy-duty diesel BSFC NOx trade-off degrees': no relevant result; finesso-2016-polito-postprint-real-time-hrr-pressure-model p.4 (new) lists start-of-injection sweeps of a passenger-car diesel without efficiency results",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep 0.001 1/deg^2 with 0.0005-0.002. It only acts when timing departs from the calibrated map (faults, scenarios); published timing-sweep data for these engines or the NREL Series 60 tests would bound it and should be sought by the engine slices."
+
+[[item]]
+name = "lambda_smoke"
+scope = "engine"
+quantity = "Lowest air-fuel equivalence ratio allowed at full fuel by the smoke limiter; a calibration of each engine, with a class value from literature."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.9 (added in this audit): smoke-limit air-fuel ratio about 20, which is lambda 1.38 at a stoichiometric ratio of 14.5",
+  "stored documents, mit-ocw-2-61-2017-lec15-diesel-combustion p.2: full-load air-fuel ratio about 19 (lambda 1.31); p.4: stoichiometric A/F 14.5",
+  "stored documents, liu-diesel2-software-2018: smoke constraint lambda_min = 1.3 for a 12.7 L heavy-duty diesel",
+  "stored engine documents: the Deere performance curves and the Series 60 data print full-load air and fuel flows, from which each engine's own minimum lambda follows (engine slices)",
+  "new document ddc-us7063076b1-method-of-smoke-limiting-engine-2006: the maker's smoke limiter uses a minimum air-fuel ratio that is a function of engine load and speed, not one constant; no numerical ratio printed",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.9", "mit-ocw-2-61-2017-lec15-diesel-combustion p.2", "ddc-us7063076b1-method-of-smoke-limiting-engine-2006 p.1"]
+paywalled = []
+decision = "Keep 1.3 with 1.2-1.5 as the class fallback: three sources print 1.30, 1.31 and 1.38. For each engine the lowest full-load lambda computed from its published air and fuel flows is the better basis and removes the assumption."
+
+[[item]]
+name = "leak_fraction"
+scope = "engine"
+quantity = "Fraction of pump flow that passes to the radiator when the thermostat is closed (bleed hole, jiggle pin or seat leakage); a property of each engine's thermostat and housing."
+searched = [
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit) p.320: thermostats carry an air bleed, a noncontrolled bleed hole or a jiggle pin that closes under coolant flow; no flow fraction",
+  "stored documents, burke-2011-bath-phd-thermal-lubrication-control p.131: temperature measurements suggest a small leakage flow through a closed thermostat while flow meters read zero",
+  "stored engine documents, full-text search 'thermostat': the Deere manuals describe blocking and non-blocking thermostats (deere-ctm104-base-engine-2014 p.347); the Series 60 manual describes a seal; allowed leakage in test procedures is for the engine slices",
+  "web query on wax thermostats: no leakage flow fraction printed in the open results",
+]
+outcome = "literature"
+kind = "assumed"
+facts = []
+citations = ["amcp-706-361-military-vehicle-power-plant-cooling-1975 p.320", "burke-2011-bath-phd-thermal-lubrication-control p.131"]
+paywalled = []
+decision = "Keep 0.02 with 0-0.05 as an assumption: the sources print that a bleed exists and no flow fraction, so the range is not a cited bound and the earlier label 'estimated' was wrong. An engine whose manual prints an allowed leakage at the thermostat test should use that."
+
+[[item]]
+name = "lhv_j_per_kg"
+scope = "general"
+quantity = "Lower (net) heating value of the diesel fuel per unit mass."
+searched = [
+  "stored documents, chevron-diesel-fuels-technical-review-2007 p.41 (Table 4.3): diesel fuel of density 0.850 g/cm3, net heating value 42,640 kJ/kg; p.47 (Table 4.7): ULSD 130,000 Btu/gal (42,700 kJ/kg)",
+  "stored documents, mit-ocw-2-61-2017-lec15-diesel-combustion p.4: diesel LHV 43 MJ/kg",
+  "stored engine documents: the Deere performance curves state the fuel's heating value used for their fuel consumption figures (engine slice); where printed, that value governs the comparison with published BSFC",
+  "not opened: 40 CFR 1036.550 default diesel energy content",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["chevron-diesel-fuels-technical-review-2007 p.41", "chevron-diesel-fuels-technical-review-2007 p.47", "mit-ocw-2-61-2017-lec15-diesel-combustion p.4"]
+paywalled = []
+decision = "Keep 42.64 MJ/kg with 42.4-43.0: the value is printed for typical diesel at the density used. Where an engine's performance sheet states the heating value of its rating fuel, that printed value should replace it for that engine."
+
+[[item]]
+name = "lift_profile"
+scope = "engine"
+quantity = "Shape of the valve lift curve over crank angle (sine-squared between opening and closing) and the effective flow area formula; the real shape is a property of each engine's camshaft."
+searched = [
+  "stored documents, zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 (stored by another slice) p.27-28: a cycle simulation of a John Deere 4045 uses a valve lift profile (its Figure 3) with nominal flow area and discharge coefficients; the profile is a chart",
+  "stored engine documents: peak lifts and valve diameters are printed (for example deere-ctm104-base-engine-2014 p.544); no lift-against-angle table for any of the three engines",
+  "stored documents, mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.1: only the typical valve-timing diagram; neither the sine-squared shape nor the curtain-and-port area formula is printed there or elsewhere in the stored lecture notes",
+  "purdue-ramesh-2018-vva-dissertation p.42: peak intake valve lift 8.5 mm on a 6.7 L engine; guan-2019-brunel-miller-cycle-egr-hd-diesel p.8: lift curves of a heavy-duty engine as a figure, events at 1 mm lift",
+  "no academic query run for cam profiles of the specific engines; that is the engine slices' search",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = []
+paywalled = [
+  "Heywood, Internal Combustion Engine Fundamentals, 2nd ed., McGraw-Hill 2018, ISBN 9781260116106, https://www.mheducation.com/highered/product/internal-combustion-engine-fundamentals-heywood/M9781260116106.html (section 6.3, valve geometry and flow area)",
+]
+decision = "Keep the sine-squared shape and the area formula as assumptions; the earlier citation did not print either. For the Deere, the lift chart in the Texas A&M thesis is engine-family evidence to be read as a visual curve by the Deere slice."
+
+[[item]]
+name = "metal_fraction"
+scope = "engine"
+quantity = "Fraction of the engine's dry mass that takes part in the lumped metal heat capacity, with the specific heat of cast iron (420 J/(kg K))."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.753 (Table A.1): cast iron (4 % C) density 7272 kg/m3, specific heat 420 J/(kg K)",
+  "stored engine documents: dry mass is printed for each engine; no breakdown into block, head, crank train and bolt-on parts (the Deere mass-elastic spreadsheet stored by another slice gives rotating inertias, not masses of the structure)",
+  "stored documents, zammit-2012-nottingham-phd-thermal-state-friction and burke-2011-bath-phd-thermal-lubrication-control: multi-element thermal models whose element masses are not tabulated as a fraction of engine mass",
+  "academic query 'engine structure thermal mass lumped capacity diesel engine warm-up model metal mass fraction': no usable result",
+  "second academic query 'engine warm-up thermal inertia effective heat capacity block head mass kJ/K diesel': no relevant result",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.753"]
+paywalled = []
+decision = "Keep 0.75 with 0.5-0.9 as an assumption about each engine; only the specific heat is a cited material property. A published warm-up curve of an engine would calibrate the lumped capacity directly and is the better route than a mass breakdown."
+
+[[item]]
+name = "oil_properties"
+scope = "general"
+quantity = "Density and specific heat capacity of the engine oil (SAE 15W-40 class) at operating temperature, for the heat capacity of the oil node and the oil cooler capacity rate."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.144 (problem 3.5): hot engine oil with cp = 1.9 kJ/(kg K) at 100 C, a textbook working value; the property tables (p.763) list oils by viscosity only",
+  "stored documents, deere-plus-50-ii-product-specification-sheet: viscosities at 100 C per grade, no density or specific heat; cat-sebu6250-32-machine-fluids-recommendations-2023: no density or specific heat of oil",
+  "stored documents, soler-2020-upv-thesis-radial-turbochargers-unsteady p.89 and leufven-2013-liu-diss-1516-centrifugal-compressors p.30: oil density and specific heat treated as temperature-dependent inputs without a table",
+  "web query 'Heat Transfer Properties of Engine Oils Wrenick specific heat thermal conductivity 15W-40': the ASME paper that measures specific heat and conductivity of engine oils against temperature is paywalled",
+  "academic query 'specific heat capacity engine oil temperature measurement 15W-40': one open student measurement at 26-35 C (zenodo.org/record/3751590), not at operating temperature and not used",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.144"]
+paywalled = [
+  "Wrenick, Sutor, Pangilinan and Schwarz, Heat Transfer Properties of Engine Oils, ASME World Tribology Congress III, WTC2005-64316, https://asmedigitalcollection.asme.org/WTC/proceedings/WTC2005/42010/595/307593",
+]
+decision = "Keep 850 kg/m3 and 2000 J/(kg K) with +/-10 %: the only printed figure obtained is the textbook's 1.9 kJ/(kg K) for hot engine oil, inside the range. An oil maker's data sheet with density at 15 C and the paywalled ASME measurements would turn both into cited values."
+
+[[item]]
+name = "omega_eps_rad_per_s"
+scope = "setting"
+quantity = "Crankshaft speed below which pumping, friction and accessory torques are smoothly reduced to zero so that the equations stay regular at standstill."
+searched = [
+  "no document search applies: a numerical regularization constant of the model (cylinder design K17)",
+  "stored documents, hairer-wanner-1996-solving-odes-ii-stiff (registered, not stored): general background on regularizing discontinuous right-hand sides",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep and label as a numerical setting; 2 rad/s is 19 rpm, far below cranking speed, so no published engine datum depends on it."
+
+[[item]]
+name = "orifice_cd"
+scope = "setting"
+quantity = "Discharge coefficient of the lumped air filter, charge air cooler and exhaust restrictions, fixed at 1 because each effective area is back-calculated from a published pressure drop at a flow."
+searched = [
+  "stored engine documents: each restriction's pressure drop limit or rated value is a fact (air filter, charge air cooler and exhaust back pressure limits), which determines the product of coefficient and area",
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel p.6: the same convention, effective area with the discharge coefficient as a tuning constant",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = ["liu-ekberg-2018-sne-open-mvem-hd-diesel p.6"]
+paywalled = []
+decision = "Keep: a normalization, since only the product of coefficient and area enters; label it a convention, not an assumption."
+
+[[item]]
+name = "peak_pressure"
+scope = "general"
+quantity = "Polytropic exponent of the compression stroke, used for the compressed state at ignition and the mean-value peak pressure."
+searched = [
+  "stored documents, lienhard-2024-a-heat-transfer-textbook-6e p.769 (Table A.6): air specific heat 1006 J/(kg K) at 300 K, 1051 at 600 K, 1121 at 900 K, giving a ratio of specific heats of 1.399, 1.376 and 1.344 with R = 287 J/(kg K); the adiabatic exponent averaged over a compression from 330 K to 950 K is therefore about 1.37, and heat loss to the walls lowers the effective exponent",
+  "stored documents, finesso-2025-heat-release-from-testbed-data p.1: compression and expansion polytropic exponents are tuning parameters of a 3 L diesel pressure model, values not printed; burke-2011-bath-phd-thermal-lubrication-control p.115: an assumed polytropic index is used for top-dead-centre determination, value not printed",
+  "stored documents, mit-ocw-2-61-2017-lec6-gas-properties-fuel-air-cycle p.2 (added in this audit): gamma of unburned mixture 1.30-1.36 over 300-900 K (chart, gasoline-air)",
+  "new document finesso-2016-polito-postprint-real-time-hrr-pressure-model, obtained on retry by static fetch: compression and expansion polytropic exponents are fitted functions of operating variables (p.6, p.21); no numerical value printed",
+  "MDPI Energies 10(1) 143 opened, no value printed",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["lienhard-2024-a-heat-transfer-textbook-6e p.769"]
+paywalled = [
+  "Heywood, Internal Combustion Engine Fundamentals, 2nd ed., McGraw-Hill 2018, ISBN 9781260116106, https://www.mheducation.com/highered/product/internal-combustion-engine-fundamentals-heywood/M9781260116106.html (section 9.2, polytropic compression exponent 1.3 to 1.37)",
+]
+decision = "Keep 1.35 with 1.30-1.38: the upper bound is the adiabatic exponent of air over the compression temperature range derived from printed specific heats, and wall heat loss places the effective value below it. A measured motoring trace of any of the engines would replace it."
+
+[[item]]
+name = "pi_lin"
+scope = "setting"
+quantity = "Pressure ratio above which the orifice flow function is replaced by a straight line through zero, to avoid the infinite slope of the isentropic flow function at zero pressure difference."
+searched = [
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel p.3: the same family of models replaces the non-smooth flow function by a smooth switching function",
+  "no engine search applies: numerical regularization",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = ["liu-ekberg-2018-sne-open-mvem-hd-diesel p.3"]
+paywalled = []
+decision = "Keep and label as a numerical setting."
+
+[[item]]
+name = "premixed_fraction"
+scope = "engine"
+quantity = "Share of the fuel energy released in the premixed (first) Wiebe function; it depends on ignition delay, injection rate and pilot injection of each engine and operating point."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec15-diesel-combustion p.1, p.9: the fuel mixed during the ignition delay burns premixed, the rest mixing-controlled; no fraction",
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.65-66 and tadros-2025-chen-flynn-friction-marine-df p.8: double and triple Wiebe functions with premixed mass fractions as fitted parameters",
+  "stored documents, lebedevas-2023-wiebe-identification-1z-tdi (single Wiebe identification on a 1.9 L diesel) and zhu-2022-modified-multi-wiebe (registered, not stored): Wiebe parameters of other diesels, none for a premixed fraction of a medium-duty engine at full load",
+  "stored engine documents: nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.113, recorded as combustion.premixed_fraction for a 1992 12.7 L Series 60, prints 'The low premix fraction (6-15%) at 75-100% load', from measured cylinder pressure, and says the fraction rises at lower load; no such data for the 4045 or the DT 466",
+  "academic query 'premixed burn fraction heavy duty diesel full load double Wiebe premixed fraction': no further result",
+]
+outcome = "sibling"
+kind = "literature"
+range = [0.06, 0.15]
+facts = []
+citations = ["nuszkowski-2008-wvu-fuel-additives-diesel-emissions p.113", "mit-ocw-2-61-2017-lec15-diesel-combustion p.1", "larsen-2015-dtu-machinery-systems-large-ships p.65"]
+paywalled = [
+  "Miyamoto, Chikahisa, Murayama and Sawyer, Description and Analysis of Diesel Engine Rate of Combustion and Performance Using Wiebe's Functions, SAE 850107, https://www.sae.org/publications/technical-papers/content/850107/",
+  "Ghojel, Review of the development and applications of the Wiebe function, Int. J. Engine Research 11(4), 2010, https://journals.sagepub.com/doi/abs/10.1243/14680874JER06510",
+]
+decision = "Keep 0.1 and narrow the range to 0.06-0.15 for high load: that span is measured on a sibling of the Series 60 at 75-100 % load and is the best class value for the other two engines. The model's single value does not follow the rise at low load that the same source reports; the old upper bound 0.3 has no cited basis."
+
+[[item]]
+name = "radiator_oversize"
+scope = "setting"
+quantity = "Margin by which the simulated radiator exceeds the minimum that meets the engine maker's air-to-boil or ambient capability requirement; a property of the simulated installation."
+searched = [
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit) p.209: air-to-boil defined as the ambient temperature at which the top tank reaches the coolant's boiling point; engine makers state the required level",
+  "stored engine documents: the Deere and Detroit Diesel installation data print the required ambient capability or maximum top tank temperature (engine slices); deere-ag09-cooling-system-2015, stored by another slice, is the Deere application guideline",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide (added in this audit) p.110: reserve capacity and fouling factors are added by the installer; no typical margin printed",
+  "stored engine documents: deere-t3-cooling-system-performance-spreadsheet-2008 (stored by another slice) prints air-to-boil of 46-53 C for Deere's own cooling package on the 86 kW 4045HF285; the rig could be that published package instead of a limit-sized radiator, which is the Deere slice's decision",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = ["amcp-706-361-military-vehicle-power-plant-cooling-1975 p.209", "cat-lebw4978-16-cooling-systems-ai-guide p.110"]
+paywalled = []
+decision = "Keep 1.0 with 1.0-1.1 as a stated property of the test rig: a limit-sized installation is the conservative choice for overheating studies, and real margins are an installer's decision that no engine document fixes."
+
+[[item]]
+name = "scaling_base_point"
+scope = "engine"
+quantity = "Operating point of the LiU Diesel 2 base model (compressor flow, outlet pressure, shaft speed, exhaust temperature at 1800 rpm and 200 mg) from which the turbocharger maps are scaled."
+searched = [
+  "docs/reports/m2-liu-diesel2.md (steady states of the base model): point C is printed there as 297.7/287.3/359.8 kPa, 11 153 rad/s, 0.572 kg/s, 1699 N m, 802 K, computed from liu-diesel2-software-2018",
+  "stored part documents, Series 60: garrett-gt4294-731376-1-catalog-sheet-2005 p.1 carries the maker's compressor map and turbine flow curves of the GT42 unit sharing the Series 60 turbocharger's rotating assembly (points under data/reference); with it no base point is needed for that engine",
+  "stored part documents, Deere and DT 466: turbomaster-garrett-471049-5004s and the other Garrett T300 listings, borgwarner-airwerks-s300sx-e-super-core-sheet and the S300V cross-reference print part numbers and frame data, no maps",
+  "stored documents, liu-ekberg-2018-sne-open-mvem-hd-diesel p.6: the base model's compressor and turbine were parameterised from that engine's own maps",
+  "academic query 'turbocharger map scaling similarity mean value engine model unknown turbocharger compressor map scaling method': theses on on-engine turbocharger performance (KTH, Hannover), nothing on the choice of a scaling base point",
+]
+outcome = "part"
+kind = "assumed"
+facts = []
+citations = ["liu-diesel2-software-2018", "garrett-gt4294-731376-1-catalog-sheet-2005 p.1"]
+paywalled = []
+decision = "Keep for the Deere and DT 466 as an assumption: no map of their turbochargers was found, and nothing bounds the choice of base point. For the Series 60 the stored maker's map replaces the scaled base map, and the entry should go."
+
+[[item]]
+name = "soi_deg"
+scope = "engine"
+quantity = "Start of injection relative to firing top dead centre, a calibration map of each engine's controller; here one constant value."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.1 (added in this audit): for best torque injection starts at about 20 deg before top dead centre; late injection, starting around top dead centre, is the NOx control strategy",
+  "stored documents, binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 (added in this audit) p.2: Caterpillar 3401 heavy-duty research engine at 1600 rpm, start of injection -9 deg ATDC",
+  "stored documents, tadros-2025-chen-flynn-friction-marine-df p.12: optimized start of injection a few degrees before top dead centre",
+  "stored engine documents: static timing and timing check values are printed for some variants; the electronic timing maps are not (engine slices re-check service manuals, certification documents and test-bench papers)",
+  "new document guan-2019-brunel-miller-cycle-egr-hd-diesel p.16: main injection at -4 deg ATDC at low load on a heavy-duty research engine; purdue-ramesh-2018-vva-dissertation p.106: main injection varied between -5 and +5 deg ATDC in the optimisation of a 6.7 L engine",
+]
+outcome = "literature"
+kind = "estimated"
+range = [-9.0, 0.0]
+facts = []
+citations = ["mit-ocw-2-61-2017-lec16-diesel-injection-ignition p.1", "binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 p.2", "tadros-2025-chen-flynn-friction-marine-df p.12", "guan-2019-brunel-miller-cycle-egr-hd-diesel p.16", "purdue-ramesh-2018-vva-dissertation p.106"]
+paywalled = []
+decision = "Keep -2.5 deg as the fallback for emission-controlled engines and widen the range to -9 to 0 deg, the span of the printed class values (near top dead centre for NOx control, -9 deg on a 1990s heavy-duty research engine). A printed timing for the engine replaces it."
+
+[[item]]
+name = "step_deg"
+scope = "setting"
+quantity = "Largest crank-angle substep of the in-cylinder integration."
+searched = [
+  "docs/design/crank-angle.md section 9: the project's own convergence study",
+  "no document search applies: numerical setting",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep and label as a numerical setting backed by the project's convergence study."
+
+[[item]]
+name = "t_oil_ref_k"
+scope = "engine"
+quantity = "Oil temperature at which the published friction power of the engine was measured, the reference of the viscosity correction."
+searched = [
+  "stored engine documents: the Deere sheets print friction power without the oil temperature; rated oil temperatures and limits are printed separately (engine slices)",
+  "stored documents, addison-2015-nottingham-phd-thermal-management-friction (added in this audit) p.52: the fully warm reference of the friction model is 'usually set at 90 C'",
+  "stored documents, finesso-2025-heat-release-from-testbed-data: friction correlation fitted on warm test-bed data, oil temperature not stated",
+  "not obtained: SAE J1995 and ISO 3046 test conditions for lubricant temperature (paywalled)",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["addison-2015-nottingham-phd-thermal-management-friction p.52"]
+paywalled = [
+  "SAE J1995_201401, Engine Power Test Code - Gross Power and Torque Rating, https://saemobilus.sae.org/standards/j1995_201401-engine-power-test-code-spark-ignition-compression-ignition-gross-power-torque-rating",
+]
+decision = "Keep 100 C with 90-110 C: the literature's fully-warm reference is 90 C for light-duty engines and heavy-duty sump temperatures at rated load are higher; no source prints the test oil temperature of these sheets."
+
+[[item]]
+name = "tau_wax_s"
+scope = "engine"
+quantity = "First-order time constant with which the thermostat's wax element temperature follows the coolant temperature; a property of each thermostat part."
+searched = [
+  "stored documents, palm-2016-chalmers-real-time-coolant-temperature-model (added in this audit) p.37: the closing of the thermostat 'has a certain delay'; no time constant",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide and amcp-706-361-military-vehicle-power-plant-cooling-1975 (added in this audit), search 'thermostat': no response time",
+  "stored engine documents, full-text search 'wax time constant': no hit",
+  "web query 'wax thermostat engine cooling model hysteresis time constant' and academic query 'wax thermostat response time constant seconds engine cooling valve lift dynamic model': only paywalled SAE papers on wax phase-change models; no open value",
+  "second academic query 'thermostat wax actuator transient response delay engine coolant temperature control oscillation' and web query 'engine wax thermostat time constant seconds response model coolant thesis': no open value; one thesis found was about a household thermostat",
+  "new document btt-solutions-wax-thermostat-response-time-2026 (a thermostat vendor's blog page, graded low): first response within 15-30 s, full opening within 60-90 s for automotive cooling thermostats, 30 s to 3 min in general; no test conditions and no time constant",
+  "part search: Series 60 thermostats 23503825 (180 F), 23503827 and 23503828 (dsg-series-60-parts-catalog-2025); web query 'Detroit Diesel 23503825 thermostat 180 F Series 60 specifications start to open fully open travel datasheet' returned seller listings with cross-references only, no response data; no thermostat part number is recorded for the 4045HF285 or the DT 466",
+]
+outcome = "none"
+kind = "assumed"
+range = [5.0, 60.0]
+facts = []
+citations = ["btt-solutions-wax-thermostat-response-time-2026 p.1"]
+paywalled = [
+  "Modeling of Phase Change within a Wax Element Thermostat Embedded in an Automotive Cooling System, SAE Int. J. Engines 10(2), 2017, https://www.jstor.org/stable/26285026",
+]
+decision = "Keep 10 s as an assumption and widen the range to 5-60 s. The only printed claim is a vendor page, too weak to set the value, but it puts full opening at 60-90 s, which a first-order lag reaches with a time constant of roughly 20-30 s; a range ending at 30 s would sit at the edge of that claim. A maker's response curve for the actual part is still needed."
+
+[[item]]
+name = "torino_slopes"
+scope = "general"
+quantity = "Transfer rule for the Chen-Flynn friction correlation: heavy-duty diesel slopes on peak cylinder pressure and mean piston speed (a_p = 0.005, a_c = 16200 Pa s/m, a_cc = 0) are reused through mean piston speed, and only the constant term a0 is engine-specific."
+searched = [
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.76 (Eq. 2.31): original Chen-Flynn heavy-duty diesel correlation FMEP [bar] = 0.137 + P_m/200 + 0.162 v (a_p = 0.005, a_c = 16200 Pa s/m, a_cc = 0)",
+  "stored documents, finesso-2025-heat-release-from-testbed-data p.1 (Eq. 16): 3 L light-duty diesel polynomial in rpm with a negative quadratic term that under-predicts the 1800 to 2200 rpm motoring friction rise of the 4045HF285",
+  "stored documents, tadros-2025-chen-flynn-friction-marine-df p.4 (Eq. 4): Chen-Flynn friction as a constant plus terms in maximum cylinder pressure, mean piston speed and its square; chen-flynn-1965-sae-650733 is registered as paywalled",
+  "stored engine documents, deere-4045hf285-performance-curve-1800rpm-2007 p.2 and deere-4045hf285-performance-curve-86kw-2006 p.2: 4045HF285 motoring friction power printed at two speeds (13 kW at 1800 rpm and 22 kW at 2200 rpm), directly testing the speed slope",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["larsen-2015-dtu-machinery-systems-large-ships p.76", "tadros-2025-chen-flynn-friction-marine-df p.4", "deere-4045hf285-performance-curve-1800rpm-2007 p.2", "deere-4045hf285-performance-curve-86kw-2006 p.2"]
+paywalled = [
+  "Chen and Flynn, Development of a Single Cylinder Compression Ignition Research Engine, SAE 650733, https://www.sae.org/publications/technical-papers/content/650733/",
+]
+decision = "Use the original Chen-Flynn heavy-duty diesel slopes restated in Larsen Eq. 2.31 (a_p = 0.005, a_c = 16200 Pa s/m, a_cc = 0). Testing against Deere's two-speed 4045HF285 motoring friction sheets (13 kW at 1800 rpm, 22 kW at 2200 rpm) rejects the light-duty Torino negative-curvature polynomial and reproduces the held-out 2200 rpm friction power within -5.7 %."
+
+[[item]]
+name = "turbine_secondary_factors"
+scope = "engine"
+quantity = "Scale factors on turbine pressure ratio and turbine efficiency of the scaled base map, both left at 1."
+searched = [
+  "stored engine documents: turbine outlet (exhaust) temperature at rated is printed for the Deere (air.exhaust_temp, 463 C, deere-4045hf285-performance-curve-86kw-2006 p.2), a calibration target for the efficiency factor on that engine",
+  "stored part documents: garrett-gt4294-731376-1-catalog-sheet-2005 p.1 prints 'Maximum Efficiency 74%' for the turbine of the GT42 unit that shares its rotating assembly with the Series 60 turbocharger, and turbine flow curves per housing (digitised under data/reference); these bound s_eta,t and s_Pi,t for the Series 60 against the base map's fitted maximum-efficiency polynomial (liu-diesel2-software-2018)",
+  "new document winkler-2008-kth-lic-transient-simulations-hd-diesel-turbine p.36: in a simulation of a heavy-duty diesel with the turbine maker's map, the turbine efficiency multiplier had to be raised by 30 % to match measured turbocharger speed",
+  "stored documents, nasa-tm-2007-214690-npss-cycle-analysis p.41-43 and mit-ocw-2-61-2017-lec20-turbocharging p.8: map scaling with one factor per map parameter; similarity at equal corrected speed and flow",
+  "academic query 'turbine efficiency scaling factor mean value diesel engine model calibration turbine map multiplier exhaust manifold pressure': the KTH thesis above; no other printed multiplier",
+]
+outcome = "part"
+kind = "estimated"
+facts = []
+citations = ["garrett-gt4294-731376-1-catalog-sheet-2005 p.1", "deere-4045hf285-performance-curve-86kw-2006 p.2", "winkler-2008-kth-lic-transient-simulations-hd-diesel-turbine p.36", "mit-ocw-2-61-2017-lec20-turbocharging p.8"]
+paywalled = []
+decision = "The statement that no source bounds them was wrong. For the Series 60 the printed 74 % maximum turbine efficiency and the maker's flow curves fix both factors; for the Deere the printed exhaust temperature is a calibration target for s_eta,t; where neither exists, keep 1 and 1 with a sensitivity of up to +30 % on efficiency, the correction a heavy-duty simulation needed even with the maker's map."
+
+[[item]]
+name = "valve_flow"
+scope = "engine"
+quantity = "Discharge coefficient of the exhaust valve on the model's effective flow area (curtain area limited by the port); a property of each engine's ports and valves."
+searched = [
+  "stored documents, zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 (stored by another slice) p.92-93 (Tables 15 and 16): flow coefficients against lift-to-diameter ratio used in a cycle simulation of a John Deere 4045, intake rising to 0.626 at L/D 0.395 and exhaust to 0.768 at L/D 0.403, on that code's nominal flow area",
+  "stored engine documents of the three engines: valve diameters and lifts printed, no flow bench data",
+  "new document wang-2013-kth-exhaust-port-flow-losses p.73-74, obtained on retry (the repository refused static fetch and stealth browser; an archived copy of the file is stored): exhaust valve discharge coefficient of a Scania heavy-duty diesel at 5 mm lift, 0.58-0.69 over the exhaust stroke with piston motion, 0.617-0.623 with pulsating back pressure, 0.714 under flow-bench conditions",
+  "not obtained: Heywood's flow coefficient charts (paywalled)",
+]
+outcome = "literature"
+kind = "literature"
+range = [0.58, 0.72]
+facts = []
+citations = ["wang-2013-kth-exhaust-port-flow-losses p.73", "wang-2013-kth-exhaust-port-flow-losses p.74", "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 p.92", "zheng-2009-tamu-msc-biodiesel-cycle-simulation-jd4045 p.93"]
+paywalled = [
+  "Heywood, Internal Combustion Engine Fundamentals, 2nd ed., McGraw-Hill 2018, ISBN 9781260116106, https://www.mheducation.com/highered/product/internal-combustion-engine-fundamentals-heywood/M9781260116106.html (section 6.3.2, poppet valve discharge coefficients)",
+]
+decision = "Keep 0.6 and narrow the range to 0.58-0.72, the values printed for the exhaust valve of a heavy-duty diesel. The Texas A&M table for the 4045 uses another reference area and must be converted by the Deere slice before it replaces the class value."
+
+[[item]]
+name = "valve_timing_deg"
+scope = "engine"
+quantity = "Crank angles of intake and exhaust valve opening and closing, a property of each engine's camshaft."
+searched = [
+  "stored documents, mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.1: typical timing, intake opens 15 to 0 deg before top dead centre, exhaust closes 0 to 15 deg after, intake closes 30 to 50 deg after bottom dead centre, exhaust opens 30 to 50 deg before",
+  "stored documents, binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 (added in this audit) p.2: Caterpillar 3401 heavy-duty engine, intake valve closing -147 deg ATDC (33 deg after bottom dead centre), exhaust valve opening +136 deg ATDC (44 deg before bottom dead centre)",
+  "stored engine documents, full-text search 'valve timing opens closes BTDC ABDC': no hit; cam timing checks exist for the Series 60 (geometry.valve_train_settings); the engine slices search service manuals, parts data and test-bench theses again",
+  "purdue-ramesh-2018-vva-dissertation, obtained on retry by static fetch and now stored, p.42 (nominal parameters of a Cummins 6.7 L, 107 x 124 mm): intake opens 340 and closes 565 deg after firing top dead centre (25 deg after bottom dead centre), exhaust opens 120 (60 deg before bottom dead centre) and closes 380",
+  "new document guan-2019-brunel-miller-cycle-egr-hd-diesel p.8, obtained on retry from the archived copy (the repository host did not connect by static fetch or stealth browser): 2.03 L single-cylinder heavy-duty engine, baseline intake opening 367 and closing -174 deg ATDC at 1 mm lift (6 deg after bottom dead centre at that lift); exhaust events only in a figure",
+]
+outcome = "literature"
+kind = "estimated"
+range = [25.0, 60.0]
+facts = []
+citations = ["mit-ocw-2-61-2017-lec8-intake-exhaust-processes p.1", "binesh-2008-waset-3d-modeling-hd-diesel-cat-3401 p.2", "purdue-ramesh-2018-vva-dissertation p.42", "guan-2019-brunel-miller-cycle-egr-hd-diesel p.8"]
+paywalled = []
+decision = "Keep 10/40/40/10 deg as the class fallback and widen the range of the closing and opening offsets to 25-60 deg: a medium-duty engine of the 4045's cylinder size prints intake closing 25 deg after and exhaust opening 60 deg before bottom dead centre, outside the present 30-50. A printed timing for the engine replaces the fallback."
+
+[[item]]
+name = "viscosity_exponent"
+scope = "general"
+quantity = "Exponent n with which friction mean effective pressure scales with oil kinematic viscosity relative to the fully warm state, (nu/nu_ref)^n, applied to the whole friction."
+searched = [
+  "new document addison-2015-nottingham-phd-thermal-management-friction p.25 (Table 2.1): viscosity index by component in the Shayler-Leong friction model, crankshaft 0.4, piston 0.3, valvetrain 0.7, oil pump 0.3, water pump 0.7, fuel pump 0.5; p.52 and p.57: index 0.24 when one correction is applied to the entire friction, against 0.5 on the hydrodynamic terms of the Sandoval-Heywood model",
+  "new document zammit-2012-nottingham-phd-thermal-state-friction p.69, p.139: component friction indices of a 2.4 L diesel and their sensitivity",
+  "docs/design/thermal-and-friction.md: the present bounds 0.13 and 0.53 were inferred from two measurements quoted in burke-2011-bath-phd-thermal-lubrication-control",
+  "academic query 'engine friction oil viscosity exponent warm-up FMEP viscosity scaling': the original papers (SAE 2005-01-1654, ASME ICEF2003-0745, SAE 2003-01-0725) are paywalled; the Nottingham theses restate their values",
+]
+outcome = "literature"
+kind = "literature"
+range = [0.24, 0.5]
+facts = []
+citations = ["addison-2015-nottingham-phd-thermal-management-friction p.25", "addison-2015-nottingham-phd-thermal-management-friction p.52", "addison-2015-nottingham-phd-thermal-management-friction p.57"]
+paywalled = [
+  "Shayler, Leong and Murphy, Contributions to Engine Friction During Cold, Low Speed Running and the Dependence on Oil Viscosity, SAE 2005-01-1654, https://www.sae.org/publications/technical-papers/content/2005-01-1654/",
+  "Sandoval and Heywood, An Improved Friction Model for Spark-Ignition Engines, SAE 2003-01-0725, https://www.sae.org/publications/technical-papers/content/2003-01-0725/",
+]
+decision = "Keep 0.3 and change the range to 0.24-0.5: 0.24 is the printed whole-engine index and 0.3 to 0.5 the printed indices of the piston group, crankshaft and hydrodynamic terms that dominate rubbing friction. The sources are light-duty engines; the lubrication regimes are the same, so the exponent transfers as a class value."
+
+[[item]]
+name = "wastegate"
+scope = "engine"
+quantity = "Whether each engine's turbine has a wastegate, and its bypass area; a yes-or-no property of the turbocharger fitted to each engine variant, with no value common to the engines."
+searched = [
+  "stored engine documents, Series 60: ddc-6se483-series-60-service-manual-2004 p.1400 (Table 6-1) prints wastegate actuator calibrations for the Garrett turbochargers of the 11.1, 12.7 and 14.0 L engines, while garrett-gt4294-731376-1-catalog-sheet-2005 p.1 lists the catalogue unit with the same rotating assembly as 'Free Float'; which applies to the modelled rating is the Series 60 slice's question",
+  "stored engine documents, Deere: deere-ctm104-base-engine-2014 p.476 documents a wastegate actuator test for the 4.5 L family where equipped, deere-ctm502-level16-hpcr-2015 describes the 4045HF285 with a fixed-geometry turbocharger, and the parts listings of the Garrett 471049 unit do not settle it; the question is open and belongs to the Deere slice",
+  "stored documents, mit-ocw-2-61-2017-lec20-turbocharging p.4 and liu-ekberg-2018-sne-open-mvem-hd-diesel p.6: wastegates exist on truck turbochargers and on the base model's engine; neither says anything about the engines modelled here",
+  "no academic search applies: presence of a wastegate is part data, to be settled by turbocharger part number in each engine slice",
+]
+outcome = "engine"
+kind = "fact"
+facts = []
+citations = ["ddc-6se483-series-60-service-manual-2004 p.1400", "deere-ctm104-base-engine-2014 p.476", "garrett-gt4294-731376-1-catalog-sheet-2005 p.1"]
+paywalled = []
+decision = "No shared fallback: the quantity is per engine and must become a fact for each variant from its turbocharger part number or manual. The literature slice gives no class presumption either way; the bypass-area factor and its 0.5-2 range apply only to an engine for which a wastegate is established."
+
+[[item]]
+name = "wastegate_actuator_span_pa"
+scope = "engine"
+quantity = "Pressure rise over which the pneumatic wastegate actuator moves from just opening to fully open, a property of the actuator spring and diaphragm of each turbocharger."
+searched = [
+  "stored engine documents: deere-ctm104-base-engine-2014 p.476 prints a functional test, 'Vary pressure to wastegate actuator from 62-83 kPa ... Actuator rod (B) should move in and out freely'; this is a test band, not the pressure span from closed to fully open",
+  "stored engine documents: ddc-6se483-series-60-service-manual-2004 p.1400 (Table 6-1) prints one setting point, can pressure 210.29-217.19 kPa at 1.016 mm rod travel for the Garrett 12.7 L units; a tolerance at one travel, no span",
+  "stored turbocharger documents (borgwarner-airwerks-s300sx-e-super-core-sheet, garrett-turbo-tech-103-compressor-mapping, garrett-gt4294-731376-1-catalog-sheet-2005): no actuator pressure-travel curve",
+  "no academic source: actuator characteristics are part data; maker calibration sheets by actuator part number are the engine slices' lead",
+]
+outcome = "none"
+kind = "assumed"
+facts = []
+citations = ["deere-ctm104-base-engine-2014 p.476", "ddc-6se483-series-60-service-manual-2004 p.1400"]
+paywalled = []
+decision = "Keep 21 kPa with 10-40 kPa as an assumption and say so: the Deere figure it was taken from is a test band in which the rod must move, and the Series 60 table gives one point. Neither prints the closed-to-open span; the earlier label 'sibling' overstated the evidence. It applies only where a wastegate is established."
+
+[[item]]
+name = "water_pump"
+scope = "engine"
+quantity = "Pressure rise and overall efficiency of the engine-driven centrifugal coolant pump at rated speed, which set the pump's shaft power."
+searched = [
+  "stored engine documents: deere-4045hfc92-performance-curve-l-2016 p.3 (Interim Tier 4 sibling of the 4045) prints coolant flow 302 L/min at 10 kPa and 280 L/min at 40 kPa external restriction and a maximum external restriction of 40 kPa; ddc-6se483-series-60-service-manual-2004 p.1681 prints coolant flow at full-load speed (341 L/min); none prints the pump's total pressure rise or the engine's internal restriction",
+  "stored documents, cat-lebw4978-16-cooling-systems-ai-guide p.19: pump rise equals internal plus allowable external restriction, published per engine as curves",
+  "new document fatigati-2021-e3s-sliding-vane-pump-hd-engine-cooling p.3-4 (obtained on retry: the publisher's site answered 403 to the static fetch and to the stealth browser (bot protection); the archived copy at web.archive.org was complete and is stored): the coolant pump design point of a 12.9 L, 338 kW heavy-duty engine is 460 l/min at a pressure rise of 190 kPa at maximum load",
+  "new document mariani-2020-e3s-engine-coolant-pump-design p.3 (same routes): centrifugal coolant pump efficiency at the best efficiency point, usually placed at maximum engine power, typically 0.5-0.6, and below 0.3 at medium and low loads",
+  "stored documents, amcp-706-361-military-vehicle-power-plant-cooling-1975, search 'pump efficiency': none for coolant pumps",
+  "second academic query 'mechanical coolant pump map head flow efficiency truck engine cooling circuit simulation' and web query 'truck engine coolant pump pump efficiency centrifugal water pump heavy-duty diesel pressure rise kPa rated speed': nothing further",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["fatigati-2021-e3s-sliding-vane-pump-hd-engine-cooling p.4", "mariani-2020-e3s-engine-coolant-pump-design p.3", "deere-4045hfc92-performance-curve-l-2016 p.3"]
+paywalled = []
+decision = "Efficiency: keep 0.5, printed as typical at the design point (0.5-0.6). Pressure rise: 100 kPa is printed nowhere and stays an estimate between two cited bounds, more than the 40 kPa external restriction a 4.5 L sibling's pump must overcome besides the engine's internal restriction, and less than the 190 kPa printed for a 12.9 L engine. The earlier label 'literature' was wrong for the pressure rise."
+
+[[item]]
+name = "wiebe_shapes"
+scope = "general"
+quantity = "Shape parameters of the double Wiebe heat release function: premixed shape factor 3 and duration 7 deg, mixing-controlled shape factor 0.9."
+searched = [
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.65-66: double Wiebe function with the constants attributed to Miyamoto et al., held constant over load for direct-injection diesels",
+  "stored documents, tadros-2025-chen-flynn-friction-marine-df p.8: triple Wiebe with fixed exponents; ghojel-2010-wiebe-review registered as paywalled",
+  "not obtained: the original paper (SAE 850107), paywalled",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["larsen-2015-dtu-machinery-systems-large-ships p.65", "larsen-2015-dtu-machinery-systems-large-ships p.66"]
+paywalled = [
+  "Miyamoto, Chikahisa, Murayama and Sawyer, Description and Analysis of Diesel Engine Rate of Combustion and Performance Using Wiebe's Functions, SAE 850107, https://www.sae.org/publications/technical-papers/content/850107/",
+  "Ghojel, Review of the development and applications of the Wiebe function, Int. J. Engine Research 11(4), 2010, https://journals.sagepub.com/doi/abs/10.1243/14680874JER06510",
+]
+decision = "Keep: the constants are the published Miyamoto values as restated in an open thesis, for direct-injection diesels as a class. The original paper is paywalled, so the citation remains a restatement."
+
+[[item]]
+name = "woschni"
+scope = "general"
+quantity = "Constants of the Woschni correlation for the in-cylinder heat transfer coefficient, and a scale factor of 1 on it."
+searched = [
+  "stored documents, libicepost-woschni-heat-transfer-model p.1: the constants C1 3.26, C2 6.18 and 2.28, C3 3.24e-3 as implemented in open source code; csu-woschni-heat-transfer-notes (registered) restates the same",
+  "stored documents, larsen-2015-dtu-machinery-systems-large-ships p.63-64: the correlation's basis and the expectation that it under-predicts heat transfer",
+  "stored documents, mit-ocw-2-61-2017-lec18-engine-heat-transfer p.7: Nusselt-Reynolds form of in-cylinder heat transfer with a pipe-flow coefficient",
+  "not obtained: the original paper (SAE 670931), paywalled",
+]
+outcome = "literature"
+kind = "literature"
+facts = []
+citations = ["libicepost-woschni-heat-transfer-model p.1", "larsen-2015-dtu-machinery-systems-large-ships p.64"]
+paywalled = [
+  "Woschni, A Universally Applicable Equation for the Instantaneous Heat Transfer Coefficient in the Internal Combustion Engine, SAE 670931, https://www.sae.org/papers/a-universally-applicable-equation-instantaneous-heat-transfer-coefficient-internal-combustion-engine-670931",
+]
+decision = "Keep the constants, which are the published ones, and the scale range 0.8-1.2. The scale itself is calibrated per engine wherever a heat rejection figure is published, so only the constants are literature."
+
+[[item]]
+name = "woschni_rounding"
+scope = "setting"
+quantity = "Two smoothing widths in the Woschni implementation: the valve lift over which the gas-exchange constant switches (0.5 mm) and the width of the smooth positive part of the combustion pressure term (1 kPa)."
+searched = [
+  "docs/design/crank-angle.md section 5: numerical reasons",
+  "no document search applies: numerical setting",
+]
+outcome = "setting"
+kind = "setting"
+facts = []
+citations = []
+paywalled = []
+decision = "Keep and label as numerical settings."
+
+[[item]]
+name = "x_fo"
+scope = "general"
+quantity = "Fraction of the friction power that heats the oil directly, the rest heating the engine metal."
+searched = [
+  "new document zammit-2012-nottingham-phd-thermal-state-friction p.40: one lumped model assumes 50 % of the friction power loss at the rubbing surfaces is dissipated into the oil, another 20 %; p.127: earlier versions of the Nottingham model took 20 %; p.128: bearing oil may carry up to 80 % of bearing friction power while ring and skirt friction is conducted into the liner",
+  "stored documents, burke-2011-bath-phd-thermal-lubrication-control p.145, p.160: local oil temperature rise in main bearings from friction heat, no fraction",
+  "stored engine documents: oil cooler heat rejection is not printed separately from jacket heat for the three engines",
+  "academic query 'lumped thermal model diesel engine warm-up friction heat fraction oil coolant': Nottingham, Bath and Oxford theses opened",
+]
+outcome = "literature"
+kind = "literature"
+range = [0.2, 0.5]
+facts = []
+citations = ["zammit-2012-nottingham-phd-thermal-state-friction p.40", "zammit-2012-nottingham-phd-thermal-state-friction p.127", "zammit-2012-nottingham-phd-thermal-state-friction p.128"]
+paywalled = []
+decision = "Keep 0.5 and change the range to 0.2-0.5, the two values printed for lumped engine models; the present upper bound 0.8 is printed only for bearings alone. Light-duty sources, same mechanism."
+
+[[item]]
+name = "x_pc"
+scope = "engine"
+quantity = "Fraction of the cylinder wall heat that reaches the oil through the pistons (undercrown and piston cooling jets) instead of the coolant."
+searched = [
+  "new document zammit-2012-nottingham-phd-thermal-state-friction p.92: without cooling jets the piston underside carries 6.4-27 % of the piston heat outflow, 20 % typical; p.100: with jets 40-60 % of the piston heat outflow goes to the jets; p.112: on a 2.4 L diesel at 3000 rev/min and 6 bar the piston crown receives about 13 % of the total heat transfer to the structure, and the oil takes 9 % of that without jets and 49 % with jets",
+  "new document addison-2015-nottingham-phd-thermal-management-friction p.116: 40-60 % of the piston crown heat input goes to the oil with jets in a diesel",
+  "stored engine documents: whether each engine has piston cooling jets is in its service manual (engine slices); none prints oil heat rejection separately",
+  "stored documents, mit-ocw-2-61-2017-lec18-engine-heat-transfer p.5: oil system as a heat path (piston, crank, oil cooler), no share",
+]
+outcome = "literature"
+kind = "estimated"
+facts = []
+citations = ["zammit-2012-nottingham-phd-thermal-state-friction p.100", "zammit-2012-nottingham-phd-thermal-state-friction p.112", "addison-2015-nottingham-phd-thermal-management-friction p.116"]
+paywalled = []
+decision = "Keep 0.10 with 0.05-0.2: the printed figures give about 0.06 of total structure heat for a jet-cooled light-duty diesel (0.49 x 0.13) and about 0.01 without jets, and the share of cylinder-only wall heat is somewhat higher, so the present range brackets the jet-cooled case. Engines without jets belong at the lower bound."

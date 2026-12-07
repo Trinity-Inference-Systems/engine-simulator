@@ -1,0 +1,227 @@
+# J1939 message set of Engine 1, Deere 4045HF285 Level 16 ECU (sensors design, Section 7).
+#
+# No Deere message set, rate, source address or NAME is published for the Level 16
+# controller: every entry here is a labelled assumption (J1–J19, model assumptions.toml),
+# most of them now backed by a published capture of a later Deere engine controller
+# (source records tractorhacking-can-data-5055e-*), which is evidence for the maker's
+# practice, not print for Level 16. Layouts (bytes, resolution, offset) come from
+# data/datalink/j1939-layouts.toml; `value` binds each SPN to a quantity the controller
+# publishes (SI, converted by the node). Periods are the standard ones with EEC2 at 20 ms
+# (J4); phases are the offsets after the first EEC1 measured in the capture, the two groups
+# the capture lacks placed in free 10 ms slots (J5); priorities 3 and 6 for the data
+# groups, 7 for DM1 (J6).
+
+[node]
+source_address = 0           # J2: preferred address of engine #1
+broadcast_start_ms = 3       # J16: periodic broadcasts 3 ms after the address claim
+bam_packet_interval_ms = 50  # J12
+tp_timeouts_ms = [750, 1250, 1250, 1050, 200]  # J12: T1, T2, T3, T4, Tr
+dm1_only_when_active = true  # J11: no DM1 while no fault is active; J20: none at the heal
+# (the all-clear DM1 at the heal is the scenario option [j1939] dm1_all_clear)
+request_cycle_ms = 50        # J13: requests answered at the next point of a 50 ms cycle
+assumptions = ["J1", "J2", "J3", "J11", "J12", "J13", "J16", "J20"]
+
+[node.name]                  # J3: manufacturer 33 (John Deere), identity 1, other fields 0
+identity = 1
+manufacturer = 33
+ecu_instance = 0
+function_instance = 0
+function = 0
+vehicle_system = 0
+vehicle_system_instance = 0
+industry_group = 0
+arbitrary_address_capable = false
+
+[[group]]
+acronym = "EEC1"
+pgn = 61444
+priority = 3
+period_ms = 20
+phase_ms = 0
+kind = "params"
+basis = "Scania p.66"
+assumptions = ["J4", "J5", "J6", "J8", "J9"]
+param = [
+  { spn = 899, value = "torque_mode" },
+  { spn = 512, value = "demand_torque" },
+  { spn = 513, value = "actual_torque" },
+  { spn = 190, value = "engine_speed" },
+]
+
+[[group]]
+acronym = "EEC2"
+pgn = 61443
+priority = 3
+period_ms = 20
+phase_ms = 10
+kind = "params"
+basis = "DDEC IV p.567, Scania p.68"
+assumptions = ["J4", "J5", "J6", "J8"]
+param = [
+  { spn = 91, value = "accelerator" },
+  { spn = 92, value = "load" },
+]
+
+[[group]]
+acronym = "LFE"
+pgn = 65266
+priority = 6
+period_ms = 100
+phase_ms = 11
+kind = "params"
+basis = "DDEC IV p.578, Scania p.79"
+assumptions = ["J4", "J5", "J6"]
+param = [{ spn = 183, value = "fuel_rate" }]
+
+[[group]]
+acronym = "EEC3"
+pgn = 65247
+priority = 6
+period_ms = 250
+phase_ms = 52
+kind = "params"
+basis = "DDEC IV p.568, Scania p.69"
+assumptions = ["J4", "J5", "J6", "J8"]
+param = [
+  { spn = 514, value = "friction_torque" },
+  { spn = 515, value = "desired_speed" },
+]
+
+[[group]]
+acronym = "EFL/P1"
+pgn = 65263
+priority = 6
+period_ms = 500
+phase_ms = 71
+kind = "params"
+basis = "DDEC IV p.574, Scania p.46"
+assumptions = ["J4", "J5", "J6"]
+param = [
+  { spn = 94, value = "fuel_delivery_pressure" },
+  { spn = 100, value = "oil_pressure" },
+]
+
+[[group]]
+acronym = "IC1"
+pgn = 65270
+priority = 6
+period_ms = 500
+phase_ms = 151
+kind = "params"
+basis = "DDEC IV p.579, Scania p.47"
+assumptions = ["J4", "J5", "J6", "J7"]
+param = [
+  { spn = 102, value = "boost_pressure" },
+  { spn = 105, value = "intake_manifold_temperature" },
+]
+
+[[group]]
+acronym = "EFL/P2"
+pgn = 65243
+priority = 6
+period_ms = 500
+phase_ms = 191
+kind = "params"
+basis = "DDEC IV p.584"
+assumptions = ["J4", "J5", "J6"]
+param = [{ spn = 157, value = "rail_pressure" }]
+
+[[group]]
+acronym = "ET1"
+pgn = 65262
+priority = 6
+period_ms = 1000
+phase_ms = 271
+kind = "params"
+basis = "DDEC IV p.573, Scania p.45"
+assumptions = ["J4", "J5", "J6"]
+param = [
+  { spn = 110, value = "coolant_temperature" },
+  { spn = 174, value = "fuel_temperature" },
+  { spn = 175, value = "oil_temperature" },
+]
+
+[[group]]
+acronym = "AMB"
+pgn = 65269
+priority = 6
+period_ms = 1000
+phase_ms = 731
+kind = "params"
+basis = "DDEC IV p.578"
+assumptions = ["J4", "J5", "J6"]
+param = [{ spn = 108, value = "barometric_pressure" }]
+
+[[group]]
+acronym = "VEP1"
+pgn = 65271
+priority = 6
+period_ms = 1000
+phase_ms = 351
+kind = "params"
+basis = "DDEC IV p.583, Scania p.88"
+assumptions = ["J4", "J5", "J6"]
+param = [{ spn = 168, value = "battery_potential" }]
+
+[[group]]
+acronym = "DM1"
+pgn = 65226
+priority = 7
+period_ms = 1000
+phase_ms = 431
+kind = "dm1"
+basis = "NMFTA p.68, Scania p.81"
+assumptions = ["J4", "J5", "J6", "J11"]
+
+[[group]]
+acronym = "EC1"
+pgn = 65251
+priority = 6
+period_ms = 5000
+phase_ms = 52
+kind = "params"
+basis = "DDEC IV p.591 (layout, every 5 s); complete point set as a Deere 4.5 L Tier 3 engine reports it"
+assumptions = ["J4", "J5", "J6", "J18"]
+param = [
+  { spn = 188, value = "low_idle_speed" },
+  { spn = 539, value = "ec1_torque_1" },
+  { spn = 528, value = "ec1_speed_2" },
+  { spn = 540, value = "ec1_torque_2" },
+  { spn = 529, value = "ec1_speed_3" },
+  { spn = 541, value = "ec1_torque_3" },
+  { spn = 530, value = "ec1_speed_4" },
+  { spn = 542, value = "ec1_torque_4" },
+  { spn = 531, value = "ec1_speed_5" },
+  { spn = 543, value = "ec1_torque_5" },
+  { spn = 532, value = "high_idle_speed" },
+  { spn = 544, value = "reference_torque" },
+]
+
+[[group]]
+acronym = "HOURS"
+pgn = 65253
+priority = 6
+kind = "params"
+basis = "DDEC IV p.570, NMFTA p.65; on request only"
+assumptions = ["J6", "J19"]
+param = [
+  { spn = 247, value = "engine_hours" },
+  { spn = 249, value = "engine_revolutions" },
+]
+
+[[group]]
+acronym = "LFC"
+pgn = 65257
+priority = 6
+kind = "params"
+basis = "DDEC IV p.572 (layout); a controller maker reads total fuel used from this family; on request only"
+assumptions = ["J4", "J6"]
+param = [{ spn = 250, value = "total_fuel" }]
+
+[[group]]
+acronym = "DM2"
+pgn = 65227
+priority = 6
+kind = "dm2"
+basis = "Section 7.6; on request only"
+assumptions = ["J6", "J13"]

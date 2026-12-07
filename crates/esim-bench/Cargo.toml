@@ -1,0 +1,19 @@
+[package]
+name = "esim-bench"
+description = "Engine test bench: engine models from their descriptions, steady operating points, calibration, the minimal controller, the speed-controlled dynamometer and duty cycles"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+esim-cycle.workspace = true
+esim-ecu = { path = "../esim-ecu" }
+esim-engine.workspace = true
+esim-flow.workspace = true
+esim-plant.workspace = true
+esim-thermo.workspace = true
+toml.workspace = true
+
+[lints]
+workspace = true

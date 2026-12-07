@@ -1,0 +1,1964 @@
+[meta]
+assumptions = "data/engines/deere-4045/model/assumptions.toml"
+builder = "esim_params 0.1.0"
+facts_digest = "sha256:57152763cf8b818ed9434efbadda2a2f13acc0676f60814773cc5f94ecf246cd"
+references = "data/reference/liu-diesel2/liu-diesel2.params.toml"
+variant = "deere-4045-hf285-t3"
+
+[groups.air_filter]
+type = "orifice"
+
+[groups.air_filter.cd]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["E5"]
+
+[groups.air_filter.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.ca]
+type = "crank_angle"
+
+[groups.ca.cd_ev]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["K12"]
+
+[groups.ca.cetane]
+value = 44.0
+unit = "1"
+class = "literature"
+assumptions = ["C9"]
+
+[groups.ca.crown_factor]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["C5"]
+
+[groups.ca.d_ev_m]
+value = 0.042499999999999996
+unit = "m"
+class = "derived"
+facts = ["geometry.valve_head_diameter.exhaust.min [deere-ctm104-base-engine-2014 p.545]", "geometry.valve_head_diameter.exhaust.max [deere-ctm104-base-engine-2014 p.545]"]
+derivation = "centre of the new-part range"
+
+[groups.ca.d_iv_m]
+value = 0.0466
+unit = "m"
+class = "derived"
+facts = ["geometry.valve_head_diameter.intake.min [deere-ctm104-base-engine-2014 p.545]", "geometry.valve_head_diameter.intake.max [deere-ctm104-base-engine-2014 p.545]"]
+derivation = "centre of the new-part range"
+
+[groups.ca.evc_deg]
+value = 370.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.evo_deg]
+value = 140.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.ivc_deg]
+value = 580.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.ivo_deg]
+value = 350.0
+unit = "deg"
+class = "estimated"
+assumptions = ["C1"]
+
+[groups.ca.l_ev_m]
+value = 0.01166
+unit = "m"
+class = "derived"
+facts = ["geometry.valve_lift.exhaust.min [deere-ctm104-base-engine-2014 p.544]", "geometry.valve_lift.exhaust.max [deere-ctm104-base-engine-2014 p.544]"]
+assumptions = ["C2"]
+derivation = "centre of the new-part range"
+
+[groups.ca.l_iv_m]
+value = 0.00842
+unit = "m"
+class = "derived"
+facts = ["geometry.valve_lift.intake.min [deere-ctm104-base-engine-2014 p.544]", "geometry.valve_lift.intake.max [deere-ctm104-base-engine-2014 p.544]"]
+assumptions = ["C2"]
+derivation = "centre of the new-part range"
+
+[groups.ca.m_rec_kg]
+value = 2.687
+unit = "kg"
+class = "fact"
+facts = ["geometry.reciprocating_mass [deere-ag26-mass-elastic-spreadsheet-2019 p.1]"]
+note = "piston, rings, pin and retainers and the small end of the rod"
+
+[groups.ca.soi_deg]
+value = -2.5
+unit = "deg"
+class = "estimated"
+assumptions = ["C8"]
+
+[groups.ca.step_deg]
+value = 0.5
+unit = "deg"
+class = "setting"
+assumptions = ["C11"]
+
+[groups.ca.tdc_deg]
+value = [0.0, 540.0, 180.0, 360.0]
+unit = "deg"
+class = "derived"
+facts = ["general.firing_order [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+derivation = "firing top dead centre of each cylinder by number, equal intervals of 720/z deg in the firing order"
+
+[groups.ca.wiebe_beta]
+value = 0.1
+unit = "1"
+class = "literature"
+assumptions = ["C7"]
+
+[groups.ca.wiebe_dur_p_deg]
+value = 7.0
+unit = "deg"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.wiebe_m_d]
+value = 0.9
+unit = "1"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.wiebe_m_p]
+value = 3.0
+unit = "1"
+class = "literature"
+assumptions = ["C6"]
+
+[groups.ca.woschni_c1]
+value = 3.26
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c2_cv]
+value = 2.28
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c2_ge]
+value = 6.18
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_c3_m_per_s_k]
+value = 0.00324
+unit = "m/(s K)"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_eps_pa]
+value = 1000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C4"]
+
+[groups.ca.woschni_lift_blend_m]
+value = 0.0005
+unit = "m"
+class = "setting"
+assumptions = ["C4"]
+
+[groups.ca.woschni_n]
+value = 1.32
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.ca.woschni_scale]
+value = 1.0
+unit = "1"
+class = "literature"
+assumptions = ["C3"]
+
+[groups.cac]
+type = "orifice"
+
+[groups.cac.cd]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["E5"]
+
+[groups.cac.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.cac_design]
+type = "design"
+
+[groups.cac_design.cooling_air_dt_k]
+value = 25.0
+unit = "K"
+class = "setting"
+assumptions = ["A2"]
+
+[groups.cac_hx]
+type = "heat_exchanger"
+
+[groups.cac_hx.beta_hot]
+value = 0.5
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.cac_hx.mixed_hot]
+value = 0.0
+unit = "1"
+class = "setting"
+assumptions = ["A3"]
+note = "0: crossflow with the cooling air (cold side) mixed"
+
+[groups.cac_hx.n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.cac_hx.n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.comp]
+type = "compressor"
+
+[groups.comp.duct_length_m]
+value = 1.0
+unit = "m"
+class = "setting"
+assumptions = ["E3"]
+
+[groups.comp.k_reverse_0]
+value = 0.3
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.comp.k_reverse_t]
+value = 2.0
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.comp.u_cap]
+value = 0.95
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.comp.x_sw]
+value = 0.99
+unit = "1"
+class = "estimated"
+assumptions = ["E4"]
+
+[groups.conditions]
+type = "conditions"
+
+[groups.conditions.dp_exhaust_pa]
+value = 7500.0
+unit = "Pa"
+class = "fact"
+facts = ["rating.test_exhaust_backpressure [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+
+[groups.conditions.dp_intake_pa]
+value = 3000.0
+unit = "Pa"
+class = "fact"
+facts = ["rating.test_intake_restriction [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+
+[groups.conditions.p_amb_pa]
+value = 99000.0
+unit = "Pa"
+class = "fact"
+facts = ["rating.test_barometer [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+
+[groups.conditions.t_amb_k]
+value = 298.15
+unit = "K"
+class = "fact"
+facts = ["rating.test_air_temp [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+
+[groups.conditions.t_fuel_k]
+value = 313.15
+unit = "K"
+class = "fact"
+facts = ["rating.test_fuel_temp [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+
+[groups.controller]
+type = "controller"
+
+[groups.controller.ki_per_s]
+value = 2.0
+unit = "1/s"
+class = "assumed"
+assumptions = ["E10"]
+
+[groups.controller.kp_kg_s_per_rad]
+value = 1e-06
+unit = "kg s/rad"
+class = "assumed"
+assumptions = ["E10"]
+
+[groups.controller.lambda_smoke]
+value = 1.3
+unit = "1"
+class = "literature"
+assumptions = ["K8"]
+
+[groups.controller.low_bsfc_kg_per_j]
+value = 6.083333333333333e-08
+unit = "kg/J"
+class = "assumed"
+assumptions = ["E12"]
+
+[groups.controller.low_omega_rad_per_s]
+value = 83.776
+unit = "rad/s"
+class = "assumed"
+assumptions = ["E12"]
+
+[groups.controller.low_torque_n_m]
+value = 480.0
+unit = "N m"
+class = "assumed"
+assumptions = ["E12"]
+
+[groups.controller.omega_high_idle_rad_per_s]
+value = 251.32741228718345
+unit = "rad/s"
+class = "fact"
+facts = ["rating.high_idle_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.controller.omega_low_idle_rad_per_s]
+value = 83.7758040957278
+unit = "rad/s"
+class = "fact"
+facts = ["rating.low_idle_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.crank]
+type = "crank"
+
+[groups.crank.a_c_pa_s_per_m]
+value = 16200.0
+unit = "Pa s/m"
+class = "derived"
+assumptions = ["A37"]
+derivation = "Chen-Flynn heavy-duty diesel slope on mean piston speed (Larsen Eq. 2.31, A37)"
+
+[groups.crank.a_cc_pa_s2_per_m2]
+value = 0.0
+unit = "Pa s2/m2"
+class = "derived"
+assumptions = ["A37"]
+derivation = "Chen-Flynn heavy-duty diesel quadratic speed term (Larsen Eq. 2.31, A37)"
+
+[groups.crank.a_p]
+value = 0.005
+unit = "1"
+class = "derived"
+assumptions = ["A37"]
+derivation = "Chen-Flynn heavy-duty diesel slope on peak cylinder pressure (Larsen Eq. 2.31, A37)"
+
+[groups.crank.fmep_floor_eps_pa]
+value = 5000.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C12"]
+
+[groups.crank.fmep_floor_pa]
+value = 0.0
+unit = "Pa"
+class = "setting"
+assumptions = ["C12"]
+
+[groups.crank.j_kg_m2]
+value = 1.0433296
+unit = "kg m2"
+class = "derived"
+facts = ["geometry.crankshaft_inertia [deere-ag26-mass-elastic-spreadsheet-2019 p.1]", "geometry.flywheel_inertia.options [deere-ag26-mass-elastic-spreadsheet-2019 p.1]", "geometry.crank_pulley_inertia.options [deere-ag26-mass-elastic-spreadsheet-2019 p.1]"]
+derivation = "crank train (sum of the six printed inertias, effective inertia of the reciprocating parts included) + flywheel option 1503 + crankshaft pulley option 1333; the options are the stated configuration, 0.64 to 1.44 kg m2 over the listed options"
+
+[groups.crank.n_v]
+value = 0.3
+unit = "1"
+class = "literature"
+assumptions = ["A39"]
+
+[groups.crank.nu_a_m2_per_s]
+value = 0.000128
+unit = "m2/s"
+class = "fact"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]"]
+
+[groups.crank.nu_b_m2_per_s]
+value = 1.56e-05
+unit = "m2/s"
+class = "fact"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]"]
+
+[groups.crank.omega_eps_rad_per_s]
+value = 2.0
+unit = "rad/s"
+class = "setting"
+assumptions = ["K17"]
+
+[groups.crank.omega_high_idle_rad_per_s]
+value = 251.32741228718345
+unit = "rad/s"
+class = "fact"
+facts = ["rating.high_idle_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.crank.t_a_k]
+value = 313.15
+unit = "K"
+class = "derived"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]"]
+derivation = "40 degC (fact condition)"
+
+[groups.crank.t_b_k]
+value = 373.15
+unit = "K"
+class = "derived"
+facts = ["lube.oil_viscosity [deere-plus-50-ii-product-specification-sheet p.1]"]
+derivation = "100 degC (fact condition)"
+
+[groups.crank.t_ref_k]
+value = 373.15
+unit = "K"
+class = "estimated"
+assumptions = ["A41"]
+
+[groups.cyl]
+type = "cylinders"
+
+[groups.cyl.beta_per_k]
+value = 0.00083
+unit = "1/K"
+class = "literature"
+assumptions = ["K4"]
+
+[groups.cyl.bore_m]
+value = 0.106
+unit = "m"
+class = "fact"
+facts = ["geometry.bore [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.cyl.c_p1]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "ideal gas-exchange loop (cylinder design P1)"
+
+[groups.cyl.c_q1]
+value = [0.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "no fuel parabola: c_q2 = 0 for engine 1 (cylinder design, I4)"
+
+[groups.cyl.c_q2]
+value = [0.0, 0.0, 0.0]
+unit = "1"
+class = "derived"
+derivation = "no fuel parabola: c_q2 = 0 for engine 1 (cylinder design, I4)"
+
+[groups.cyl.comb_a_c]
+value = 0.05
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.comb_b_c]
+value = 0.12
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.comb_p]
+value = 20.0
+unit = "1"
+class = "estimated"
+assumptions = ["K7"]
+
+[groups.cyl.cp_liquid_j_per_kg_k]
+value = 2000.0
+unit = "J/(kg K)"
+class = "assumed"
+assumptions = ["K3"]
+
+[groups.cyl.dt_charge_k]
+value = 15.0
+unit = "K"
+class = "assumed"
+assumptions = ["K5"]
+
+[groups.cyl.k_theta_per_deg2]
+value = 0.001
+unit = "1/deg2"
+class = "assumed"
+assumptions = ["K10"]
+
+[groups.cyl.lambda_smoke]
+value = 1.3
+unit = "1"
+class = "literature"
+assumptions = ["K8"]
+
+[groups.cyl.lhv_j_per_kg]
+value = 42640000.0
+unit = "J/kg"
+class = "literature"
+assumptions = ["K2"]
+
+[groups.cyl.n_c]
+value = 1.35
+unit = "1"
+class = "estimated"
+assumptions = ["K11"]
+
+[groups.cyl.n_cyl]
+value = 4.0
+unit = "1"
+class = "fact"
+facts = ["general.cylinders [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.cyl.omega_eps_rad_per_s]
+value = 2.0
+unit = "rad/s"
+class = "setting"
+assumptions = ["K17"]
+
+[groups.cyl.r_c]
+value = 19.0
+unit = "1"
+class = "fact"
+facts = ["geometry.compression_ratio [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.cyl.residual_correction]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "residual-gas factor (A4) of the cylinder design applied (flag)"
+
+[groups.cyl.rho_ref_kg_per_m3]
+value = 852.1469999999999
+unit = "kg/m3"
+class = "derived"
+facts = ["fuel.specific_gravity [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+derivation = "specific gravity x 999.0 kg/m3, water at 15.5 degC (cylinder design, Fuel)"
+
+[groups.cyl.rod_m]
+value = 0.203
+unit = "m"
+class = "derived"
+facts = ["geometry.connecting_rod_length.min [deere-ctm104-base-engine-2014 p.552]", "geometry.connecting_rod_length.max [deere-ctm104-base-engine-2014 p.552]"]
+derivation = "centre of the new-part range"
+
+[groups.cyl.stroke_m]
+value = 0.127
+unit = "m"
+class = "fact"
+facts = ["geometry.stroke [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.cyl.t_rho_ref_k]
+value = 288.65
+unit = "K"
+class = "derived"
+facts = ["fuel.specific_gravity [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+derivation = "reference temperature 15.5 degC of the specific gravity (fact condition)"
+
+[groups.dyno]
+type = "dyno"
+
+[groups.dyno.j_kg_m2]
+value = 0.5
+unit = "kg m2"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.ki_n_m_per_rad]
+value = 300.0
+unit = "N m/rad"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.kp_n_m_s_per_rad]
+value = 60.0
+unit = "N m s/rad"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.tau_aw_s]
+value = 0.05
+unit = "s"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.dyno.tq_max_n_m]
+value = 1500.0
+unit = "N m"
+class = "setting"
+assumptions = ["E11"]
+
+[groups.ecu]
+type = "ecu"
+
+[groups.ecu.bap_map_stopped_pa]
+value = 10000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["Q26"]
+
+[groups.ecu.bap_range_pa]
+value = [50000.0, 115000.0]
+unit = "Pa"
+class = "assumed"
+assumptions = ["Q26"]
+
+[groups.ecu.battery_low_s]
+value = 1.0
+unit = "s"
+class = "fact"
+facts = ["ecu.dtc.injector_supply.low.debounce [deere-ctm502-level16-hpcr-2015 p.556]"]
+
+[groups.ecu.battery_low_volt]
+value = 6.0
+unit = "V"
+class = "assumed"
+assumptions = ["Q29"]
+
+[groups.ecu.coolant_k]
+value = [383.15, 384.15, 386.15]
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.coolant_temp.slightly_high [deere-ctm502-level16-hpcr-2015 p.469]", "ecu.dtc.coolant_temp.moderately_high [deere-ctm502-level16-hpcr-2015 p.473]", "ecu.dtc.coolant_temp.extremely_high [deere-ctm502-level16-hpcr-2015 p.455]"]
+
+[groups.ecu.cranking_rad_per_s]
+value = 5.235987755982988
+unit = "rad/s"
+class = "assumed"
+assumptions = ["Q20"]
+
+[groups.ecu.default_bap_pa]
+value = 101000.0
+unit = "Pa"
+class = "fact"
+facts = ["ecu.dtc.barometric_pressure.default [deere-ctm502-level16-hpcr-2015 p.453]"]
+
+[groups.ecu.default_coolant_k]
+value = 363.15
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.coolant_temp.default [deere-ctm502-level16-hpcr-2015 p.459]"]
+
+[groups.ecu.default_fuel_k]
+value = 313.15
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.fuel_temp.default [deere-ctm502-level16-hpcr-2015 p.518]"]
+
+[groups.ecu.default_mat_k]
+value = 333.15
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.intake_manifold_temp.default [deere-ctm502-level16-hpcr-2015 p.430]"]
+
+[groups.ecu.default_rail_pa]
+value = 200000000.0
+unit = "Pa"
+class = "fact"
+facts = ["ecu.dtc.rail_pressure.default [deere-ctm502-level16-hpcr-2015 p.480]"]
+
+[groups.ecu.derate_coolant_00]
+value = 0.6
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.coolant_temp [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_coolant_16]
+value = 0.2
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.coolant_temp [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_crank]
+value = 0.5
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.crank_position [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_fuel_00]
+value = 0.2
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.fuel_temp [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_mat_00]
+value = 0.6
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.intake_manifold_temp [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_mat_16]
+value = 0.2
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.intake_manifold_temp [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_oil_01]
+value = 0.6
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.oil_pressure [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_oil_18]
+value = 0.2
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.oil_pressure [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_rail]
+value = 0.5
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.rail_pressure [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.derate_rate_per_s]
+value = 0.008333333333333333
+unit = "1/s"
+class = "estimated"
+assumptions = ["Q23"]
+
+[groups.ecu.derate_wif]
+value = 0.5
+unit = "1"
+class = "fact"
+facts = ["ecu.derate.water_in_fuel [deere-ctm502-level16-hpcr-2015 p.856]"]
+
+[groups.ecu.ecu_k]
+value = [398.15, 408.15]
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.ecu_temp.moderately_high [deere-ctm502-level16-hpcr-2015 p.762]", "ecu.dtc.ecu_temp.extremely_high [deere-ctm502-level16-hpcr-2015 p.759]"]
+
+[groups.ecu.filter_pressure_s]
+value = 0.01
+unit = "s"
+class = "assumed"
+assumptions = ["Q13"]
+
+[groups.ecu.filter_temperature_s]
+value = 0.5
+unit = "s"
+class = "assumed"
+assumptions = ["Q13"]
+
+[groups.ecu.filter_throttle_s]
+value = 0.02
+unit = "s"
+class = "assumed"
+assumptions = ["Q13"]
+
+[groups.ecu.friction_oil_t_k]
+value = 373.15
+unit = "K"
+class = "literature"
+assumptions = ["Q31"]
+
+[groups.ecu.fuel_k]
+value = [368.15, 373.15]
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.fuel_temp.moderately_high [deere-ctm502-level16-hpcr-2015 p.523]", "ecu.dtc.fuel_temp.extremely_high [deere-ctm502-level16-hpcr-2015 p.508]"]
+
+[groups.ecu.heal_s]
+value = 1.0
+unit = "s"
+class = "assumed"
+assumptions = ["Q19"]
+
+[groups.ecu.hysteresis_k]
+value = 2.0
+unit = "K"
+class = "assumed"
+assumptions = ["Q19"]
+
+[groups.ecu.hysteresis_pa]
+value = 10000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["Q19"]
+
+[groups.ecu.hysteresis_speed]
+value = 0.01
+unit = "1"
+class = "assumed"
+assumptions = ["Q19"]
+
+[groups.ecu.map_model_diff_pa]
+value = 30000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["Q27"]
+
+[groups.ecu.map_model_steady_per_s]
+value = 0.02
+unit = "1/s"
+class = "assumed"
+assumptions = ["Q27"]
+
+[groups.ecu.map_model_time_s]
+value = 5.0
+unit = "s"
+class = "assumed"
+assumptions = ["Q27"]
+
+[groups.ecu.mat_k]
+value = [361.15, 362.65, 364.15]
+unit = "K"
+class = "fact"
+facts = ["ecu.dtc.intake_manifold_temp.slightly_high [deere-ctm502-level16-hpcr-2015 p.440]", "ecu.dtc.intake_manifold_temp.moderately_high [deere-ctm502-level16-hpcr-2015 p.444]", "ecu.dtc.intake_manifold_temp.extremely_high [deere-ctm502-level16-hpcr-2015 p.426]"]
+
+[groups.ecu.mature_s]
+value = 1.0
+unit = "s"
+class = "assumed"
+assumptions = ["Q19"]
+
+[groups.ecu.oil_extremely_low_omega_rad_per_s]
+value = [80.63421144213802, 81.15781021773631, 157.07963267948966, 209.43951023931953]
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.derate.oil_pressure.trigger_table [deere-ctm502-level16-hpcr-2015 p.856]"]
+assumptions = ["Q19"]
+note = "linear interpolation between points, held beyond (Q19)"
+
+[groups.ecu.oil_extremely_low_p_pa]
+value = [1000.0, 118000.0, 205000.0, 240000.0]
+unit = "Pa"
+class = "fact"
+facts = ["ecu.derate.oil_pressure.trigger_table [deere-ctm502-level16-hpcr-2015 p.856]"]
+assumptions = ["Q19"]
+note = "gauge pressure; linear interpolation between points, held beyond (Q19)"
+
+[groups.ecu.oil_moderately_low_omega_rad_per_s]
+value = [80.63421144213802, 81.15781021773631, 157.07963267948966, 209.43951023931953, 261.79938779914943]
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.derate.oil_pressure.trigger_table [deere-ctm502-level16-hpcr-2015 p.856]"]
+assumptions = ["Q19"]
+note = "linear interpolation between points, held beyond (Q19)"
+
+[groups.ecu.oil_moderately_low_p_pa]
+value = [1000.0, 132000.0, 212000.0, 256000.0, 291000.0]
+unit = "Pa"
+class = "fact"
+facts = ["ecu.derate.oil_pressure.trigger_table [deere-ctm502-level16-hpcr-2015 p.856]"]
+assumptions = ["Q19"]
+note = "gauge pressure; linear interpolation between points, held beyond (Q19)"
+
+[groups.ecu.oil_stopped_pa]
+value = 50000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["Q26"]
+
+[groups.ecu.overspeed_rad_per_s]
+value = [276.4601535159018, 289.02652413026095]
+unit = "rad/s"
+class = "derived"
+facts = ["rating.high_idle_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+assumptions = ["Q21"]
+derivation = "110 % and 115 % of fast idle"
+
+[groups.ecu.protection]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["Q24"]
+
+[groups.ecu.pump_ref_tol_rad]
+value = 0.06981317007977318
+unit = "rad"
+class = "estimated"
+assumptions = ["Q14"]
+
+[groups.ecu.rail_limits_volt]
+value = [0.9, 4.89]
+unit = "V"
+class = "literature"
+facts = ["ecu.dtc.rail_pressure.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]", "ecu.dtc.rail_pressure.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]"]
+assumptions = ["Q6"]
+note = "sibling controller (Level 11) with the same rail pressure sensor part"
+
+[groups.ecu.rail_mismatch_pa]
+value = 5000000.0
+unit = "Pa"
+class = "fact"
+facts = ["ecu.dtc.rail_pressure.mismatch [deere-ctm502-level16-hpcr-2015 p.776]"]
+
+[groups.ecu.rail_set_hi_pa]
+value = 160000000.0
+unit = "Pa"
+class = "estimated"
+assumptions = ["Q16"]
+note = "gauge, at rated speed and full fuel"
+
+[groups.ecu.rail_set_lo_pa]
+value = 35000000.0
+unit = "Pa"
+class = "fact"
+facts = ["fuel.rail_pressure.min [deere-ctm502-level16-hpcr-2015 p.853]"]
+note = "gauge"
+
+[groups.ecu.rail_set_speeds_rad_per_s]
+value = [83.7758040957278, 230.3834612632515]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.low_idle_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]", "rating.rated_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.ecu.ratiometric_limits_volt]
+value = [0.3, 4.5]
+unit = "V"
+class = "literature"
+assumptions = ["Q6"]
+
+[groups.ecu.rho_fuel_beta_per_k]
+value = 0.00083
+unit = "1/K"
+class = "literature"
+assumptions = ["K4", "Q32"]
+note = "the controller's fuel density correction with the measured fuel temperature"
+
+[groups.ecu.rho_fuel_kg_per_m3]
+value = 852.1469999999999
+unit = "kg/m3"
+class = "derived"
+facts = ["fuel.specific_gravity [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+assumptions = ["Q32"]
+derivation = "specific gravity x density of water at 15.5 degC (Q32)"
+
+[groups.ecu.rho_fuel_t_ref_k]
+value = 288.65
+unit = "K"
+class = "derived"
+facts = ["fuel.specific_gravity [deere-4045hf285-performance-curve-86kw-2006 p.1]"]
+assumptions = ["Q32"]
+derivation = "reference temperature 15.5 degC of the specific gravity (fact condition) (Q32)"
+
+[groups.ecu.run_enable_s]
+value = 180.0
+unit = "s"
+class = "fact"
+facts = ["ecu.dtc.enable.running_time [deere-ctm502-level16-hpcr-2015 p.469]"]
+
+[groups.ecu.running_rad_per_s]
+value = 41.8879020478639
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.engine_state.running_speed [deere-ctm502-level16-hpcr-2015 p.194]"]
+note = "cranking to running"
+
+[groups.ecu.shutdown_lead_s]
+value = 30.0
+unit = "s"
+class = "fact"
+facts = ["ecu.shutdown.warning_lead [deere-ctm502-level16-hpcr-2015 p.757]"]
+
+[groups.ecu.speed_limit_rad_per_s]
+value = 125.66370614359172
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.dtc.ecu_temp.speed_limit [deere-ctm502-level16-hpcr-2015 p.759]"]
+
+[groups.ecu.stopped_check_s]
+value = 2.0
+unit = "s"
+class = "assumed"
+assumptions = ["Q26"]
+
+[groups.ecu.stopped_rad_per_s]
+value = 41.8879020478639
+unit = "rad/s"
+class = "fact"
+facts = ["ecu.engine_state.running_speed [deere-ctm502-level16-hpcr-2015 p.194]"]
+note = "no longer running below"
+
+[groups.ecu.supply_limits_volt]
+value = [4.59, 5.26]
+unit = "V"
+class = "fact"
+facts = ["ecu.dtc.sensor_supply.low_voltage [deere-ctm502-level16-hpcr-2015 p.810]", "ecu.dtc.sensor_supply.high_voltage [deere-ctm502-level16-hpcr-2015 p.807]"]
+
+[groups.ecu.t_ref_n_m]
+value = 480.0
+unit = "N m"
+class = "fact"
+facts = ["rating.peak_torque [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "reference torque (SPN 544)"
+
+[groups.ecu.thermistor_limits_volt]
+value = [0.1, 4.9]
+unit = "V"
+class = "literature"
+assumptions = ["Q4"]
+
+[groups.ecu.throttle_limits]
+value = [0.05, 0.95]
+unit = "1"
+class = "literature"
+assumptions = ["Q6"]
+
+[groups.ecu.wif_debounce_s]
+value = 10.0
+unit = "s"
+class = "assumed"
+assumptions = ["Q17"]
+
+[groups.ecu.wif_threshold_volt]
+value = 2.5
+unit = "V"
+class = "assumed"
+assumptions = ["Q17"]
+
+[groups.exhaust]
+type = "orifice"
+
+[groups.exhaust.cd]
+value = 1.0
+unit = "1"
+class = "setting"
+assumptions = ["E5"]
+
+[groups.exhaust.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.full_load]
+type = "table"
+
+[groups.full_load.air_constraint]
+value = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_curve [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+assumptions = ["E16"]
+derivation = "1 at the speed of the smoke hypothesis, 1000 rpm (E16), 0 elsewhere"
+
+[groups.full_load.bsfc_kg_per_j]
+value = [6.5e-08, 6.472222222222222e-08, 6.361111111111111e-08, 6.361111111111111e-08, 6.194444444444445e-08, 6.25e-08, 6.138888888888888e-08, 6.083333333333333e-08]
+unit = "kg/J"
+class = "fact"
+facts = ["rating.full_load_curve [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.full_load.calibration]
+value = [1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0]
+unit = "1"
+class = "derived"
+facts = ["rating.full_load_curve [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+derivation = "1 for the calibration speeds 2200, 1800, 1500, 1200 rpm, 0 for the held-out speeds 2000, 1600, 1400 and 1000 rpm (docs/validation.md, cylinder design)"
+
+[groups.full_load.omega_rad_per_s]
+value = [230.3834612632515, 209.43951023931953, 188.49555921538757, 167.5516081914556, 157.07963267948966, 146.60765716752368, 125.66370614359172, 104.71975511965977]
+unit = "rad/s"
+class = "fact"
+facts = ["rating.full_load_curve [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.full_load.torque_n_m]
+value = [373.0, 429.0, 453.0, 481.0, 481.0, 480.0, 480.0, 480.0]
+unit = "N m"
+class = "fact"
+facts = ["rating.full_load_curve [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.gas]
+type = "gas"
+
+[groups.gas.fuel_h_per_c]
+value = 1.8
+unit = "1"
+class = "literature"
+assumptions = ["K1"]
+
+[groups.gas.fuel_o_per_c]
+value = 0.0
+unit = "1"
+class = "literature"
+assumptions = ["K1"]
+note = "no oxygen in the fuel"
+
+[groups.manifold_design]
+type = "design"
+
+[groups.manifold_design.d_m]
+value = 0.05
+unit = "m"
+class = "estimated"
+assumptions = ["A19"]
+
+[groups.manifold_design.k_w_per_m_k]
+value = 0.0545
+unit = "W/(m K)"
+class = "literature"
+assumptions = ["A13"]
+
+[groups.manifold_design.l_m]
+value = 0.6
+unit = "m"
+class = "estimated"
+assumptions = ["A19"]
+
+[groups.manifold_design.mu_pa_s]
+value = 3.58e-05
+unit = "Pa s"
+class = "literature"
+assumptions = ["A13"]
+
+[groups.rated]
+type = "targets"
+
+[groups.rated.air_fuel_ratio]
+value = 28.0
+unit = "1"
+class = "fact"
+facts = ["air.air_fuel_ratio [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.dp_cac_pa]
+value = 13000.0
+unit = "Pa"
+class = "fact"
+facts = ["air.cac.pressure_drop.max [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "used as the rated drop (A9)"
+
+[groups.rated.mdot_fuel_kg_per_s]
+value = 0.005555555555555556
+unit = "kg/s"
+class = "fact"
+facts = ["fuel.consumption [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.omega_mot_sibling_rad_per_s]
+value = 188.49555921538757
+unit = "rad/s"
+class = "derived"
+facts = ["rating.friction_power [deere-4045hf285-performance-curve-1800rpm-2007 p.2]"]
+derivation = "speed of the 1800 rpm 4045HF285 friction-power calibration point (condition)"
+
+[groups.rated.omega_rad_per_s]
+value = 230.3834612632515
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.p_fric_w]
+value = 22000.0
+unit = "W"
+class = "fact"
+facts = ["rating.friction_power [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "4045HF285, without the fan and with nothing connected (fact rating.friction_power.definition; hot motoring assumed, A40); held out: validation only"
+
+[groups.rated.p_im_max_pa]
+value = 249000.0
+unit = "Pa"
+class = "fact"
+facts = ["air.intake_manifold_pressure.max [deere-ctm104-base-engine-2014 p.616]"]
+
+[groups.rated.p_im_min_pa]
+value = 221000.0
+unit = "Pa"
+class = "fact"
+facts = ["air.intake_manifold_pressure.min [deere-ctm104-base-engine-2014 p.616]"]
+
+[groups.rated.p_im_pa]
+value = 234800.0
+unit = "Pa"
+class = "fact"
+facts = ["air.intake_manifold_pressure [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "gauge value referred to the test barometer rating.test_barometer"
+
+[groups.rated.p_mot_sibling_w]
+value = 13000.0
+unit = "W"
+class = "fact"
+facts = ["rating.friction_power [deere-4045hf285-performance-curve-1800rpm-2007 p.2]"]
+note = "4045HF285 at 1800 rpm: calibrates the friction constant a0; 2200 rpm (22 kW) stays held out"
+
+[groups.rated.power_w]
+value = 86000.0
+unit = "W"
+class = "fact"
+facts = ["rating.power [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.q_cac_w]
+value = 14300.0
+unit = "W"
+class = "fact"
+facts = ["cooling.cac_heat_rejection [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.q_rej_w]
+value = 46400.0
+unit = "W"
+class = "fact"
+facts = ["cooling.heat_rejection [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.t_air_to_boil_k]
+value = 320.15
+unit = "K"
+class = "fact"
+facts = ["cooling.air_to_boil.min [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.t_cac_out_max_k]
+value = 333.15
+unit = "K"
+class = "fact"
+facts = ["air.cac.outlet_temp.max [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "at 25 degC ambient; reported against the model's cooler outlet"
+
+[groups.rated.t_co_k]
+value = 425.54999999999995
+unit = "K"
+class = "fact"
+facts = ["air.compressor_outlet_temp [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.t_coolant_range_k]
+value = [355.15, 368.15]
+unit = "K"
+class = "fact"
+facts = ["cooling.coolant_temp [deere-omrg37407-powertech-e-operators-manual-2018 p.112]"]
+note = "validation only: the rated coolant temperature is compared with this range"
+
+[groups.rated.t_exh_k]
+value = 736.15
+unit = "K"
+class = "fact"
+facts = ["air.exhaust_temp [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "held out: validation only"
+
+[groups.rated.t_top_tank_max_k]
+value = 383.15
+unit = "K"
+class = "fact"
+facts = ["cooling.coolant_temp.max [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.vdot_air_m3_per_s]
+value = 0.13833333333333334
+unit = "m3/s"
+class = "fact"
+facts = ["air.intake_flow [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "actual volume flow at the sheet's standard conditions, 25 degC and 99 kPa (fact air.engine_air_flow.definition)"
+
+[groups.rated.vdot_coolant_m3_per_s]
+value = 0.0034500000000000004
+unit = "m3/s"
+class = "fact"
+facts = ["cooling.coolant_flow [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.rated.vdot_exh_m3_per_s]
+value = 0.3333333333333333
+unit = "m3/s"
+class = "fact"
+facts = ["air.exhaust_flow [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+note = "held out: validation only"
+
+[groups.sensor]
+type = "sensor"
+
+[groups.sensor.adc_bits]
+value = 12.0
+unit = "1"
+class = "assumed"
+assumptions = ["Q10"]
+
+[groups.sensor.bap_range_pa]
+value = [0.0, 125000.0]
+unit = "Pa"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.battery_volt]
+value = 14.0
+unit = "V"
+class = "assumed"
+assumptions = ["Q17"]
+
+[groups.sensor.clamp_volt]
+value = 0.3
+unit = "V"
+class = "setting"
+assumptions = ["Q9"]
+
+[groups.sensor.crank_missing]
+value = 3.0
+unit = "1"
+class = "estimated"
+assumptions = ["Q14"]
+
+[groups.sensor.crank_positions]
+value = 48.0
+unit = "1"
+class = "derived"
+facts = ["sensor.crank_position.teeth [deere-ctm502-level16-hpcr-2015 p.168]"]
+assumptions = ["Q14"]
+derivation = "45 evenly spaced teeth plus the gap of 3 positions: 48 positions of 7.5 deg (Q14)"
+
+[groups.sensor.ect_table_r_ohm]
+value = [9399.0, 7263.0, 5658.0, 4441.0, 3511.0, 2795.0, 2240.0, 1806.0, 1465.0, 1195.0, 980.3, 808.8, 670.9, 559.4, 468.7, 394.6, 333.8, 283.5, 241.8, 207.1, 178.0]
+unit = "ohm"
+class = "literature"
+facts = ["sensor.coolant_temp.resistance_table [deere-ctm114619-4045-it4-below-130kw-2015 p.1982]"]
+assumptions = ["Q1", "Q2"]
+note = "sibling table (Interim Tier 4) used for the Tier 3 engine"
+
+[groups.sensor.ect_table_t_k]
+value = [273.15, 278.15, 283.15, 288.15, 293.15, 298.15, 303.15, 308.15, 313.15, 318.15, 323.15, 328.15, 333.15, 338.15, 343.15, 348.15, 353.15, 358.15, 363.15, 368.15, 373.15]
+unit = "K"
+class = "literature"
+facts = ["sensor.coolant_temp.resistance_table [deere-ctm114619-4045-it4-below-130kw-2015 p.1982]"]
+assumptions = ["Q1", "Q2"]
+note = "sibling table (Interim Tier 4) used for the Tier 3 engine"
+
+[groups.sensor.fuel_alt_table_r_ohm]
+value = [9399.0, 7263.0, 5658.0, 4441.0, 3511.0, 2795.0, 2240.0, 1806.0, 1465.0, 1195.0, 980.3, 808.8, 670.9, 559.4, 468.7, 394.6, 333.8, 283.5, 241.8, 207.1, 178.0]
+unit = "ohm"
+class = "literature"
+facts = ["sensor.fuel_temp.resistance_table [deere-ctm114619-4045-it4-below-130kw-2015 p.1982]"]
+assumptions = ["Q1", "Q2"]
+note = "the alternative of Q1: sibling table (Interim Tier 4); not used by a run"
+
+[groups.sensor.fuel_alt_table_t_k]
+value = [273.15, 278.15, 283.15, 288.15, 293.15, 298.15, 303.15, 308.15, 313.15, 318.15, 323.15, 328.15, 333.15, 338.15, 343.15, 348.15, 353.15, 358.15, 363.15, 368.15, 373.15]
+unit = "K"
+class = "literature"
+facts = ["sensor.fuel_temp.resistance_table [deere-ctm114619-4045-it4-below-130kw-2015 p.1982]"]
+assumptions = ["Q1", "Q2"]
+note = "the alternative of Q1: sibling table (Interim Tier 4); not used by a run"
+
+[groups.sensor.fuel_table_r_ohm]
+value = [25400.0, 15400.0, 9160.0, 5740.0, 3700.0, 2450.0, 1660.0, 1150.0, 811.0, 584.0, 428.0, 318.0, 240.0, 183.60000000000002, 141.7, 110.8]
+unit = "ohm"
+class = "literature"
+facts = ["data/reference/denso-tg00400010e-hp3-l200-triton-service-manual-2005/sensor-characteristics.toml:fuel_temperature_sensor.table [denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.17]"]
+assumptions = ["Q1", "Q2"]
+note = "pump maker's table for the fuel temperature sensor of the HP3 pump (Q1)"
+
+[groups.sensor.fuel_table_t_k]
+value = [243.14999999999998, 253.14999999999998, 263.15, 273.15, 283.15, 293.15, 303.15, 313.15, 323.15, 333.15, 343.15, 353.15, 363.15, 373.15, 383.15, 393.15]
+unit = "K"
+class = "literature"
+facts = ["data/reference/denso-tg00400010e-hp3-l200-triton-service-manual-2005/sensor-characteristics.toml:fuel_temperature_sensor.table [denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.17]"]
+assumptions = ["Q1", "Q2"]
+note = "pump maker's table for the fuel temperature sensor of the HP3 pump (Q1)"
+
+[groups.sensor.map_range_pa]
+value = [0.0, 400000.0]
+unit = "Pa"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.mat_table_r_ohm]
+value = [9795.0, 7616.0, 5970.0, 4712.0, 3747.0, 3000.0, 2417.0, 1959.0, 1598.0, 1311.0, 1081.0, 895.9, 746.4, 624.9, 525.6, 444.4, 377.4, 321.7, 275.3, 236.6, 204.0]
+unit = "ohm"
+class = "literature"
+facts = ["sensor.intake_manifold_temp.resistance_table [deere-ctm114619-4045-it4-below-130kw-2015 p.1983]"]
+assumptions = ["Q1", "Q2"]
+note = "sibling table (Interim Tier 4) used for the Tier 3 engine"
+
+[groups.sensor.mat_table_t_k]
+value = [273.15, 278.15, 283.15, 288.15, 293.15, 298.15, 303.15, 308.15, 313.15, 318.15, 323.15, 328.15, 333.15, 338.15, 343.15, 348.15, 353.15, 358.15, 363.15, 368.15, 373.15]
+unit = "K"
+class = "literature"
+facts = ["sensor.intake_manifold_temp.resistance_table [deere-ctm114619-4045-it4-below-130kw-2015 p.1983]"]
+assumptions = ["Q1", "Q2"]
+note = "sibling table (Interim Tier 4) used for the Tier 3 engine"
+
+[groups.sensor.monitor_battery_ratio]
+value = 0.125
+unit = "1"
+class = "assumed"
+assumptions = ["Q10"]
+
+[groups.sensor.monitor_supply_ratio]
+value = 0.5
+unit = "1"
+class = "assumed"
+assumptions = ["Q10"]
+
+[groups.sensor.noise_volt]
+value = 0.001
+unit = "V"
+class = "literature"
+assumptions = ["Q12"]
+
+[groups.sensor.oil_p_cap_pa]
+value = 586000.0
+unit = "Pa"
+class = "derived"
+facts = ["lube.oil_pressure.max [deere-ctm104-base-engine-2014 p.458]"]
+assumptions = ["Q15"]
+derivation = "highest normal gauge reading, the regulating valve's cap (Q15)"
+
+[groups.sensor.oil_p_ref_pa]
+value = 400000.0
+unit = "Pa"
+class = "derived"
+facts = ["lube.oil_pressure [deere-ctm104-base-engine-2014 p.543]"]
+assumptions = ["Q15"]
+derivation = "gauge oil pressure at rated speed and full load (Q15)"
+
+[groups.sensor.oil_range_pa]
+value = [0.0, 1000000.0]
+unit = "Pa"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.oil_t_ref_k]
+value = 378.15
+unit = "K"
+class = "derived"
+facts = ["lube.oil_pressure.min [deere-ctm104-base-engine-2014 p.458]"]
+assumptions = ["Q15"]
+derivation = "oil temperature of the rated full-load minimum (fact condition) (Q15)"
+
+[groups.sensor.pump_notches]
+value = 12.0
+unit = "1"
+class = "fact"
+facts = ["sensor.cam_position.teeth [deere-ctm502-level16-hpcr-2015 p.168]"]
+
+[groups.sensor.r_pull_down_ohm]
+value = 150000.0
+unit = "ohm"
+class = "estimated"
+assumptions = ["Q7"]
+note = "throttle, oil pressure, manifold pressure, level"
+
+[groups.sensor.r_pull_up_ohm]
+value = 2000.0
+unit = "ohm"
+class = "estimated"
+assumptions = ["Q3"]
+note = "coolant, manifold air, fuel and controller-internal temperature inputs"
+
+[groups.sensor.r_series_ohm]
+value = 0.1
+unit = "ohm"
+class = "setting"
+assumptions = ["Q9"]
+
+[groups.sensor.r_short_ohm]
+value = 0.001
+unit = "ohm"
+class = "setting"
+assumptions = ["Q9"]
+
+[groups.sensor.r_source_ohm]
+value = 10.0
+unit = "ohm"
+class = "setting"
+assumptions = ["Q9"]
+
+[groups.sensor.r_supply_wire_ohm]
+value = 0.1
+unit = "ohm"
+class = "setting"
+assumptions = ["Q9"]
+
+[groups.sensor.rail_r_pull_up_ohm]
+value = 150000.0
+unit = "ohm"
+class = "estimated"
+assumptions = ["Q7"]
+note = "rail pressure input, pulled to the 5 V reference"
+
+[groups.sensor.rail_range_pa]
+value = [0.0, 200000000.0]
+unit = "Pa"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.rail_ratiometric_lo]
+value = 0.2
+unit = "1"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.rail_ratiometric_span]
+value = 0.64
+unit = "1"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.rail_tau_s]
+value = 0.1
+unit = "s"
+class = "estimated"
+assumptions = ["Q16"]
+
+[groups.sensor.ratiometric_lo]
+value = 0.1
+unit = "1"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.ratiometric_span]
+value = 0.8
+unit = "1"
+class = "estimated"
+assumptions = ["Q5"]
+
+[groups.sensor.supply_i_limit_amp]
+value = 0.1
+unit = "A"
+class = "assumed"
+assumptions = ["Q35"]
+
+[groups.sensor.supply_of_rail_map_oil_thr]
+value = [1.0, 2.0, 2.0, 3.0]
+unit = "1"
+class = "fact"
+facts = ["sensor.rail_pressure.supply [deere-ctm502-level16-hpcr-2015 p.180]", "sensor.intake_manifold_pressure.supply [deere-ctm502-level16-hpcr-2015 p.814]", "sensor.oil_pressure.supply [deere-ctm502-level16-hpcr-2015 p.180]", "sensor.accelerator_pedal.supply [deere-ctm502-level16-hpcr-2015 p.822]"]
+note = "1-based regulator numbers"
+
+[groups.sensor.supply_r_out_ohm]
+value = 1.0
+unit = "ohm"
+class = "assumed"
+assumptions = ["Q35"]
+
+[groups.sensor.supply_volt]
+value = 5.0
+unit = "V"
+class = "fact"
+facts = ["sensor.supply_voltage [deere-ctm502-level16-hpcr-2015 p.180]"]
+
+[groups.sensor.tau_air_s]
+value = 15.0
+unit = "s"
+class = "estimated"
+assumptions = ["Q8"]
+
+[groups.sensor.tau_ecu_s]
+value = 60.0
+unit = "s"
+class = "estimated"
+assumptions = ["Q8"]
+
+[groups.sensor.tau_liquid_s]
+value = 15.0
+unit = "s"
+class = "estimated"
+assumptions = ["Q8"]
+
+[groups.sensor.tau_pressure_s]
+value = 0.0006827
+unit = "s"
+class = "estimated"
+assumptions = ["Q8"]
+
+[groups.sensor.throttle_lo]
+value = 0.2
+unit = "1"
+class = "derived"
+facts = ["sensor.accelerator_pedal.signal_range.min [deere-ctm502-level16-hpcr-2015 p.174]"]
+derivation = "default 0 % throttle setpoint as a fraction of the supply"
+
+[groups.sensor.throttle_span]
+value = 0.6
+unit = "1"
+class = "derived"
+facts = ["sensor.accelerator_pedal.signal_range.min [deere-ctm502-level16-hpcr-2015 p.174]", "sensor.accelerator_pedal.signal_range.max [deere-ctm502-level16-hpcr-2015 p.174]"]
+derivation = "default 100 % minus 0 % setpoint as a fraction of the supply"
+
+[groups.sensor.timer_s]
+value = 1e-06
+unit = "s"
+class = "estimated"
+assumptions = ["Q14"]
+
+[groups.sensor.tolerance_pressure_fs]
+value = 0.01
+unit = "1"
+class = "literature"
+assumptions = ["Q12"]
+
+[groups.sensor.tolerance_thermistor_k]
+value = [1.4, 3.4]
+unit = "K"
+class = "literature"
+assumptions = ["Q12"]
+note = "at 25 and 100 degC"
+
+[groups.sensor.v_ref_volt]
+value = 5.0
+unit = "V"
+class = "assumed"
+assumptions = ["Q10"]
+
+[groups.sensor.wif_dry_volt]
+value = 4.0
+unit = "V"
+class = "assumed"
+assumptions = ["Q17"]
+
+[groups.sensor.wif_wet_volt]
+value = 1.0
+unit = "V"
+class = "assumed"
+assumptions = ["Q17"]
+
+[groups.tc]
+type = "shaft"
+
+[groups.tc.c_visc_n_m_s]
+value = 3.23e-06
+unit = "N m s"
+class = "literature"
+assumptions = ["E2"]
+
+[groups.thermal]
+type = "thermal"
+
+[groups.thermal.area_engine_m2]
+value = 4.1114559999999996
+unit = "m2"
+class = "derived"
+facts = ["general.length [deere-4045hf285-performance-curve-86kw-2006 p.2]", "general.width [deere-4045hf285-performance-curve-86kw-2006 p.2]", "general.height [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+derivation = "envelope area 2 (LW + LH + WH)"
+
+[groups.thermal.c_metal_j_per_k]
+value = 154665.0
+unit = "J/K"
+class = "derived"
+facts = ["general.dry_weight [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+assumptions = ["A23"]
+derivation = "phi_m x dry mass x 420 J/(kg K) (thermal design, Nodes)"
+
+[groups.thermal.c_oil_j_per_k]
+value = 22100.000000000004
+unit = "J/K"
+class = "derived"
+facts = ["lube.oil_capacity [deere-omrg37407-powertech-e-operators-manual-2018 p.149]"]
+assumptions = ["A15"]
+derivation = "oil density x specific heat x oil fill of pan option 1903 (stated configuration)"
+
+[groups.thermal.coolant_enthalpy_state]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "coolant node holds its energy, exact conservation with temperature-dependent rho c_p (thermal network option, flag)"
+
+[groups.thermal.coolant_volume_m3]
+value = 0.017
+unit = "m3"
+class = "derived"
+facts = ["cooling.coolant_capacity [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+assumptions = ["A24"]
+derivation = "engine coolant capacity plus the external volume (radiator, hoses)"
+
+[groups.thermal.emissivity]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["A20"]
+
+[groups.thermal.fan_drive_ratio]
+value = 0.92
+unit = "1"
+class = "derived"
+facts = ["cooling.fan.power [deere-acc04-engine-fan-performance-2017 p.4]"]
+derivation = "drive ratio of the fan power fact (condition)"
+
+[groups.thermal.fan_omega_ref_rad_per_s]
+value = 211.95278436219138
+unit = "rad/s"
+class = "derived"
+facts = ["cooling.fan.power [deere-acc04-engine-fan-performance-2017 p.4]"]
+derivation = "fan speed of the fan power fact (condition)"
+
+[groups.thermal.fan_p_ref_w]
+value = 2000.0
+unit = "W"
+class = "fact"
+facts = ["cooling.fan.power [deere-acc04-engine-fan-performance-2017 p.4]"]
+note = "Deere 22 in suction fan of the industrial ratings at engine speed 2200 rpm; the same row prints 1.5 kW at ratio 0.83 and 2.5 kW at 1.00, the range"
+
+[groups.thermal.g_mo_w_per_k]
+value = 50.0
+unit = "W/K"
+class = "assumed"
+assumptions = ["A30"]
+
+[groups.thermal.g_sa_w_per_k]
+value = 73.55568396731844
+unit = "W/K"
+class = "derived"
+facts = ["general.length [deere-4045hf285-performance-curve-86kw-2006 p.2]", "general.width [deere-4045hf285-performance-curve-86kw-2006 p.2]", "general.height [deere-4045hf285-performance-curve-86kw-2006 p.2]", "cooling.fan.airflow [deere-acc04-engine-fan-performance-2017 p.4]"]
+assumptions = ["A45"]
+derivation = "fan-blast forced convection h = 17.89 W/(m2 K) x envelope area: RE532346 suction fan airflow / (W x H) = 4.72 m/s, turbulent flat plate Nu_L = 0.037 Pr^0.6 Re_L^0.8 at 350 K air (Lienhard Eq. 6.120, Table A.6, A45)"
+
+[groups.thermal.glycol_mass_percent]
+value = 52.7
+unit = "1"
+class = "literature"
+assumptions = ["A14"]
+
+[groups.thermal.hysteresis_k]
+value = 2.0
+unit = "K"
+class = "assumed"
+assumptions = ["A32"]
+
+[groups.thermal.leak_fraction]
+value = 0.02
+unit = "1"
+class = "assumed"
+assumptions = ["A33"]
+
+[groups.thermal.manifold_to_coolant]
+value = 0.0
+unit = "1"
+class = "derived"
+derivation = "dry exhaust manifold: the water-cooled manifold belongs to the 4045TF285 marine build (thermal design, Wall node)"
+
+[groups.thermal.pump_omega_ref_rad_per_s]
+value = 230.3834612632515
+unit = "rad/s"
+class = "fact"
+facts = ["rating.rated_speed [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.thermal.pump_p_ref_w]
+value = 690.0000000000001
+unit = "W"
+class = "derived"
+facts = ["cooling.coolant_flow [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+assumptions = ["A31"]
+derivation = "dp_ref x rated coolant volume flow / eta_wp (thermal design, Coolant pump)"
+
+[groups.thermal.rad_beta_hot]
+value = 0.15
+unit = "1"
+class = "assumed"
+assumptions = ["A6"]
+
+[groups.thermal.rad_mixed_hot]
+value = 1.0
+unit = "1"
+class = "derived"
+derivation = "crossflow radiator, coolant mixed (thermal design, Radiator and fan)"
+
+[groups.thermal.rad_n_cold]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.thermal.rad_n_hot]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["A4"]
+
+[groups.thermal.t_full_k]
+value = 368.15
+unit = "K"
+class = "fact"
+facts = ["cooling.thermostat.full_open [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.thermal.t_open_k]
+value = 355.15
+unit = "K"
+class = "fact"
+facts = ["cooling.thermostat.start_open [deere-4045hf285-performance-curve-86kw-2006 p.2]"]
+
+[groups.thermal.tau_wax_s]
+value = 10.0
+unit = "s"
+class = "assumed"
+assumptions = ["A25"]
+
+[groups.thermal.x_fo]
+value = 0.5
+unit = "1"
+class = "literature"
+assumptions = ["A28"]
+
+[groups.thermal.x_pc]
+value = 0.1
+unit = "1"
+class = "estimated"
+assumptions = ["A27"]
+
+[groups.thermal_design]
+type = "design"
+
+[groups.thermal_design.dt_metal_k]
+value = 35.0
+unit = "K"
+class = "assumed"
+assumptions = ["A29"]
+
+[groups.thermal_design.dt_oil_k]
+value = 15.0
+unit = "K"
+class = "assumed"
+assumptions = ["A29"]
+
+[groups.thermal_design.radiator_oversize]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["A35"]
+
+[groups.turb]
+type = "turbine"
+
+[groups.turb.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.turb.s_eta_t]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["S3"]
+
+[groups.turb.s_pi_t]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["S3"]
+
+[groups.turbo_base]
+type = "design"
+
+[groups.turbo_base.omega_rad_per_s]
+value = 11153.0
+unit = "rad/s"
+class = "assumed"
+assumptions = ["E1"]
+
+[groups.turbo_base.p_out_pa]
+value = 297700.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["E1"]
+
+[groups.turbo_base.t_em_k]
+value = 802.0
+unit = "K"
+class = "assumed"
+assumptions = ["E1"]
+
+[groups.turbo_base.w_kg_per_s]
+value = 0.572
+unit = "kg/s"
+class = "assumed"
+assumptions = ["E1"]
+
+[groups.vol_ci]
+type = "volume"
+
+[groups.vol_ci.v_m3]
+value = 0.003
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_co]
+type = "volume"
+
+[groups.vol_co.v_m3]
+value = 0.005
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_em]
+type = "volume"
+
+[groups.vol_em.v_m3]
+value = 0.004
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_im]
+type = "volume"
+
+[groups.vol_im.v_m3]
+value = 0.008
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.vol_to]
+type = "volume"
+
+[groups.vol_to.v_m3]
+value = 0.01
+unit = "m3"
+class = "assumed"
+assumptions = ["P1"]
+
+[groups.wall_em]
+type = "wall"
+
+[groups.wall_em.area_out_m2]
+value = 0.15
+unit = "m2"
+class = "estimated"
+assumptions = ["A19"]
+
+[groups.wall_em.c_j_per_k]
+value = 4875.120074286
+unit = "J/K"
+class = "derived"
+facts = ["air.exhaust_manifold.mass [deere-shop-r524029-exhaust-manifold p.1]"]
+derivation = "casting mass x 420 J/(kg K), cast iron (thermal design, Wall node)"
+
+[groups.wall_em.emissivity]
+value = 0.6
+unit = "1"
+class = "literature"
+assumptions = ["A20"]
+
+[groups.wall_em.exponent]
+value = 0.8
+unit = "1"
+class = "derived"
+derivation = "turbulent pipe flow, Nu proportional to Re^0.8, thermal design (W1)"
+
+[groups.wall_em.ha_out_w_per_k]
+value = 0.75
+unit = "W/K"
+class = "derived"
+assumptions = ["A21", "A19"]
+derivation = "natural convection coefficient x outer area"

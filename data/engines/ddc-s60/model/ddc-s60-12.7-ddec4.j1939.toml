@@ -1,0 +1,157 @@
+# J1939 message set of engine 2, Series 60 12.7 L DDEC IV (design
+# docs/design/ddec-iv-eui-j1587.md, Section 6). Groups, transmission rates and default
+# priorities are DDEC IV's printed table (fact datalink.j1939.pgns,
+# [ddc-7sa742-ddec-iv-application-installation-manual-2002 p.566-584]); layouts come from
+# data/datalink/j1939-layouts.toml. EEC1 is printed as "engine speed dependent" and runs at
+# 20 ms (DQ12). DDEC IV sends no DM1 or DM2: its faults go out on J1587 PID 194 and the
+# flash codes. Phases after the start of broadcasts keep two groups out of one tick.
+
+[node]
+source_address = 0           # DQ12 (follows engine 1's J2)
+broadcast_start_ms = 250     # DQ12 (follows engine 1's J16)
+bam_packet_interval_ms = 50  # printed 50-200 ms (p.597; follows engine 1's J12)
+tp_timeouts_ms = [750, 1250, 1250, 1050, 200]  # follows engine 1's J12
+assumptions = ["DQ12"]
+
+[node.name]                  # J3: identity 1, every other field 0
+identity = 1
+manufacturer = 0
+ecu_instance = 0
+function_instance = 0
+function = 0
+vehicle_system = 0
+vehicle_system_instance = 0
+industry_group = 0
+arbitrary_address_capable = false
+
+[[group]]
+acronym = "EEC1"
+pgn = 61444
+priority = 3
+period_ms = 20
+phase_ms = 0
+kind = "params"
+basis = "DDEC IV p.566: engine speed dependent, priority 3"
+assumptions = ["DQ12"]
+param = [
+  { spn = 899, value = "torque_mode" },
+  { spn = 512, value = "demand_torque" },
+  { spn = 513, value = "actual_torque" },
+  { spn = 190, value = "engine_speed" },
+]
+
+[[group]]
+acronym = "EEC2"
+pgn = 61443
+priority = 3
+period_ms = 50
+phase_ms = 5
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.567: 50 ms, priority 3"
+param = [
+  { spn = 91, value = "throttle" },
+  { spn = 92, value = "load" },
+]
+
+[[group]]
+acronym = "LFE"
+pgn = 65266
+priority = 6
+period_ms = 100
+phase_ms = 7
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.578: 100 ms, priority 6"
+param = [{ spn = 183, value = "fuel_rate" }]
+
+[[group]]
+acronym = "EEC3"
+pgn = 65247
+priority = 6
+period_ms = 250
+phase_ms = 11
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.568: 250 ms, priority 6"
+param = [
+  { spn = 514, value = "friction_torque" },
+  { spn = 515, value = "desired_speed" },
+]
+
+[[group]]
+acronym = "EFL/P1"
+pgn = 65263
+priority = 6
+period_ms = 500
+phase_ms = 13
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.574: 0.5 s, priority 6"
+param = [
+  { spn = 94, value = "fuel_delivery_pressure" },
+  { spn = 100, value = "oil_pressure" },
+]
+
+[[group]]
+acronym = "IC1"
+pgn = 65270
+priority = 6
+period_ms = 500
+phase_ms = 17
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.579: 0.5 s, priority 6, boost at 2 kPa/bit"
+param = [
+  { spn = 102, value = "boost_pressure" },
+  { spn = 105, value = "air_temperature" },
+]
+
+[[group]]
+acronym = "ET1"
+pgn = 65262
+priority = 6
+period_ms = 1000
+phase_ms = 23
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.573: 1 s, priority 6"
+param = [
+  { spn = 110, value = "coolant_temperature" },
+  { spn = 174, value = "fuel_temperature" },
+  { spn = 175, value = "oil_temperature" },
+]
+
+[[group]]
+acronym = "AMB"
+pgn = 65269
+priority = 6
+period_ms = 1000
+phase_ms = 29
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.578: 1 s, priority 6; no barometric sensor configured (not available)"
+param = [{ spn = 108, value = "barometric_pressure" }]
+
+[[group]]
+acronym = "VEP1"
+pgn = 65271
+priority = 6
+period_ms = 1000
+phase_ms = 31
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.583: 1 s, priority 6"
+param = [{ spn = 168, value = "battery" }]
+
+[[group]]
+acronym = "HOURS"
+pgn = 65253
+priority = 6
+kind = "params"
+assumptions = []
+basis = "DDEC IV p.570: on request, priority 6"
+param = [
+  { spn = 247, value = "engine_hours" },
+  { spn = 249, value = "engine_revolutions" },
+]

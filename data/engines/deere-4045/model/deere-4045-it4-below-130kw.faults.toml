@@ -1,0 +1,308 @@
+# Fault catalogue of the Deere PowerTech PWX 4045HFC92 Interim Tier 4 variant
+# (`deere-4045-it4-below-130kw`): air-path, cooled-EGR, exhaust-throttle, DOC/DPF
+# aftertreatment, thermal, crank-angle per-cylinder, sensor, supply, ECU, and J1939
+# datalink faults, plus the four operating points of its isolability matrix.
+
+variant = "deere-4045-it4-below-130kw"
+
+# ---- Operating points -------------------------------------------------------------------
+
+[[point]]
+id = "rated"
+label = "2200 rpm, full load (curve C rated, pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 2200.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 2200.0
+
+[[point]]
+id = "peak"
+label = "1600 rpm, full load (pedal 100 %, speed-controlled dynamometer)"
+speed_rpm = 1600.0
+fuel_fraction = 1.0
+governor = "pedal"
+lever = 1.0
+dyno = "speed"
+dyno_setpoint = 1600.0
+
+[[point]]
+id = "part"
+label = "1600 rpm, 250 N m (all-speed governor, torque-controlled dynamometer)"
+speed_rpm = 1600.0
+fuel_fraction = 0.5
+governor = "all_speed"
+lever = 0.5
+dyno = "torque"
+dyno_setpoint = 250.0
+
+[[point]]
+id = "idle"
+label = "800 rpm low idle, no load"
+speed_rpm = 800.0
+fuel_fraction = 0.1
+governor = "all_speed"
+lever = 0.0
+dyno = "torque"
+dyno_setpoint = 0.0
+
+# ---- IT4 Aftertreatment & EGR (CTM114619 / Curve C) ------------------------------------
+
+[[fault]]
+id = "dpf_plugging"
+layer = "plant"
+target = "dpf"
+hook = "area_factor"
+range = [0.25, 1.0]
+sound = 1.0
+matrix = 0.35
+basis = "Restricted exhaust filter (DPF plugging): raises filter differential pressure past the 17 kPa allowable maximum [src:deere-4045hfc92-performance-curve-c-2016 p.3] and sets SPN 3251.00."
+
+[[fault]]
+id = "dpf_soot_load"
+layer = "aftertreatment"
+target = "dpf"
+hook = "soot_g"
+range = [0.0, 65.0]
+sound = 0.0
+matrix = 45.0
+basis = "High accumulated DPF soot mass (45 g = 4.85 g/L in the 9.28 L filter, above the 4 g/L active-regeneration trigger I19): raises DPF restriction, triggers live active regeneration (exhaust throttle closure + DOC HC dosing above 300 degC) [src:deere-ctm114619-4045-it4-below-130kw-2015 p.508], and sets SPN 3719.00 above service-regen level [src:deere-ctm114619-4045-it4-below-130kw-2015 p.1985]."
+
+[[fault]]
+id = "dpf_ash_loaded"
+layer = "aftertreatment"
+target = "dpf"
+hook = "ash_g"
+range = [0.0, 200.0]
+sound = 0.0
+matrix = 150.0
+basis = "Non-combustible lube-oil ash accumulated over service hours (cleaning interval >= 3000 h) [src:deere-ctm114619-4045-it4-below-130kw-2015 p.508]; permanently elevates clean DPF backpressure."
+
+[[fault]]
+id = "egr_stuck_closed"
+layer = "actuator"
+target = "egr_valve"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.0
+basis = "EGR butterfly valve seized shut against the I6 rated target: removes cooled EGR dilution, lowers MAT, shifts boost, and trips SPN 2791.07."
+
+[[fault]]
+id = "egr_stuck_open"
+layer = "actuator"
+target = "egr_valve"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 1.0
+basis = "EGR butterfly valve stuck fully open at light/low-speed operation: excessive hot EGR recirculation raises MAT and trips SPN 2791.07."
+
+[[fault]]
+id = "egr_cooler_fouling"
+layer = "plant"
+target = "egr"
+hook = "fouling"
+range = [0.0, 8.0e-3]
+sound = 0.0
+matrix = 3.0e-3
+basis = "Soot/hydrocarbon fouling on the EGR cooler gas side (K/W), raising EGR exit temperature toward the 240/250 degC CTM114619 derate thresholds (SPN 412.16/00) [src:deere-ctm114619-4045-it4-below-130kw-2015 p.1984]."
+
+[[fault]]
+id = "exh_throttle_stuck_closed"
+layer = "actuator"
+target = "exh_throttle"
+hook = "stuck"
+range = [0.0, 0.8]
+sound = "free"
+matrix = 0.65
+basis = "Exhaust throttle butterfly stuck partially closed downstream of the turbine [src:deere-ctm114619-4045-it4-below-130kw-2015 p.504]: elevates turbine-outlet backpressure and trips SPN 3464.07."
+
+# ---- Air path, cooling, oil & per-cylinder plant faults --------------------------------
+
+[[fault]]
+id = "air_filter_restriction"
+layer = "plant"
+target = "air_filter"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Air cleaner loading past the 6.25 kPa dirty-cleaner limit up to 12 kPa [src:deere-4045hfc92-performance-curve-c-2016 p.3] [src:dziubak-2022-energies-air-filter-pressure-drop p.8]."
+
+[[fault]]
+id = "charge_air_leak"
+layer = "plant"
+target = "cac_leak"
+hook = "area_factor"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 1.0
+basis = "Boost leak between charge air cooler and intake manifold (up to 100 mm2, F2); depresses MAP and triggers 102.02."
+
+[[fault]]
+id = "cac_fouling"
+layer = "plant"
+target = "cac"
+hook = "fouling"
+range = [0.0, 2.2e-3]
+sound = 0.0
+matrix = 2.2e-3
+basis = "Charge-air-cooler fouling resistance (K/W, F4), raising manifold air temperature."
+
+[[fault]]
+id = "exhaust_restriction"
+layer = "plant"
+target = "exhaust"
+hook = "area_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.58
+basis = "Tailpipe blockage downstream of the DPF canister (F3)."
+
+[[fault]]
+id = "turbine_efficiency"
+layer = "plant"
+target = "turb"
+hook = "eta_factor"
+range = [0.97, 1.0]
+sound = 1.0
+matrix = 0.97
+basis = "Turbine fouling (-3 % efficiency) [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.29]."
+
+[[fault]]
+id = "compressor_efficiency"
+layer = "plant"
+target = "comp"
+hook = "eta_factor"
+range = [0.973, 1.0]
+sound = 1.0
+matrix = 0.973
+basis = "Compressor fouling (-2.7 % efficiency) [src:karamolegkou-2020-ntua-turbocharger-fouling-marine-diesel p.30]."
+
+[[fault]]
+id = "injector_deposits"
+layer = "plant"
+target = "injector"
+hook = "flow_factor"
+range = [0.90, 1.0]
+sound = 1.0
+matrix = 0.95
+basis = "Nozzle deposits reducing delivered fuel per command by 5 % [src:mcgilvery-imperial-diesel-injector-nozzle-deposits p.4]."
+
+[[fault]]
+id = "thermostat_stuck_closed"
+layer = "plant"
+target = "thermostat"
+hook = "stuck"
+range = [0.0, 1.0]
+sound = "free"
+matrix = 0.0
+basis = "Thermostat valve held shut: coolant overheats toward CTM114619 derate thresholds."
+
+[[fault]]
+id = "coolant_pump_wear"
+layer = "plant"
+target = "coolant_pump"
+hook = "flow_factor"
+range = [0.5, 1.0]
+sound = 1.0
+matrix = 0.5
+basis = "Coolant pump flow loss reducing both radiator and EGR cooler heat rejection (F6)."
+
+[[fault]]
+id = "oil_viscosity_loss"
+layer = "plant"
+target = "oil"
+hook = "viscosity_factor"
+range = [0.70, 1.0]
+sound = 1.0
+matrix = 0.77
+basis = "Oil shear / fuel dilution to the 12 cSt abnormal limit for 15W-40 [src:navistar-ik1200776-understanding-used-oil-analysis-2014 p.2]."
+
+[[fault]]
+id = "misfire_cyl3"
+layer = "plant"
+target = "cyl3"
+hook = "fuel_factor"
+range = [0.0, 1.0]
+sound = 1.0
+matrix = 0.0
+level = "crank_angle"
+basis = "Cylinder 3 receives no fuel; crank-angle segment deceleration isolates cylinder 3."
+
+[[fault]]
+id = "compression_loss_cyl4"
+layer = "plant"
+target = "cyl4"
+hook = "leak_area"
+range = [0.0, 3.0e-6]
+sound = 0.0
+matrix = 2.0e-6
+level = "crank_angle"
+basis = "Cylinder 4 ring/valve leak to crankcase at crank-angle level."
+
+# ---- Sensor, supply, ECU & J1939 datalink faults ---------------------------------------
+
+[[fault]]
+id = "mat_bias"
+layer = "sensor"
+target = "mat"
+hook = "bias"
+range = [-15.0, 15.0]
+sound = 0.0
+matrix = 15.0
+basis = "MAT element bias (+15 K) on CTM114619 thermistor [src:deere-ctm114619-4045-it4-below-130kw-2015 p.1983]."
+
+[[fault]]
+id = "map_gain"
+layer = "sensor"
+target = "map"
+hook = "gain"
+range = [0.8, 1.2]
+sound = 1.0
+matrix = 0.8
+basis = "MAP sensor span error (x0.8, F7) paired against charge_air_leak."
+
+[[fault]]
+id = "ect_open"
+layer = "sensor"
+target = "ect"
+hook = "open_signal"
+basis = "Open coolant temperature sensor wire (SPN 110.03)."
+
+[[fault]]
+id = "oil_p_short_ground"
+layer = "sensor"
+target = "oil_p"
+hook = "short_ground"
+basis = "Oil pressure sensor shorted to ground (SPN 100.04)."
+
+[[fault]]
+id = "sup2_short_ground"
+layer = "sensor"
+target = "sup2"
+hook = "supply_short_ground"
+basis = "5 V sensor supply #2 (MAP, oil pressure) shorted to ground (SPN 3510.04)."
+
+[[fault]]
+id = "dtc_forced_dpf"
+layer = "ecu"
+target = "3719.0"
+hook = "force"
+basis = "Forced IT4 service-regeneration soot DTC (SPN 3719.00) [src:deere-ctm114619-4045-it4-below-130kw-2015 p.1985]."
+
+[[fault]]
+id = "j1939_ic1_drop"
+layer = "datalink"
+target = "65270"
+hook = "drop"
+range = [0.0, 1.0]
+sound = 0.0
+matrix = 0.5
+basis = "50 % packet drop on IC1 (PGN 65270, boost pressure & MAT)."
+
+[[combination]]
+id = "egr_stuck_closed+dpf_plugging"
+faults = ["egr_stuck_closed", "dpf_plugging"]

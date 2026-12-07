@@ -1,0 +1,3050 @@
+# Working inventory of the assumption audit: every assumption entry of every engine,
+# assigned to exactly one research slice. `shared = true` marks a quantity that has the
+# same name and value in another engine's file; the `[[shared]]` tables list those, and
+# the literature slice researches their general value while each engine slice checks
+# its own engine's documents.
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A1"
+name = "air_flow_reference"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A2"
+name = "cooling_air_dt_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A3"
+name = "cac_mixed_hot"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A4"
+name = "film_exponent"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A6"
+name = "hot_side_share"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A9"
+name = "cac_dp_pa"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A13"
+name = "exhaust_transport_properties"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A14"
+name = "glycol_mass_percent"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A15"
+name = "oil_properties"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A19"
+name = "manifold_geometry"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A20"
+name = "emissivity"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A21"
+name = "h_natural_w_per_m2_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A23"
+name = "metal_fraction"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A24"
+name = "external_coolant_ratio"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A25"
+name = "tau_wax_s"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A27"
+name = "x_pc"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A28"
+name = "x_fo"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A29"
+name = "design_dt_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A30"
+name = "g_mo_w_per_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A31"
+name = "water_pump"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A32"
+name = "hysteresis_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A33"
+name = "leak_fraction"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A35"
+name = "radiator_oversize"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A36"
+name = "fan_power_w"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A37"
+name = "torino_slopes"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A39"
+name = "viscosity_exponent"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A40"
+name = "friction_power_definition"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "A41"
+name = "t_oil_ref_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C1"
+name = "valve_timing_deg"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C2"
+name = "lift_profile"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C3"
+name = "woschni"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C4"
+name = "woschni_rounding"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C5"
+name = "crown_factor"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C6"
+name = "wiebe_shapes"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C7"
+name = "premixed_fraction"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C8"
+name = "soi_deg"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C9"
+name = "cetane"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C10"
+name = "m_rec_kg"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C11"
+name = "step_deg"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "C12"
+name = "fmep_floor"
+shared = true
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG1"
+name = "oil_pan_volume_m3"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG2"
+name = "oil_density_kg_per_m3"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG3"
+name = "oil_consumption_per_fuel"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG4"
+name = "soot_at_500_h_rated"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG5"
+name = "soot_phi_exponent"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG6"
+name = "fuel_dilution_equilibrium_rated"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG7"
+name = "fuel_evaporation_tau_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG8"
+name = "fuel_evaporation_t_e_k"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG9"
+name = "fuel_per_cold_start_kg"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG10"
+name = "shear_loss_asymptote"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG11"
+name = "shear_tau_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG12"
+name = "fuel_nu100_m2_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG13"
+name = "soot_thickening_per_mass_fraction"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG14"
+name = "tbn_limit"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG15"
+name = "soot_limit"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG16"
+name = "fuel_limit"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG17"
+name = "nu100_limit_m2_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG18"
+name = "filter_paper_area_m2"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG19"
+name = "filter_efficiency"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG20"
+name = "cac_conductance_loss_asymptote"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG21"
+name = "cac_tau_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG22"
+name = "dust_ref_kg_per_m3"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG23"
+name = "turbo_tau_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG24"
+name = "injector_spray_loss_asymptote"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG25"
+name = "injector_tau_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG26"
+name = "truck_mean_speed_m_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG27"
+name = "truck_ring_load_factor"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG28"
+name = "liner_limit_at_blowby_limit"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG29"
+name = "dust_wear_ref_kg_per_m3"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG30"
+name = "oil_wear_factor"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG31"
+name = "bearing_life_ratio"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG32"
+name = "bearing_viscosity_exponent"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG33"
+name = "valve_seat_angle_deg"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG34"
+name = "valve_seat_constants"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG35"
+name = "exhaust_valve_rate_ratio"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG36"
+name = "coolant_calendar_share"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG37"
+name = "coolant_t_e_k"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG38"
+name = "coolant_inhibitor_limit"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG39"
+name = "cavitation_damage_tau_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG40"
+name = "duty_c1"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG41"
+name = "duty_d2"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG42"
+name = "utilisation"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG43"
+name = "dust_kg_per_m3"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG44"
+name = "cold_starts_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG45"
+name = "field_fuel_sulfur"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG46"
+name = "unit_cv"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "DG47"
+name = "slow_step_s"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E1"
+name = "scaling_base_point"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E2"
+name = "c_visc_n_m_s"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E3"
+name = "duct_length_m"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E4"
+name = "compressor_extension"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E5"
+name = "orifice_cd"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E6"
+name = "pi_lin"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E7"
+name = "gross_rating_fan_off_crank"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E8"
+name = "oil_pan_option"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E9"
+name = "turbine_form_z"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E10"
+name = "governor"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E11"
+name = "dynamometer"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E12"
+name = "full_load_below_table"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E13"
+name = "controller_air_estimate"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E14"
+name = "wastegate"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E15"
+name = "wastegate_actuator_span_pa"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "E16"
+name = "smoke_constraint_speed_rad_per_s"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J1"
+name = "bit_rate_bit_per_s"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J2"
+name = "source_address"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J3"
+name = "name_identity"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J4"
+name = "message_set"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J5"
+name = "phases"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J6"
+name = "priorities"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J7"
+name = "boost_gauge"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J8"
+name = "percent_torque"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J9"
+name = "torque_mode"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J10"
+name = "unlisted_bits"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J11"
+name = "dm1_rate"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J12"
+name = "transport"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J13"
+name = "requests"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J14"
+name = "jitter_ticks"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J15"
+name = "bus_model"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J16"
+name = "claim_window_s"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J17"
+name = "rounding"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J18"
+name = "engine_configuration"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J19"
+name = "hours_on_request"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K1"
+name = "fuel_h_per_c"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K2"
+name = "lhv_j_per_kg"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K3"
+name = "cp_liquid_j_per_kg_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K4"
+name = "beta_per_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K5"
+name = "dt_charge_k"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K7"
+name = "combustion_efficiency"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K8"
+name = "lambda_smoke"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K9"
+name = "c_gamma_transfer"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K10"
+name = "k_theta_per_deg2"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K11"
+name = "peak_pressure"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K12"
+name = "valve_flow"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K15"
+name = "j_engine_kg_m2"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "K17"
+name = "omega_eps_rad_per_s"
+shared = true
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC1"
+name = "labour_cu_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC2"
+name = "downtime_cu_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC3"
+name = "oil_change"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC4"
+name = "oil_sample"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC5"
+name = "air_filter_change"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC6"
+name = "cac_clean"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC7"
+name = "coolant_change"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC8"
+name = "coolant_test"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC9"
+name = "valve_adjust"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC10"
+name = "overhaul"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC11"
+name = "failure_factor"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC12"
+name = "valve_failure"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC13"
+name = "cavitation_failure"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC14"
+name = "fuel_cu_per_kg"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "MC15"
+name = "lost_output_cu_per_j"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "P1"
+name = "volumes_m3"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q1"
+name = "thermistor_tables"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q2"
+name = "thermistor_interpolation"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q3"
+name = "thermistor_pull_up_ohm"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q4"
+name = "thermistor_limits_v"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q5"
+name = "pressure_sensor_ranges"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q6"
+name = "voltage_input_limits"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q7"
+name = "pull_down_ohm"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q8"
+name = "element_time_constants_s"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q9"
+name = "circuit_values"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q10"
+name = "adc"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q11"
+name = "ratiometric_correction"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q12"
+name = "noise_and_tolerance"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q13"
+name = "input_filters_s"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q14"
+name = "wheels"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q15"
+name = "oil_pressure_model"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q16"
+name = "rail_pressure_stand_in"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q17"
+name = "scenario_quantities"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q19"
+name = "maturation_healing"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q20"
+name = "engine_state_rpm"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q21"
+name = "overspeed_fractions"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q23"
+name = "derate_rate_per_s"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q24"
+name = "protection_option"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q26"
+name = "stopped_checks"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q27"
+name = "map_model_check"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q29"
+name = "battery_low_v"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q31"
+name = "percent_torque_definition"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q32"
+name = "fuel_density"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q33"
+name = "estimator_calibration"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q34"
+name = "supply_assignment"
+
+[[item]]
+slice = "deere-io"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q35"
+name = "supply_regulators"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "S1"
+name = "geometric_similarity"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "S3"
+name = "turbine_secondary_factors"
+shared = true
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I1"
+name = "sibling_borrowing"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I2"
+name = "filter_in_test_backpressure"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I3"
+name = "exhaust_throttle_open_dp_pa"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I4"
+name = "exhaust_throttle_closed_area_fraction"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I5"
+name = "egr_valve_area_m2"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I6"
+name = "egr_fraction_full_load"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I7"
+name = "egr_valve_reference_rated"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I8"
+name = "actuator_tau_s"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I9"
+name = "exhaust_filter_volumes_m3"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I10"
+name = "egr_cooler"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I11"
+name = "dpf_substrate_m"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I12"
+name = "dpf_cells"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I13"
+name = "channel_friction_factor"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I14"
+name = "soot_cake"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I15"
+name = "soot_kinetics"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I16"
+name = "engine_out_soot_per_fuel"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I17"
+name = "engine_out_nox_per_fuel"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I18"
+name = "doc_no2_fraction"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I19"
+name = "regeneration_schedule"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I20"
+name = "soot_estimator"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I21"
+name = "ash_input"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I22"
+name = "ash_deposit"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I23"
+name = "dpf_costs"
+
+[[item]]
+slice = "deere-plant"
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "I24"
+name = "exhaust_viscosity"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A2"
+name = "cooling_air_dt_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A3"
+name = "cac_mixed_hot"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A4"
+name = "film_exponent"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A6"
+name = "hot_side_share"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A13"
+name = "exhaust_transport_properties"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A14"
+name = "glycol_mass_percent"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A15"
+name = "oil_properties"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A19"
+name = "manifold_geometry"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A20"
+name = "emissivity"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A21"
+name = "h_natural_w_per_m2_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A23"
+name = "metal_fraction"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A25"
+name = "tau_wax_s"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A27"
+name = "x_pc"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A28"
+name = "x_fo"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A29"
+name = "design_dt_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A30"
+name = "g_mo_w_per_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A31"
+name = "water_pump"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A32"
+name = "hysteresis_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A33"
+name = "leak_fraction"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A35"
+name = "radiator_oversize"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A36"
+name = "fan_power_w"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A37"
+name = "torino_slopes"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A39"
+name = "viscosity_exponent"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "A41"
+name = "t_oil_ref_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C1"
+name = "valve_timing_deg"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C2"
+name = "lift_profile"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C3"
+name = "woschni"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C4"
+name = "woschni_rounding"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C5"
+name = "crown_factor"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C6"
+name = "wiebe_shapes"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C7"
+name = "premixed_fraction"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C8"
+name = "soi_deg"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C9"
+name = "cetane"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C10"
+name = "m_rec_kg"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C11"
+name = "step_deg"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "C12"
+name = "fmep_floor"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D1"
+name = "test_conditions"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D2"
+name = "test_restrictions"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D3"
+name = "compression_ratio"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D4"
+name = "rod_m"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D5"
+name = "valve_geometry"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D6"
+name = "friction_a0_pa"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D7"
+name = "oil_viscosity_m2_per_s"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D8"
+name = "wastegate_opening"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D9"
+name = "rated_design_point"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D10"
+name = "compressor_efficiency_transfer"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D11"
+name = "heat_rejection_fraction"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D12"
+name = "air_to_boil_k"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D13"
+name = "high_idle_rad_per_s"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D14"
+name = "envelope_m"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "D15"
+name = "rated_calibration"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ1"
+name = "thermistor_curve"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ2"
+name = "pressure_sensors"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ3"
+name = "maturation_s"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ4"
+name = "protection_thresholds"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ5"
+name = "rampdown"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ6"
+name = "warm_enable_k"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ7"
+name = "flash_timing_s"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ8"
+name = "unit_injector"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ9"
+name = "speed_wheels"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ10"
+name = "substitutes"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ11"
+name = "j1587_node"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ12"
+name = "j1939_node"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ13"
+name = "adc"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ14"
+name = "oil_pressure_model"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ15"
+name = "element_lags_and_noise"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "DQ16"
+name = "overspeed_fraction"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E1"
+name = "scaling_base_point"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E2"
+name = "c_visc_n_m_s"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E3"
+name = "duct_length_m"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E4"
+name = "compressor_extension"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E5"
+name = "orifice_cd"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E6"
+name = "pi_lin"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E7"
+name = "gross_rating_fan_off_crank"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E8"
+name = "oil_fill"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E9"
+name = "turbine_form_z"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E10"
+name = "governor"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E11"
+name = "dynamometer"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E12"
+name = "full_load_below_table"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E13"
+name = "controller_air_estimate"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E14"
+name = "wastegate"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E15"
+name = "wastegate_actuator_span_pa"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "E16"
+name = "smoke_constraint_speed_rad_per_s"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K1"
+name = "fuel_h_per_c"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K2"
+name = "lhv_j_per_kg"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K3"
+name = "cp_liquid_j_per_kg_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K4"
+name = "beta_per_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K5"
+name = "dt_charge_k"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K7"
+name = "combustion_efficiency"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K8"
+name = "lambda_smoke"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K9"
+name = "c_gamma_transfer"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K10"
+name = "k_theta_per_deg2"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K11"
+name = "peak_pressure"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K12"
+name = "valve_flow"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K15"
+name = "j_engine_kg_m2"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "K17"
+name = "omega_eps_rad_per_s"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "P1"
+name = "volumes_m3"
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "S1"
+name = "geometric_similarity"
+shared = true
+
+[[item]]
+slice = "s60"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "S3"
+name = "turbine_secondary_factors"
+shared = true
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG1"
+name = "oil_new_properties"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG2"
+name = "oil_ageing_targets"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG3"
+name = "oil_viscosity_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG4"
+name = "filter_element"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG5"
+name = "fouling_rates"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG6"
+name = "liner_wear_scaling"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG7"
+name = "bearing_wear_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG8"
+name = "valve_seat_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG9"
+name = "coolant_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG10"
+name = "highway_mean_speed_m_per_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG11"
+name = "oem_oil_schedule_extras"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG12"
+name = "duty_c1"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG13"
+name = "duty_d2"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG14"
+name = "duty_environments"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG15"
+name = "field_fuel_sulfur"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG16"
+name = "unit_cv"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SDG17"
+name = "slow_step_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC1"
+name = "labour_and_downtime"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC2"
+name = "routine_service_costs"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC3"
+name = "sampling_and_energy_costs"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/ddc-s60/model/assumptions.toml"
+id = "SMC4"
+name = "overhaul_and_failure_costs"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A2"
+name = "cooling_air_dt_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A3"
+name = "cac_mixed_hot"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A4"
+name = "film_exponent"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A6"
+name = "hot_side_share"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A10"
+name = "egr_coolant_fraction"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A13"
+name = "exhaust_transport_properties"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A14"
+name = "glycol_mass_percent"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A15"
+name = "oil_properties"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A17"
+name = "egr_cooler_effectiveness"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A20"
+name = "emissivity"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A21"
+name = "h_natural_w_per_m2_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A23"
+name = "metal_fraction"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A24"
+name = "external_coolant_ratio"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A25"
+name = "tau_wax_s"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A27"
+name = "x_pc"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A28"
+name = "x_fo"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A29"
+name = "design_dt_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A30"
+name = "g_mo_w_per_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A31"
+name = "water_pump"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A32"
+name = "hysteresis_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A33"
+name = "leak_fraction"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A37"
+name = "torino_slopes"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A39"
+name = "viscosity_exponent"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A41"
+name = "t_oil_ref_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "A44"
+name = "fmep_transfer"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C1"
+name = "valve_timing_deg"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C2"
+name = "lift_profile"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C3"
+name = "woschni"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C4"
+name = "woschni_rounding"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C5"
+name = "crown_factor"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C6"
+name = "wiebe_shapes"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C7"
+name = "premixed_fraction"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C8"
+name = "soi_deg"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C9"
+name = "cetane"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C11"
+name = "step_deg"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "C12"
+name = "fmep_floor"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K1"
+name = "fuel_h_per_c"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K2"
+name = "lhv_j_per_kg"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K3"
+name = "cp_liquid_j_per_kg_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K4"
+name = "beta_per_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K5"
+name = "dt_charge_k"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K7"
+name = "combustion_efficiency"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K8"
+name = "lambda_smoke"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K9"
+name = "c_gamma_transfer"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K10"
+name = "k_theta_per_deg2"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K11"
+name = "peak_pressure"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K12"
+name = "valve_flow"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "K17"
+name = "omega_eps_rad_per_s"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N1"
+name = "test_conditions"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N2"
+name = "fuel_density_kg_per_m3"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N3"
+name = "valve_head_diameter_m"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N4"
+name = "rocker_ratio"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N5"
+name = "manifold_geometry"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N6"
+name = "air_filter_dp_pa"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N7"
+name = "cac_design"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N8"
+name = "exhaust_dp_pa"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N9"
+name = "egr_valve_area_scaling"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N10"
+name = "vgt_position_range"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N11"
+name = "egr_actuator_tau_s"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N12"
+name = "icp_hydraulics"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N13"
+name = "icp_pump_margin"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N14"
+name = "ipr_open_pressure_pa"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N15"
+name = "icp_start_pressure_pa"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N16"
+name = "full_load_curve"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N17"
+name = "controller_maps"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N18"
+name = "loop_gains"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N19"
+name = "j_engine_kg_m2"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N20"
+name = "m_rec_kg"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N21"
+name = "envelope_area_m2"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N22"
+name = "radiator_design"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N23"
+name = "fan_power_w"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N24"
+name = "oil_viscosity"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N25"
+name = "combustion_transfer"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N26"
+name = "dynamometer"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N27"
+name = "turbine_form_z"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N28"
+name = "turbo_base"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N29"
+name = "gross_rating"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N30"
+name = "vgt_rated_position"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N31"
+name = "equivalent_valve"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N32"
+name = "egr_fraction_full_load"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N33"
+name = "turbo_flow_match"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N34"
+name = "vgt_closed_vane_loss_max"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N35"
+name = "egr_pressure_difference_band"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N36"
+name = "ecm_analog_inputs"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N37"
+name = "sensor_element_lags"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N38"
+name = "maturation_and_healing"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N39"
+name = "can2_link"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N40"
+name = "ewps_option"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N41"
+name = "egr_position_monitor"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N42"
+name = "datalink_identity"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N43"
+name = "oil_pressure_stand_in"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "N44"
+name = "oil_pressure_cap_pa"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG1"
+name = "oil_new_and_limits"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG2"
+name = "oil_ageing_targets"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG3"
+name = "oil_viscosity_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG4"
+name = "filter_element"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG5"
+name = "fouling_rates"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG6"
+name = "liner_wear_scaling"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG7"
+name = "bearing_wear_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG8"
+name = "valve_seat_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG9"
+name = "coolant_model"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG10"
+name = "oem_service_intervals"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG11"
+name = "oem_sulfur_grid"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG12"
+name = "duty_c1"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG13"
+name = "duty_d2"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG14"
+name = "duty_environments"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG15"
+name = "field_fuel_sulfur"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG16"
+name = "unit_cv"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NDG17"
+name = "slow_step_s"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC1"
+name = "labour_and_downtime"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC2"
+name = "routine_service_costs"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC3"
+name = "sampling_and_energy_costs"
+
+[[item]]
+slice = "degradation"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "NMC4"
+name = "overhaul_and_failure_costs"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "P1"
+name = "volumes_m3"
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "S1"
+name = "geometric_similarity"
+shared = true
+
+[[item]]
+slice = "dt466"
+file = "data/engines/navistar-dt466/model/assumptions.toml"
+id = "S3"
+name = "turbine_secondary_factors"
+shared = true
+
+[[shared]]
+name = "beta_per_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K4" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K4" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K4" }]
+
+[[shared]]
+name = "c_gamma_transfer"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K9" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K9" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K9" }]
+
+[[shared]]
+name = "c_visc_n_m_s"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E2" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E2" }]
+
+[[shared]]
+name = "cac_mixed_hot"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A3" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A3" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A3" }]
+
+[[shared]]
+name = "cetane"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C9" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C9" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C9" }]
+
+[[shared]]
+name = "combustion_efficiency"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K7" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K7" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K7" }]
+
+[[shared]]
+name = "compressor_extension"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E4" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E4" }]
+
+[[shared]]
+name = "controller_air_estimate"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E13" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E13" }]
+
+[[shared]]
+name = "cooling_air_dt_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A2" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A2" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A2" }]
+
+[[shared]]
+name = "cp_liquid_j_per_kg_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K3" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K3" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K3" }]
+
+[[shared]]
+name = "crown_factor"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C5" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C5" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C5" }]
+
+[[shared]]
+name = "design_dt_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A29" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A29" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A29" }]
+
+[[shared]]
+name = "dt_charge_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K5" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K5" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K5" }]
+
+[[shared]]
+name = "duct_length_m"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E3" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E3" }]
+
+[[shared]]
+name = "emissivity"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A20" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A20" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A20" }]
+
+[[shared]]
+name = "exhaust_transport_properties"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A13" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A13" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A13" }]
+
+[[shared]]
+name = "external_coolant_ratio"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A24" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A24" }]
+
+[[shared]]
+name = "film_exponent"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A4" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A4" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A4" }]
+
+[[shared]]
+name = "fmep_floor"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C12" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C12" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C12" }]
+
+[[shared]]
+name = "fuel_h_per_c"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K1" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K1" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K1" }]
+
+[[shared]]
+name = "g_mo_w_per_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A30" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A30" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A30" }]
+
+[[shared]]
+name = "geometric_similarity"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "S1" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "S1" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "S1" }]
+
+[[shared]]
+name = "glycol_mass_percent"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A14" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A14" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A14" }]
+
+[[shared]]
+name = "gross_rating_fan_off_crank"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E7" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E7" }]
+
+[[shared]]
+name = "h_natural_w_per_m2_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A21" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A21" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A21" }]
+
+[[shared]]
+name = "hysteresis_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A32" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A32" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A32" }]
+
+[[shared]]
+name = "k_theta_per_deg2"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K10" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K10" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K10" }]
+
+[[shared]]
+name = "lambda_smoke"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K8" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K8" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K8" }]
+
+[[shared]]
+name = "leak_fraction"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A33" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A33" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A33" }]
+
+[[shared]]
+name = "lhv_j_per_kg"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K2" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K2" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K2" }]
+
+[[shared]]
+name = "lift_profile"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C2" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C2" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C2" }]
+
+[[shared]]
+name = "metal_fraction"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A23" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A23" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A23" }]
+
+[[shared]]
+name = "oil_properties"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A15" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A15" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A15" }]
+
+[[shared]]
+name = "omega_eps_rad_per_s"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K17" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K17" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K17" }]
+
+[[shared]]
+name = "orifice_cd"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E5" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E5" }]
+
+[[shared]]
+name = "peak_pressure"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K11" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K11" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K11" }]
+
+[[shared]]
+name = "pi_lin"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E6" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E6" }]
+
+[[shared]]
+name = "premixed_fraction"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C7" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C7" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C7" }]
+
+[[shared]]
+name = "radiator_oversize"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A35" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A35" }]
+
+[[shared]]
+name = "scaling_base_point"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E1" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E1" }]
+
+[[shared]]
+name = "soi_deg"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C8" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C8" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C8" }]
+
+[[shared]]
+name = "step_deg"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C11" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C11" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C11" }]
+
+[[shared]]
+name = "t_oil_ref_k"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A41" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A41" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A41" }]
+
+[[shared]]
+name = "tau_wax_s"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A25" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A25" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A25" }]
+
+[[shared]]
+name = "torino_slopes"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A37" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A37" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A37" }]
+
+[[shared]]
+name = "turbine_secondary_factors"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "S3" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "S3" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "S3" }]
+
+[[shared]]
+name = "valve_flow"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "K12" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "K12" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "K12" }]
+
+[[shared]]
+name = "valve_timing_deg"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C1" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C1" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C1" }]
+
+[[shared]]
+name = "viscosity_exponent"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A39" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A39" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A39" }]
+
+[[shared]]
+name = "wastegate"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E14" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E14" }]
+
+[[shared]]
+name = "wastegate_actuator_span_pa"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "E15" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "E15" }]
+
+[[shared]]
+name = "water_pump"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A31" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A31" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A31" }]
+
+[[shared]]
+name = "wiebe_shapes"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C6" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C6" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C6" }]
+
+[[shared]]
+name = "woschni"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C3" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C3" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C3" }]
+
+[[shared]]
+name = "woschni_rounding"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "C4" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "C4" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "C4" }]
+
+[[shared]]
+name = "x_fo"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A28" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A28" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A28" }]
+
+[[shared]]
+name = "x_pc"
+entries = [{ file = "data/engines/deere-4045/model/assumptions.toml", id = "A27" }, { file = "data/engines/ddc-s60/model/assumptions.toml", id = "A27" }, { file = "data/engines/navistar-dt466/model/assumptions.toml", id = "A27" }]

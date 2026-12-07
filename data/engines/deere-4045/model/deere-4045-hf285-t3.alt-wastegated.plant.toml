@@ -1,0 +1,117 @@
+# Wastegated alternative of engine 1 for the sensitivity study (assumption E17), not the
+# engine as modelled: the topology of deere-4045-hf285-t3.plant.toml plus a pneumatic
+# wastegate that senses compressor outlet pressure. The fitted turbocharger has none (fact
+# air.turbocharger.wastegate.present, a chain of evidence of grade B), which is why this
+# configuration is kept and run as a named alternative. Its parameter groups are in
+# deere-4045-hf285-t3.alt-wastegated.params.toml and merge into the engine's parameter set.
+
+[model]
+variant = "deere-4045-hf285-t3"
+gas = "gas"
+
+[[boundary]]
+id = "amb"
+kind = "ambient"
+
+[[volume]]
+id = "ci"            # compressor inlet, after the air filter
+params = "vol_ci"
+
+[[volume]]
+id = "co"            # compressor outlet, before the charge air cooler
+params = "vol_co"
+
+[[volume]]
+id = "im"
+params = "vol_im"
+
+[[volume]]
+id = "em"
+params = "vol_em"
+wall = "wall_em"
+
+[[volume]]
+id = "to"            # turbine outlet, before the exhaust system restriction
+params = "vol_to"
+
+[[restriction]]
+id = "air_filter"
+from = "amb"
+to = "ci"
+params = "air_filter"
+
+[[compressor]]
+id = "comp"
+from = "ci"
+to = "co"
+shaft = "tc"
+causality = "backward"
+params = "comp"
+
+[[restriction]]
+id = "cac"
+from = "co"
+to = "im"
+params = "cac"
+[restriction.cooler]
+params = "cac_hx"
+cold = "cooling_air"
+
+[[cylinders]]
+id = "cyl"
+intake = "im"
+exhaust = "em"
+crank = "crank"
+params = "cyl"
+
+[[turbine]]
+id = "turb"
+from = "em"
+to = "to"
+shaft = "tc"
+params = "turb"
+
+[[restriction]]
+id = "wg"            # wastegate: turbine bypass, opened by boost (E14)
+from = "em"
+to = "to"
+params = "wg"
+[restriction.regulator]
+params = "wg_reg"
+sense = "co"
+reference = "amb"
+
+[[restriction]]
+id = "exhaust"
+from = "to"
+to = "amb"
+params = "exhaust"
+
+[[shaft]]
+id = "tc"
+params = "tc"
+
+[crank]
+mode = "free"
+params = "crank"
+
+[thermal]
+params = "thermal"
+
+[[sensor_location]]
+id = "imt"
+signal = "cac.t_out_k"        # the sensor sees air leaving the cooler, not the manifold mean
+
+[[sensor_location]]
+id = "map"
+signal = "im.p_pa"
+
+[integration]
+tick_s = 0.001
+air_path = "sdirk3"
+substeps = 1
+newton_tol = 1e-10
+newton_max_iter = 8
+newton_reuse = 0.01
+truth_every_ticks = 10
+measured_every_ticks = 10

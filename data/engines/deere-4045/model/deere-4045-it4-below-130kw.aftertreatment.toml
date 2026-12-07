@@ -1,0 +1,363 @@
+[meta]
+assumptions = "data/engines/deere-4045/model/assumptions.toml, data/engines/deere-4045/model/it4-assumptions.toml"
+builder = "esim_params 0.1.0"
+facts_digest = "sha256:57152763cf8b818ed9434efbadda2a2f13acc0676f60814773cc5f94ecf246cd"
+variant = "deere-4045-it4-below-130kw"
+
+[groups.ash]
+type = "design"
+
+[groups.ash.consumption_cv]
+value = 0.3
+unit = "1"
+class = "assumed"
+assumptions = ["I21"]
+
+[groups.ash.consumption_per_fuel]
+value = 0.001
+unit = "1"
+class = "estimated"
+assumptions = ["DG3"]
+
+[groups.ash.fuel_ash_per_fuel]
+value = 0.0
+unit = "1"
+class = "assumed"
+assumptions = ["I21"]
+
+[groups.ash.k_layer_m2]
+value = 2e-14
+unit = "m2"
+class = "assumed"
+assumptions = ["I22"]
+
+[groups.ash.plug_share]
+value = 0.7
+unit = "1"
+class = "assumed"
+assumptions = ["I22"]
+
+[groups.ash.retained_fraction]
+value = 0.5
+unit = "1"
+class = "assumed"
+assumptions = ["I21"]
+
+[groups.ash.rho_kg_per_m3]
+value = 400.0
+unit = "kg/m3"
+class = "assumed"
+assumptions = ["I22"]
+
+[groups.ash.sulfated_ash_fraction]
+value = 0.01
+unit = "1"
+class = "derived"
+facts = ["lube.oil_sulfated_ash.max [deere-ctm114619-4045-it4-below-130kw-2015 p.36]"]
+derivation = "the oil's largest permitted sulfated ash (percent / 100)"
+
+[groups.doc]
+type = "design"
+
+[groups.doc.no2_fraction_max]
+value = 0.3
+unit = "1"
+class = "assumed"
+assumptions = ["I18"]
+
+[groups.doc.no2_t_k]
+value = [473.15, 573.15, 723.15, 873.15]
+unit = "K"
+class = "assumed"
+assumptions = ["I18"]
+
+[groups.doc.t_dosing_min_k]
+value = 573.15
+unit = "K"
+class = "fact"
+facts = ["aftertreatment.regeneration.doc_temp.min [deere-ctm114619-4045-it4-below-130kw-2015 p.508]"]
+note = "dosing starts above this DOC temperature"
+
+[groups.filter]
+type = "design"
+
+[groups.filter.canister_d_m]
+value = 0.26071
+unit = "m"
+class = "fact"
+facts = ["aftertreatment.exhaust_filter.diameter [deere-4045hfc92-spec-sheet-2016 p.2]"]
+note = "size 2 canister, checks I11"
+
+[groups.filter.canister_l_m]
+value = 0.57259
+unit = "m"
+class = "fact"
+facts = ["aftertreatment.exhaust_filter.length [deere-4045hfc92-spec-sheet-2016 p.2]"]
+note = "size 2 canister, checks I11"
+
+[groups.filter.cell_m]
+value = 0.00149
+unit = "m"
+class = "literature"
+assumptions = ["I12"]
+
+[groups.filter.cells_per_m2]
+value = 310000.0
+unit = "1/m2"
+class = "literature"
+assumptions = ["I12"]
+
+[groups.filter.d_m]
+value = 0.2413
+unit = "m"
+class = "estimated"
+assumptions = ["I11"]
+
+[groups.filter.exhaust_restriction_max_pa]
+value = 17000.0
+unit = "Pa"
+class = "fact"
+facts = ["air.exhaust_restriction.max [deere-4045hfc92-performance-curve-c-2016 p.3]"]
+note = "maximum allowable exhaust restriction: the functional limit of a loaded filter"
+
+[groups.filter.friction_factor]
+value = 28.454
+unit = "1"
+class = "estimated"
+assumptions = ["I13"]
+
+[groups.filter.inlet_temp_drop_max_k]
+value = 30.0
+unit = "K"
+class = "fact"
+facts = ["aftertreatment.exhaust_filter.inlet_temp_drop.max [deere-4045hfc92-performance-curve-c-2016 p.3]"]
+note = "engine to filter; the model takes none (upper bound of the error)"
+
+[groups.filter.l_m]
+value = 0.2032
+unit = "m"
+class = "estimated"
+assumptions = ["I11"]
+
+[groups.filter.mu_exponent]
+value = 0.7
+unit = "1"
+class = "literature"
+assumptions = ["I24"]
+
+[groups.filter.mu_ref_pa_s]
+value = 3.58e-05
+unit = "Pa s"
+class = "literature"
+assumptions = ["I24"]
+
+[groups.filter.t_mu_ref_k]
+value = 750.0
+unit = "K"
+class = "literature"
+assumptions = ["I24"]
+
+[groups.filter.wall_m]
+value = 0.000305
+unit = "m"
+class = "literature"
+assumptions = ["I12"]
+
+[groups.regen]
+type = "design"
+
+[groups.regen.deep_every]
+value = 10.0
+unit = "1"
+class = "fact"
+facts = ["aftertreatment.regeneration.deep_clean_every [deere-ctm114619-4045-it4-below-130kw-2015 p.705]"]
+
+[groups.regen.duration_max_s]
+value = 1800.0
+unit = "s"
+class = "estimated"
+assumptions = ["I19"]
+
+[groups.regen.end_deep_kg_per_m3]
+value = 0.0
+unit = "kg/m3"
+class = "estimated"
+assumptions = ["I19"]
+
+[groups.regen.end_kg_per_m3]
+value = 0.5
+unit = "kg/m3"
+class = "estimated"
+assumptions = ["I19"]
+
+[groups.regen.estimator_dp_based]
+value = 1.0
+unit = "1"
+class = "estimated"
+assumptions = ["I20"]
+
+[groups.regen.eta_dosing]
+value = 0.95
+unit = "1"
+class = "estimated"
+assumptions = ["I19"]
+
+[groups.regen.interval_max_s]
+value = 370800.0
+unit = "s"
+class = "fact"
+facts = ["aftertreatment.regeneration.max_interval [deere-ag17-exhaust-system-2016 p.16]"]
+note = "time-based backstop: a regeneration at the latest this long after the last"
+
+[groups.regen.t_k]
+value = 873.15
+unit = "K"
+class = "estimated"
+assumptions = ["I19"]
+
+[groups.regen.t_max_k]
+value = 923.15
+unit = "K"
+class = "fact"
+facts = ["aftertreatment.dpf.regen_temp.max [deere-ctm114619-4045-it4-below-130kw-2015 p.508]"]
+
+[groups.regen.t_min_k]
+value = 773.15
+unit = "K"
+class = "fact"
+facts = ["aftertreatment.dpf.regen_temp.min [deere-ctm114619-4045-it4-below-130kw-2015 p.508]"]
+
+[groups.regen.trigger_kg_per_m3]
+value = 4.0
+unit = "kg/m3"
+class = "estimated"
+assumptions = ["I19"]
+note = "4 g/L"
+
+[groups.service]
+type = "costs"
+
+[groups.service.clean_parts]
+value = 600.0
+unit = "1"
+class = "setting"
+assumptions = ["I23"]
+
+[groups.service.clean_time_s]
+value = 14400.0
+unit = "s"
+class = "setting"
+assumptions = ["I23"]
+
+[groups.service.downtime_per_s]
+value = 0.01389
+unit = "1/s"
+class = "setting"
+assumptions = ["MC2"]
+
+[groups.service.failure_factor]
+value = 3.0
+unit = "1"
+class = "setting"
+assumptions = ["I23"]
+
+[groups.service.failure_time_s]
+value = 86400.0
+unit = "s"
+class = "setting"
+assumptions = ["I23"]
+
+[groups.service.fuel_price]
+value = 1.2
+unit = "1"
+class = "setting"
+assumptions = ["MC14"]
+
+[groups.service.labour_per_s]
+value = 0.02778
+unit = "1/s"
+class = "setting"
+assumptions = ["MC1"]
+
+[groups.service.lost_output_per_joule]
+value = 2.778e-08
+unit = "1"
+class = "setting"
+assumptions = ["MC15"]
+
+[groups.service.oem_interval_s]
+value = 10800000.0
+unit = "s"
+class = "fact"
+facts = ["maintenance.dpf_ash_clean.interval [deere-ctm114619-4045-it4-below-130kw-2015 p.508]"]
+note = "at least, engines below 130 kW"
+
+[groups.soot]
+type = "design"
+
+[groups.soot.a_no2_m_per_s_k]
+value = 0.007
+unit = "m/(s K)"
+class = "literature"
+assumptions = ["I15"]
+
+[groups.soot.a_o2_m_per_s_k]
+value = 0.09
+unit = "m/(s K)"
+class = "literature"
+assumptions = ["I15"]
+
+[groups.soot.alpha_no2]
+value = 1.75
+unit = "1"
+class = "literature"
+assumptions = ["I15"]
+
+[groups.soot.alpha_o2]
+value = 0.8
+unit = "1"
+class = "literature"
+assumptions = ["I15"]
+
+[groups.soot.e_no2_j_per_mol]
+value = 60800.0
+unit = "J/mol"
+class = "literature"
+assumptions = ["I15"]
+
+[groups.soot.e_o2_j_per_mol]
+value = 139000.0
+unit = "J/mol"
+class = "literature"
+assumptions = ["I15"]
+
+[groups.soot.k_cake_m2]
+value = 7.01e-15
+unit = "m2"
+class = "literature"
+assumptions = ["I14"]
+
+[groups.soot.nox_per_fuel]
+value = 0.0096
+unit = "1"
+class = "derived"
+facts = ["combustion.certified_nox [epa-nonroad-ci-certification-2011-present-deere-4045 p.1]", "combustion.certified_co2 [epa-nonroad-ci-certification-2011-present-deere-4045 p.1]"]
+derivation = "certified NOx over the fuel of the same test (certified CO2 / 3.16 g CO2 per g fuel), mean of the steady-state and the transient test, rounded to 0.1 g/kg; the family has no NOx aftertreatment, so certified NOx is engine-out NOx; cycle averages applied at every mode"
+
+[groups.soot.rho_kg_per_m3]
+value = 104.0
+unit = "kg/m3"
+class = "literature"
+assumptions = ["I14"]
+
+[groups.soot.s_p_per_m]
+value = 55000000.0
+unit = "1/m"
+class = "literature"
+assumptions = ["I14"]
+
+[groups.soot.soot_per_fuel]
+value = 0.0006
+unit = "1"
+class = "estimated"
+assumptions = ["I16"]

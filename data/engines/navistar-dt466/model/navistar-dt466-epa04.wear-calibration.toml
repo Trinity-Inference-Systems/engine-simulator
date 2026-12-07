@@ -1,0 +1,133 @@
+# Wear calibration overlay: the reference point from the plant and the rate
+# constants without published values, from their stated targets (degradation
+# design, Calibration). Written by `cargo run --release -p esim-maint --bin
+# esim-maint -- calibrate`; do not edit.
+
+[calibration]
+base_wear_hash = "sha256:ac96e23cbea2177522acce7f9a03ddfc001ba5a8ec42cb1f3308dd3ac4c552c0"
+acid_fit_iterations = 6
+liner_life_h = 5793.948305022567
+acid_fit_column_band_printed_h_model_h = [[0, 0, 467.5, 467.50000000000006], [1, 0, 550.0, 550.0000000000001], [0, 1, 233.75, 233.75000000000003], [1, 1, 275.0, 275.00000000000006]]
+
+[groups.reference]
+type = "wear_reference"
+
+[groups.reference.omega_rad_per_s]
+value = 240.85543677521747
+unit = "rad/s"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.mdot_fuel_kg_per_s]
+value = 0.010457824086111112
+unit = "kg/s"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.mdot_air_kg_per_s]
+value = 0.2792801315918271
+unit = "kg/s"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.p_max_pa]
+value = 12091590.2734523
+unit = "Pa"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.t_oil_k]
+value = 384.9390932304325
+unit = "K"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.t_coolant_k]
+value = 369.1461530564927
+unit = "K"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.phi]
+value = 0.5038757235200974
+unit = "1"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.power_w]
+value = 148444.3422533211
+unit = "W"
+class = "derived"
+derivation = "steady solve of the calibrated plant at rated speed and full-load fuel, fan on the crank, new-engine hooks"
+
+[groups.reference.cac_ua_w_per_k]
+value = 479.98227730069004
+unit = "W/K"
+class = "derived"
+derivation = "UA of the charge air cooler core at its design flows, unfouled (cac_hx group)"
+
+[groups.reference.blowby_fraction]
+value = 0.0036293463249693955
+unit = "1"
+class = "derived"
+derivation = "run-in blow-by (blow-by limit over the limit ratio) times crankcase gas density at ambient pressure and rated oil temperature, over rated air flow"
+
+[groups.oil]
+type = "wear_oil"
+
+[groups.oil.k_soot]
+value = 2.2455669788869334e-5
+unit = "1"
+class = "calibrated"
+calibration = "soot_at_500h_rated after 500 h at the reference fuel flow with oil turnover (C1)"
+
+[groups.oil.k_dilution]
+value = 0.00017825050242910713
+unit = "1"
+class = "calibrated"
+calibration = "dilution_eq_rated is the equilibrium at the reference fuel flow and oil temperature (C2)"
+
+[groups.oil.k_acid]
+value = 1.141152249522102e-5
+unit = "1"
+class = "calibrated"
+calibration = "Gauss-Newton on log time to the TBN limit over the Plus-50 grid cells below the cap in the 0.10 and 0.12 L/kW columns (C5)"
+
+[groups.oil.k_acid_sulfur]
+value = 0.0017966093554710487
+unit = "1"
+class = "calibrated"
+calibration = "as k_acid (C5)"
+
+[groups.bearing]
+type = "wear_bearing"
+
+[groups.bearing.k_m_per_s]
+value = 2.3558865836600758e-12
+unit = "m/s"
+class = "calibrated"
+calibration = "rod bearing clearance limit at life_ratio times the liner life of the OEM duty and oil schedule (C6)"
+
+[groups.valve]
+type = "wear_valve"
+
+[groups.valve.k_m_per_s]
+value = 2.3809974092332236e-12
+unit = "m/s"
+class = "calibrated"
+calibration = "exhaust lash at the bottom of its checking range after the OEM valve interval at the reference point, new seats (C4)"
+
+[groups.coolant]
+type = "wear_coolant"
+
+[groups.coolant.k_calendar_per_s]
+value = 1.372781795351883e-9
+unit = "1/s"
+class = "calibrated"
+calibration = "inhibitor at its limit after the OEM drain interval under the OEM duty, calendar share (C3)"
+
+[groups.coolant.k_operating_per_s]
+value = 8.022536812036404e-9
+unit = "1/s"
+class = "calibrated"
+calibration = "as k_calendar_per_s, operating share (C3)"

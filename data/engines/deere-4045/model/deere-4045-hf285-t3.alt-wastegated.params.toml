@@ -1,0 +1,40 @@
+[meta]
+alternative = "alt-wastegated"
+assumptions = "data/engines/deere-4045/model/assumptions.toml"
+builder = "esim_params 0.1.0"
+variant = "deere-4045-hf285-t3"
+
+[groups.turbo_base]
+type = "design"
+
+[groups.turbo_base.wg_area_factor]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["E17"]
+note = "factor on the scaled LiU wastegate area"
+
+[groups.wg]
+type = "orifice"
+
+[groups.wg.cd]
+value = 1.0
+unit = "1"
+class = "assumed"
+assumptions = ["E17"]
+note = "LiU's wastegate C_d"
+
+[groups.wg.pi_lin]
+value = 0.99
+unit = "1"
+class = "setting"
+assumptions = ["E6"]
+
+[groups.wg_reg]
+type = "regulator"
+
+[groups.wg_reg.p_span_pa]
+value = 21000.0
+unit = "Pa"
+class = "assumed"
+assumptions = ["E17"]

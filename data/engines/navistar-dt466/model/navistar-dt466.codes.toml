@@ -1,0 +1,316 @@
+# Diagnostic trouble codes the DT 466 EPA04 ECM model implements (both variants; crate
+# esim-navistar). DTC number, J1587 identifier and FMI, and text are the fact ecu.dtc_list
+# (DTC index, [navistar-eges-270-1-dt466-dt570-ht570-diagnostic-manual p.647-651]),
+# checked by tools/params/tests/test_navistar_dt466.py; the lamp follows the printed
+# markers (* amber ENGINE lamp, ** red ENGINE lamp with EWPS, none otherwise). The
+# condition names what the controller evaluates; its thresholds and times are leaves of
+# the parameter set's `ecm` group.
+#
+# code: J1587 PID ("p") or SID ("s") number and FMI, as the fact writes them.
+# condition: low/high <channel> (pin below/above the printed voltage for the printed
+#   time), low/high bat (B+), map_idle (123), ebp_excess (343), icp_excess (331),
+#   icp_dev (333), icp_dev_large (334), oil_warning (313), oil_critical (314), overspeed
+#   (315), ect_warning (321), ect_critical (322), derate (325), egr_position (365),
+#   egr_module (368), idm (543), injector_open <cylinder> (421-426).
+# critical: an EWPS critical code, which shuts the engine down under 3-way protection.
+
+[[code]]
+dtc = 112
+code = "p168 3"
+lamp = "none"
+text = "Electrical system voltage B+ out-of-range high"
+condition = "high bat"
+
+[[code]]
+dtc = 113
+code = "p168 4"
+lamp = "none"
+text = "Electrical system voltage B+ out-of-range low"
+condition = "low bat"
+
+[[code]]
+dtc = 114
+code = "p110 4"
+lamp = "amber"
+text = "Engine Coolant Temperature signal out-of-range low"
+condition = "low ect"
+
+[[code]]
+dtc = 115
+code = "p110 3"
+lamp = "amber"
+text = "Engine Coolant Temperature signal out-of-range high"
+condition = "high ect"
+
+[[code]]
+dtc = 121
+code = "p102 3"
+lamp = "amber"
+text = "Intake Manifold Absolute Pressure signal out-of-range high"
+condition = "high map"
+
+[[code]]
+dtc = 122
+code = "p102 4"
+lamp = "amber"
+text = "Intake Manifold Absolute Pressure signal out-of-range low"
+condition = "low map"
+
+[[code]]
+dtc = 123
+code = "p102 2"
+lamp = "amber"
+text = "Intake Manifold Absolute Pressure signal in-range fault"
+condition = "map_idle"
+
+[[code]]
+dtc = 124
+code = "p164 4"
+lamp = "amber"
+text = "Injection Control Pressure signal out-of-range low"
+condition = "low icp"
+
+[[code]]
+dtc = 125
+code = "p164 3"
+lamp = "amber"
+text = "Injection Control Pressure signal out-of-range high"
+condition = "high icp"
+
+[[code]]
+dtc = 131
+code = "p091 4"
+lamp = "amber"
+text = "APS signal out-of-range low"
+condition = "low aps"
+
+[[code]]
+dtc = 132
+code = "p091 3"
+lamp = "amber"
+text = "APS signal out-of-range high"
+condition = "high aps"
+
+[[code]]
+dtc = 151
+code = "p108 3"
+lamp = "amber"
+text = "Barometric Absolute Pressure signal out-of-range high"
+condition = "high bap"
+
+[[code]]
+dtc = 152
+code = "p108 4"
+lamp = "amber"
+text = "Barometric Absolute Pressure signal out-of-range low"
+condition = "low bap"
+
+[[code]]
+dtc = 154
+code = "p171 4"
+lamp = "none"
+text = "Inlet Air temperature signal out-of-range low"
+condition = "low iat"
+
+[[code]]
+dtc = 155
+code = "p171 3"
+lamp = "none"
+text = "Inlet Air temperature signal out-of-range high"
+condition = "high iat"
+
+[[code]]
+dtc = 161
+code = "p105 4"
+lamp = "amber"
+text = "Manifold Air Temperature Signal out-of-range low"
+condition = "low mat"
+
+[[code]]
+dtc = 162
+code = "p105 3"
+lamp = "amber"
+text = "Manifold Air Temperature Signal out-of-range high"
+condition = "high mat"
+
+[[code]]
+dtc = 211
+code = "p100 4"
+lamp = "amber"
+text = "Engine Oil Pressure signal out-of-range low"
+condition = "low eop"
+
+[[code]]
+dtc = 212
+code = "p100 3"
+lamp = "amber"
+text = "Engine Oil Pressure signal out-of-range high"
+condition = "high eop"
+
+[[code]]
+dtc = 311
+code = "p175 4"
+lamp = "amber"
+text = "Engine Oil Temperature signal out-of-range low"
+condition = "low eot"
+
+[[code]]
+dtc = 312
+code = "p175 3"
+lamp = "amber"
+text = "Engine Oil Temperature signal out-of-range high"
+condition = "high eot"
+
+[[code]]
+dtc = 313
+code = "p100 1"
+lamp = "red"
+text = "Engine Oil Pressure below warning level"
+condition = "oil_warning"
+
+[[code]]
+dtc = 314
+code = "p100 7"
+lamp = "red"
+text = "Engine Oil Pressure below critical level"
+condition = "oil_critical"
+critical = true
+
+[[code]]
+dtc = 315
+code = "p190 0"
+lamp = "amber"
+text = "Engine speed above warning level"
+condition = "overspeed"
+
+[[code]]
+dtc = 321
+code = "p110 0"
+lamp = "red"
+text = "Engine Coolant Temperature above warning level"
+condition = "ect_warning"
+
+[[code]]
+dtc = 322
+code = "p110 7"
+lamp = "red"
+text = "Engine Coolant Temperature above critical level"
+condition = "ect_critical"
+critical = true
+
+[[code]]
+dtc = 325
+code = "p110 14"
+lamp = "none"
+text = "Power reduced, matched to cooling system performance"
+condition = "derate"
+
+[[code]]
+dtc = 331
+code = "p164 0"
+lamp = "amber"
+text = "Injection Control Pressure above system working range"
+condition = "icp_excess"
+
+[[code]]
+dtc = 333
+code = "p164 10"
+lamp = "amber"
+text = "Injection Control Pressure above/below desired level"
+condition = "icp_dev"
+
+[[code]]
+dtc = 334
+code = "p164 7"
+lamp = "none"
+text = "ICP unable to achieve setpoint in time (poor performance)"
+condition = "icp_dev_large"
+
+[[code]]
+dtc = 341
+code = "s034 4"
+spn = 1209
+lamp = "amber"
+text = "Exhaust Back Pressure signal out-of-range low"
+condition = "low ebp"
+
+[[code]]
+dtc = 342
+code = "s034 3"
+spn = 1209
+lamp = "amber"
+text = "Exhaust Back Pressure signal out-of-range high"
+condition = "high ebp"
+
+[[code]]
+dtc = 343
+code = "s034 0"
+spn = 1209
+lamp = "amber"
+text = "Excessive exhaust back pressure (gauge)"
+condition = "ebp_excess"
+
+[[code]]
+dtc = 365
+code = "p027 10"
+lamp = "amber"
+text = "EGR Valve Position above/below desired level"
+condition = "egr_position"
+
+[[code]]
+dtc = 368
+code = "s146 7"
+spn = 2791
+lamp = "amber"
+text = "EGR driver module/ECM2 communication fault"
+condition = "egr_module"
+
+[[code]]
+dtc = 421
+code = "s001 5"
+lamp = "none"
+text = "High side to low side open (cylinder number indicated)"
+condition = "injector_open 1"
+
+[[code]]
+dtc = 422
+code = "s002 5"
+lamp = "none"
+text = "High side to low side open (cylinder number indicated)"
+condition = "injector_open 2"
+
+[[code]]
+dtc = 423
+code = "s003 5"
+lamp = "none"
+text = "High side to low side open (cylinder number indicated)"
+condition = "injector_open 3"
+
+[[code]]
+dtc = 424
+code = "s004 5"
+lamp = "none"
+text = "High side to low side open (cylinder number indicated)"
+condition = "injector_open 4"
+
+[[code]]
+dtc = 425
+code = "s005 5"
+lamp = "none"
+text = "High side to low side open (cylinder number indicated)"
+condition = "injector_open 5"
+
+[[code]]
+dtc = 426
+code = "s006 5"
+lamp = "none"
+text = "High side to low side open (cylinder number indicated)"
+condition = "injector_open 6"
+
+[[code]]
+dtc = 543
+code = "s155 7"
+spn = 1231
+lamp = "amber"
+text = "ECM/IDM communications fault"
+condition = "idm"

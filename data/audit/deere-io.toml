@@ -1,0 +1,1336 @@
+# Audit ledger, slice deere-io: sensors, input circuits and controller behaviour (Q) and the J1939 link (J)
+# of data/engines/deere-4045/model/assumptions.toml. One [[item]] per inventory entry of data/audit/slices.toml.
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q1"
+name = "thermistor_tables"
+quantity = "Resistance-temperature characteristics of the coolant temperature sensor (Deere RE52722), the manifold air temperature sensor (RE525016), the fuel temperature sensor (RE516336, on the Denso HP3 pump) and the thermistor inside the Level 16 controller of the 4045HF285."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'ohm', 'resistance', 'Characteristics', 'thermist', the sensor theory pages 162-163 and Section 06 Group 210): no table; the DTC texts say only 'the sensor's high voltage specification'",
+  "Stored deere-ctm104-base-engine-2014, deere-ctm104-base-engine-2006 and deere-omrg37407-powertech-e-operators-manual-2018 (searched 'sensor', 'ohm'): no sensor characteristics, no sensor part numbers",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'ohm' with a temperature on the same page, Section 06 Group 210): no resistance-temperature table in either",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'Sensor Characteristics'): tables for the coolant and fuel temperature sensors (p.1982) and the MAT and charge-air sensors (p.1983) of the Interim Tier 4 engine",
+  "Parts catalogue pages for the 4045HF285 and the 4045HFC92 sensor groups, stored as 777parts-deere-4045hf285-engine-sensors and 777parts-deere-4045hfc92-engine-sensors (third-party copies with masked part numbers): the Tier 3 engine lists air temperature RE***16 and coolant temperature RE***22; the Interim Tier 4 engine lists temperature sensors RE***36, RE***35 and coolant temperature RE***37, so the two engines do not carry the same temperature sensors by part number (third-party copy; superseded for the Tier 3 engine by Deere's own catalogue, below)",
+  "Second pass, Deere's own online parts catalogue PC9574 for the 4045HF285 (groups 670 Engine Sensors, 160 Fuel Injection System, 170 Air Intake Manifold, 660 Temperature Switch), stored as deere-parts-catalog-pc9574-6733-engine-sensors, deere-parts-catalog-pc9574-6730-engine-sensors and deere-parts-catalog-pc9574-16b3-fuel-injection-system: full part numbers: coolant temperature RE52722, air temperature RE525016, oil pressure RE167207, crankshaft and camshaft pickups RE519144 (two), fuel temperature RE516336, rail pressure DZ128626 (substitute for RE520930), low-pressure fuel RE522794, timing wheel R517471; no manifold pressure sensor in the intake groups; no electrical data and no sensor maker",
+  "Second pass, cross-reference to the sensor makers: Deere part detail pages (only the alternative A-RE52722); the US government supply catalogue entries of RE52722 and RE525016 as shown by a parts broker (Deere is the design-control source, the other sources are dealers and a generator-set builder, no sensor maker); web queries '\"RE52722\" John Deere temperature sensor cross reference', '\"RE52722\" sensor ohm OR resistance OR thermistor OR NTC', '\"RE525016\" cross reference sensor', '\"RE167207\" Sensata OR Kavlico OR Honeywell OR Bosch OR \"Measurement Specialties\"', '\"RE167207\" 0-100 psi OR \"150 psi\" OR bar pressure range sensor', '\"RE519144\" magnetic pickup ohms resistance coil', '\"RE522794\" Denso OR Bosch OR Sensata fuel pressure sensor cross reference', '\"RE516336\" Denso fuel temperature sensor 179730', '\"RE520930\" Denso 499000 rail pressure sensor' (all answered): dealer and aftermarket listings without maker, range or curve for the temperature, oil pressure and pickup sensors; seller listings equate the rail pressure sensor RE520930 with Denso 499000-6141",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, the common rail maker's service manual for an HP3 system of the same generation, stored as denso-tg00400010e-hp3-l200-triton-service-manual-2005: temperature-resistance table of the pump-mounted fuel temperature sensor Denso 179730-0020 (2.45 kOhm at 20 degC, 0.318 kOhm at 80 degC, file p.17) and the rail pressure sensor output ratio against pressure (0.2 at 0 MPa, 0.52 at 100 MPa, 0.84 at 200 MPa of a 5 V supply, file p.19); written for a Mitsubishi engine, no document ties the Deere part numbers to these exact Denso parts",
+  "Review pass, Deere's parts catalogue PC8684 of the Tier 2 common rail engine 4045HF475 (the Level 11 engine of CTM220), stored as deere-parts-catalog-pc8684-6711-engine-sensors and deere-parts-catalog-pc8684-166k-fuel-injection-system: it carries the same rail pressure sensor (DZ128626, replacing RE515635 and RE520930), the same common rail, the same fuel temperature sensor (RE516336), the same coolant temperature sensor (RE52722) and the same pickups (RE519144) as the 4045HF285; its air temperature sensor is a different part (RE61812); CTM220, the manual of that engine, prints no resistance table either (searched in the first pass)",
+]
+outcome = "sibling"
+kind = "literature"
+facts = [
+  "sensor.parts_list [777parts-deere-4045hf285-engine-sensors p.1]",
+  "sensor.parts_list [777parts-deere-4045hfc92-engine-sensors p.1]",
+  "sensor.coolant_temp.part_number [deere-parts-catalog-pc9574-6733-engine-sensors p.1]",
+  "sensor.intake_manifold_temp.part_number [deere-parts-catalog-pc9574-6733-engine-sensors p.1]",
+  "sensor.fuel_temp.part_number [deere-parts-catalog-pc9574-16b3-fuel-injection-system p.1]",
+]
+citations = [
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1982",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1983",
+  "777parts-deere-4045hf285-engine-sensors p.1",
+  "777parts-deere-4045hfc92-engine-sensors p.1",
+  "deere-parts-catalog-pc9574-6733-engine-sensors p.1",
+  "deere-parts-catalog-pc9574-16b3-fuel-injection-system p.1",
+  "denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.17",
+  "deere-parts-catalog-pc8684-6711-engine-sensors p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep the borrowed Interim Tier 4 tables for the coolant and air sensors, labelled as tables of different parts: the part numbers are now known from Deere's catalogue (RE52722, RE525016), Deere is their design-control source and no maker or curve for them could be found by any route. For the fuel temperature sensor the borrowed table is doubtful: the pump maker prints a different curve for the HP3 fuel temperature sensor (2.45 kOhm at 20 degC against 3.51 kOhm in the borrowed table); whether RE516336 is that Denso part is not documented, so carry both curves as the range. The controller-internal thermistor has no source. The coolant sensor RE52722 is the same part on the Tier 2 common rail engine, whose manual is equally silent, so the curve is missing from the whole Tier 2 and Tier 3 documentation, not just from CTM502."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q2"
+name = "thermistor_interpolation"
+quantity = "Rule for reading a resistance between the printed points of a thermistor table (ln R linear in 1/T, constant beta beyond the ends); a numerical choice, not a property of the engine."
+searched = [
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched the tables on p.1982-1983): points every 5 to 10 K between 0 and 100 degC, no equation or beta value printed",
+  "Stored bosch-motorsport-ntc-m12-datasheet (searched 'B', 'beta', 'characteristic'): a generic NTC is specified by a resistance table as well; an exponential (beta) law between points is the usual description",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1982",
+  "bosch-motorsport-ntc-m12-datasheet p.2",
+]
+decision = "Keep. An interpolation rule is a numerical setting; the beta form is the standard thermistor law and reproduces the table points exactly."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q3"
+name = "thermistor_pull_up_ohm"
+quantity = "Pull-up resistance between the 5 V reference and each thermistor input (coolant, fuel, manifold air temperature) inside the Level 16 controller."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'pull-up', 'pull up', 'pullup', 'resistor', the temperature measuring theory on p.162): a schematic with reference voltage, signal and ground, no resistance",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'pull'): only the Diagnostic Test Box self-test table (CTM220 p.186); no input resistance",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'Set S1 to position' in the circuit checks, the test box table on p.724): with the sensor unplugged and the test box set to 1 kOhm the coolant, MAT, charge-air and EGR temperature inputs must read 2.3-2.7 V (p.601, 880, 965, 901); the fuel temperature input reads the same with 750 Ohm (p.1125). Half of the 5 V reference means a pull-up equal to the box resistance: about 1 kOhm (0.85-1.17 kOhm) and 750 Ohm (0.64-0.88 kOhm)",
+  "Maker's Level 16 application interface drawing, stored as deere-l16-application-interface-schematic (one page, read from the image): the J2 pin list marks analog inputs 6, 12 and 15 'PU750' and the others 'PD'; the engine sensor inputs on J1 are not drawn",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Web query 'Deere patent engine control unit derate \"sensor out of range\" default value diagnostic trouble code maturation': Deere operator manual code lists only, no patent with numbers for this controller; repeated on the second pass with 'Deere patent engine controller derate rate fault \"engine protection\" ramp power reduction' and '\"Deere & Company\" patent engine control unit sensor \"out of range\" default value limp' (answered): fault-code explainers and Deere portals, no patent",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+  "Second pass, Deere's own online parts catalogue PC9574 for the 4045HF285 (groups 670 Engine Sensors, 160 Fuel Injection System, 170 Air Intake Manifold, 660 Temperature Switch), stored as deere-parts-catalog-pc9574-6733-engine-sensors, deere-parts-catalog-pc9574-6730-engine-sensors and deere-parts-catalog-pc9574-16b3-fuel-injection-system: full part numbers: coolant temperature RE52722, air temperature RE525016, oil pressure RE167207, crankshaft and camshaft pickups RE519144 (two), fuel temperature RE516336, rail pressure DZ128626 (substitute for RE520930), low-pressure fuel RE522794, timing wheel R517471; no manifold pressure sensor in the intake groups; no electrical data and no sensor maker",
+  "Review pass, stored bosch-motorsport-ntc-m12-datasheet p.2 (the source of the entry's original range): a generic NTC sensor 'can be connected directly to most control units using a pull-up resistor (typically 1 or 3 kOhm)'",
+  "Review pass, Deere's parts catalogue PC8684 of the Tier 2 common rail engine 4045HF475 (the Level 11 engine of CTM220), stored as deere-parts-catalog-pc8684-6711-engine-sensors and deere-parts-catalog-pc8684-166k-fuel-injection-system: it carries the same rail pressure sensor (DZ128626, replacing RE515635 and RE520930), the same common rail, the same fuel temperature sensor (RE516336), the same coolant temperature sensor (RE52722) and the same pickups (RE519144) as the 4045HF285; its air temperature sensor is a different part (RE61812)",
+  "After the audit, stored deere-ctm502-level16-hpcr-2015 (the out-of-range-high procedures of the coolant, manifold air and fuel temperature inputs, step 'ECU Resistance Check'): 'Measure the resistance between the return (terminal J1-D2) and signal (terminal J1-C4) in the ECU connector. Was the resistance between 1k and 3k ohms?' (coolant, p.461); the same 1k to 3k ohms on J1-C2 (manifold air, p.432) and J1-F4 (fuel temperature, p.515); the manual does not say whether the check measures the pull-up alone",
+  "After the audit, stored deere-ctm502-level16-hpcr-2015 (the same procedures, 'Related Information'): the out-of-range-high voltage 'corresponds to a temperature that is lower than what is physically possible' for each input (p.459, p.430, p.513); stored deere-omrg37407-powertech-e-operators-manual-2018 (searched 'cold weather', 'freeze protection'): cold starting aids below -30 degC (p.84), coolant protected to -37 degC at 50 % ethylene glycol (p.42)",
+]
+outcome = "engine"
+kind = "estimated"
+value = 2000.0
+range = [1000.0, 3000.0]
+facts = [
+  "ecu.input.coolant_temp.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.601]",
+  "ecu.input.intake_manifold_temp.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.880]",
+  "ecu.input.fuel_temp.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1125]",
+  "ecu.input.coolant_temp.test_box_check [deere-ctm114619-4045-it4-below-130kw-2015 p.601]",
+  "ecu.input.intake_manifold_temp.test_box_check [deere-ctm114619-4045-it4-below-130kw-2015 p.880]",
+  "ecu.input.fuel_temp.test_box_check [deere-ctm114619-4045-it4-below-130kw-2015 p.1125]",
+  "ecu.diagnostic_test_box.s1_resistance [deere-ctm114619-4045-it4-below-130kw-2015 p.724]",
+  "ecu.j2.analog_input_types [deere-l16-application-interface-schematic p.1]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.461",
+  "deere-ctm502-level16-hpcr-2015 p.432",
+  "deere-ctm502-level16-hpcr-2015 p.515",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.601",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.724",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.880",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1125",
+  "deere-l16-application-interface-schematic p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Change, after the audit, on this engine's own controller manual: 2 kOhm on the coolant, manifold air, fuel and controller-internal temperature inputs, range 1 to 3 kOhm. The Level 16 manual prints, for the coolant, manifold air and fuel temperature inputs, an ECU input resistance between signal and return of 1 to 3 kOhm (CTM502 p.461, p.432, p.515); 2 kOhm is the centre of that printed range, the project's convention for a printed range, and the range is the printed one (the manual does not say whether the check measures the pull-up alone). The audit's first decision, 1 kOhm on the coolant and manifold air inputs and 750 Ohm on the fuel temperature input, was derived from the Interim Tier 4 controller's test-box checks (windows 0.85-1.17 kOhm and 0.64-0.88 kOhm): those are the sibling controller's values, and 750 Ohm lies outside the range printed for this engine's controller; a value printed for this engine beats one derived for a sibling. This evidence was found after the model showed the coolant input faulting at about -28 degC (1 kOhm with the 4.9 V limit of Q4 and the borrowed table of Q1, against the manual's statement that the limit lies below any physically possible temperature); the value rests on the printed range, not on that result. With 2 kOhm the cold limits are -38.4 degC (coolant), -38.6 degC (manifold air) and -53.4 degC (fuel), below the -37 degC coolant protection of a 50 % glycol mix; the coolant and air tables of Q1 stay borrowed."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q4"
+name = "thermistor_limits_v"
+quantity = "Input voltages below and above which the Level 16 controller declares a thermistor input out of range (codes 110.03/.04, 105.03/.04, 174.03/.04)."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched '(above|below|exceeds|less than|greater than) N volts', every 'Related Information' paragraph): 'the sensor's high/low voltage specification' without a number (p.459, 464, 430, 435, 513, 518)",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'Out of Range Value', the Sensor Specifications tables of Section 06 Group 210): Level 11 OEM engines: coolant, MAT and fuel temperature inputs high above 4.9 V, low below 0.1 V (CTM220 p.602-603); Level 12 OEM engines: the same except coolant low below 0.05 V (CTM331 p.498)",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'Out of Range' with a voltage): no voltage limits printed",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Review pass, Deere's parts catalogue PC8684 of the Tier 2 common rail engine 4045HF475 (the Level 11 engine of CTM220), stored as deere-parts-catalog-pc8684-6711-engine-sensors and deere-parts-catalog-pc8684-166k-fuel-injection-system: it carries the same rail pressure sensor (DZ128626, replacing RE515635 and RE520930), the same common rail, the same fuel temperature sensor (RE516336), the same coolant temperature sensor (RE52722) and the same pickups (RE519144) as the 4045HF285; its air temperature sensor is a different part (RE61812)",
+]
+outcome = "sibling"
+kind = "literature"
+facts = [
+  "ecu.dtc.coolant_temp.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.coolant_temp.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.intake_manifold_temp.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.intake_manifold_temp.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.fuel_temp.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.fuel_temp.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.603]",
+  "ecu.dtc.coolant_temp.out_of_range_high [deere-ctm331-level12-de10-2015 p.498]",
+  "ecu.dtc.coolant_temp.out_of_range_low [deere-ctm331-level12-de10-2015 p.498]",
+  "sensor.coolant_temp.part_number [deere-parts-catalog-pc8684-6711-engine-sensors p.1]",
+  "sensor.fuel_temp.part_number [deere-parts-catalog-pc8684-166k-fuel-injection-system p.1]",
+]
+citations = [
+  "deere-ctm220-level11-hpcr-2015 p.602",
+  "deere-ctm220-level11-hpcr-2015 p.603",
+  "deere-ctm331-level12-de10-2015 p.498",
+  "deere-parts-catalog-pc8684-6711-engine-sensors p.1",
+  "deere-parts-catalog-pc8684-166k-fuel-injection-system p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep 0.1 V and 4.9 V and cite them. The Level 11 manual prints exactly these limits for the coolant, manifold air and fuel temperature inputs (CTM220 p.602-603), and Deere's catalogue shows the Level 11 engine carries the same coolant and fuel temperature sensor parts as the 4045HF285. The Level 12 manual agrees on 4.9 V for all three and on 0.1 V for the air and fuel inputs, but prints 0.05 V for the coolant low limit (CTM331 p.498); the low limit therefore carries a range of 0.05 to 0.1 V. Not printed for Level 16."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q5"
+name = "pressure_sensor_ranges"
+quantity = "Transfer functions (output fraction of supply against pressure) and measuring ranges of the optional manifold air pressure sensor, the oil pressure sensor (Deere RE167207), the fuel rail pressure sensor (Deere DZ128626, formerly RE520930, sold as Denso 499000-6141) and the barometric sensor inside the Level 16 controller."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'kPa', 'MPa' with 'sensor', 'range', 'Characteristics', the pressure measuring theory on p.165-167): three-wire sensors with reference voltage, no range and no transfer curve; rail pressure limiter value on p.238",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched the Sensor Specifications tables): only the fault limits of the inputs: oil pressure 0.3 V and 4.5 V, rail pressure 0.9 V and 4.89 V on Level 11 (CTM220 p.602); these bound the usable output span, they are not a pressure range",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'Sensor Characteristics', pages 1976-1990): characteristics printed for temperature sensors only",
+  "Parts catalogue pages for the 4045HF285 and the 4045HFC92 sensor groups, stored as 777parts-deere-4045hf285-engine-sensors and 777parts-deere-4045hfc92-engine-sensors (third-party copies with masked part numbers): oil pressure RE***07 and fuel pressure RE***94 on the Tier 3 engine, other numbers on the Interim Tier 4 engine; the rail pressure sensor is part of the rail and not listed in the sensor group (third-party copy; superseded for the Tier 3 engine by Deere's own catalogue, below)",
+  "Second pass, Deere's own online parts catalogue PC9574 for the 4045HF285 (groups 670 Engine Sensors, 160 Fuel Injection System, 170 Air Intake Manifold, 660 Temperature Switch), stored as deere-parts-catalog-pc9574-6733-engine-sensors, deere-parts-catalog-pc9574-6730-engine-sensors and deere-parts-catalog-pc9574-16b3-fuel-injection-system: full part numbers: coolant temperature RE52722, air temperature RE525016, oil pressure RE167207, crankshaft and camshaft pickups RE519144 (two), fuel temperature RE516336, rail pressure DZ128626 (substitute for RE520930), low-pressure fuel RE522794, timing wheel R517471; no manifold pressure sensor in the intake groups; no electrical data and no sensor maker",
+  "Second pass, cross-reference to the sensor makers: Deere part detail pages (only the alternative A-RE52722); the US government supply catalogue entries of RE52722 and RE525016 as shown by a parts broker (Deere is the design-control source, the other sources are dealers and a generator-set builder, no sensor maker); web queries '\"RE52722\" John Deere temperature sensor cross reference', '\"RE52722\" sensor ohm OR resistance OR thermistor OR NTC', '\"RE525016\" cross reference sensor', '\"RE167207\" Sensata OR Kavlico OR Honeywell OR Bosch OR \"Measurement Specialties\"', '\"RE167207\" 0-100 psi OR \"150 psi\" OR bar pressure range sensor', '\"RE519144\" magnetic pickup ohms resistance coil', '\"RE522794\" Denso OR Bosch OR Sensata fuel pressure sensor cross reference', '\"RE516336\" Denso fuel temperature sensor 179730', '\"RE520930\" Denso 499000 rail pressure sensor' (all answered): dealer and aftermarket listings without maker, range or curve for the temperature, oil pressure and pickup sensors; seller listings equate the rail pressure sensor RE520930 with Denso 499000-6141",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, the common rail maker's service manual for an HP3 system of the same generation, stored as denso-tg00400010e-hp3-l200-triton-service-manual-2005: temperature-resistance table of the pump-mounted fuel temperature sensor Denso 179730-0020 (2.45 kOhm at 20 degC, 0.318 kOhm at 80 degC, file p.17) and the rail pressure sensor output ratio against pressure (0.2 at 0 MPa, 0.52 at 100 MPa, 0.84 at 200 MPa of a 5 V supply, file p.19); written for a Mitsubishi engine, no document ties the Deere part numbers to these exact Denso parts",
+  "Second pass, web query 'John Deere 4045HF285 \"manifold air pressure\" sensor part number RE optional' (answered): nothing; Deere's catalogue lists no manifold pressure sensor for this engine",
+  "Review pass, Deere's own product pages: the page of RE167207, stored as deere-shop-re167207-pressure-sensor, prints 'RE167207: Pressure Sensor' and a thread size, no pressure rating; the words '7-Bar' occur only in the address under which a search index lists the page, the page repeats whatever text is put in that part of the address (tested with other text), its embedded product data and Deere's site map name the product 'Pressure Sensor', and the web archive holds no copy of the indexed address. The pages of RE52722, RE525016, RE516336, RE519144, DZ128626 and RE520930 print thread sizes only. Web queries '\"RE167207\" \"7-Bar\"', '\"RE167207\" \"7 bar\" oil pressure sensor John Deere' and 'John Deere \"Engine Oil Pressure Sensor, 7-Bar\"' (answered): only that indexed address; five seller pages for RE167207 read, none states a range",
+  "Review pass, Deere's parts catalogue PC8684 of the Tier 2 common rail engine 4045HF475 (the Level 11 engine of CTM220), stored as deere-parts-catalog-pc8684-6711-engine-sensors and deere-parts-catalog-pc8684-166k-fuel-injection-system: it carries the same rail pressure sensor (DZ128626, replacing RE515635 and RE520930), the same common rail, the same fuel temperature sensor (RE516336), the same coolant temperature sensor (RE52722) and the same pickups (RE519144) as the 4045HF285; its air temperature sensor is a different part (RE61812)",
+  "Review pass, academic search 'ratiometric pressure sensor ADC reference supply correction engine control unit' (science engines, answered): nothing on these sensors",
+]
+outcome = "part"
+kind = "estimated"
+facts = [
+  "ecu.dtc.oil_pressure.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.oil_pressure.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.rail_pressure.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.rail_pressure.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "sensor.oil_pressure.part_number [deere-parts-catalog-pc9574-6730-engine-sensors p.1]",
+  "sensor.rail_pressure.part_number [deere-parts-catalog-pc9574-16b3-fuel-injection-system p.1]",
+  "sensor.rail_pressure.part_number [deere-parts-catalog-pc8684-166k-fuel-injection-system p.1]",
+]
+citations = [
+  "deere-ctm220-level11-hpcr-2015 p.602",
+  "deere-ctm502-level16-hpcr-2015 p.238",
+  "bosch-motorsport-pss-10-datasheet p.1",
+  "denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.19",
+  "deere-parts-catalog-pc9574-6730-engine-sensors p.1",
+  "deere-parts-catalog-pc9574-16b3-fuel-injection-system p.1",
+  "deere-shop-re167207-pressure-sensor p.1",
+  "deere-parts-catalog-pc8684-166k-fuel-injection-system p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Oil pressure: keep 0 to 1000 kPa as assumed. The reviewer's '7-Bar' is not printed on Deere's page; it survives only in an indexed address, which makes a 0 to 7 bar sensor a lead worth following (it would fit the sibling's 0.3 V and 4.5 V limits and the engine's regulated oil pressure) but not a rating that can be cited. Rail pressure: change, on Deere's own evidence. Deere's catalogue shows that the Level 11 engine carries the same rail pressure sensor part as the 4045HF285, and CTM220 prints for that sensor a low fault limit of 0.9 V; a sensor giving 10 % of the supply (0.5 V) at zero pressure would be in fault whenever the rail is empty, so the 10 to 90 % line cannot describe this part. The rail maker's curve for its HP3 sensor family (0.2 of the supply at zero, 0.84 at 200 MPa) fits both sibling limits and is proposed as the estimate; no document ties the Deere part number to that exact Denso sensor, so it stays an estimate for the pump family. Manifold and barometric ranges stay assumed; the catalogue lists no manifold pressure sensor for this engine."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q6"
+name = "voltage_input_limits"
+quantity = "Input voltages at which the Level 16 controller declares a three-wire pressure sensor input or a level input out of range, and the fractions of its supply at which it declares the analog throttle out of range."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'Out of Range', the throttle self-calibration figure on p.174): throttle out of range below 5 % and above 95 % of the analog throttle input range (p.174); no voltage for the pressure inputs",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched the Sensor Specifications tables): oil pressure input low below 0.3 V and high above 4.5 V, analog throttles low below 0.3 V and high above 4.7 V on both Level 11 (CTM220 p.602) and Level 12 (CTM331 p.498); rail pressure 0.9 V and 4.89 V on Level 11",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, the common rail maker's service manual for an HP3 system of the same generation, stored as denso-tg00400010e-hp3-l200-triton-service-manual-2005: temperature-resistance table of the pump-mounted fuel temperature sensor Denso 179730-0020 (2.45 kOhm at 20 degC, 0.318 kOhm at 80 degC, file p.17) and the rail pressure sensor output ratio against pressure (0.2 at 0 MPa, 0.52 at 100 MPa, 0.84 at 200 MPa of a 5 V supply, file p.19); written for a Mitsubishi engine, no document ties the Deere part numbers to these exact Denso parts",
+]
+outcome = "sibling"
+kind = "literature"
+value = [0.3, 4.5, 0.05, 0.95]
+facts = [
+  "ecu.dtc.oil_pressure.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.oil_pressure.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.analog_throttle.out_of_range_low [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.analog_throttle.out_of_range_high [deere-ctm220-level11-hpcr-2015 p.602]",
+  "ecu.dtc.oil_pressure.out_of_range_low [deere-ctm331-level12-de10-2015 p.498]",
+  "ecu.dtc.oil_pressure.out_of_range_high [deere-ctm331-level12-de10-2015 p.498]",
+  "ecu.dtc.analog_throttle.out_of_range_low [deere-ctm331-level12-de10-2015 p.498]",
+  "ecu.dtc.analog_throttle.out_of_range_high [deere-ctm331-level12-de10-2015 p.498]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.174",
+  "deere-ctm220-level11-hpcr-2015 p.602",
+  "deere-ctm331-level12-de10-2015 p.498",
+  "denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.19",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Change the pressure-input limits from 0.25/4.75 V to 0.3/4.5 V, the values both earlier controller generations print for the oil pressure input, and keep the throttle limits of 5 % and 95 %, which are printed for this controller (the siblings' 0.3 V and 4.7 V are 6 % and 94 % of 5 V). The rail pressure input has its own sibling limits (0.9/4.89 V) and should not share this entry. The sibling rail limits agree with the rail maker's sensor line (1.0 V at zero pressure), which supports reading these tables as real controller limits."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q7"
+name = "pull_down_ohm"
+quantity = "Resistance that ties an unconnected pressure sensor, throttle or level input of the Level 16 controller to ground (or to the reference), which decides what an open wire reads."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'pull', the DTC list on p.305): oil pressure has only an out-of-range-low code; no resistance",
+  "Maker's Level 16 application interface drawing, stored as deere-l16-application-interface-schematic (one page, read from the image): the analog inputs that carry the throttles are marked 'PD' (analog 1, 2, 4, 5, 8), the switch-type analog inputs 'PU750'; no pull-down value",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched the signal circuit checks with the test box): the rail pressure signal input reads 2.3-2.7 V with 150 kOhm from signal to return (p.1106, 676), which means a pull-up of about 150 kOhm (128-176 kOhm) to 5 V on that controller, not a pull-down; the manifold pressure checks use a box position whose internal circuit is not specified",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'pull'): nothing on input resistances",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+]
+outcome = "sibling"
+kind = "estimated"
+value = 150000.0
+range = [100000.0, 176000.0]
+facts = [
+  "ecu.input.rail_pressure.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1106]",
+  "ecu.input.rail_pressure.test_box_check [deere-ctm114619-4045-it4-below-130kw-2015 p.1106]",
+  "ecu.j2.analog_input_types [deere-l16-application-interface-schematic p.1]",
+]
+citations = [
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1106",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.724",
+  "deere-l16-application-interface-schematic p.1",
+  "deere-ctm502-level16-hpcr-2015 p.305",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Change the magnitude to 150 kOhm, the only pull resistance of a pressure input that the maker's documents allow to be derived (next controller generation), and decide the direction per input: the Level 16 drawing confirms pull-downs on the throttle inputs, while the sibling's rail pressure input is pulled up. Not printed for the Level 16 engine inputs, so it stays an estimate."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q8"
+name = "element_time_constants_s"
+quantity = "Thermal response times of the liquid and air thermistors and of the controller-internal temperature sensor, and the response time of the pressure sensors, of the 4045HF285."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'response', 'time constant', 'delay'): nothing for sensors; only a 'software filter to represent a time delay' in the turbine temperature model (p.164)",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'response'): nothing",
+  "Parts catalogue pages for the 4045HF285 and the 4045HFC92 sensor groups, stored as 777parts-deere-4045hf285-engine-sensors and 777parts-deere-4045hfc92-engine-sensors (third-party copies with masked part numbers): part numbers masked, no maker named (third-party copy; superseded for the Tier 3 engine by Deere's own catalogue, below)",
+  "Second pass, Deere's own online parts catalogue PC9574 for the 4045HF285 (groups 670 Engine Sensors, 160 Fuel Injection System, 170 Air Intake Manifold, 660 Temperature Switch), stored as deere-parts-catalog-pc9574-6733-engine-sensors, deere-parts-catalog-pc9574-6730-engine-sensors and deere-parts-catalog-pc9574-16b3-fuel-injection-system: full part numbers: coolant temperature RE52722, air temperature RE525016, oil pressure RE167207, crankshaft and camshaft pickups RE519144 (two), fuel temperature RE516336, rail pressure DZ128626 (substitute for RE520930), low-pressure fuel RE522794, timing wheel R517471; no manifold pressure sensor in the intake groups; no electrical data and no sensor maker",
+  "Second pass, cross-reference to the sensor makers: Deere part detail pages (only the alternative A-RE52722); the US government supply catalogue entries of RE52722 and RE525016 as shown by a parts broker (Deere is the design-control source, the other sources are dealers and a generator-set builder, no sensor maker); web queries '\"RE52722\" John Deere temperature sensor cross reference', '\"RE52722\" sensor ohm OR resistance OR thermistor OR NTC', '\"RE525016\" cross reference sensor', '\"RE167207\" Sensata OR Kavlico OR Honeywell OR Bosch OR \"Measurement Specialties\"', '\"RE167207\" 0-100 psi OR \"150 psi\" OR bar pressure range sensor', '\"RE519144\" magnetic pickup ohms resistance coil', '\"RE522794\" Denso OR Bosch OR Sensata fuel pressure sensor cross reference', '\"RE516336\" Denso fuel temperature sensor 179730', '\"RE520930\" Denso 499000 rail pressure sensor' (all answered): dealer and aftermarket listings without maker, range or curve for the temperature, oil pressure and pickup sensors; seller listings equate the rail pressure sensor RE520930 with Denso 499000-6141",
+  "Stored bosch-motorsport-ntc-m12-datasheet p.1 and bosch-motorsport-pss-10-datasheet p.1 (generic parts of the same kind): response time below 15 s in still water, pressure sensor T10/90 of 1.5 ms",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+  "Second pass, the common rail maker's service manual for an HP3 system of the same generation, stored as denso-tg00400010e-hp3-l200-triton-service-manual-2005: no response time; only the temperature-resistance table of the pump-mounted fuel temperature sensor Denso 179730-0020 (2.45 kOhm at 20 degC, 0.318 kOhm at 80 degC, file p.17) and the rail pressure sensor output ratio against pressure (0.2 at 0 MPa, 0.52 at 100 MPa, 0.84 at 200 MPa of a 5 V supply, file p.19); written for a Mitsubishi engine, no document ties the Deere part numbers to these exact Denso parts",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "bosch-motorsport-ntc-m12-datasheet p.1",
+  "bosch-motorsport-pss-10-datasheet p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+]
+decision = "Keep, with the wide range: with the Deere part numbers now known, no maker's datasheet with a response time could be found for any of the sensors (Deere is the design-control source of the temperature sensors; the rail maker's manual gives characteristics but no response time). The generic datasheets remain an upper bound for a liquid thermistor and a typical value for a pressure sensor; the air and controller-internal values have no source of their own."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q9"
+name = "circuit_values"
+quantity = "Electrical values of the simulated harness: wire and sensor output resistances, the input clamp voltage and the resistance of a short; properties of the simulated wiring, not of the engine."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched '(less than|greater than) N ohms' in the harness checks): the procedures accept a good wire below 5 Ohm (12 checks) or 10 Ohm (17 checks) and treat above 10 Ohm as a fault; no nominal wire resistance",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched the same): the same kind of pass limits only",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.226",
+]
+decision = "Keep. These describe the test rig's healthy harness and its fault injection; the manual's pass limit of 5 to 10 Ohm for a good wire is consistent with 0.1 Ohm and could be cited as the upper bound."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q10"
+name = "adc"
+quantity = "Resolution and reference voltage of the analog-to-digital converter of the Level 16 controller and the dividers on its supply and battery monitor inputs."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'bit', 'resolution', 'A/D', 'analog to digital'): nothing",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched the same): nothing",
+  "Maker's Level 16 application interface drawing, stored as deere-l16-application-interface-schematic (one page, read from the image): pin types only, no converter data",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Web query '\"Phoenix International\" John Deere \"L16\" engine control unit hardware specification analog inputs microcontroller': repair-shop pages for the L16 controller (part numbers RE536890, RE526588), no hardware data",
+  "Web query 'Deere patent engine control unit derate \"sensor out of range\" default value diagnostic trouble code maturation': Deere operator manual code lists only, no patent with numbers for this controller; repeated on the second pass with 'Deere patent engine controller derate rate fault \"engine protection\" ramp power reduction' and '\"Deere & Company\" patent engine control unit sensor \"out of range\" default value limp' (answered): fault-code explainers and Deere portals, no patent",
+  "Second pass: the first-pass queries on the controller hardware had been answered; no further source",
+  "Review pass, academic search 'John Deere engine control unit hardware analog-to-digital converter resolution sensor supply' (science engines, answered): nothing on this controller or its maker; unrelated electronics papers",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed with the 10-12 bit range: nothing published describes the converter of this controller. The Engine Control Unit chapter of the Tier 3 application guideline is the only lead."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q11"
+name = "ratiometric_correction"
+quantity = "Whether the Level 16 controller scales three-wire sensor readings by the measured voltage of the sensor supply that feeds them."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'Power Supply #', 'ratiometric', 'supply voltage'): the three sensor supplies are monitored and raise codes below 4.59 V and above 5.26 V (p.807-826, p.180-181); how readings are scaled is not said",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'ratiometric'): nothing",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Stored bosch-motorsport-pss-10-datasheet p.1: a generic sensor of this kind has an output proportional to its supply, which is what makes the correction customary",
+  "Review pass, academic search 'ratiometric pressure sensor ADC reference supply correction engine control unit' (science engines, answered): nothing relevant; the practice is described in sensor makers' datasheets, not in papers found",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.180",
+  "deere-ctm502-level16-hpcr-2015 p.807",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+]
+decision = "Keep as assumed. The manual proves the supplies are measured, not that readings are corrected with them; the correction is common practice for ratiometric sensors and has no engine-specific source."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q12"
+name = "noise_and_tolerance"
+quantity = "Electrical noise at the controller pins and unit-to-unit tolerance of the pressure sensors and thermistors of the 4045HF285."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'tolerance', 'accuracy', 'noise'): 'noise' only as a crank or cam signal fault; no sensor accuracy",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched the same): nothing",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched the temperature sensor characteristics): nominal resistances without tolerance",
+  "Parts catalogue pages for the 4045HF285 and the 4045HFC92 sensor groups, stored as 777parts-deere-4045hf285-engine-sensors and 777parts-deere-4045hfc92-engine-sensors (third-party copies with masked part numbers): no maker named, so no datasheet could be looked up (third-party copy; superseded for the Tier 3 engine by Deere's own catalogue, below)",
+  "Second pass, Deere's own online parts catalogue PC9574 for the 4045HF285 (groups 670 Engine Sensors, 160 Fuel Injection System, 170 Air Intake Manifold, 660 Temperature Switch), stored as deere-parts-catalog-pc9574-6733-engine-sensors, deere-parts-catalog-pc9574-6730-engine-sensors and deere-parts-catalog-pc9574-16b3-fuel-injection-system: full part numbers: coolant temperature RE52722, air temperature RE525016, oil pressure RE167207, crankshaft and camshaft pickups RE519144 (two), fuel temperature RE516336, rail pressure DZ128626 (substitute for RE520930), low-pressure fuel RE522794, timing wheel R517471; no manifold pressure sensor in the intake groups; no electrical data and no sensor maker",
+  "Second pass, cross-reference to the sensor makers: Deere part detail pages (only the alternative A-RE52722); the US government supply catalogue entries of RE52722 and RE525016 as shown by a parts broker (Deere is the design-control source, the other sources are dealers and a generator-set builder, no sensor maker); web queries '\"RE52722\" John Deere temperature sensor cross reference', '\"RE52722\" sensor ohm OR resistance OR thermistor OR NTC', '\"RE525016\" cross reference sensor', '\"RE167207\" Sensata OR Kavlico OR Honeywell OR Bosch OR \"Measurement Specialties\"', '\"RE167207\" 0-100 psi OR \"150 psi\" OR bar pressure range sensor', '\"RE519144\" magnetic pickup ohms resistance coil', '\"RE522794\" Denso OR Bosch OR Sensata fuel pressure sensor cross reference', '\"RE516336\" Denso fuel temperature sensor 179730', '\"RE520930\" Denso 499000 rail pressure sensor' (all answered): dealer and aftermarket listings without maker, range or curve for the temperature, oil pressure and pickup sensors; seller listings equate the rail pressure sensor RE520930 with Denso 499000-6141",
+  "Stored bosch-motorsport-pss-10-datasheet p.1 and bosch-motorsport-ntc-m12-datasheet p.1: tolerances of generic sensors of the same kind",
+  "Second pass, the common rail maker's service manual for an HP3 system of the same generation, stored as denso-tg00400010e-hp3-l200-triton-service-manual-2005: temperature-resistance table of the pump-mounted fuel temperature sensor Denso 179730-0020 (2.45 kOhm at 20 degC, 0.318 kOhm at 80 degC, file p.17) and the rail pressure sensor output ratio against pressure (0.2 at 0 MPa, 0.52 at 100 MPa, 0.84 at 200 MPa of a 5 V supply, file p.19); written for a Mitsubishi engine, no document ties the Deere part numbers to these exact Denso parts",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "bosch-motorsport-pss-10-datasheet p.1",
+  "bosch-motorsport-ntc-m12-datasheet p.1",
+  "denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.17",
+]
+decision = "Keep. The pump maker prints a tolerance for its fuel temperature sensor (2.45 +0.14/-0.13 kOhm at 20 degC, 0.318 +/-0.008 kOhm at 80 degC), of the same order as the generic datasheet tolerances used; no accuracy data exist for the Deere-numbered sensors. The pin noise has no source and is a property of the simulated bench that should be listed as a setting."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q13"
+name = "input_filters_s"
+quantity = "Time constants of the software filters the Level 16 controller applies to its temperature, pressure and throttle inputs."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'filter', 'averag', 'delay'): one mention of a software filter inside the turbine inlet temperature model (p.164); nothing on input filters",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'filter'): nothing",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'filter'): the derate table names a 'Filtered Rail Pressure' (p.1985) without a time constant",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Web query 'Deere patent engine control unit derate \"sensor out of range\" default value diagnostic trouble code maturation': Deere operator manual code lists only, no patent with numbers for this controller; repeated on the second pass with 'Deere patent engine controller derate rate fault \"engine protection\" ramp power reduction' and '\"Deere & Company\" patent engine control unit sensor \"out of range\" default value limp' (answered): fault-code explainers and Deere portals, no patent",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed. No document found describes input filtering of this controller or its siblings."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q14"
+name = "wheels"
+quantity = "Tooth pattern of the crankshaft timing wheel (catalogue item R5***71) and of the pump position target on the upper idler gear of the 4045HF285, the controller's timer resolution and the tolerance of the crank-to-pump phase check."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'teeth', 'notch', 'timing wheel', p.168 and the 636/637 code texts): crank gear 'composed of 45 evenly-spaced teeth' with 'a 3-tooth section with no notches'; upper idler gear with 12 evenly spaced notches and one additional offset notch; code 637.07 is checked above 400 rpm (p.598); no angles, no tolerance",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'evenly spaced'): p.531: '45 evenly spaced teeth with one occurrence of a wider tooth'; p.526: 12 evenly spaced ridges and one offset ridge on the upper idler gear",
+  "Parts catalogue pages for the 4045HF285 and the 4045HFC92 sensor groups, stored as 777parts-deere-4045hf285-engine-sensors and 777parts-deere-4045hfc92-engine-sensors (third-party copies with masked part numbers): both engines list a timing wheel whose masked number ends alike (R5***71) (third-party copy; superseded for the Tier 3 engine by Deere's own catalogue, below)",
+  "Stored deere-ctm104-base-engine-2014 (searched 'upper idler gear' with 'teeth', 'timing wheel'): installation only, no tooth counts or gear ratio",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'teeth'): Level 11 uses a different target (72 teeth minus 2 on the oil pump drive gear), not transferable",
+  "Web query 'John Deere PowerTech 4.5 crankshaft timing wheel 48 teeth minus 3 crank position sensor pattern': service manual copies only, nothing beyond the stored text",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, Deere's own online parts catalogue PC9574 for the 4045HF285 (groups 670 Engine Sensors, 160 Fuel Injection System, 170 Air Intake Manifold, 660 Temperature Switch), stored as deere-parts-catalog-pc9574-6733-engine-sensors, deere-parts-catalog-pc9574-6730-engine-sensors and deere-parts-catalog-pc9574-16b3-fuel-injection-system: full part numbers: coolant temperature RE52722, air temperature RE525016, oil pressure RE167207, crankshaft and camshaft pickups RE519144 (two), fuel temperature RE516336, rail pressure DZ128626 (substitute for RE520930), low-pressure fuel RE522794, timing wheel R517471; no manifold pressure sensor in the intake groups; no electrical data and no sensor maker",
+  "Second pass, web queries '\"R517471\" timing wheel teeth John Deere' and 'John Deere PowerTech E \"crankshaft timing wheel\" 48 teeth OR \"45 teeth\" crank position sensor pattern Level 16' (answered): dealer listings of the wheel without a tooth count",
+]
+outcome = "engine"
+kind = "estimated"
+facts = [
+  "sensor.crank_position.timing_wheel_part_number [deere-parts-catalog-pc9574-6733-engine-sensors p.1]",
+  "sensor.crank_position.part_number [deere-parts-catalog-pc9574-6733-engine-sensors p.1]",
+  "sensor.cam_position.part_number [deere-parts-catalog-pc9574-6733-engine-sensors p.1]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.168",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.531",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.526",
+  "deere-ctm502-level16-hpcr-2015 p.598",
+  "deere-parts-catalog-pc9574-6733-engine-sensors p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+]
+decision = "Change the crank pattern: both manuals describe 45 teeth plus one gap as wide as three teeth (the sibling calls it one wider tooth), that is 48 positions of 7.5 degrees with 3 missing, not 45 positions of 8 degrees with 3 missing as the statement says. The gap position, the idler gear ratio, the timer resolution and the 4 degree tolerance remain unsourced."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q15"
+name = "oil_pressure_model"
+quantity = "Law by which the oil gallery pressure seen by the oil pressure sensor of the 4045HF285 follows engine speed and oil temperature."
+searched = [
+  "Stored deere-ctm104-base-engine-2014 and deere-ctm104-base-engine-2006 (searched 'oil pressure' with 'rpm', 'regulating valve'): pressure specifications at set points and the regulating valve setting, existing facts lube.oil_pressure*; no pressure-speed-temperature curve",
+  "Stored deere-ctm502-level16-hpcr-2015 (searched the oil pressure derate table on p.856): speed-dependent warning and shutdown thresholds, which bound the healthy pressure from below",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 (searched 'oil pressure'): gauge reading range only",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+]
+outcome = "engine"
+kind = "estimated"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.856",
+]
+decision = "Keep the form, as an estimate anchored on printed points: the anchors (regulating valve setting, pressure at rated speed) are facts of this engine and the manual's derate thresholds bound the curve from below, but no pressure curve is published."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q16"
+name = "rail_pressure_stand_in"
+quantity = "Rail pressure set point of the Level 16 controller over speed and fuel quantity, and the time the rail takes to follow it."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'rail pressure' with 'MPa', the theory pages 165-167, 179 and the 157/1347 code texts): minimum rail pressure for starting, the limiter value, a 5 MPa actual-to-desired mismatch code (p.776); no set-point map and no response time",
+  "Stored deere-4045hf285-genset-spec-sheet-2016 p.2 (searched 'injection pressure'): 'injection pressures, up to 1600 bar (23,000 PSI)', existing fact in fuel.toml",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'rail pressure' with 'MPa'): diagnostic thresholds only",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+  "Second pass, the common rail maker's service manual for an HP3 system of the same generation, stored as denso-tg00400010e-hp3-l200-triton-service-manual-2005: temperature-resistance table of the pump-mounted fuel temperature sensor Denso 179730-0020 (2.45 kOhm at 20 degC, 0.318 kOhm at 80 degC, file p.17) and the rail pressure sensor output ratio against pressure (0.2 at 0 MPa, 0.52 at 100 MPa, 0.84 at 200 MPa of a 5 V supply, file p.19); written for a Mitsubishi engine, no document ties the Deere part numbers to these exact Denso parts; the same manual gives the working range of an HP3 rail as 25 to 180 MPa (file p.18)",
+]
+outcome = "engine"
+kind = "estimated"
+citations = [
+  "deere-4045hf285-genset-spec-sheet-2016 p.2",
+  "deere-ctm502-level16-hpcr-2015 p.776",
+  "denso-tg00400010e-hp3-l200-triton-service-manual-2005 p.18",
+]
+paywalled = [
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+]
+decision = "Keep 160 MPa as the upper end, which is printed for this engine as the maximum injection pressure, and keep the rest as an estimate: the map between idle and full load and the lag are not published."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q17"
+name = "scenario_quantities"
+quantity = "Default battery voltage, the dry and wet output voltages of the water-in-fuel sensor circuit, its detection threshold and debounce, and the default fuel supply and controller temperatures of a scenario."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'Water in Fuel', p.180 and the 97.03/97.04/97.16 code texts): voltage is lower with water; limits called 'the sensor's high voltage specification'; no numbers",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched the water-in-fuel circuit check): the input reads 2.3-2.7 V with 10 kOhm across it (p.1087), a pull-up of about 10 kOhm on that controller",
+  "Stored deere-ctm104-base-engine-2014 p.578: 12 V system of option code 72ND",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'water in fuel'): no voltages",
+  "Review pass, Deere's parts catalogue PC9574, group 8170 Primary Fuel Filter, stored as deere-parts-catalog-pc9574-8170-primary-fuel-filter: water-in-fuel sensor RE519696 on the primary filter assembly RE529641; Deere's product page and part detail page for RE519696 and the web query '\"RE519696\" water in fuel sensor John Deere resistance OR voltage OR ohm' (answered): descriptions only, no electrical data",
+  "Review pass, academic search 'water in fuel sensor conductivity probe output voltage threshold detection diesel' (science engines, answered): nothing usable; no published characteristic of such a probe on a Deere engine",
+  "Maker's application guideline for this controller (AG-11 Tier 3) and Service ADVISOR: subscription only, listed under paywalled",
+]
+outcome = "none"
+kind = "assumed"
+facts = [
+  "ecu.input.water_in_fuel.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1087]",
+  "ecu.input.water_in_fuel.test_box_check [deere-ctm114619-4045-it4-below-130kw-2015 p.1087]",
+  "sensor.water_in_fuel.part_number [deere-parts-catalog-pc9574-8170-primary-fuel-filter p.1]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.180",
+  "deere-ctm114619-4045-it4-below-130kw-2015 p.1087",
+  "deere-parts-catalog-pc9574-8170-primary-fuel-filter p.1",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+]
+decision = "Split the entry. The battery voltage default and the default fuel and controller temperatures are scenario settings and stay as such. The water-in-fuel output voltages (4 V dry, 1 V wet), the 2.5 V threshold and the 10 s debounce are properties of the sensor RE519696 and of the controller, and none is published: the manual says only that the voltage is lower with water, and the part's pages give no electrical data. They remain assumed; the sibling's 10 kOhm pull-up is recorded should the circuit be modelled from resistances."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q19"
+name = "maturation_healing"
+quantity = "Time a fault condition must persist before the Level 16 controller sets a code and before it clears it, and the hysteresis on temperature, pressure and speed thresholds."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'second', 'for N seconds', 'more than', every 'When DTC is Displayed' paragraph): times for a few codes only: 627.18 needs more than 1 second (p.556), 174.00 needs 3 minutes of running (p.508), 158.17 sets after 164 seconds (p.502); nothing general and no hysteresis",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'seconds'): shutdown delays and pump priming times only",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'for N seconds' in the derate table): delays of individual codes, no general rule",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Web query 'Deere patent engine control unit derate \"sensor out of range\" default value diagnostic trouble code maturation': Deere operator manual code lists only, no patent with numbers for this controller; repeated on the second pass with 'Deere patent engine controller derate rate fault \"engine protection\" ramp power reduction' and '\"Deere & Company\" patent engine control unit sensor \"out of range\" default value limp' (answered): fault-code explainers and Deere portals, no patent",
+  "Review pass, academic search 'diagnostic trouble code debounce maturation healing time engine ECU fault detection diesel' (science engines, answered): surveys of data-driven fault diagnosis only; no debounce times of a production controller",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.556",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed with the 0.5-5 s range. The one printed general-purpose debounce on this controller (more than 1 second for 627.18) agrees with the 1 s default but does not establish it for other codes; the hysteresis values have no source."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q20"
+name = "engine_state_rpm"
+quantity = "Engine speeds at which the Level 16 controller regards the engine as cranking and as running."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'rpm' with 'above', 'below', 'cranking', 'run mode'): position signal status is the cranking value 'below 400 rpm' and the running value 'above 400 rpm' (p.194, 199, 336); 637.07 is evaluated only above 400 rpm (p.598); the compression test refuses below 100 rpm cranking speed (p.294); run mode is reached at low idle (p.177)",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'cranking'): nothing more",
+  "Review pass, academic search 'John Deere PowerTech diesel engine overspeed protection threshold electronic control' (science engines, answered): nothing on engine state thresholds",
+]
+outcome = "engine"
+kind = "assumed"
+value = [50.0, 400.0]
+facts = [
+  "ecu.engine_state.running_speed [deere-ctm502-level16-hpcr-2015 p.194]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.194",
+  "deere-ctm502-level16-hpcr-2015 p.598",
+]
+decision = "Split the entry. The running threshold becomes a fact: the manual prints the change from the cranking to the running status at 400 rpm for this controller, so 300 rpm is replaced by 400 rpm and leaves the assumptions. The lower bound of cranking (50 rpm) is printed nowhere (the manual only gives the stopped status at 0 rpm) and remains an assumption; the entry that is left is that one number."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q21"
+name = "overspeed_fractions"
+quantity = "Engine speeds at which the Level 16 controller sets the overspeed warning 190.16 and the overspeed stop 190.00."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'overspeed', 'engine speed exceeds', the 190.00/190.16 pages 529-533): 'exceeds the maximum rpm allowed', fuel is cut; no speed",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'overspeed'): code names only",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched 'overspeed'): no speed",
+  "Stored deere-omrg37407-powertech-e-operators-manual-2018 and deere-4045hf285-performance-curve-86kw-2006 (searched 'overspeed', 'maximum speed'): fast idle only",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, web query 'John Deere Level 16 ECU overspeed rpm threshold \"190.00\" OR \"000190.00\" engine speed extremely high' (answered): a translated Deere fault-code list on a document-sharing site says 190.16 sets above 3,000 rpm, for an unnamed engine and controller; a lead only, not usable as a value for this engine",
+  "Review pass, academic search 'John Deere PowerTech diesel engine overspeed protection threshold electronic control' (science engines, answered): nothing",
+  "Review pass, rohrer-2018-asabe-can-engine-torque-accuracy (file p.5, p.9): the 115 kW sibling governs at a high idle of 2470 rpm; no overspeed threshold",
+]
+outcome = "none"
+kind = "assumed"
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed. No Deere document found prints the overspeed thresholds of this engine or of a sibling; one unattributed fault-code list gives 3,000 rpm for 190.16 on some Deere engine, which is 125 % of this engine's fast idle and cannot be transferred."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q23"
+name = "derate_rate_per_s"
+quantity = "Rate at which the Level 16 controller lowers the fuel limit when a derating code is active and raises it again when the code clears."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'per minute', 'derate', p.177, 477 and the derate table on p.856): 50 % per minute for the coolant level derate (p.477); external derate rates of 20 % over 10 minutes, 20 % over 1 minute and 50 % over 1 minute (p.177); the OEM derate table prints limits without rates; recovery 'at a rate determined by the fault' (p.177)",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched the Derate column of the Sensor Specifications tables): a rate for every code: 2 % per minute for the mild codes, 20, 40 or 60 % per minute for the severe ones, 50 % per minute for rail pressure and crank signal faults (CTM220 p.602, CTM331 p.498)",
+  "Maker's application guideline of the previous controller generation, stored as deere-ag11-de10-engine-application-guidelines-2002 (scanned; pages 1-7 and 12 read): p.7: power is reduced slowly and 'slowly increases until the power is back to full power' once the fault has gone, so the recovery is a ramp as well",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+]
+outcome = "sibling"
+kind = "estimated"
+range = [0.000333, 0.01]
+facts = [
+  "ecu.derate.rail_pressure.rate [deere-ctm220-level11-hpcr-2015 p.602]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.477",
+  "deere-ctm502-level16-hpcr-2015 p.177",
+  "deere-ctm220-level11-hpcr-2015 p.602",
+  "deere-ctm331-level12-de10-2015 p.498",
+  "deere-ag11-de10-engine-application-guidelines-2002 p.7",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep 50 % per minute as the default but treat the rate as code-specific: the siblings print rates between 2 and 60 % per minute depending on the code, and this controller prints one rate (coolant level). The range should span 2 to 60 % per minute until the Tier 3 guideline's derate pages are obtained."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q24"
+name = "protection_option"
+quantity = "Which of the three engine protection options (none, derate, derate with shutdown) the simulated controller is programmed with; an ordering option of the engine, not a physical property."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'protection options', p.177): the three options and their behaviour",
+  "Maker's application guideline of the previous controller generation, stored as deere-ag11-de10-engine-application-guidelines-2002 (scanned; pages 1-7 and 12 read): p.6: the option is chosen by option code when the engine is ordered",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.177",
+  "deere-ag11-de10-engine-application-guidelines-2002 p.6",
+]
+decision = "Keep as a configuration setting; the three options are printed for this controller and the choice belongs to the scenario."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q26"
+name = "stopped_checks"
+quantity = "Thresholds and times of the two plausibility checks made with the engine stopped: barometric against manifold pressure (108.02) and oil pressure present at zero speed (100.31)."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched '000108.02', '000100.31', pages 421-423 and 453-454): 100.31 sets when 'the ECU senses an engine oil pressure when engine speed is zero', not with the engine running; 108.02 makes the controller use manifold pressure, or 101 kPa, as barometric pressure; no thresholds and no times",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched '000108', '000100.31'): not present in these controllers' tables",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched '000108.02'): no thresholds",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Review pass, academic search 'barometric pressure manifold pressure sensor plausibility check engine off diagnostic diesel' (science engines, answered): model-based diagnosis theses for other engines; no thresholds of this or any Deere controller",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.421",
+  "deere-ctm502-level16-hpcr-2015 p.453",
+]
+paywalled = [
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed. The manual states the conditions in words only; every number in this entry is a choice."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q27"
+name = "map_model_check"
+quantity = "Deviation between measured manifold pressure and the controller's own estimate, and the time, at which the Level 16 controller sets 102.02 and falls back to its model."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched '000102.02', 'MAP model', p.166): the controller computes what manifold pressure should be and sets the code when the sensor value is 'significantly different'; no threshold, time or alarm level",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched '000102'): no model check on these controllers",
+  "Stored sibling manual deere-ctm114619-4045-it4-below-130kw-2015 (searched '000102.02'): no threshold printed",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Web query 'Deere patent engine control unit derate \"sensor out of range\" default value diagnostic trouble code maturation': Deere operator manual code lists only, no patent with numbers for this controller; repeated on the second pass with 'Deere patent engine controller derate rate fault \"engine protection\" ramp power reduction' and '\"Deere & Company\" patent engine control unit sensor \"out of range\" default value limp' (answered): fault-code explainers and Deere portals, no patent",
+  "Review pass, academic search 'model-based diagnosis intake manifold pressure sensor fault boost leak diesel engine observer threshold' (science engines, answered): air-path fault detection theses in which thresholds are tuned per engine; nothing on Deere",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.166",
+]
+paywalled = [
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed. Only the existence of the check is printed."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q29"
+name = "battery_low_v"
+quantity = "Battery supply voltage below which the Level 16 controller sets 627.18 with the engine running."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched '000627.18', p.556-559): 'less than a programmable value for more than 1 second with engine speed greater than a programmable value'; the procedures test for 11.7 V and 12.5 V on a 12 V system, which are service limits, not the code threshold",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'cranking' with 'volts'): the supply must stay above 6 volts during cranking (CTM331 p.104), the same statement as the existing fact for this engine",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Review pass, academic search 'engine ECU low battery voltage injector driver supply fault threshold common rail diagnostic' (science engines, answered): nothing relevant",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.556",
+]
+paywalled = [
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep 6.0 V as assumed: the manual says outright that the threshold is a programmable value. The 1 second duration is printed for this controller and is already a fact."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q31"
+name = "percent_torque_definition"
+quantity = "How the Level 16 controller computes the percent torque and percent load values it broadcasts (SPN 513, 514, 92) and the reference torque they refer to."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'percent', 'torque', 'load at current speed', 'reference torque'): engine load appears as a Service ADVISOR data point without a definition; derates are 'based on the 100% torque curve value' (p.177)",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): parameter positions and scalings of EEC1, EEC2 and EEC3 from another maker; the definitions of the torque values are in the paywalled standard",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): the controller reads 'Percent load' from JDEC; no definition",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, published capture of a Deere engine controller of a later generation (tractorhacking-can-data-5055e-start1, tabulated in data/reference/tractorhacking-can-data-5055e-start1/): driver's demand torque is sent as not available in every frame; at 900 rpm no-load idle the actual percent torque is 33-35 %, the nominal friction torque 13-14 % and the percent load 38-39 %; all are 0 with the engine stopped",
+  "Second pass, a second generator-set controller maker's engine reference, stored as comap-ecu-list-7-0-0-global-guide (section 3.15.3 JDEC, file p.129-132): SPNs read from Deere controllers include engine speed, actual and demand torque, percent load, friction torque, desired speed, coolant, fuel and intake temperatures, boost, oil and fuel pressure, fuel rate and battery potential; fuel rail pressure and manifold air pressure are marked proprietary parameters; speed control by TSC1 from source address 3; no periods, priorities or bit rate",
+  "Review pass, academic search 'J1939 percent torque reference torque nominal friction engine percent load definition' (science engines, answered): a peer-reviewed bench study of a John Deere 4.5 L Tier 3 industrial engine, stored as rohrer-2018-asabe-can-engine-torque-accuracy: it quotes the standard's definitions (actual percent torque is indicated torque as a percentage of the reference torque and includes friction; nominal friction covers friction, pumping and the fuel, oil and coolant pumps, file p.6), reads a reference torque of 700 N m and a six-point torque map from the engine configuration message (file p.5), finds torque modes 0 at low idle, 1 between and 9 at high idle (file p.9), and finds net torque computed from the two percent torques 15 N m above the dynamometer on average (file p.10)",
+]
+outcome = "sibling"
+kind = "literature"
+facts = [
+  "datalink.j1939.actual_percent_torque.definition [rohrer-2018-asabe-can-engine-torque-accuracy p.6]",
+  "datalink.j1939.nominal_friction_percent_torque.definition [rohrer-2018-asabe-can-engine-torque-accuracy p.6]",
+  "datalink.j1939.engine_reference_torque [rohrer-2018-asabe-can-engine-torque-accuracy p.5]",
+  "datalink.j1939.net_torque_from_can.error_mean [rohrer-2018-asabe-can-engine-torque-accuracy p.10]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.177",
+  "deif-agc150-engine-communication p.82",
+  "tractorhacking-can-data-5055e-start1",
+  "comap-ecu-list-7-0-0-global-guide p.131",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.6",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.5",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.10",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+]
+decision = "Keep the indicated-torque formula, now with a printed basis: an open peer-reviewed study quotes the standard's definitions (actual percent torque is indicated torque, friction included, as a percentage of the reference torque; nominal friction covers friction, pumping and the engine's own pumps) and confirms them on a Deere 4.5 L Tier 3 engine, where actual minus friction torque times the reference torque matched the dynamometer within 15 N m on average. The basis statement that the definitions are not public should go. Still open for the 4045HF285: its reference torque (700 N m is the sibling's) and the definition of percent load; the driver's demand torque is not supplied by the one Deere controller captured."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q32"
+name = "fuel_density"
+quantity = "Whether the controller's fuel mass calculation uses a fuel density that varies with the measured fuel temperature."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'density', the fuel temperature sensor text on p.163): 'The ECU uses this sensor input to calculate fuel density and adjust fuel delivery accordingly' (existing fact sensor.fuel_temp.function); no coefficient",
+  "Stored chevron-diesel-fuels-technical-review-2007 p.40 (found by the literature slice): typical thermal expansion of diesel fuel 0.00083 per degree Celsius",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched 'density'): the same sentence, no coefficient",
+]
+outcome = "engine"
+kind = "literature"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.163",
+  "chevron-diesel-fuels-technical-review-2007 p.40",
+]
+decision = "Change: the manual states that this controller corrects fuel delivery for fuel density from the fuel temperature, so a constant density contradicts the printed behaviour. Use the fuel maker's expansion coefficient adopted by the literature slice for the correction."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q33"
+name = "estimator_calibration"
+quantity = "Content of the controller's internal calibration tables for its manifold pressure model and friction estimate."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'model', 'calibrat', p.164 and p.166): the inputs of the turbine temperature model and the existence of a manifold pressure model; no table",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Web query 'Deere patent engine control unit derate \"sensor out of range\" default value diagnostic trouble code maturation': Deere operator manual code lists only, no patent with numbers for this controller; repeated on the second pass with 'Deere patent engine controller derate rate fault \"engine protection\" ramp power reduction' and '\"Deere & Company\" patent engine control unit sensor \"out of range\" default value limp' (answered): fault-code explainers and Deere portals, no patent",
+  "Academic searches repeated on the second pass with the science engines answering ('\"4045HF285\"', 'John Deere 4045 common rail diesel engine test bench CAN J1939 ECU data', 'John Deere PowerTech 4.5 L engine dynamometer ECU CAN bus biodiesel Tier 3'): one hit, a Texas A&M thesis (Tompkins, hdl.handle.net/1969.1/ETD-TAMU-2350) whose abstract names the 4045HF285 but whose engine is the 4045HF485; it reports emissions and no sensor, controller or datalink data; nothing else on this variant",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.164",
+  "deere-ctm502-level16-hpcr-2015 p.166",
+]
+paywalled = [
+  "John Deere Service ADVISOR diagnostic software and its Level 16 controller payload description (dealer subscription), https://www.deere.com/en/parts-and-service/manuals-and-training/service-advisor/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed. Calibration tables are not published; deriving them from the nominal plant is a modelling choice and should be described as such."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q34"
+name = "supply_assignment"
+quantity = "Which of the three 5 V sensor supplies of the Level 16 controller feeds the rail pressure, oil pressure, manifold air pressure and primary throttle sensors."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'Power Supply #', 'Sensors Using Sensor Supply', pages 180-181 and 807-826): supply 1: fuel rail pressure sensor (p.180, 810); supply 2 from connector J1: oil pressure, manifold air pressure, low-pressure fuel sensor, and from J2: secondary analog throttle (p.180, 814, 818); supply 3: primary analog throttle (p.181, 822, 826); page 807 alone names the manifold air pressure sensor under supply 1",
+  "Maker's Level 16 application interface drawing, stored as deere-l16-application-interface-schematic (one page, read from the image): three excitation supplies on J2 (#2, #3) consistent with the manual",
+]
+outcome = "engine"
+kind = "fact"
+facts = [
+  "sensor.intake_manifold_pressure.supply [deere-ctm502-level16-hpcr-2015 p.814]",
+  "sensor.accelerator_pedal.supply [deere-ctm502-level16-hpcr-2015 p.822]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.180",
+  "deere-ctm502-level16-hpcr-2015 p.181",
+  "deere-ctm502-level16-hpcr-2015 p.810",
+  "deere-ctm502-level16-hpcr-2015 p.814",
+  "deere-ctm502-level16-hpcr-2015 p.822",
+]
+decision = "Adopt as fact: the assignment 1, 2, 2, 3 is printed for this controller on six pages; the single deviating page (807) repeats the heading of supply 1 with the sensor of supply 2 and is outvoted by the theory section and the low-voltage page of the same supply."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "Q35"
+name = "supply_regulators"
+quantity = "Output resistance and current limit of the 5 V sensor supply regulators of the Level 16 controller."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'Sensor Supply', 'mA', 'current', pages 807-826): fault limits of 4.59 V and 5.26 V and 'fused outputs' (p.180); no current limit and no source resistance",
+  "Stored sibling controller manuals deere-ctm220-level11-hpcr-2015 and deere-ctm331-level12-de10-2015 (stored in this wave; searched '5 volt supply'): fault codes only",
+  "Maker's Level 16 application interface drawing, stored as deere-l16-application-interface-schematic (one page, read from the image): excitation pins only",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Review pass, academic search 'engine control unit sensor supply 5 V regulator current limit ratiometric analog input design' (science engines, answered): nothing on engine controller sensor supplies",
+]
+outcome = "none"
+kind = "assumed"
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.807",
+  "deere-ctm502-level16-hpcr-2015 p.810",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep as assumed. Only the voltage fault limits are published."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J1"
+name = "bit_rate_bit_per_s"
+quantity = "Bit rate of the J1939 CAN link of the Level 16 controller."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): 'SAE J1939', shielded twisted pair, up to 30 controllers per segment (CTM502 p.161); no bit rate",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): 'The baud rate is 250 kb/s' as the default of every protocol it lists, John Deere JDEC on PowerTech M, E and Plus included (p.7, p.82)",
+  "Maker's application guideline of the previous controller generation, stored as deere-ag11-de10-engine-application-guidelines-2002 (scanned; pages 1-7 and 12 read): p.12 refers to SAE J1939/11 for the CAN link of the previous controller generation, which is the 250 kbit/s physical layer",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): 250 kbit/s from another maker's manual and a tutorial",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only; the logs do not record the bit rate",
+]
+outcome = "literature"
+kind = "literature"
+facts = [
+  "datalink.j1939.bit_rate [deif-agc150-engine-communication p.7]",
+  "datalink.j1939.physical_layer_reference [deere-ag11-de10-engine-application-guidelines-2002 p.12]",
+]
+citations = [
+  "deif-agc150-engine-communication p.7",
+  "deere-ag11-de10-engine-application-guidelines-2002 p.12",
+  "deere-ctm502-level16-hpcr-2015 p.161",
+]
+paywalled = [
+  "SAE J1939-11, Physical Layer, 250 Kbps, Twisted Shielded Pair, SAE International, https://www.sae.org/standards/content/j1939/11_201612/",
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+]
+decision = "Keep 250 kbit/s and cite the two new sources: a controller maker that interfaces this controller family states the rate, and Deere's own guideline for the preceding generation names the J1939/11 physical layer."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J2"
+name = "source_address"
+quantity = "J1939 source address the Level 16 engine controller uses."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): no statement of the controller's own address; its code list names SPN 2023 and 2071 as faults about source addresses 23 and 71 and uses SPN 2000 for the fault about itself (CTM502 p.307), which points to address 0; the operator's manual lets the display 'Set engine source address' (p.49)",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): 'the engine is expected to use source address 0'; nothing different for John Deere (p.25, p.82)",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): 0 is the preferred address of engine #1",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): the engine controller claims and uses source address 0",
+]
+outcome = "engine"
+kind = "literature"
+facts = [
+  "datalink.j1939.engine_source_address [deere-ctm502-level16-hpcr-2015 p.307]",
+  "datalink.j1939.engine_source_address [deif-agc150-engine-communication p.25]",
+]
+citations = [
+  "deere-ctm502-level16-hpcr-2015 p.307",
+  "deif-agc150-engine-communication p.25",
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.74",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "SAE J1939-81, Network Management, SAE International, https://www.sae.org/standards/content/j1939/81_201703/",
+]
+decision = "Keep 0. The controller's own fault numbering, a controller maker's default for this family and a published capture of a Deere engine controller (address claim and all engine messages from address 0) agree; it is still not printed outright for the Level 16 controller."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J3"
+name = "name_identity"
+quantity = "The 64-bit J1939 NAME the Level 16 controller claims its address with: manufacturer code, identity number, function and the other fields."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing on the NAME",
+  "Public manufacturer code list, stored as isobus-net-manufacturer-codes: codes are assigned to Deere organisations: 33 John Deere, 77 Deere Power Systems Group, 75 Deere & Co Agricultural Division, 66 John Deere Construction Equipment Division, 12 Deere & Company Precision Farming",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): captured engine NAMEs of two other makers with function 0 at address 0",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): no NAME information",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): the engine controller's address claim is 56 F5 29 04 00 00 02 20: identity number 652630, manufacturer code 33 (John Deere), function 0, function and ECU instance 0, vehicle system 1, industry group 2, not arbitrary-address capable; the tractor's other controllers claim with code 33 as well",
+]
+outcome = "literature"
+kind = "estimated"
+facts = [
+  "datalink.j1939.name.manufacturer_code_assignments [isobus-net-manufacturer-codes p.1]",
+]
+citations = [
+  "isobus-net-manufacturer-codes p.1",
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.76",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-81, Network Management, SAE International, https://www.sae.org/standards/content/j1939/81_201703/",
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Change the manufacturer code from 0 to a Deere code and give two alternatives: the basis statement that no Deere code is public is wrong. 33 (John Deere) is what a Deere engine controller, and every other controller of that tractor, claims with in the published 5055E capture; 77 is assigned to Deere Power Systems Group, the builder of this engine. Neither source identifies the code of the Level 16 controller on an industrial engine, so 33 is the observed sibling value and 77 the alternative. Function 0 and the cleared arbitrary-address bit are as observed; industry group, vehicle system and identity number remain a choice."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J4"
+name = "message_set"
+quantity = "Set of J1939 parameter groups the Level 16 controller broadcasts and their repetition periods."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): no message list in the Level 16 manual or the operator's manual",
+  "Maker's application guideline of the previous controller generation, stored as deere-ag11-de10-engine-application-guidelines-2002 (scanned; pages 1-7 and 12 read): p.12: 'Standard CAN bus messages are listed in the Component Technical Manual'; the stored Level 11 and Level 12 manuals (2015 editions) contain no such list",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): values read from JDEC on PowerTech M, E and Plus: engine speed, percent load, oil pressure, coolant pressure, coolant temperature, turbo pressure, atmospheric pressure, engine hours, inlet temperature, fuel pressure, fuel temperature, fuel rate, fuel used, battery voltage; not read: oil temperature, exhaust temperature, water in fuel; DM1 and DM2 supported (p.82)",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): periods of another maker's industrial engines and of DDEC IV",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Maker's application guideline for this controller: AG-11 Tier 3 Electronic Engine Controls was located only behind a document-sharing subscription (public preview shows page headings only); not obtained, listed under paywalled; second pass, web queries 'John Deere \"Engine Application Guidelines\" \"AG-11\" Tier 3 electronic engine controls pdf', '\"AG11\" John Deere \"Electronic Engine Controls\" Tier 3 \"Controller Area Network\" L16 application guidelines' and 'John Deere Power Systems \"Engine Specification Report\" OEM genset Tier 3 \"FOCUS Controls\" L16' (answered): the subscription copy again and no other copy; the report the Level 16 interface drawing was taken from was not found",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): periodic engine messages and measured periods: EEC1 20 ms, EEC2 20 ms, fuel economy 100 ms, EEC3 250 ms, engine fluid level/pressure 500 ms, inlet/exhaust conditions 500 ms, engine temperature 1 s, ambient conditions 1 s, vehicle electrical power 1 s, engine configuration by broadcast transport every 5.1 s, engine hours only on request, plus proprietary and aftertreatment groups; no cruise control/vehicle speed group and no DM1 while no fault is active",
+  "Second pass, a second generator-set controller maker's engine reference, stored as comap-ecu-list-7-0-0-global-guide (section 3.15.3 JDEC, file p.129-132): SPNs read from Deere controllers include engine speed, actual and demand torque, percent load, friction torque, desired speed, coolant, fuel and intake temperatures, boost, oil and fuel pressure, fuel rate and battery potential; fuel rail pressure and manifold air pressure are marked proprietary parameters; speed control by TSC1 from source address 3; no periods, priorities or bit rate",
+  "Review pass, academic search 'J1939 percent torque reference torque nominal friction engine percent load definition' (science engines, answered): rohrer-2018-asabe-can-engine-torque-accuracy logged EEC1, EEC3 and the engine configuration message from a Deere 4.5 L Tier 3 engine; no periods printed",
+]
+outcome = "literature"
+kind = "literature"
+facts = [
+  "datalink.j1939.broadcast_values [deif-agc150-engine-communication p.82]",
+  "datalink.j1939.diagnostic_messages [deif-agc150-engine-communication p.82]",
+]
+citations = [
+  "deif-agc150-engine-communication p.82",
+  "deere-ag11-de10-engine-application-guidelines-2002 p.12",
+  "scania-im-can-interface-issue10 p.4",
+  "tractorhacking-can-data-5055e-idle10sec",
+  "comap-ecu-list-7-0-0-global-guide p.131",
+]
+paywalled = [
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+  "SAE J1939 Digital Annex (J1939DA), SAE International, https://www.sae.org/standards/content/j1939da_202501/",
+  "John Deere technical manual TM411919 (tractors with the Level 16 controller; contains 'Group ECU_Level_16 - ECU Control Software (Tier 2/Stage II) (Tier 3/Stage IIIA) (Level 16)') and the current edition of CTM502 (4045-6068 Diesel Engine - Level 16 ECU, 2023), sold by the John Deere Technical Information Store, https://techpubs.deere.com/ (previews at https://techpubs.deere.com/api/preview/get/TM411919 and https://techpubs.deere.com/api/preview/get/CTM502)",
+]
+decision = "Keep the set and change one period: a published capture of a Deere engine controller shows every value-carrying group of the set at the standard periods except EEC2, which it sends every 20 ms rather than 50 ms. Add total fuel used (group 65257, on request), which a controller maker reads from this family. The capture is of a later Deere controller on a tractor, so the periods are evidence for the maker's practice, not print for Level 16."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J5"
+name = "phases"
+quantity = "Time offsets between the periodic messages of the Level 16 controller after it starts broadcasting."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): no source states message phases; they are left to the implementer",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): the offsets after the first EEC1 repeat within 3 ms in four logs: EEC2 +10 ms, fuel economy +11 ms, EEC3 and the first transport frame +52 ms, fluid level/pressure +71 ms, inlet/exhaust conditions +151 ms, engine temperature +271 ms, electrical power +351 ms, ambient conditions +731 ms",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+decision = "Change from assumed to measured: adopt the offsets of the published Deere capture, which are fixed from one power-up to the next and put the slow groups in separate 10 ms slots. They belong to a later Deere controller, which is the closest evidence obtainable without a capture of a Level 16 engine."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J6"
+name = "priorities"
+quantity = "Priority field of each J1939 message the Level 16 controller sends."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): default priorities printed per message by DDEC IV (p.566-573) and by Scania's interface manual; priority 3 for EEC1 and EEC2, 6 for slow data, 7 for transport",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): no priorities for John Deere",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): priority 3 for EEC1 and EEC2, 6 for the slower groups and for address claim and requests, 7 for transport frames and for the engine's DM1",
+  "Second pass, a second generator-set controller maker's engine reference, stored as comap-ecu-list-7-0-0-global-guide (section 3.15.3 JDEC, file p.129-132): SPNs read from Deere controllers include engine speed, actual and demand torque, percent load, friction torque, desired speed, coolant, fuel and intake temperatures, boost, oil and fuel pressure, fuel rate and battery potential; fuel rail pressure and manifold air pressure are marked proprietary parameters; speed control by TSC1 from source address 3; no periods, priorities or bit rate",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "ddc-7sa742-ddec-iv-application-installation-manual-2002 p.566",
+  "scania-im-can-interface-issue10 p.4",
+  "tractorhacking-can-data-5055e-idle10sec",
+  "tractorhacking-can-data-5055e-checkengine-1of3",
+  "comap-ecu-list-7-0-0-global-guide p.131",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+  "SAE J1939 Digital Annex (J1939DA), SAE International, https://www.sae.org/standards/content/j1939da_202501/",
+]
+decision = "Keep, with one change: the published Deere capture confirms priority 3 and 6 for the data groups and 7 for transport, and shows the engine's DM1 at priority 7 where the standard default printed by others is 6."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J7"
+name = "boost_gauge"
+quantity = "Whether the boost pressure value (SPN 102) the Level 16 controller broadcasts is gauge pressure (manifold minus barometric) or absolute."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'boost', 'Manifold Air Pressure', p.166): the sensor measures manifold absolute pressure and gives the controller 'a direct measurement of turbo boost'; nothing on the broadcast value",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): the controller reads 'Turbo pressure' and 'Atmospheric pressure' as separate values from JDEC (p.82)",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): boost pressure in the inlet conditions group with 2 kPa per bit from zero; the J1587 equivalent is gauge on DDEC IV (p.540)",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): the boost pressure byte is 0 with the engine stopped while the barometric pressure byte of the ambient group reads 100 kPa, so the value is gauge",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "ddc-7sa742-ddec-iv-application-installation-manual-2002 p.540",
+  "deif-agc150-engine-communication p.82",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+]
+decision = "Keep gauge, now observed on a Deere engine controller: boost reads zero at standstill beside a barometric value of 100 kPa."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J8"
+name = "percent_torque"
+quantity = "Definition of the percent torque values in the broadcast messages; the same quantity as Q31, seen from the datalink."
+searched = [
+  "See Q31: same documents searched, same result",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): 'Percent load' is read from JDEC (p.82)",
+  "Second pass: see Q31; capture tractorhacking-can-data-5055e-start1",
+  "Review pass, academic search 'J1939 percent torque reference torque nominal friction engine percent load definition' (science engines, answered): a peer-reviewed bench study of a John Deere 4.5 L Tier 3 industrial engine, stored as rohrer-2018-asabe-can-engine-torque-accuracy: it quotes the standard's definitions (actual percent torque is indicated torque as a percentage of the reference torque and includes friction; nominal friction covers friction, pumping and the fuel, oil and coolant pumps, file p.6), reads a reference torque of 700 N m and a six-point torque map from the engine configuration message (file p.5), finds torque modes 0 at low idle, 1 between and 9 at high idle (file p.9), and finds net torque computed from the two percent torques 15 N m above the dynamometer on average (file p.10)",
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'percent torque', 'percent load', 'reference torque', 'SPN 513', 'engine load'): engine load as a Service ADVISOR data point without definition; derates 'based on the 100% torque curve value' (p.177)",
+  "Stored deif-agc150-engine-communication (p.82) and comap-ecu-list-7-0-0-global-guide (file p.131): both controller makers read percent load, and the second also actual torque, demand torque and nominal friction torque, from Deere JDEC controllers; no definitions",
+  "Published capture tractorhacking-can-data-5055e-start1 (tables under data/reference/): actual torque, friction torque and percent load are sent, driver's demand torque is marked not available",
+  "docs/references/datalink.md and the sources it cites: positions and scalings of the torque values in EEC1, EEC2 and EEC3 as printed by another engine maker",
+  "Maker's application guideline for this controller (AG-11 Tier 3, with pages on TSC1 and EEC2) is subscription only; the standard itself is paywalled",
+]
+outcome = "sibling"
+kind = "literature"
+facts = [
+  "datalink.j1939.actual_percent_torque.definition [rohrer-2018-asabe-can-engine-torque-accuracy p.6]",
+  "datalink.j1939.nominal_friction_percent_torque.definition [rohrer-2018-asabe-can-engine-torque-accuracy p.6]",
+  "datalink.j1939.engine_reference_torque [rohrer-2018-asabe-can-engine-torque-accuracy p.5]",
+  "datalink.j1939.net_torque_from_can.error_mean [rohrer-2018-asabe-can-engine-torque-accuracy p.10]",
+]
+citations = [
+  "deif-agc150-engine-communication p.82",
+  "tractorhacking-can-data-5055e-start1",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.6",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.5",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.10",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+]
+decision = "Keep; follows Q31. The definitions of actual and friction percent torque are printed in an open paper and were verified there on a Deere 4.5 L Tier 3 engine; the published Deere capture shows the same values on the link and the driver's demand torque marked not available."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J9"
+name = "torque_mode"
+quantity = "Which engine torque mode code (SPN 899) the Level 16 controller reports in each governor state."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing on torque mode",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): mode list printed by Scania's interface manual (p.66) and bit positions by DDEC IV",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): no torque mode for John Deere",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): torque mode codes seen: 0 with the engine stopped and at steady low idle, 14 while cranking, accelerating and running down, 8 and 1 for short periods during speed changes; no code 9 in the logs, which never reach high idle",
+  "Review pass, academic search 'J1939 percent torque reference torque nominal friction engine percent load definition' (science engines, answered): a peer-reviewed bench study of a John Deere 4.5 L Tier 3 industrial engine, stored as rohrer-2018-asabe-can-engine-torque-accuracy: it quotes the standard's definitions (actual percent torque is indicated torque as a percentage of the reference torque and includes friction; nominal friction covers friction, pumping and the fuel, oil and coolant pumps, file p.6), reads a reference torque of 700 N m and a six-point torque map from the engine configuration message (file p.5), finds torque modes 0 at low idle, 1 between and 9 at high idle (file p.9), and finds net torque computed from the two percent torques 15 N m above the dynamometer on average (file p.10)",
+]
+outcome = "sibling"
+kind = "literature"
+facts = [
+  "datalink.j1939.torque_mode.observed [rohrer-2018-asabe-can-engine-torque-accuracy p.9]",
+]
+citations = [
+  "scania-im-can-interface-issue10 p.66",
+  "tractorhacking-can-data-5055e-start1",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.9",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+]
+decision = "Keep. A bench study of a Deere 4.5 L Tier 3 engine reports exactly the assumed codes in a no-load sweep: 0 at low idle, 1 between idle and high idle, 9 at high idle. The limit code 8 occurs in the published tractor capture, which also shows code 14 during cranking and run-down on a later controller; adding 14 for those phases is optional."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J10"
+name = "unlisted_bits"
+quantity = "Value of the bytes and bits of a broadcast message that carry no parameter the controller supplies."
+searched = [
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): 'not available' is all ones (Kvaser introduction; Scania p.8; DynaGen reference p.22)",
+  "Stored deere-ctm502-level16-hpcr-2015 (searched 'error indicator', p.302-304): the manual itself describes the FE error indicator for substituted values",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): every unused byte of the engine's groups is FF",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "scania-im-can-interface-issue10 p.8",
+  "cattron-9m02-9252-dynagen-j1939-reference p.22",
+  "kvaser-j1939-introduction",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+]
+decision = "Keep. Three public sources state the rule, and it is a rule of the standard rather than of one controller."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J11"
+name = "dm1_rate"
+quantity = "How often the Level 16 controller sends the active fault message DM1 and whether it sends one immediately when a fault changes state."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing on DM1 timing",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): once per second (nmfta course p.68; open-source ISOBUS stack)",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): DM1 with all four lamps and DM2 are supported for JDEC (p.82); no timing",
+  "Stored nmfta-2022-heavy-vehicle-networking-j1939, microcontrol-j1939-stack-diag-api and agisostack-plus-plus-software (searched 'DM1' with 'change', 'state'): no statement on change-of-state transmission",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): with a sensor unplugged the engine's DM1 repeats every 1.000 s with 6 data bytes; in four logs without an active fault (up to 40 s) the engine sends no DM1 at all; the capture with the fault is a 5 s oscilloscope record, so the moment the fault appears is not covered",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.68",
+  "deif-agc150-engine-communication p.82",
+  "tractorhacking-can-data-5055e-checkengine-1of3",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-73, Application Layer - Diagnostics, SAE International, https://www.sae.org/standards/j193973_202208-application-layer-diagnostics/",
+]
+decision = "Keep 1 s, now measured on a Deere engine controller, and change one thing: that controller sends no DM1 while no fault is active, so a periodic all-clear DM1 is not Deere practice. Whether a DM1 is sent at once on a change of state remains unknown; the rule is in the paywalled diagnostics standard."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J12"
+name = "transport"
+quantity = "Packet spacing and time-outs the Level 16 controller uses for messages longer than eight bytes."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): DDEC IV sends broadcast packets 50 to 200 ms apart (p.597); time-out values from an open-source stack",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): broadcast transport of the 34-byte engine configuration with data frames 49-52 ms apart (median 51 ms); an addressed request is answered by RTS, CTS for 5 packets and an end-of-message acknowledgement",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "ddc-7sa742-ddec-iv-application-installation-manual-2002 p.597",
+  "python-can-j1939-software",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-21, Data Link Layer, SAE International, https://www.sae.org/standards/content/j1939/21_202205/",
+]
+decision = "Keep 50 ms, now measured on a Deere engine controller. The time-outs remain those of a public implementation."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J13"
+name = "requests"
+quantity = "How the Level 16 controller answers a request for a parameter group: delay, acknowledgement of unsupported or clearing requests, and any limit on request rate."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): DDEC IV answers an unsupported addressed request with a negative acknowledgement and asks for at most 2 to 3 requests per second (p.596); two open-source stacks differ on the answer to a clear request",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): DM2 is read from JDEC, which is a request-only message (p.82)",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): requests for engine hours are answered 7 to 47 ms later, always at the same point of a 50 ms cycle; a request to the global address is answered to the global address; a request for address claim is answered within 3 to 36 ms",
+]
+outcome = "literature"
+kind = "estimated"
+citations = [
+  "ddc-7sa742-ddec-iv-application-installation-manual-2002 p.596",
+  "deif-agc150-engine-communication p.82",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-21, Data Link Layer, SAE International, https://www.sae.org/standards/content/j1939/21_202205/",
+  "SAE J1939-73, Application Layer - Diagnostics, SAE International, https://www.sae.org/standards/j193973_202208-application-layer-diagnostics/",
+]
+decision = "Change the answer delay from 'same tick' to a 50 ms service cycle (0 to 50 ms after the request), as measured on a Deere engine controller. The acknowledgement behaviour for unsupported and clearing requests is not covered by the capture and stays assumed."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J14"
+name = "jitter_ticks"
+quantity = "Random timing error of the simulated controller's periodic messages; a property of the simulation, switched off by default."
+searched = [
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): no source gives the timing jitter of an engine controller",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a simulation setting."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J15"
+name = "bus_model"
+quantity = "Idealisation of the CAN bus in the simulation (priority-ordered queue, no errors unless injected); a property of the simulated test rig."
+searched = [
+  "stored kernel-docs-networking-can and kvaser-j1939-introduction: arbitration by identifier priority, which the queue reproduces",
+]
+outcome = "setting"
+kind = "setting"
+citations = [
+  "kvaser-j1939-introduction",
+]
+decision = "Keep as a simulation setting."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J16"
+name = "claim_window_s"
+quantity = "Time the Level 16 controller waits after its address claim before it starts periodic messages, and how it resolves a competing claim."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing on address claiming",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): 250 ms contest window in the Linux J1939 documentation and an open-source stack; the lower NAME keeps the address (Kvaser introduction)",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): the engine claims address 0 about 30 ms after the first frame on the bus, sends its first EEC1 2-3 ms after the claim and a request for address claim to all nodes in the same millisecond; it repeats its claim when another node requests it; arbitrary-address bit clear",
+]
+outcome = "literature"
+kind = "literature"
+value = 0.003
+citations = [
+  "kernel-docs-networking-j1939",
+  "python-can-j1939-software",
+  "kvaser-j1939-introduction",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-81, Network Management, SAE International, https://www.sae.org/standards/content/j1939/81_201703/",
+]
+decision = "Change: a Deere engine controller does not wait 250 ms; in four published power-ups it starts its periodic messages 2 to 3 ms after its address claim. The 250 ms window is how the standard's public implementations treat a claim, not what this maker's engine controller does. Lower NAME wins and no arbitrary addressing stay as they are."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J17"
+name = "rounding"
+quantity = "Rounding rule used when a physical value is scaled to its raw J1939 integer, and the filler of an error pattern; a numerical setting."
+searched = [
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): scalings and offsets only; no rounding rule in any public source",
+]
+outcome = "setting"
+kind = "setting"
+decision = "Keep as a numerical setting."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J18"
+name = "engine_configuration"
+quantity = "Content of the engine configuration message (group 65251) of the Level 16 controller: which points of the torque map it fills."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): the engine configuration message is not among the values read from JDEC (p.82)",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): no public description of the message's map points",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): the engine sends the engine configuration (group 65251) as a 34-byte message by broadcast transport every 5.1 s and again on request",
+  "Review pass, academic search 'J1939 percent torque reference torque nominal friction engine percent load definition' (science engines, answered): a peer-reviewed bench study of a John Deere 4.5 L Tier 3 industrial engine, stored as rohrer-2018-asabe-can-engine-torque-accuracy: it quotes the standard's definitions (actual percent torque is indicated torque as a percentage of the reference torque and includes friction; nominal friction covers friction, pumping and the fuel, oil and coolant pumps, file p.6), reads a reference torque of 700 N m and a six-point torque map from the engine configuration message (file p.5), finds torque modes 0 at low idle, 1 between and 9 at high idle (file p.9), and finds net torque computed from the two percent torques 15 N m above the dynamometer on average (file p.10)",
+]
+outcome = "sibling"
+kind = "literature"
+facts = [
+  "datalink.j1939.engine_configuration.torque_map [rohrer-2018-asabe-can-engine-torque-accuracy p.5]",
+  "datalink.j1939.engine_reference_torque [rohrer-2018-asabe-can-engine-torque-accuracy p.5]",
+]
+citations = [
+  "tractorhacking-can-data-5055e-idle10sec",
+  "rohrer-2018-asabe-can-engine-torque-accuracy p.5",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+  "Engine Application Guidelines AG-11 – Tier 3, Electronic Engine Controls (John Deere Power Systems, 2007-2010; chapters Trimmable Features with 'ECU Sensors' and 'Level-2 Derates', Diagnostic Trouble Codes, Controller Area Network (CAN), Engine Control Unit, Wiring Harness with the L16 interface appendix; PowerTech E 4.5L/6.8L supplement AG11_T3_PTE), behind a document-sharing subscription, https://www.scribd.com/document/520794112/AG11-T3-Electronic-Engine-Controls-Tier3",
+]
+decision = "Change: send the complete engine configuration. A Deere 4.5 L Tier 3 engine on a test bench reported all of its points (idle 800 rpm, three intermediate points, high idle 2470 rpm, reference torque 700 N m), and a Deere engine controller in the published capture sends the 34-byte message every 5 s by broadcast transport. The point values for the 4045HF285 must be built from its own torque curve in the same pattern; the sibling's numbers are not to be copied."
+
+[[item]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "J19"
+name = "hours_on_request"
+quantity = "Whether the Level 16 controller sends total engine hours periodically or only when asked."
+searched = [
+  "Stored deere-ctm502-level16-hpcr-2015, deere-omrg37407-powertech-e-operators-manual-2018 and deere-ctm104-base-engine-2014 (searched 'PGN', 'parameter group', 'kbit', 'baud', 'source address', 'J1939'): nothing",
+  "Generator-set controller maker's engine interface manual, stored as deif-agc150-engine-communication (searched 'John Deere', 'JDEC', 'baud', 'source address'): 'Engine hours' is read from JDEC (p.82), without saying how",
+  "docs/references/datalink.md and the stored J1939 sources it cites (nmfta-2022-heavy-vehicle-networking-j1939, kvaser-j1939-introduction, kernel-docs-networking-j1939, python-can-j1939-software, ddc-7sa742-ddec-iv-application-installation-manual-2002, scania-im-can-interface-issue10, cattron-9m02-9252-dynagen-j1939-reference): on request on DDEC IV (p.570); the trade course lists engine hours among request-only parameters (p.65)",
+  "Second pass, published captures (web queries '\"John Deere\" J1939 DBC engine CAN log github', 'John Deere tractor CAN bus log dataset J1939 engine PowerTech', 'John Deere \"Level 16\" OR \"L16\" ECU J1939 PGN list supported messages', 'John Deere JDEC \"PGN\" 65262 65263 61444 \"source address\" OEM engine CAN messages list'): the Tractor Hacking project of California Polytechnic State University publishes logs of a John Deere 5055E tractor under the MIT licence; three are stored as tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1 and tractorhacking-can-data-5055e-checkengine-1of3 and tabulated under data/reference/. They show a Deere engine controller at source address 0 of a later generation than Level 16 (the engine sends aftertreatment messages), not the 4045HF285. No capture or DBC file from a Level 16 engine found; Deere's technical publications site offers the tractor manual TM411919 with a 'Level 16 ECU control software' group and the current CTM502 for purchase only",
+  "Second pass, published capture of a Deere engine controller on a John Deere 5055E tractor (tractorhacking-can-data-5055e-idle10sec, tractorhacking-can-data-5055e-start1, tractorhacking-can-data-5055e-checkengine-1of3; tables under data/reference/): engine hours (group 65253) appear only as answers to requests from the display controllers",
+]
+outcome = "literature"
+kind = "literature"
+citations = [
+  "ddc-7sa742-ddec-iv-application-installation-manual-2002 p.570",
+  "nmfta-2022-heavy-vehicle-networking-j1939 p.65",
+  "deif-agc150-engine-communication p.82",
+  "tractorhacking-can-data-5055e-idle10sec",
+]
+paywalled = [
+  "SAE J1939-71, Vehicle Application Layer, SAE International, https://www.sae.org/standards/j193971_202208-vehicle-application-layer/",
+]
+decision = "Keep, now observed on a Deere engine controller: engine hours are sent only on request."
+
+[[extra]]
+file = "data/engines/deere-4045/model/it4-assumptions.toml"
+id = "(any entry on the pull-up or the limits of the Interim Tier 4 temperature and water-in-fuel inputs)"
+facts = [
+  "ecu.input.coolant_temp.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.601]",
+  "ecu.input.fuel_temp.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1125]",
+  "ecu.input.intake_manifold_temp.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.880]",
+  "ecu.input.water_in_fuel.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1087]",
+  "ecu.input.rail_pressure.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1106]",
+  "ecu.input.multistate_throttle.pull_up [deere-ctm114619-4045-it4-below-130kw-2015 p.1254]",
+]
+note = "The Interim Tier 4 manual's circuit checks with the Diagnostic Test Box give the pull resistance of that controller's inputs directly: about 1 kOhm on coolant, MAT, charge-air and EGR temperature, 750 Ohm on fuel temperature and the multi-state throttle, 10 kOhm on water in fuel, 150 kOhm (pull-up) on the rail pressure signal. These are for the Interim Tier 4 variant itself, where they are sibling evidence no longer but derived values for the exact controller."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "(entries outside this slice that state the maximum rail or injection pressure)"
+facts = []
+note = "deere-4045hf285-genset-spec-sheet-2016 p.2 prints 'injection pressures, up to 1600 bar (23,000 PSI)' for this engine; an existing fact in fuel.toml already holds it."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "(plant entries on the PowerTech Plus sibling)"
+facts = []
+note = "A Texas A&M thesis (Tompkins, 'Emissions comparison between petroleum diesel and biodiesel in a medium-duty diesel engine', hdl.handle.net/1969.1/ETD-TAMU-2350) ran a John Deere 4045HF485 on a test bench with EGR rate, torque and emissions over speed and load; not stored, not a 4045HF285 although its abstract says so."
+
+[[extra]]
+file = "data/engines/deere-4045/model/assumptions.toml"
+id = "(fuel system entries on rail pressure range and fuel temperature)"
+facts = []
+note = "denso-tg00400010e-hp3-l200-triton-service-manual-2005 (the rail maker's manual for an HP3 system) prints a rail working range of 25 to 180 MPa (file p.18; the fuel temperature table is on p.17) and the supply pump's fuel temperature sensor table; tables in data/reference/denso-tg00400010e-hp3-l200-triton-service-manual-2005/sensor-characteristics.toml."
