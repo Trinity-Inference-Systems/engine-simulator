@@ -1,0 +1,28 @@
+[project]
+name = "esim-ui"
+version = "0.1.0"
+description = "Browser interface of the simulator: engines and validation, scenario runs with live charts, fault campaigns, maintenance results and the provenance of every parameter"
+requires-python = ">=3.12"
+dependencies = [
+    "esim-busclient",
+    "esim-conformance",
+    "esim-harness",
+    "srcdb",
+    "numpy>=2",
+    "pyarrow>=17",
+    "starlette>=0.40",
+    "uvicorn>=0.30",
+]
+
+[project.scripts]
+esim-ui = "esim_ui.server:main"
+
+[tool.uv.sources]
+esim-busclient = { workspace = true }
+esim-conformance = { workspace = true }
+esim-harness = { workspace = true }
+srcdb = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

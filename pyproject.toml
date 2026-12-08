@@ -1,0 +1,54 @@
+[project]
+name = "engine-simulator"
+version = "0.1.0"
+description = "Deterministic 0D diesel engine, sensor, ECU, and J1939/J1587/OBD-II diagnostic simulation testbed"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = ["srcdb", "esim-reference", "esim-params", "esim-conformance", "esim-busclient", "esim-harness", "esim-ui"]
+
+[tool.uv.sources]
+srcdb = { workspace = true }
+esim-reference = { workspace = true }
+esim-params = { workspace = true }
+esim-conformance = { workspace = true }
+esim-busclient = { workspace = true }
+esim-harness = { workspace = true }
+esim-ui = { workspace = true }
+
+[tool.uv.workspace]
+members = ["tools/srcdb", "tools/reference", "tools/params", "tools/conformance", "tools/busclient", "tools/harness", "tools/ui"]
+
+[dependency-groups]
+dev = [
+    "basedpyright>=1.20",
+    "hypothesis>=6.100",
+    "playwright>=1.48",
+    "pytest>=8",
+    "ruff>=0.8",
+    "vulture>=2.14",
+    "z3-solver>=4.13",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["srcdb", "esim_reference", "esim_params", "esim_conformance", "esim_busclient", "esim_harness", "esim_ui", "esim_py", "helpers"]
+
+[tool.pytest.ini_options]
+markers = [
+    "vcan: needs a live SocketCAN interface named by ESIM_VCAN",
+    "browser: drives the interface in a headless browser (uv run playwright install chromium)",
+]
+testpaths = ["tools/srcdb/tests", "tools/reference/tests", "tools/params/tests", "tools/conformance/tests", "tools/busclient/tests", "tools/harness/tests", "tools/ui/tests", "crates/esim-py/tests", "verification"]
+
+[tool.basedpyright]
+include = ["tools", "crates/esim-py/tests", "verification"]
+extraPaths = ["tools/srcdb/tests", "crates/esim-py/python"]
+venvPath = "."
+venv = ".venv"
+typeCheckingMode = "standard"

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engine simulator</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+<script type="module" src="/static/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <nav class="rail" aria-label="Sections">
+    <a class="brand" href="#/">
+      <img src="/static/mark.svg" alt="" width="26" height="26">
+      <span><strong>Engine simulator</strong><small>Deere 4045 · Series 60 · DT466</small></span>
+    </a>
+    <ul>
+      <li><a href="#/" data-nav="overview">Overview</a></li>
+      <li><a href="#/engines" data-nav="engines">Engines</a></li>
+      <li><a href="#/provenance/fact" data-nav="parameters">Parameters</a></li>
+      <li><a href="#/run" data-nav="run">New run</a></li>
+      <li><a href="#/runs" data-nav="runs">Runs</a></li>
+      <li><a href="#/faults" data-nav="faults">Faults</a></li>
+      <li><a href="#/maintenance" data-nav="maintenance">Maintenance</a></li>
+      <li><a href="#/verification" data-nav="verification">Verification</a></li>
+    </ul>
+    <section id="rail-context" class="rail-context" aria-label="Parameter provenance filter" hidden></section>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+  <aside id="trace" class="trace" aria-label="Parameter provenance" hidden></aside>
+</div>
+</body>
+</html>
