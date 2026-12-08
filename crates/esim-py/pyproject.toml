@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "esim-py"
+version = "0.1.0"
+description = "Small PyO3 Python bindings for engine-simulator (run_scenario, SimSession, steady_point, validate_variant)"
+requires-python = ">=3.12"
+
+[tool.maturin]
+python-source = "python"
+module-name = "esim_py._esim_py"
+bindings = "pyo3"

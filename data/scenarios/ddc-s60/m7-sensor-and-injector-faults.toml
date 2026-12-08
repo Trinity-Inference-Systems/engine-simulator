@@ -1,0 +1,40 @@
+# Engine 2 (Series 60 DDEC IV): an open coolant sensor (flash 14, PID 110 FMI 3) and a slow
+# unit injector on cylinder 3 (flash 61, SID 3 FMI 0) at 1200 rpm, then idle with the
+# Diagnostic Request Switch held; a hand-held reader (MID 172) asks for the code table
+# (PID 0, 194) at 4 s.
+description = "Series 60: sensor and injector faults, flash codes"
+variant = "ddc-s60-12.7-ddec4"
+
+[run]
+seed = 7
+duration_s = 12.0
+
+[start]
+speed_rpm = 1200.0
+fuel_fraction = 0.5
+
+[schedule]
+governor = "pedal"
+lever = [[0.0, 0.5]]
+dyno = "speed"
+dyno_setpoint = [[0.0, 1200.0], [5.0, 1200.0], [6.0, 650.0], [12.0, 650.0]]
+diag_request = [[8.0, 12.0]]
+
+[[fault]]
+id = "cts_open"
+layer = "sensor"
+target = "cts"
+hook = "open_signal"
+t_on_s = 1.0
+
+[[fault]]
+id = "injector3_slow"
+layer = "injector"
+target = "3"
+hook = "response_factor"
+value = 2.0
+t_on_s = 1.0
+
+[[j1587_input]]
+t_s = 4.0
+hex = "AC00C292"

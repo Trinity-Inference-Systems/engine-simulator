@@ -1,0 +1,19 @@
+# Engine 2 (Series 60 DDEC IV) for clients on the J1708 pseudo-terminal: 60 s at 1200 rpm,
+# half pedal. Run with `esim-run --j1708-pty` and open the printed device as a serial port;
+# with `--iface vcan0 --realtime` the J1939 node is also on the live bus.
+description = "Series 60: J1708 link for clients"
+variant = "ddc-s60-12.7-ddec4"
+
+[run]
+seed = 7
+duration_s = 60.0
+
+[start]
+speed_rpm = 1200.0
+fuel_fraction = 0.5
+
+[schedule]
+governor = "pedal"
+lever = [[0.0, 0.5]]
+dyno = "speed"
+dyno_setpoint = [[0.0, 1200.0]]

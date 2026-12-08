@@ -1,0 +1,88 @@
+# M4 round trip (sensors design, Section 10.2): warm idle, throttle ramps 0 -> 100 -> 0 %,
+# dynamometer load steps, a coolant sensor open circuit from 40 to 60 s, oil pressure below
+# the moderately-low table (above the extremely-low one) from 80 to 95 s by an injected
+# oil-pressure location offset, so that DM1 carries two codes (100.18 and 1569.31) by BAM,
+# and scripted requests for HOURS, DM2 (single frame, then by RTS/CTS, then global by BAM),
+# an unsupported PGN and the address claim.
+description = "Throttle ramp and load steps with a coolant sensor fault, low oil pressure and diagnostic requests"
+variant = "deere-4045-hf285-t3"
+
+[run]
+seed = 4
+duration_s = 120.0
+
+[start]
+speed_rpm = 1200.0
+fuel_fraction = 0.3
+
+[ecu]
+t_run_s = 200.0
+hours_h = 1234.5
+revolutions = 150.0e6
+
+[schedule]
+governor = "all_speed"
+lever = [[0.0, 0.0], [20.0, 0.0], [35.0, 1.0], [45.0, 1.0], [60.0, 0.4375], [120.0, 0.4375]]
+dyno = "torque"
+dyno_setpoint = [[0.0, 40.0], [64.999, 40.0], [65.0, 300.0], [74.999, 300.0], [75.0, 150.0], [120.0, 150.0]]
+
+[[fault]]
+id = "ect_open"
+layer = "sensor"
+target = "ect"
+hook = "open_signal"
+t_on_s = 40.0
+t_off_s = 60.0
+
+[[fault]]
+id = "oil_p_offset"
+layer = "sensor"
+target = "oil_p"
+hook = "location_offset"
+# Places the reading at 1500 rpm between the extremely-low (205 kPa) and moderately-low
+# (212 kPa) thresholds (warm oil pressure ~428 kPa at t = 80-95 s).
+value = -220.0e3
+t_on_s = 80.0
+t_off_s = 95.0
+
+[[bus_input]]
+t_s = 5.0
+frame = "18EAFFF9#00EE00"
+
+[[bus_input]]
+t_s = 10.0
+frame = "18EA00F9#E5FE00"
+
+[[bus_input]]
+t_s = 15.0
+frame = "18EA00F9#ECFE00"
+
+[[bus_input]]
+t_s = 16.0
+frame = "18EAFFF9#ECFE00"
+
+[[bus_input]]
+t_s = 30.0
+frame = "18EAFFF9#E5FE00"
+
+[[bus_input]]
+t_s = 70.0
+frame = "18EA00F9#CBFE00"
+
+[[bus_input]]
+t_s = 100.0
+frame = "18EA00F9#CBFE00"
+
+# The tester's CTS and end-of-message acknowledgement follow the engine's RTS, which goes
+# out at the next point of the 50 ms request service cycle (J13), 100.050 s.
+[[bus_input]]
+t_s = 100.060
+frame = "1CEC00F9#110201FFFFCBFE00"
+
+[[bus_input]]
+t_s = 100.070
+frame = "1CEC00F9#130A0002FFCBFE00"
+
+[[bus_input]]
+t_s = 110.0
+frame = "18EAFFF9#CBFE00"

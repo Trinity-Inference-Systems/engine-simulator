@@ -1,0 +1,47 @@
+# Exposing scenario of the sample client's seeded bug `bam_seq` (sensors design, 11.2;
+# faults and harness design, Section 5.2): two controller codes forced from 2 s give a
+# two-code DM1 sent by BAM every second; the M5 transport hook drops the first TP.DT of the
+# DM1 sessions released from 10.5 to 12.5 s. A correct client discards those sessions and
+# keeps the last complete list; one that appends packets in arrival order reports wrong codes.
+description = "Two fault codes sent by multi-packet DM1, with one data packet dropped"
+variant = "deere-4045-hf285-t3"
+
+[run]
+seed = 8
+duration_s = 20.0
+
+[start]
+speed_rpm = 1200.0
+fuel_fraction = 0.3
+
+[ecu]
+t_run_s = 200.0
+
+[schedule]
+governor = "all_speed"
+lever = [[0.0, 0.25]]
+dyno = "torque"
+dyno_setpoint = [[0.0, 100.0]]
+
+[[fault]]
+id = "spurious_110_15"
+layer = "ecu"
+target = "110.15"
+hook = "force"
+t_on_s = 2.0
+
+[[fault]]
+id = "spurious_1347_07"
+layer = "ecu"
+target = "1347.7"
+hook = "force"
+t_on_s = 2.0
+
+[[fault]]
+id = "dm1_tp_drop"
+layer = "datalink"
+target = "65226"
+hook = "tp_drop"
+packet = 1
+t_on_s = 10.5
+t_off_s = 12.5

@@ -1,0 +1,17 @@
+[project]
+name = "esim-harness"
+version = "0.1.0"
+description = "Fault campaigns of the simulator: the fault catalogue, scenario generation, the isolability matrix, and scoring of diagnostic methods and client software"
+requires-python = ">=3.12"
+dependencies = ["esim-conformance", "esim-busclient", "numpy>=2", "pyarrow>=17"]
+
+[project.scripts]
+esim-harness = "esim_harness.cli:main"
+
+[tool.uv.sources]
+esim-conformance = { workspace = true }
+esim-busclient = { workspace = true }
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

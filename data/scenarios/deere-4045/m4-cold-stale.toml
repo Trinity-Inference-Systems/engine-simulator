@@ -1,0 +1,30 @@
+# Cold start under the governor at 1500 rpm with a light load while the coolant warms; ET1
+# stops broadcasting at 30 s (datalink hook "stop"): the exposing scenario of the sample
+# client's seeded bug `stale` (sensors design, Section 11.2), and the 60 s determinism run.
+description = "Cold start; the engine temperature message (ET1) stops at 30 s"
+variant = "deere-4045-hf285-t3"
+
+[run]
+seed = 7
+duration_s = 60.0
+
+[start]
+speed_rpm = 1200.0
+fuel_fraction = 0.3
+cold = true
+
+[ecu]
+t_run_s = 0.0
+
+[schedule]
+governor = "all_speed"
+lever = [[0.0, 0.4375]]
+dyno = "torque"
+dyno_setpoint = [[0.0, 200.0]]
+
+[[fault]]
+id = "et1_stop"
+layer = "datalink"
+target = "65262"
+hook = "stop"
+t_on_s = 30.0

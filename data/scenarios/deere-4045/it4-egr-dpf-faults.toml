@@ -1,0 +1,53 @@
+# Deere PowerTech PWX 4045HFC92 Interim Tier 4 scenario: live cooled EGR, EGR valve stuck
+# closed (SPN 2791.07) and recovery, followed by DPF soot loading triggering active
+# regeneration (exhaust throttle closure + DOC HC dosing + DPF thermal oxidation), and DPF
+# plugging exceeding 17 kPa (SPN 3251.00) broadcast on J1939 DM1.
+
+description = "Deere 4045 IT4: live cooled EGR, EGR stuck closed, DPF soot load + active regen, and DPF plugging"
+variant = "deere-4045-it4-below-130kw"
+
+[run]
+seed = 1
+duration_s = 14.0
+truth_every_ticks = 10
+measured_every_ticks = 10
+
+[start]
+speed_rpm = 2200.0
+fuel_fraction = 0.85
+
+[schedule]
+governor = "pedal"
+lever = [[0.0, 0.85], [14.0, 0.85]]
+dyno = "speed"
+dyno_setpoint = [[0.0, 2200.0], [14.0, 2200.0]]
+
+[obd2]
+enabled = true
+
+[[fault]]
+id = "egr_stuck_closed"
+layer = "actuator"
+target = "egr_valve"
+hook = "stuck"
+value = 0.0
+t_on_s = 1.0
+t_off_s = 4.0
+
+[[fault]]
+id = "dpf_soot_load"
+layer = "aftertreatment"
+target = "dpf"
+hook = "soot_g"
+value = 45.0
+t_on_s = 6.5
+ramp_s = 0.5
+
+[[fault]]
+id = "dpf_plugging"
+layer = "plant"
+target = "dpf"
+hook = "area_factor"
+value = 0.55
+t_on_s = 10.5
+ramp_s = 0.5

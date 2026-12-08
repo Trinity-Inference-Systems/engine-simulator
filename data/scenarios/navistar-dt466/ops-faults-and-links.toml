@@ -1,0 +1,38 @@
+# Engine 3 (DT 466 EPA04, 210-225 hp): pedal on the speed dynamometer at 1800 rpm, an
+# EGR drive module that falls silent on CAN 2 (DTC 368, valve closed by the module), an
+# open coolant temperature sensor (DTC 115, PID 110 FMI 3, coolant default 82 degC), and a
+# service tool (MID 172) asking for the code table (PID 0, 194) at 6 s.
+description = "DT 466: CAN 2 EGR drive module loss, open ECT sensor, J1587 request"
+variant = "navistar-dt466-epa04"
+
+[run]
+seed = 11
+duration_s = 8.0
+
+[start]
+speed_rpm = 1800.0
+fuel_fraction = 0.6
+
+[schedule]
+governor = "pedal"
+lever = [[0.0, 0.6]]
+dyno = "speed"
+dyno_setpoint = [[0.0, 1800.0]]
+
+[[fault]]
+id = "egr_module_silent"
+layer = "can2"
+target = "egr_module"
+hook = "silent"
+t_on_s = 1.0
+
+[[fault]]
+id = "ect_open"
+layer = "sensor"
+target = "ect"
+hook = "open_signal"
+t_on_s = 3.0
+
+[[j1587_input]]
+t_s = 6.0
+hex = "AC00C292"

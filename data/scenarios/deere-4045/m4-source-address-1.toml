@@ -1,0 +1,22 @@
+# The engine at source address 1 (J2 is configurable, the DG14 gauge can set it): the
+# exposing scenario of the sample client's seeded bug `address` (sensors design, 11.2).
+description = "Engine at source address 1"
+variant = "deere-4045-hf285-t3"
+
+[run]
+seed = 5
+duration_s = 20.0
+
+[start]
+speed_rpm = 1200.0
+fuel_fraction = 0.3
+
+[ecu]
+source_address = 1
+t_run_s = 200.0
+
+[schedule]
+governor = "all_speed"
+lever = [[0.0, 0.25]]
+dyno = "torque"
+dyno_setpoint = [[0.0, 100.0]]

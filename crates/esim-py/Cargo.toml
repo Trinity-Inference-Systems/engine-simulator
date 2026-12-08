@@ -1,0 +1,27 @@
+[package]
+name = "esim-py"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+publish = false
+description = "Small PyO3 Python bridge for in-process engine simulation, interactive stepping, steady solves, and validation"
+
+[lib]
+name = "_esim_py"
+crate-type = ["cdylib"]
+
+[dependencies]
+esim-bench = { path = "../esim-bench" }
+esim-ecu = { path = "../esim-ecu" }
+esim-engine = { path = "../esim-engine" }
+esim-plant = { path = "../esim-plant" }
+esim-run = { path = "../esim-run" }
+pyo3 = { version = "0.24", features = ["extension-module"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }

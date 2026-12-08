@@ -1,0 +1,27 @@
+# Engine 2 (Series 60 DDEC IV): the coolant sensor reads 15 K high at full pedal, 1800 rpm:
+# coolant temperature high (flash 44, PID 110 FMI 0) after 2 s, SEL on, 30 s rampdown of
+# the full-load fuel to 40 % (DQ5).
+description = "Series 60: coolant protection rampdown"
+variant = "ddc-s60-12.7-ddec4"
+
+[run]
+seed = 7
+duration_s = 40.0
+
+[start]
+speed_rpm = 1800.0
+fuel_fraction = 1.0
+
+[schedule]
+governor = "pedal"
+lever = [[0.0, 1.0]]
+dyno = "speed"
+dyno_setpoint = [[0.0, 1800.0]]
+
+[[fault]]
+id = "cts_bias"
+layer = "sensor"
+target = "cts"
+hook = "bias"
+value = 15.0
+t_on_s = 1.0
