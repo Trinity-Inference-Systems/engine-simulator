@@ -177,8 +177,8 @@ def overview() -> dict[str, Any]:
             "tagline": "Randomized domain invariants and semantic mutant kills",
             "metrics": [
                 (
-                    f"{rust['proptest_count']} Rust proptest suites "
-                    f"({len(rust['proptest_crates'])} crates)"
+                    f"{rust['proptest_count']} Rust property tests in "
+                    f"{len(rust['proptest_crates'])} proptest suites"
                 ),
                 f"{vf['hypothesis_tests']} Python Hypothesis & parser fuzz tests",
                 (
@@ -289,7 +289,7 @@ def overview() -> dict[str, Any]:
                 "in esim-ecu/src/diag.rs uncovered: the exact heal step count, the SAE J1939 "
                 "occurrence-count cap at 126, and Pending reverting to `before` when the condition "
                 "clears. Adding behavioral tests brought the score to 12 of 12, and the suite has "
-                "since expanded to 24 cross-crate semantic mutants plus cargo-mutants checks."
+                "since expanded to cross-crate semantic mutants (verification/mutation_audit.py)."
             ),
             "file": "verification/mutation_audit.py",
         },

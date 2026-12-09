@@ -403,7 +403,7 @@ async function viewOverview(seq = navSeq) {
     {
       id: "verify", label: "Verification", sub: "Replay · Proptest · TLC", x: 740, y: 130, w: 216,
       title: "Determinism, proptest, TLC replay, and static checks",
-      desc: `Checks ${rust.crate_count} workspace Rust ${rust.edition} crates (unsafe_code = "${rust.unsafe_code}") with architecture boundaries, byte-identical SHA-256 replay, ${fuzzCount} seeded multi-fault fuzz/replay suites, 6 Rust proptest suites, single-DTC TLA+ TLC graph replay against compiled Rust Ecu, standalone Python Z3 specification checks, and ${mutantCount} semantic mutants on demand.`,
+      desc: `Checks ${rust.crate_count} workspace Rust ${rust.edition} crates (unsafe_code = "${rust.unsafe_code}") with architecture boundaries, byte-identical SHA-256 replay, ${fuzzCount} seeded multi-fault fuzz/replay suites, ${rust.proptest_crates.length} Rust proptest suites, single-DTC TLA+ TLC graph replay against compiled Rust Ecu, standalone Python Z3 specification checks, and ${mutantCount} semantic mutants on demand.`,
       crates: ["verification/", "docs/formal/", "scripts/check"],
       actions: [
         { label: "Open Verification", href: "#/verification", primary: true },
@@ -551,7 +551,12 @@ async function viewOverview(seq = navSeq) {
     }
     return total ? `${pass}/${total}` : "—";
   };
-  const liveVerdictSummary = `Live validation verdicts (computed directly from the compiled report binaries): Deere 4045 Tier 3 (${valFrac("deere-4045-hf285-t3")} clean held-out checks; 4 non-calibration crank-angle speeds plus 4 calibration speeds), Deere 4045 Interim Tier 4 (${valFrac("deere-4045-it4-below-130kw")} checks across 10 distinct operating points from a Curve C fit; 6 non-2400 rpm curves uninspected during I6 selection), and Series 60 standard-power ratings (${valFrac("ddc-s60-12.7-ddec4")} rows across 10 distinct points at the 3 calibration speeds, with low-power and premium codes reported separately where 8/8 low-power torque rows fail up to +12.5 %). DT 466 passes ${dtSum("Boost")} boost checks (with EBP forced to the calibration-fitted line and assumed EGR N32) and ${dtSum("Torque")} torque checks (a per-speed linear T/q baseline passes 9/10 on torque).`;
+  const reportedFail = (vid) => {
+    const r = allVariants.find((v) => v.id === vid)?.validation?.by_role?.reported || {};
+    const total = (r.pass || 0) + (r.fail || 0);
+    return total ? `${r.fail || 0}/${total}` : "—";
+  };
+  const liveVerdictSummary = `Live validation verdicts (computed directly from the compiled report binaries): Deere 4045 Tier 3 (${valFrac("deere-4045-hf285-t3")} clean held-out checks; 4 non-calibration crank-angle speeds plus 4 calibration speeds), Deere 4045 Interim Tier 4 (${valFrac("deere-4045-it4-below-130kw")} checks across 10 distinct operating points from a Curve C fit; 6 non-2400 rpm curves uninspected during I6 selection), and Series 60 standard-power ratings (${valFrac("ddc-s60-12.7-ddec4")} rows across 10 distinct points at the 3 calibration speeds, with low-power codes reported separately where ${reportedFail("ddc-s60-12.7-ddec4")} low-power rows fail, and premium codes in their own report where ${reportedFail("ddc-s60-12.7-ddec4-premium")} rows fail). DT 466 passes ${dtSum("Boost")} boost checks (with EBP forced to the calibration-fitted line and assumed EGR N32) and ${dtSum("Torque")} torque checks (a per-speed linear T/q baseline beats the model on torque; see docs/validation.md).`;
 
   const provenanceRows = CLASS_LIST.map((cls) => h("tr", {
     class: "clickable",

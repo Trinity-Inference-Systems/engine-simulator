@@ -55,7 +55,8 @@ SOURCES: dict[str, list[tuple[str, int]]] = {
 }
 
 # Short qualitative validation scope templates; numeric pass/total counts are computed
-# dynamically from each live validation report in `_brief()` so UI prose cannot drift.
+# dynamically from each live validation report in `_brief()` (held-out checks, and
+# `{reported}` for the reported rows) so UI prose cannot drift.
 VALIDATION_SCOPE: dict[str, str] = {
     "deere-4045-hf285-t3": (
         "4 full-load speeds (torque; BSFC is torque inverted at prescribed fuel) plus rated "
@@ -69,14 +70,13 @@ VALIDATION_SCOPE: dict[str, str] = {
         "coolant heat at 56 °C dyno CAC (Curve C calibrated)."
     ),
     "ddc-s60-12.7-ddec4": (
-        "10 distinct CARB 2000 standard operating points across 25 rating rows at the 3 "
-        "calibration speeds (1200, 1800, 2100 rpm; 3 points calibrated). Low-power and premium "
-        "codes are reported separately (8/8 low-power torque rows fail, up to +12.5 %)."
+        "10 distinct CARB 2000 standard operating points at the 3 calibration speeds (1200, "
+        "1800, 2100 rpm; 3 points calibrated). Low-power codes are reported separately, not held "
+        "out ({reported}); premium codes have their own report."
     ),
     "ddc-s60-12.7-ddec4-premium": (
-        "12 CARB 2000 premium ratings (430-500 hp) compared against the standard parameter "
-        "set for reference only (distinct injector and turbo hardware; 3/12 rated torque rows "
-        "exceed ±3 % at +3.28 %)."
+        "CARB 2000 premium codes (430-500 hp) compared against the standard parameter set for "
+        "reference only (distinct injector and turbo hardware; {reported})."
     ),
     "navistar-dt466-epa04": (
         "2 held-out ratings (12NPM, 12NPR; 210-225 hp): boost (with EBP forced to the "
@@ -120,13 +120,13 @@ AUDIT_NOTES: dict[str, str] = {
         "worst-case 8 in substrate ash life ~2700 h vs the 3000 h OEM minimum."
     ),
     "ddc-s60-12.7-ddec4": (
-        "Standard-power CARB ratings span 10 distinct operating points (25 rows), all at the 3 "
+        "Standard-power CARB ratings span 10 distinct operating points, all at the 3 "
         "calibration speeds (1200, 1800, 2100 rpm; torque -1.21 % to +1.53 % vs ±3 %, comparable "
         "to a per-speed linear T=k(rpm)*q baseline at -0.68 % to +2.21 %), with eta_cal inside "
-        "(0, 1] (0.948 to 0.990). Separate reported non-standard rows are NOT hidden: all 8 "
-        "low-power rows (codes 1132-1136, which publish 7-11 % less power at equal fuel) fail "
-        "torque (+4.10 % to +12.51 %), and 3 of 12 premium-hardware rows (codes 1152/1157/1161 "
-        "rated) exceed ±3 % at +3.28 %. Sibling part-load checks track DDC 6063HV35 within "
+        "(0, 1] (0.948 to 0.990). Separate reported non-standard rows are NOT hidden: the "
+        "low-power codes 1132-1136 (which publish 7-11 % less power at equal fuel) fail torque, "
+        "and premium-hardware rows are compared in their own report (live fail counts in each "
+        "summary). Sibling part-load checks track DDC 6063HV35 within "
         "3.5 % at 1800 rpm and SwRI within 8.3 % at 1407-1867 rpm; at 1179 rpm / 25 % load, the "
         "assumed friction intercept D6 = -130 kPa under-predicts the BSFC rise by 12.9 %."
     ),
@@ -134,7 +134,7 @@ AUDIT_NOTES: dict[str, str] = {
         "Held-out boost checks (max +2.66 %) force exhaust back-pressure to the calibration-fitted "
         "EBP line and assume full-load EGR N32 (15 % rated / 3 % peak). Torque and BSFC at "
         "prescribed fuel are one comparison (BSFC is torque error inverted). A per-speed linear "
-        "T=k(rpm)*q baseline beats the 0D model on torque (4/4 vs 1/4 on 210 hp): on 12NPM "
+        "T=k(rpm)*q baseline beats the 0D model on held-out torque: on 12NPM "
         "(-3.42 %) and High-Torque 12NPR (+4.34 % rated, +3.01 % peak), the 0D model's brake "
         "efficiency rises more steeply with fuel load than Navistar's per-rating timing/EGR "
         "calibration."
@@ -476,8 +476,23 @@ def _result(row: dict[str, str]) -> str:
     return cells[0] if cells else ""
 
 
+def _reported_misses(r: Report) -> str:
+    """Live fail counts of the report's `reported` rows by `Group`, e.g. `low: 8/8 rows fail`."""
+    tally: dict[str, list[int]] = {}
+    for row in r.rows:
+        result = _result(row)
+        if row.get("Role") != "reported" or result not in ("pass", "fail"):
+            continue
+        counts = tally.setdefault(row.get("Group", "reported"), [0, 0])
+        counts[0] += result == "fail"
+        counts[1] += 1
+    return "; ".join(f"{g}: {fail}/{total} rows fail" for g, (fail, total) in tally.items())
+
+
 def _brief(r: Report, checks: dict[str, int]) -> str:
     scope = VALIDATION_SCOPE.get(r.variant, "")
+    if "{reported}" in scope:
+        scope = scope.replace("{reported}", _reported_misses(r))
     if checks["total"] > 0:
         prefix = f"{checks['pass']}/{checks['total']} held-out checks pass"
         if r.metric_breakdown:
