@@ -1,0 +1,110 @@
+#!/usr/bin/env bash
+# The project gate, in order. `scripts/check` runs every check; `scripts/check --quick` runs
+# the fast subset (formatting, lints, types, source database, citations, unit tests of the
+# Rust libraries, all proptest suites, deterministic replay, and Python tests without live
+# bus or browser). Every step runs even after a failure; the summary lists each step with
+# its result and time, and the exit status is 1 when any step failed.
+#
+# Environment: ESIM_VCAN names the live interface for the `vcan` tests (default vcan0; the
+# tests skip when it does not exist); CARGO_TARGET_DIR is honoured.
+set -u
+cd "$(dirname "$0")/.."
+
+quick=0
+case "${1:-}" in
+  --quick | -q) quick=1 ;;
+  "") ;;
+  *)
+    echo "usage: scripts/check [--quick]" >&2
+    exit 2
+    ;;
+esac
+
+export ESIM_VCAN="${ESIM_VCAN:-vcan0}"
+names=()
+results=()
+failed=0
+
+step() {
+  local name=$1
+  shift
+  printf '\n\033[1m== %s\033[0m\n$ %s\n' "$name" "$*"
+  local t0=$SECONDS
+  if "$@"; then
+    results+=("ok    $(printf '%5d' $((SECONDS - t0))) s  $name")
+  else
+    results+=("FAIL  $(printf '%5d' $((SECONDS - t0))) s  $name")
+    failed=1
+  fi
+  names+=("$name")
+}
+
+step "cargo fmt" cargo fmt --all --check
+step "cargo fmt (esim-py)" cargo fmt --manifest-path crates/esim-py/Cargo.toml --check
+step "clippy" cargo clippy --workspace --all-targets -- -D warnings
+step "clippy (esim-py)" env PYO3_PYTHON="$PWD/.venv/bin/python" CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$PWD/target}" cargo clippy --manifest-path crates/esim-py/Cargo.toml --all-targets -- -D warnings
+if command -v cargo-deny >/dev/null 2>&1; then
+  step "cargo deny" cargo deny check advisories licenses bans sources
+elif [ "${CI:-}" = "true" ]; then
+  step "cargo deny (missing in CI)" false
+else
+  printf '\nWARN: cargo-deny not installed; skipping local license/ban check\n' >&2
+fi
+if command -v cargo-machete >/dev/null 2>&1; then
+  step "cargo machete" cargo machete
+elif [ "${CI:-}" = "true" ]; then
+  step "cargo machete (missing in CI)" false
+else
+  printf '\nWARN: cargo-machete not installed; skipping unused-dependency check\n' >&2
+fi
+if command -v java >/dev/null 2>&1; then
+  if [ "${CI:-}" = "true" ]; then
+    step "fetch TLA+ TLC" ./scripts/fetch-tlc
+  else
+    ./scripts/fetch-tlc >/dev/null 2>&1 || printf '\nWARN: could not fetch tla2tools.jar; TLC tests will fail offline\n' >&2
+  fi
+fi
+if [ "$quick" -eq 1 ]; then
+  step "cargo test (libraries)" cargo test --workspace --release --lib --no-fail-fast
+  proptest_pkgs=()
+  for prop_file in crates/*/tests/props.rs; do
+    [ -f "$prop_file" ] || continue
+    crate_dir="${prop_file%/tests/props.rs}"
+    proptest_pkgs+=(-p "${crate_dir#crates/}")
+  done
+  if [ "${#proptest_pkgs[@]}" -gt 0 ]; then
+    step "cargo test (proptest)" cargo test --release --no-fail-fast "${proptest_pkgs[@]}" --test props
+  fi
+  step "cargo test (determinism)" cargo test --release --no-fail-fast -p esim-run --test determinism
+  step "cargo test (fuzz replay)" cargo test --release --no-fail-fast -p esim-run --test fuzz_replay
+  step "cargo test (tla conformance)" cargo test --release --no-fail-fast -p esim-run --test tla_conformance
+else
+  step "cargo test" cargo test --workspace --release --no-fail-fast
+fi
+step "cargo doc" env RUSTDOCFLAGS=-Dwarnings cargo doc --workspace --no-deps
+if command -v node >/dev/null 2>&1; then
+  step "js syntax check" node --check tools/ui/src/esim_ui/static/app.js
+fi
+step "ruff check" uv run ruff check .
+step "ruff format" uv run ruff format --check .
+# The extension module the esim-py tests import is not a uv workspace member, so `uv run`
+# never rebuilds it: build it before type-checking and pytest so fresh clones resolve esim_py.
+step "esim-py build" uv pip install --python .venv/bin/python --reinstall-package esim-py --no-deps -e crates/esim-py
+step "basedpyright" uv run basedpyright
+if [ -d sources/blobs ] && [ -n "$(find sources/blobs -maxdepth 1 -type f -print -quit 2>/dev/null)" ]; then
+  step "srcdb validate" uv run srcdb validate --strict
+else
+  step "srcdb validate (no local blobs)" uv run srcdb validate --strict --allow-missing-blobs
+fi
+step "srcdb verify" uv run srcdb verify
+step "cite-check" uv run srcdb cite-check docs
+step "esim-params check" uv run esim-params check
+if [ "$quick" -eq 1 ]; then
+  step "pytest (no live bus, no browser)" uv run pytest -q -m "not vcan and not browser"
+else
+  step "pytest" uv run pytest -q
+fi
+
+printf '\n\033[1m== summary\033[0m\n'
+printf '%s\n' "${results[@]}"
+exit "$failed"

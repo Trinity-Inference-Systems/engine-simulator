@@ -1,0 +1,63 @@
+image: rust:bookworm
+
+variables:
+  CARGO_TERM_COLOR: always
+  CARGO_HOME: "$CI_PROJECT_DIR/target/.cargo"
+  UV_CACHE_DIR: "$CI_PROJECT_DIR/target/.uv-cache"
+  CI: "true"
+
+stages:
+  - check
+
+.base_setup:
+  cache:
+    key: "$CI_COMMIT_REF_SLUG-v2"
+    paths:
+      - target/.cargo/bin
+      - target/.cargo/registry/cache
+      - target/.uv-cache
+      - target/tools/tla2tools.jar
+  before_script:
+    - rustup component add rustfmt clippy
+    - apt-get update -qq
+    - apt-get install -y --no-install-recommends curl ca-certificates default-jre-headless nodejs pkg-config libssl-dev
+    - export PATH="$HOME/.local/bin:$CARGO_HOME/bin:$PATH"
+    - |
+      if ! command -v uv >/dev/null 2>&1; then
+        curl -LsSf https://astral.sh/uv/install.sh | sh
+      fi
+    - |
+      if ! command -v cargo-deny >/dev/null 2>&1 || ! command -v cargo-machete >/dev/null 2>&1; then
+        curl -L --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/cargo-bins/cargo-binstall/main/install-from-binstall-release.sh | bash
+        cargo binstall -y cargo-deny cargo-machete
+      fi
+    - uv sync --frozen --python 3.12
+    - ./scripts/fetch-tlc
+
+check_quick:
+  stage: check
+  extends: .base_setup
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+  script:
+    - ./scripts/check --quick
+
+check_integration:
+  stage: check
+  extends: .base_setup
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+  script:
+    - cargo test --workspace --release --no-fail-fast
+
+check_browser:
+  stage: check
+  extends: .base_setup
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+  script:
+    - uv pip install --python .venv/bin/python --reinstall-package esim-py --no-deps -e crates/esim-py
+    - uv run playwright install --with-deps chromium
+    - uv run pytest -q -m browser
