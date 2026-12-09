@@ -11,5 +11,5 @@ pub mod j2012;
 pub mod node;
 
 pub use isotp::{Addressing, IsoTp, MAX_PDU, RxKind};
-pub use j1979::{Dtc, LiveData, VehicleInfo};
+pub use j1979::{Dtc, EcuName, LiveData, VehicleInfo};
 pub use node::{Node, NodeConfig};

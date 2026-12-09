@@ -14,7 +14,8 @@ use esim_ecu::Protection;
 use esim_j1587::{Bus, Ident, Message, PidFault, Pty, Service as J1587Service};
 use esim_j1939::{CanFrame, Node, Service as J1939Service, TxFrame};
 use esim_obd2::{
-    Addressing, Dtc as Obd2Dtc, LiveData, Node as Obd2Node, NodeConfig as Obd2Config, VehicleInfo,
+    Addressing, Dtc as Obd2Dtc, EcuName, LiveData, Node as Obd2Node, NodeConfig as Obd2Config,
+    VehicleInfo,
 };
 use esim_sensor::{Scenario as Scn, SensorBank, SensorSpec};
 use sha2::{Digest, Sha256};
@@ -914,10 +915,11 @@ pub(crate) struct Obd2Link {
 }
 
 impl Obd2Link {
-    /// Builds an [`Obd2Link`] when `scenario.obd2.enabled` is true; `None` otherwise.
+    /// Builds an [`Obd2Link`] when `scenario.obd2.enabled` is true; `None` otherwise. The
+    /// scenario's `ecuname` (validated by [`Scenario::parse`]) overrides `default_ecu_name`.
     pub(crate) fn from_scenario(
         scenario: &Scenario,
-        default_ecu_name: &str,
+        default_ecu_name: EcuName,
         tick_s: f64,
     ) -> Option<Self> {
         if !scenario.obd2.enabled {
@@ -938,7 +940,12 @@ impl Obd2Link {
             other => other,
         };
         let calid = scenario.obd2.calid.as_deref().unwrap_or(default_calid);
-        let ecuname = scenario.obd2.ecuname.as_deref().unwrap_or(default_ecu_name);
+        let ecuname = scenario
+            .obd2
+            .ecuname
+            .as_deref()
+            .and_then(EcuName::parse)
+            .unwrap_or(default_ecu_name);
         let cfg = Obd2Config {
             addressing,
             info: VehicleInfo::from_strings(vin, calid, ecuname),
@@ -1106,8 +1113,8 @@ dyno_setpoint = [[0.0, 1200.0]]
 enabled = true
 "#;
         let scenario = Scenario::parse(raw).expect("parse scenario");
-        let mut link =
-            Obd2Link::from_scenario(&scenario, "ECM -TestEcu", 5.0e-3).expect("obd2 link");
+        let mut link = Obd2Link::from_scenario(&scenario, EcuName::new("ECM", "TestEcu"), 5.0e-3)
+            .expect("obd2 link");
         let live = LiveData::default();
         let mut tx = Vec::new();
         // Service 09 PID 02 (VIN) triggers a multi-frame ISO-TP response (First Frame + CFs).

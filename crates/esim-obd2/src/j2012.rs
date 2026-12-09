@@ -5,8 +5,9 @@
 /// and folding the 19-bit SPN across bits `11..=5` while fixing the top nibble to `0x1`.
 ///
 /// Note: because `P1xxx` leaves 7 bits after the 5-bit FMI, distinct arbitrary 19-bit SPNs
-/// can collide under this fallback. All catalogued SPNs of the modelled engines have
-/// explicit non-colliding SAE J2012 mappings in `Dtc::from_j1939`.
+/// can collide under this fallback. Catalogued DTCs without an explicit code in
+/// `Dtc::explicit_j1939` are checked not to alias another SPN of the same engine by
+/// `esim-run`'s `catalogued_j1939_fallback_codes_do_not_alias_other_spns`.
 #[must_use]
 pub const fn fallback_p1xxx(spn: u32, fmi: u8) -> u16 {
     let spn_fold = ((spn ^ (spn >> 7) ^ (spn >> 14)) & 0x7F) as u16;

@@ -74,7 +74,7 @@ enabled = true
 addressing = "11bit"
 vin = "1JDE4045HF2850001"
 calid = "DEERE4045T3CAL01"
-ecuname = "DEERE-4045-ECU"
+ecuname = "ECM-Deere4045ECU"
 
 [[fault]]
 id = "ect_open"
@@ -478,4 +478,71 @@ frame = "7DF#0103000000000000"
             "J1939 DM1 MIL must be ON (1), not NotAvailable (3), when OBD-II MIL is ON: {lamp0:#04x}"
         );
     }
+}
+
+/// Within each modelled engine's J1939 DTC catalogue (Deere Tier 3 and IT4 controllers
+/// built from their descriptions, Navistar DT 466 code table), no code produced by the
+/// `P1xxx` fallback hash is shared with a catalogued DTC of another SPN, so OBD-II Mode 03
+/// never reports two different catalogued faults under one P-code.
+#[test]
+fn catalogued_j1939_fallback_codes_do_not_alias_other_spns() {
+    use std::collections::{BTreeMap, BTreeSet};
+
+    use esim_bench::EngineModel;
+    use esim_bench::model::{DEERE, deere_dir, engine_dir};
+    use esim_obd2::Dtc;
+
+    let mut catalogues: Vec<(&str, Vec<(u32, u8)>)> = Vec::new();
+    for variant in [DEERE, "deere-4045-it4-below-130kw"] {
+        let model = EngineModel::load(&deere_dir(), variant).unwrap();
+        let mut io = esim_run::EngineIo::build(&model, &deere_dir(), variant, 1.0e-3).unwrap();
+        if variant != DEERE {
+            for code in esim_run::it4::IT4_DTCS {
+                if !io
+                    .extra_dtcs
+                    .iter()
+                    .any(|&(s, f, _)| (s, f) == (code.0, code.1))
+                {
+                    io.extra_dtcs.push(code);
+                }
+            }
+        }
+        let ecu = esim_ecu::Ecu::build(&io.ecu, &io.extra_dtcs, 2.0e-5).unwrap();
+        catalogues.push((variant, ecu.dtcs().iter().map(|d| (d.spn, d.fmi)).collect()));
+    }
+    let codes =
+        std::fs::read_to_string(engine_dir("navistar-dt466").join("navistar-dt466.codes.toml"))
+            .unwrap();
+    let dt466 = esim_navistar::spec::parse_codes(&codes, &|_| Ok(0.5)).unwrap();
+    catalogues.push((
+        "navistar-dt466",
+        dt466.iter().map(|c| (c.spn, c.fmi)).collect(),
+    ));
+
+    let mut fallback_count = 0;
+    for (engine, dtcs) in &catalogues {
+        let mut spns_by_code: BTreeMap<Dtc, BTreeSet<u32>> = BTreeMap::new();
+        for &(spn, fmi) in dtcs {
+            spns_by_code
+                .entry(Dtc::from_j1939(spn, fmi))
+                .or_default()
+                .insert(spn);
+        }
+        for &(spn, fmi) in dtcs {
+            if Dtc::explicit_j1939(spn, fmi).is_some() {
+                continue;
+            }
+            fallback_count += 1;
+            let code = Dtc::from_j1939(spn, fmi);
+            let spns = &spns_by_code[&code];
+            assert_eq!(
+                spns.len(),
+                1,
+                "{engine}: fallback {} of SPN {spn} FMI {fmi} aliases SPNs {spns:?}",
+                code.format()
+            );
+        }
+    }
+    // Non-vacuity: the catalogues do contain DTCs without an explicit SAE mapping.
+    assert!(fallback_count > 0);
 }

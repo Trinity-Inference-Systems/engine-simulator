@@ -2,7 +2,7 @@
 //! over both 11-bit standard and 29-bit extended CAN addressing.
 
 use esim_j1939::{CanFrame, candump_line, parse_candump_line};
-use esim_obd2::{Addressing, Dtc, LiveData, Node, NodeConfig, VehicleInfo};
+use esim_obd2::{Addressing, Dtc, EcuName, LiveData, Node, NodeConfig, VehicleInfo};
 
 /// Reassembles an ISO-TP response from the node, sending Flow Control CTS when a First
 /// Frame is emitted and ticking until all Consecutive Frames arrive.
@@ -105,7 +105,7 @@ fn service_03_07_dtcs_and_service_09_vin_multiframe_29bit() {
         info: VehicleInfo::from_strings(
             "1HTMMAAN45H123456",
             "DT466-EPA04-0001",
-            "ECM -NavistarDT466",
+            EcuName::new("ECM", "NavistarDT466"),
         ),
     });
     let confirmed = vec![
@@ -369,9 +369,26 @@ fn j1979_dtc_parse_pid01_dynamic_masks_truncation_and_fmi() {
     let n20 = j1979::handle_request(&[0x01, 0x20], &empty, &[], &[], &info, &mut buf);
     assert_eq!(&buf[..n20], &[0x7F, 0x01, 0x12]);
 
-    // SAE J1979 Service 09 InfoType 0A: default ECUNAME places '-' at byte index 4.
-    assert_eq!(info.ecuname[4], b'-');
-    assert_eq!(&info.ecuname[..5], b"ECM -");
+    // SAE J1979 Service 09 InfoType 0A: acronym padded to 4 bytes, '-' at byte index 4,
+    // name from byte 5 padded with 0x00; the parser lays out the same bytes and rejects
+    // names that cannot be laid out without truncation.
+    assert_eq!(&info.ecuname.as_bytes()[..5], b"ECM -");
+    assert_eq!(&info.ecuname.as_bytes()[5..18], b"EngineControl");
+    assert_eq!(&info.ecuname.as_bytes()[18..], &[0, 0]);
+    assert_eq!(EcuName::parse("ECM-EngineControl"), Some(info.ecuname));
+    assert_eq!(
+        EcuName::parse("ECU1-EngineControl").map(|n| n.as_bytes()[4]),
+        Some(b'-')
+    );
+    for bad in [
+        "DEERE-4045-ECU",
+        "ECM",
+        "-Engine",
+        "ECM-",
+        "ECM-ThisNameIsTooLong1",
+    ] {
+        assert_eq!(EcuName::parse(bad), None, "{bad}");
+    }
 
     let non_emission_only = [Dtc::from_j1939(100, 1)]; // low oil pressure (engine protection)
     let n01_prot = j1979::handle_request(
@@ -469,8 +486,8 @@ fn cam_vs_crank_spn_mapping_and_service_04_clear() {
     assert!(node.take_clear_requested());
     assert!(!node.take_clear_requested());
 
-    // All catalogued SPNs across modelled engines have explicit non-colliding J2012 codes.
-    let mut seen = std::collections::BTreeSet::new();
+    // Golden SAE J2012 codes for representative catalogued SPNs (fallback aliasing across
+    // each engine's full catalogue is checked in esim-run's `catalogued_j1939_*` test).
     for (spn, fmi, expected) in [
         (110, 3, "P0118"),
         (105, 3, "P0113"),
@@ -500,11 +517,10 @@ fn cam_vs_crank_spn_mapping_and_service_04_clear() {
         (3509, 4, "P0641"),
         (3510, 4, "P0651"),
         (3511, 4, "P0697"),
-        (1569, 31, "P1569"),
+        (1569, 31, "P3000"),
         (651, 5, "P0201"),
     ] {
         let dtc = Dtc::from_j1939(spn, fmi);
         assert_eq!(dtc.format(), expected, "SPN {spn} FMI {fmi}");
-        assert!(seen.insert(dtc), "collision on {expected} for SPN {spn}");
     }
 }

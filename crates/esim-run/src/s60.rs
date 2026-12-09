@@ -894,7 +894,11 @@ fn run_inner(
         p_amb_pa,
         rates,
         node,
-        obd2: common::Obd2Link::from_scenario(scenario, "ECM -DdcS60Ddec4", tick_s),
+        obd2: common::Obd2Link::from_scenario(
+            scenario,
+            esim_obd2::EcuName::new("ECM", "DdcS60Ddec4"),
+            tick_s,
+        ),
         pty,
         j1708_log,
     };

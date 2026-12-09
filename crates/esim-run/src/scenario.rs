@@ -505,7 +505,8 @@ pub struct Obd2Section {
     pub vin: Option<String>,
     /// Calibration ID for Service `0x09` PID `0x04`.
     pub calid: Option<String>,
-    /// ECU name for Service `0x09` PID `0x0A`.
+    /// ECU name for Service `0x09` PID `0x0A`, `"<acronym>-<name>"` with a 1–4 character
+    /// acronym and a 1–15 character name (e.g. `"ECM-EngineControl"`).
     pub ecuname: Option<String>,
 }
 
@@ -653,6 +654,14 @@ impl Scenario {
             return Err(RunError::Spec(
                 "[obd2] addressing must be \"11bit\" or \"29bit\"".into(),
             ));
+        }
+        if let Some(name) = &s.obd2.ecuname
+            && esim_obd2::EcuName::parse(name).is_none()
+        {
+            return Err(RunError::Spec(format!(
+                "[obd2] ecuname {name:?} must be \"<acronym>-<name>\" with a 1-4 character \
+                 acronym and a 1-15 character printable ASCII name"
+            )));
         }
         for (i, f) in s.fault.iter().enumerate() {
             let finite_nonneg = |x: f64| x.is_finite() && x >= 0.0;

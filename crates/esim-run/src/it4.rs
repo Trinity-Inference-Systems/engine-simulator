@@ -33,7 +33,7 @@ use crate::{RunOptions, RunReport};
 
 /// IT4-specific supervisory DTCs `(spn, fmi, stop_lamp)` backed by CTM114619 pp. 1984–1985
 /// and 4045HFC92 Curve C p. 3.
-const IT4_DTCS: [(u32, u8, bool); 9] = [
+pub const IT4_DTCS: [(u32, u8, bool); 9] = [
     (3251, 0, false), // DPF differential pressure above 17 kPa max
     (3719, 0, true),  // DPF soot load at service regeneration level (50 % derate)
     (3246, 0, true),  // DPF outlet gas temperature >= 815 degC (50 % derate)
@@ -1005,7 +1005,7 @@ pub fn run_scenario(
     let composed = Composed::new(cfg, Some(outputs))?
         .with_obd2(common::Obd2Link::from_scenario(
             scenario,
-            "ECM -Deere4045IT4",
+            esim_obd2::EcuName::new("ECM", "Deere4045IT4"),
             tick_s,
         ))
         .with_extra_truth(IT4_TRUTH_COLS.len(), n_local);

@@ -1223,7 +1223,11 @@ fn run_inner(
         p_amb_pa,
         rates,
         node,
-        obd2: common::Obd2Link::from_scenario(scenario, "ECM -NavistarDT466", tick_s),
+        obd2: common::Obd2Link::from_scenario(
+            scenario,
+            esim_obd2::EcuName::new("ECM", "NavistarDT466"),
+            tick_s,
+        ),
         pty,
         j1708_log: Some(File::create(opts.out.join("j1708.log"))?),
         can2_log: Some(File::create(opts.out.join("can2.log"))?),

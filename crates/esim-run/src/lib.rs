@@ -343,7 +343,7 @@ pub fn run_scenario(
         common::create_outputs(opts, &id, &truth_cols, &measured_cols, rates, tick_s, live)?;
     let hook = Composed::new(cfg, Some(outputs))?.with_obd2(common::Obd2Link::from_scenario(
         scenario,
-        "ECM -Deere4045T3",
+        esim_obd2::EcuName::new("ECM", "Deere4045T3"),
         tick_s,
     ));
     common::run_and_finalize(

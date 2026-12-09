@@ -76,9 +76,16 @@ impl Dtc {
 
     /// Maps a J1939 `(spn, fmi)` pair to a standard SAE J2012 P-code where a standard
     /// sensor/fault correspondence exists, or a deterministic manufacturer-specific
-    /// `P1xxx`/`P2xxx` code otherwise.
+    /// `P1xxx` code ([`crate::j2012::fallback_p1xxx`]) otherwise.
     #[must_use]
     pub fn from_j1939(spn: u32, fmi: u8) -> Self {
+        Self::explicit_j1939(spn, fmi).unwrap_or(Self(crate::j2012::fallback_p1xxx(spn, fmi)))
+    }
+
+    /// The explicit SAE J2012 code of a J1939 `(spn, fmi)` pair, `None` for a pair that
+    /// [`Self::from_j1939`] sends to the `P1xxx` fallback hash.
+    #[must_use]
+    pub const fn explicit_j1939(spn: u32, fmi: u8) -> Option<Self> {
         let raw = match (spn, fmi) {
             // Engine Coolant Temperature (SPN 110)
             (110, 3) => 0x0118,
@@ -170,15 +177,15 @@ impl Dtc {
             (1079 | 1080 | 3509, _) => 0x0641,
             (3510, _) => 0x0651,
             (3511, _) => 0x0697,
-            // Engine Protection Derate / Shutdown status codes (non-emission)
-            (1569, _) => 0x1569,
-            (189, _) => 0x1189,
-            (1109, _) => 0x1109,
-            (1110, _) => 0x1110,
-            // Deterministic P1xxx fallback hash for unmapped arbitrary SPNs.
-            _ => crate::j2012::fallback_p1xxx(spn, fmi),
+            // Engine protection derate / shutdown status codes (non-emission), in the
+            // manufacturer-controlled P30xx range so the P1xxx fallback hashes never alias them.
+            (1569, _) => 0x3000,
+            (189, _) => 0x3001,
+            (1109, _) => 0x3002,
+            (1110, _) => 0x3003,
+            _ => return None,
         };
-        Self(raw)
+        Some(Self(raw))
     }
 
     /// Whether this DTC is emission-related and therefore commands the SAE J1979 / J1939-73
@@ -199,7 +206,7 @@ impl Dtc {
                 | 0x0667..=0x0669 // ECU internal temperature
                 | 0x0219 // engine overspeed
                 | 0x2266..=0x2269 // water in fuel
-                | 0x1569 | 0x1189 | 0x1109 | 0x1110 // protection derate / shutdown
+                | 0x3000..=0x3003 // protection derate / shutdown
         )
     }
 
@@ -272,6 +279,48 @@ pub struct LiveData {
     pub eot_c: Option<f64>,
 }
 
+/// SAE J1979 Service `0x09` InfoType `0x0A` ECU name (20 bytes): a 1–4 character ECU
+/// acronym left-justified in bytes `0..4` and padded with spaces, `-` at byte 4, and a text
+/// name of up to 15 characters from byte 5, padded with `0x00`.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct EcuName([u8; 20]);
+
+impl EcuName {
+    /// Lays out `acronym` and `name`, truncated to 4 and 15 bytes.
+    #[must_use]
+    pub fn new(acronym: &str, name: &str) -> Self {
+        let mut b = [0u8; 20];
+        b[..4].fill(b' ');
+        let a = acronym.as_bytes();
+        let na = a.len().min(4);
+        b[..na].copy_from_slice(&a[..na]);
+        b[4] = b'-';
+        let n = name.as_bytes();
+        let nn = n.len().min(15);
+        b[5..5 + nn].copy_from_slice(&n[..nn]);
+        Self(b)
+    }
+
+    /// Parses `"<acronym>-<name>"` such as `"ECM-EngineControl"`: `None` unless the acronym
+    /// (before the first `-`) has 1–4 and the name 1–15 printable ASCII characters.
+    #[must_use]
+    pub fn parse(text: &str) -> Option<Self> {
+        let (acronym, name) = text.split_once('-')?;
+        let printable = |s: &str| s.bytes().all(|c| c.is_ascii_graphic() || c == b' ');
+        ((1..=4).contains(&acronym.len())
+            && (1..=15).contains(&name.len())
+            && printable(acronym)
+            && printable(name))
+        .then(|| Self::new(acronym, name))
+    }
+
+    /// The 20 bytes of the Service `0x09` InfoType `0x0A` response.
+    #[must_use]
+    pub const fn as_bytes(&self) -> &[u8; 20] {
+        &self.0
+    }
+}
+
 /// Static vehicle / ECU identification exposed through SAE J1979 Service `0x09`.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct VehicleInfo {
@@ -279,15 +328,16 @@ pub struct VehicleInfo {
     pub vin: [u8; 17],
     /// Calibration ID (Service `0x09` PID `0x04`, padded with `0x00` to 16 bytes).
     pub calid: [u8; 16],
-    /// ECU name (Service `0x09` PID `0x0A`, padded with `0x00` to 20 bytes).
-    pub ecuname: [u8; 20],
+    /// ECU name (Service `0x09` PID `0x0A`).
+    pub ecuname: EcuName,
 }
 
 impl VehicleInfo {
-    /// Constructs [`VehicleInfo`] from strings, truncating or zero-padding to the J1979
-    /// field lengths (VIN: 17 ASCII bytes padded with `'0'`, CALID: 16 bytes, ECUNAME: 20 bytes).
+    /// Constructs [`VehicleInfo`], truncating or padding the VIN and CALID to their J1979
+    /// field lengths (VIN: 17 ASCII bytes padded with `'0'`, CALID: 16 bytes padded with
+    /// `0x00`).
     #[must_use]
-    pub fn from_strings(vin: &str, calid: &str, ecuname: &str) -> Self {
+    pub fn from_strings(vin: &str, calid: &str, ecuname: EcuName) -> Self {
         let mut v = [b'0'; 17];
         let vb = vin.as_bytes();
         let n = vb.len().min(17);
@@ -296,26 +346,20 @@ impl VehicleInfo {
         let cb = calid.as_bytes();
         let nc = cb.len().min(16);
         c[..nc].copy_from_slice(&cb[..nc]);
-        let mut e = [0u8; 20];
-        let eb = ecuname.as_bytes();
-        let ne = eb.len().min(20);
-        e[..ne].copy_from_slice(&eb[..ne]);
         Self {
             vin: v,
             calid: c,
-            ecuname: e,
+            ecuname,
         }
     }
 }
 
 impl Default for VehicleInfo {
     fn default() -> Self {
-        // SAE J1979 / ISO 15031-5 Service 09 InfoType 0A format: 4-character acronym
-        // (right-padded with spaces), '-' at byte index 4, followed by up to 15-character name.
         Self::from_strings(
             "1ESIM000000000001",
             "ESIMCAL000000001",
-            "ECM -EngineControl",
+            EcuName::new("ECM", "EngineControl"),
         )
     }
 }
@@ -624,14 +668,15 @@ pub fn handle_request_addressed(
                 }
                 // ECUNAME (20 bytes).
                 0x0A => {
-                    if out.len() < 3 + info.ecuname.len() {
+                    let name = info.ecuname.as_bytes();
+                    if out.len() < 3 + name.len() {
                         return nrc(out, NRC_INCORRECT_LENGTH);
                     }
                     let _ = push_u8(out, &mut pos, 0x49);
                     let _ = push_u8(out, &mut pos, 0x0A);
                     let _ = push_u8(out, &mut pos, 0x01);
-                    out[pos..pos + info.ecuname.len()].copy_from_slice(&info.ecuname);
-                    pos + info.ecuname.len()
+                    out[pos..pos + name.len()].copy_from_slice(name);
+                    pos + name.len()
                 }
                 _ => nrc(out, NRC_SUBFUNCTION_NOT_SUPPORTED),
             }
@@ -650,6 +695,17 @@ mod tests {
         assert_eq!(Dtc::from_j1939(97, 4), Dtc::parse("P2266").unwrap());
         assert_eq!(Dtc::from_j1939(97, 16), Dtc::parse("P2269").unwrap());
         assert_eq!(Dtc::from_j1939(97, 0), Dtc::parse("P2269").unwrap());
+    }
+
+    /// The fallback hashes fill the whole `P1xxx` space, so no non-emission code may live
+    /// there: otherwise an unmapped fault aliasing it would silently lose its MIL.
+    #[test]
+    fn fallback_codes_never_alias_non_emission_codes() {
+        for raw in 0x1000..=0x1FFF_u16 {
+            assert!(Dtc(raw).is_emission_related(), "{}", Dtc(raw).format());
+        }
+        assert!(!Dtc::from_j1939(1569, 31).is_emission_related());
+        assert!(Dtc::from_j1939(43, 9).is_emission_related());
     }
 
     #[test]
