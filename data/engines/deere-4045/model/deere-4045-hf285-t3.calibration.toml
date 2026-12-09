@@ -133,7 +133,7 @@ type = "crank"
 value = -47307.607213655996
 unit = "Pa"
 class = "calibrated"
-calibration = "4045TF285 friction power 13 kW at 2200 rpm (sibling) less its water pump (A40), motored plant state, thermal design (F5), step 2"
+calibration = "friction power rated.p_mot_sibling_w (13 kW at 1800 rpm, fact) less the water pump (A40), motored plant state, thermal design (F5), step 2"
 
 [groups.cyl]
 type = "cylinders"

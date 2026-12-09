@@ -369,9 +369,11 @@ impl Profile {
                 p.p_crack = None;
                 p.turbine_on_boost = true;
             }
-            if base.params.leaf("crank", "a0_pa").is_ok() {
-                p.a0 = None;
-            }
+            p.a0 = if base.params.leaf("crank", "a0_pa").is_ok() {
+                None
+            } else {
+                Some(a0_record(base)?)
+            };
             return Ok(p);
         }
         let rows = derive::calibration_table(base)?;
@@ -446,11 +448,8 @@ impl Profile {
                     fuel at 1000 rpm (rating.full_load_curve) equals the controller's smoke-limited \
                     fuel (K8, E13)"
                 .into(),
-            a0: Some(
-                "4045TF285 friction power 13 kW at 2200 rpm (sibling) less its water pump (A40), \
-                 motored plant state, thermal design (F5), step 2"
-                    .into(),
-            ),
+            // Filled from the parameter set's motoring point in `Profile::of`.
+            a0: None,
             p_crack: Some(
                 "rated intake manifold pressure air.intake_manifold_pressure: the wastegate \
                  opening pressure that regulates the rated boost (E14)"
@@ -481,6 +480,23 @@ impl Profile {
             ..Self::engine1()
         }
     }
+}
+
+/// The friction constant's record, generated from the motoring point the loop fits it to
+/// (`rated.p_mot_sibling_w` at `rated.omega_mot_sibling_rad_per_s`, else the rated speed),
+/// so the overlay names the power, speed and provenance class actually used.
+fn a0_record(base: &EngineModel) -> Result<String, BenchError> {
+    let p_w = base.s("rated", "p_mot_sibling_w")?;
+    let omega = base
+        .s("rated", "omega_mot_sibling_rad_per_s")
+        .or_else(|_| base.s("rated", "omega_rad_per_s"))?;
+    let class = &base.params.leaf("rated", "p_mot_sibling_w")?.class;
+    Ok(format!(
+        "friction power rated.p_mot_sibling_w ({:.0} kW at {:.0} rpm, {class}) less the water \
+         pump (A40), motored plant state, thermal design (F5), step 2",
+        p_w / 1e3,
+        omega * 30.0 / PI
+    ))
 }
 
 /// Solves a 3x3 linear system by Gaussian elimination with partial pivoting.
